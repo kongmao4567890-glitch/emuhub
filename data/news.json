@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T20:33:58.969028Z",
+  "generatedAt": "2026-11-29T07:56:54.236314Z",
   "retentionDays": 90,
   "source": {
     "name": "Emu-France",
@@ -9,20 +9,223 @@
   },
   "articles": [
     {
+      "id": "android-release-duckstation-preview",
+      "title": "【Android更新】DuckStation preview",
+      "originalTitle": "DuckStation preview Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-11-29T07:02:38Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/stenzek/duckstation/releases/tag/preview",
+      "imageUrl": "asset://assets/emulators/duckstation.png",
+      "officialUrl": "https://github.com/stenzek/duckstation",
+      "summary": "DuckStation 发布 Android 新版本 preview，发布日期为2026年11月29日。点击查看官方版本信息与更新说明。",
+      "content": "DuckStation 已发布 Android 最新版本 preview。\n\n发布日期：2026年11月29日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n提交\n• 在 Adreno 上使用非一致性纹理缓冲区映射（Stenzek（https://github.com/stenzek/duckstation/commit/29d0fcfa683a270ee573ef2acec33afa14d08eca））\n• 在移动驱动程序上禁用计算着色器（Stenzek（https://github.com/stenzek/duckstation/commit/d0160e0fd1805dfdcbce86df9fe364428df22ded））\n• 删除未使用的 OpenGLTextureBuffer::CreateBuffer() (Stenzek（https://github.com/stenzek/duckstation/commit/e534a24bb23e242ac26c4012f03d00ef0b702d6f）)\n• Rage Racer的软件回读（Stenzek（https://github.com/stenzek/duckstation/commit/52d2bfebbe69c79e8dc38dde5087dea4f5f5c581））\n• 为纹理替换设置添加工具提示（Stenzek（https://github.com/stenzek/duckstation/commit/b58258af9c7a0fbca5bf728a0edfcfacaa882c73））",
+      "originalContent": "## Commits\n- Use non-coherent texture buffer mapping on Adreno ([Stenzek](https://github.com/stenzek/duckstation/commit/29d0fcfa683a270ee573ef2acec33afa14d08eca))\n- Disable compute shaders on mobile drivers ([Stenzek](https://github.com/stenzek/duckstation/commit/d0160e0fd1805dfdcbce86df9fe364428df22ded))\n- Remove unused OpenGLTextureBuffer::CreateBuffer() ([Stenzek](https://github.com/stenzek/duckstation/commit/e534a24bb23e242ac26c4012f03d00ef0b702d6f))\n- SW readbacks for Rage Racer ([Stenzek](https://github.com/stenzek/duckstation/commit/52d2bfebbe69c79e8dc38dde5087dea4f5f5c581))\n- Add tooltips for texture replacement settings ([Stenzek](https://github.com/stenzek/duckstation/commit/b58258af9c7a0fbca5bf728a0edfcfacaa882c73))",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "duckstation"
+      ],
+      "contentHash": "c88c9164f47ee4bfd893e8986b5f1ff51dd00ebeb86d4be4376875143546af92",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-bachata_s4-0-2-7",
+      "title": "【Android更新】Bachata S4 0.2.7",
+      "originalTitle": "Bachata S4 0.2.7 Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-11-29T02:48:22Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/JICA98/Bachata-S4/releases/tag/v0.2.7",
+      "imageUrl": "asset://assets/emulators/bachata_s4.png",
+      "officialUrl": "https://github.com/JICA98/Bachata-S4",
+      "summary": "Bachata S4 发布 Android 新版本 0.2.7，发布日期为2026年11月29日。点击查看官方版本信息与更新说明。",
+      "content": "Bachata S4 已发布 Android 最新版本 0.2.7。\n\n发布日期：2026年11月29日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n亮点\n\n• 《战神：斯巴达之子》可以启动并运行。\n• 《真人快打 XL》运行速度大大提升，《摩托英杰 4》的运行速度比以前快了约一倍，《血源诅咒》的帧率也有所提高。\n• ZeroFG 作为第二款帧生成引擎加入 LSFG，帧生成功能现已纳入 GitHub 和 F-Droid 版本。\n• 《龙腾群侠传 Pro》再次启动，《地平线：零之曙光》在启动音频时不再崩溃。\n• 《旺达与巨像》、《摩托英杰 4》、《真人快打 XL》、《FIFA 23》等众多游戏的全新补丁，包括尚未经过验证的社区补丁。\n\n游戏兼容性\n• 《战神：斯巴达之子》可以启动并运行，修复了启动、片头视频和加载时黑屏的问题\n• 《龙之皇冠 Pro》再次启动：当许多系统模块在启动时加载时，HLE 调用存根不再无法加载\n• 《地平线：零之曙光》在开始AAC音频播放时不再崩溃\n• 《旺达与巨像》不再在启动时崩溃，其标题画面也能正确渲染\n• 《FIFA 23》在菜单中不再崩溃，其比赛加载卡顿问题已修复，并且默认在 glibc 主机上运行\n• 《真人快打 X》和《真人快打 XL》：闪烁的黑色地面已修复，吸引模式演示不再出现内存不足的情况\n• 《摩托车手4》不再随机崩溃（12次测试运行全部通过）\n• 《最后的守护者》、《UFC 2、3和4》、《美国末日：重制版》和《漫威蜘蛛侠》（尚未进行设备测试）的按游戏读回设置\n• 修复了多个着色器和曲面细分崩溃问题\n\n性能\n• 在 OnePlus Pad 2 的练习模式下，《真人快打 XL》的帧率达到约 60 FPS，比之前的约 32 FPS 有所提升\n• 使用 720p 补丁，《摩托车手 4》的帧率从约 22 帧提升至约 47 帧（在 OnePlus Pad 2 上运行 12 次的 48.5 平均帧率）\n• 《血源诅咒》在 Turnip 上渲染到系统内存，并内联记录命令以节省 CPU 功耗\n• 《战神：斯巴达之子》的帧率下限从约 37 帧/秒提升至约 50 帧/秒，因为模拟的垂直消隐遵循显示器的实际刷新率\n• 在所有游戏中，在略高于 60 Hz 的面板上实现更平稳的帧速率\n• 图像下载、复制和清除异步记录，平铺缓冲区被集中管理\n• 后续会话的启动速度更快，因为 JIT 会重用先前会话的区块\n• 帧通过共享内存到达嵌入式 X 服务器，从而节省了 Turnip 上的 CPU 资源\n\n帧生成\n\n• ZeroFG 是第二种帧生成引擎，具有 2x 和 Quality 2x 模式\n• 增加的帧数取决于 GPU 的余量：在《摩托车手 4》（已达到约 50 FPS，GPU 占用率约 90%）中，屏幕 FPS 在 2x 模式下增加约 1.5x，在“画质”模式下增加约 1.2x，帧速率控制变差\n• LSFG 和 ZeroFG 现在也已在 GitHub 和 F-Droid 版本中提供；LSFG 需要您自己的 Lossless Scaling DLL\n\n新补丁\n• 《旺达与巨像》：目标帧率为 60 FPS，分辨率为 720p\n• 《摩托车手4》、《真人快打XL》和《FIFA 23》：720p 分辨率\n• 同步了社区补丁目录，包括《血源诅咒》帧率等级、《最后的守护者》跳过片头、《杀戮地带：破晓》、《神秘海域：失落的遗产》和《古惑狼赛车：氮气狂飙》\n• 导入了《杀戮地带：暗影坠落》《漫威蜘蛛侠 60 FPS》《美国末日：重制版》《最后的守护者》和《旺达与巨像》的社区补丁；在设备上测试之前，这些补丁的名称中会标有“未验证”字样。\n\n库和输入\n\n• 现在，选择不含 eboot.bin 的文件夹时，将查找并添加其下的所有游戏\n• 从“设置”→“模块”导入转储的 PS4 系统模块，以便游戏可以加载这些模块，而不是内置的存根\n• Retroid Pocket 模拟扳机现已可用，并可重新映射\n• 实验性每款游戏 FP16 片段数学运算，默认关闭\n\n已知问题\n• 《战神》（2018）需要其“回归测试”补丁预设（它将一个固定的内存映射移至 39 位 Android 限制以下）；如果没有该预设，游戏会在启动时退出。使用该预设，在 OnePlus Pad 2 上可达到约 12 FPS 的游戏帧率。\n• 此版本未验证《地平线：零之黎明》的游戏体验：通过旧版音频崩溃的测试运行帧率为约7 FPS，且存在长时间卡顿，其中两次导致……",
+      "originalContent": "## Highlights\n\n- God of War: Sons of Sparta boots and runs.\n- Mortal Kombat XL is much faster, Moto Racer 4 runs about twice as fast as before, and Bloodborne gains frame rate.\n- ZeroFG joins LSFG as a second frame-generation engine, and frame generation is now in the GitHub and F-Droid builds.\n- Dragon's Crown Pro boots again, and Horizon Zero Dawn no longer crashes when it starts audio.\n- New patches for Shadow of the Colossus, Moto Racer 4, Mortal Kombat XL, FIFA 23 and many more games, including community patches that are not yet verified.\n\n## Game Compatibility\n\n- God of War: Sons of Sparta boots and plays, with fixes for startup, the intro video and a black screen under load\n- Dragon's Crown Pro boots again: the HLE call stubs no longer fail to load when many system modules load at startup\n- Horizon Zero Dawn no longer crashes when it starts AAC audio playback\n- Shadow of the Colossus no longer crashes at boot, and its title screen renders correctly\n- FIFA 23 no longer crashes in the menus, its match-load stall is fixed, and it runs on the glibc host by default\n- Mortal Kombat X and XL: the flickering black ground is fixed, and the attract demo no longer runs out of memory\n- Moto Racer 4 no longer crashes at random (12 of 12 test runs survived)\n- Per-title read-back settings for The Last Guardian, UFC 2, 3 and 4, The Last of Us Remastered and Marvel's Spider-Man (not yet device-tested)\n- Fixed several shader and tessellation crashes\n\n## Performance\n\n- Mortal Kombat XL reaches about 60 FPS on the OnePlus Pad 2 in practice mode, up from about 32\n- Moto Racer 4 improves from about 22 to about 47 FPS with the 720p patch (48.5 FPS average over 12 runs on the OnePlus Pad 2)\n- Bloodborne renders to system memory on Turnip and records commands inline to save CPU power\n- God of War: Sons of Sparta lows improve from about 37 to about 50 FPS, because the emulated vblank follows your display's real refresh rate\n- Smoother frame pacing on panels that run slightly above 60 Hz, in every game\n- Image downloads, copies and clears are recorded asynchronously, and tiling buffers are pooled\n- Faster startup in later sessions, because the JIT reuses blocks from earlier ones\n- Frames reach the embedded X server through shared memory, which saves CPU on Turnip\n\n## Frame Generation\n\n- ZeroFG is a second frame-generation engine, with 2x and Quality 2x modes\n- How much it adds depends on GPU headroom: on Moto Racer 4 (already about 50 FPS, GPU about 90% busy) on-screen FPS rises about 1.5x in 2x mode and 1.2x in Quality mode, and frame pacing gets worse\n- LSFG and ZeroFG are now available in the GitHub and F-Droid builds too; LSFG needs your own Lossless Scaling DLL\n\n## New Patches\n\n- Shadow of the Colossus: 60 FPS target and 720p resolution\n- Moto Racer 4, Mortal Kombat XL and FIFA 23: 720p resolution\n- Synced the community patch catalog, including Bloodborne FPS tiers, The Last Guardian skip intro, inFAMOUS First Light, Uncharted: The Lost Legacy and Crash Team Racing Nitro-Fueled\n- Imported community patches for Killzone Shadow Fall, Marvel's Spider-Man 60 FPS, The Last of Us Remastered, The Last Guardian and Shadow of the Colossus graphics; these are marked UNVERIFIED in their names until tested on device\n\n## Library & Input\n\n- Picking a folder without an eboot.bin now finds and adds every game below it\n- Import dumped PS4 system modules from Settings → Modules, so games can load them instead of built-in stubs\n- Retroid Pocket analog triggers now work and can be remapped\n- Experimental per-game FP16 fragment math, off by default\n\n## Known Issues\n\n- God of War (2018) needs its \"Regression-tested\" patch preset (it moves a fixed memory map below the 39-bit Android limit); without it the game exits at boot. With the preset it reaches gameplay at about 12 FPS on the OnePlus Pad 2\n- Horizon Zero Dawn gameplay was not verified on this build: test runs that got past the old audio crash ran at about 7 FPS with long stalls, and two of them froze the t…",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "bachata_s4"
+      ],
+      "contentHash": "03356b909d3918207f27008f6485fd04faf9905b8bbfa3b19e53453393b96d9f",
+      "translationPending": false
+    },
+    {
+      "id": "145274",
+      "title": "【街机】SuperModel Sinden Edition v0.4 r261128",
+      "originalTitle": "[Arcade] SuperModel Sinden Edition v0.4 r261128",
+      "category": "arcade",
+      "categoryLabel": "街机",
+      "kind": "emulator",
+      "publishedAt": "2026-11-28T22:47:30Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/145274-arcade-supermodel-sinden-edition-v0-4-r261128/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2025/06/semu-sinden-transpa.png",
+      "officialUrl": "https://github.com/DirtBagXon/model3emu-code-sinden/",
+      "summary": "这是名为 SuperModel 的世嘉 Model 1/2/3 模拟器的分支版本，但它支持使用名为 Sinden 的光枪。",
+      "content": "这是名为 SuperModel 的世嘉 Model 1/2/3 模拟器的分支版本，但它支持使用名为 Sinden 的光枪。",
+      "originalContent": "Il s'agit d'un fork de l'émulateur Sega Model 1/2/3 nommé SuperModel mais qui prend en charge l'utilisation du LightGun appelé Sinden.",
+      "platforms": [],
+      "relatedEmulatorIds": [
+        "supermodel_pc"
+      ],
+      "contentHash": "3ff3e7a74ac86b9d747c7bfa1b3a33b2ce01e0c8968ae6c2a98472dc5175f732",
+      "translationPending": false
+    },
+    {
+      "id": "145272",
+      "title": "【工具】ReEmu v0.1.19",
+      "originalTitle": "[Utilitaires Multi-systemes] ReEmu v0.1.19",
+      "category": "tools",
+      "categoryLabel": "工具",
+      "kind": "tool",
+      "publishedAt": "2026-11-28T22:46:03Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/145272-utilitaires-multi-systemes-reemu-v0-1-19/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/10/reemu-scaled.png",
+      "officialUrl": "https://kluis6.github.io/reemu/",
+      "summary": "ReEmu 是一款开源前端，可将复古游戏库集中到一个现代图形界面中并进行整理，且完全可以通过手柄操作。它依赖于 Libretro 内核来确保对众多系统的模拟，但其本身并非模拟器。 它特别提供游戏收藏的自动分析、游戏封面及相关信息的获取、核心和 BIOS 的管理，以及着色器、边框和即时存档（Save States）的配置。它还集成了收藏夹系统、历史记录和游戏时间跟踪功能。",
+      "content": "ReEmu 是一款开源前端，可将复古游戏库集中到一个现代图形界面中并进行整理，且完全可以通过手柄操作。它依赖于 Libretro 内核来确保对众多系统的模拟，但其本身并非模拟器。\n它特别提供游戏收藏的自动分析、游戏封面及相关信息的获取、核心和 BIOS 的管理，以及着色器、边框和即时存档（Save States）的配置。它还集成了收藏夹系统、历史记录和游戏时间跟踪功能。\n该软件支持众多平台，包括任天堂、世嘉、索尼和 NEC 的游戏机、街机以及多款复古电脑。",
+      "originalContent": "ReEmu est un frontend open source permettant de centraliser et d'organiser une bibliothèque de jeux rétro dans une interface graphique moderne, entièrement utilisable à la manette. Il s'appuie sur les cores Libretro pour assurer l'émulation de nombreux systèmes, sans être lui-même un émulateur.\n\nIl propose notamment l'analyse automatique des collections de jeux, la récupération des jaquettes et des informations associées, la gestion des cores et des BIOS, ainsi que la configuration des shaders, des Bezels et des sauvegardes instantanées (Save States). Il intègre également un système de favoris, un historique et un suivi du temps de jeu.\n\nDe nombreuses plateformes sont prises en charge, notamment les consoles Nintendo, Sega, Sony et NEC, les systèmes d'arcade ainsi que plusieurs ordinateurs rétro.",
+      "platforms": [],
+      "relatedEmulatorIds": [],
+      "contentHash": "fd75b67e7e31a69f7c7a07da65ee58484fc2323bda324f938b1fd61ec60ecdf5",
+      "translationPending": false
+    },
+    {
+      "id": "145269",
+      "title": "【电脑】WinUAE (Public Beta) v6.1.0 Beta 24",
+      "originalTitle": "[Ordi.] WinUAE (Public Beta) v6.1.0 Beta 24",
+      "category": "computer",
+      "categoryLabel": "电脑",
+      "kind": "emulator",
+      "publishedAt": "2026-11-28T22:41:30Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/145269-ordi-winuae-public-beta-v6-1-0-beta-24/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/09/winuae.png",
+      "officialUrl": "http://eab.abime.net",
+      "summary": "出色的 Commodore Amiga 模拟器 WinUAE 的最新公开测试版。翻译由 Tradu-France 完成。 变更内容请见此处。",
+      "content": "出色的 Commodore Amiga 模拟器 WinUAE 的最新公开测试版。翻译由 Tradu-France 完成。\n\n变更内容请见此处。",
+      "originalContent": "La dernière version béta publique de l'excellent WinUAE, l'émulateur Commodore Amiga. La traduction est signée Tradu-France.\n\nLes changements ici.",
+      "platforms": [],
+      "relatedEmulatorIds": [
+        "winuae_pc"
+      ],
+      "contentHash": "0ffc23ba34369032a103d214e43d2011378e56a8c67e9e7e0a8503112999f841",
+      "translationPending": false
+    },
+    {
+      "id": "145267",
+      "title": "【电脑】NeoST v0.7.0",
+      "originalTitle": "[Ordi.] NeoST v0.7.0",
+      "category": "computer",
+      "categoryLabel": "电脑",
+      "kind": "emulator",
+      "publishedAt": "2026-11-28T22:39:30Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/145267-ordi-neost-v0-7-0/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/08/neost.png",
+      "officialUrl": "https://github.com/habib256/neost",
+      "summary": "NeoST 是一款基于 GPLv3 许可证的免费 Atari ST/STE 模拟器，使用 C++17 开发，可以直接在电脑上运行，也可以通过 WebAssembly 在网页浏览器中运行（适用于 Windows、Linux、MacOS、RasPi、Wasm）。 。得益于 EmuTOS 的集成，该模拟器无需复杂配置即可立即启动。",
+      "content": "NeoST 是一款基于 GPLv3 许可证的免费 Atari ST/STE 模拟器，使用 C++17 开发，可以直接在电脑上运行，也可以通过 WebAssembly 在网页浏览器中运行（适用于 Windows、Linux、MacOS、RasPi、Wasm）。\n。得益于 EmuTOS 的集成，该模拟器无需复杂配置即可立即启动。它支持四种机型（520 ST、Mega ST、STE、Mega STE，RAM 容量从 256 KB 到 4 MB 不等），并兼容其专用硬件选项，如最高 16 MHz 的处理器、68881 FPU 协处理器、DMA 音频和 Microwire 滤波器。\n在精确性方面，NeoST 再现了当时处理器的确切运行速度（Moira 内核）以及每个硬件芯片的寄存器级运行。为了确保绝对的忠实度和无故障地运行图形演示或受保护的游戏（.st、.msa、.dim、.stx/Pasti、GEMDOS 和 ACSI 硬盘），NeoST 的显示效果会与\n与 Hatari（此处用作基准比较模型的模拟器）的图像逐帧、逐像素自动比较。它还集成了高级调试器、完整的保存状态以及软盘驱动器的机械声音。\nNeoST 专为“复古盒子”类型的复古游戏设备（例如连接到电视的 Raspberry Pi）量身打造，具备 Hatari 所不具备的两大优势：\n• 全屏街机模式，100% 通过手柄操作：您可以使用手柄浏览菜单并热插拔软盘，无需键盘或重启。\n• 智能自适应缩放：图像会自动调整，以消除不必要的边框，但当演示进入全屏模式（超扫描）时，图像会自动放大，所有这些效果都通过模拟阴极射线管（CRT）效果的着色器得到增强。",
+      "originalContent": "NeoST est un émulateur Atari ST/STE libre sous licence GPLv3, développé en C++17 et directement jouable sur ordinateur comme dans un navigateur web via WebAssembly (et disponible pour Windows, Linux, MacOS, RasPi, Wasm). Conçu pour démarrer immédiatement sans configuration complexe grâce à l'intégration d'EmuTOS, il gère quatre machines (520 ST, Mega ST, STE, Mega STE de 256 Ko à 4 Mo de RAM) avec leurs options matérielles dédiées, comme le processeur jusqu'à 16 MHz, le coprocesseur FPU 68881, le son DMA et les filtres Microwire.\n\nCôté précision, NeoST reproduit le rythme exact du processeur d'époque (cœur Moira) ainsi que le fonctionnement registre par registre de chaque puce matérielle. Pour garantir une fidélité absolue et faire tourner sans bug les démos graphiques ou les jeux protégés (.st, .msa, .dim, .stx/Pasti, disques durs GEMDOS et ACSI), son affichage est comparé automatiquement, image par image et au pixel près, avec celui d'Hatari, l'émulateur qui sert ici de modèle de comparaison de référence. Il intègre également un débogueur avancé, des états de sauvegarde complets et le bruit mécanique du lecteur de disquette.\n\nPensé sur mesure pour les installations rétrogaming de type « retro-box » (comme un Raspberry Pi branché sur la télévision), NeoST apporte deux atouts majeurs absents d'Hatari :\n\n- Un mode borne d'arcade plein écran 100 % manette : il permet de naviguer dans les menus et de changer de disquette à chaud sans jamais avoir besoin d'un clavier ni de redémarrer.\n- Un zoom adaptatif intelligent : l'image se cale d'elle-même pour supprimer les bordures inutiles, mais s'élargit automatiquement dès qu'une démo ouvre l'écran complet (overscan), le tout sublimé par des shaders reproduisant l'effet d'un écran cathodique (CRT).",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [],
+      "contentHash": "323e5f7abb0cbd95d9c1ea3d9df9d81b943810dd4334bb77d38ce425b0eb5689",
+      "translationPending": false
+    },
+    {
+      "id": "145265",
+      "title": "【电脑】Copperline v1.3.0",
+      "originalTitle": "[Ordi.] Copperline v1.3.0",
+      "category": "computer",
+      "categoryLabel": "电脑",
+      "kind": "emulator",
+      "publishedAt": "2026-11-28T22:38:14Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/145265-ordi-copperline-v1-3-0/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/06/coperline.png",
+      "officialUrl": "https://copperline.dev/",
+      "summary": "Copperline 是一款完全使用 Rust 编写的 Amiga 模拟器。其目标是忠实地再现原始硬件的运行方式，实现精确到时钟周期级别的仿真（cycle-accurate）。 。其模块化架构便于开发，并可模拟机器的主要组件，如中央处理器（CPU）、Copper、Blitter、Paula和CIA。",
+      "content": "Copperline 是一款完全使用 Rust 编写的 Amiga 模拟器。其目标是忠实地再现原始硬件的运行方式，实现精确到时钟周期级别的仿真（cycle-accurate）。\n。其模块化架构便于开发，并可模拟机器的主要组件，如中央处理器（CPU）、Copper、Blitter、Paula和CIA。",
+      "originalContent": "Copperline est un émulateur Amiga écrit entièrement en Rust. Il vise à reproduire fidèlement le fonctionnement du matériel d'origine, avec une émulation précise jusqu'au niveau des cycles d'horloge (cycle-accurate). Son architecture modulaire facilite le développement et permet d'émuler les principaux composants de la machine, comme le CPU, le Copper, le Blitter, Paula et les CIA.",
+      "platforms": [],
+      "relatedEmulatorIds": [
+        "copperline_pc"
+      ],
+      "contentHash": "8b5a4b60b9c3ad48ca3c73d95f9935eb74f21fea42328371f96d2172504b6c54",
+      "translationPending": false
+    },
+    {
+      "id": "145262",
+      "title": "【家用机】GearGRAFX v1.8.10",
+      "originalTitle": "[Consoles de salon] GearGRAFX v1.8.10",
+      "category": "home_console",
+      "categoryLabel": "家用机",
+      "kind": "emulator",
+      "publishedAt": "2026-11-28T22:34:43Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/145262-consoles-de-salon-geargrafx-v1-8-10/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2025/07/Geargrafx-1.6.0.png",
+      "officialUrl": "https://github.com/drhelius/Geargrafx",
+      "summary": "这是一款跨平台 PC Engine/TurboGrafx-16/CD-ROM² /Super CD-ROM² 和 Arcade CD-ROM² /SuperGrafx 模拟器。 🕹️ Nintendo Switch 2 libretro 内核 🎨 更多着色器预设变体 🚀 改进了帧速率控制 🐛 错误修复和改进",
+      "content": "这是一款跨平台 PC Engine/TurboGrafx-16/CD-ROM² /Super CD-ROM² 和 Arcade CD-ROM² /SuperGrafx 模拟器。\n\n🕹️ Nintendo Switch 2 libretro 内核\n🎨 更多着色器预设变体\n🚀 改进了帧速率控制\n🐛 错误修复和改进",
+      "originalContent": "Il s'agit d'un émulateur de PC Engine / TurboGrafx-16 / CD-ROM² / Super CD-ROM² et Arcade CD-ROM² / SuperGrafx multi plateformes.\n\n🕹️ Nintendo Switch 2 libretro core\n🎨 More shader preset variants\n🚀 Improved frame pacing\n🐛 Bug fixes and improvements",
+      "platforms": [],
+      "relatedEmulatorIds": [
+        "geargrafx_pc",
+        "geargrafx_sgx_pc"
+      ],
+      "contentHash": "a1456221a863f8b0c1d3595732d3bc10a0d3ea7776bd468f9f34cfaedac3447d",
+      "translationPending": false
+    },
+    {
+      "id": "145260",
+      "title": "【电脑】Geartowns v1.0.12",
+      "originalTitle": "[Ordi.] Geartowns v1.0.12",
+      "category": "computer",
+      "categoryLabel": "电脑",
+      "kind": "emulator",
+      "publishedAt": "2026-11-28T22:33:51Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/145260-ordi-geartowns-v1-0-12/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/10/geartowns.png",
+      "officialUrl": "https://github.com/drhelius/geartowns",
+      "summary": "Geartowns 是富士通 FM Towns/FM Towns Marty 的开源模拟器，以 C++ 编写，适用于 Windows、macOS、Linux 和 BSD。它还以与 RetroArch 兼容的 Libretro 内核的形式存在。 它支持 CHD、CUE/BIN 和 ISO 格式的 CD-ROM，以及 D77、D88、HDM、XDF、IMG 和 MFM 格式的软盘。",
+      "content": "Geartowns 是富士通 FM Towns/FM Towns Marty 的开源模拟器，以 C++ 编写，适用于 Windows、macOS、Linux 和 BSD。它还以与 RetroArch 兼容的 Libretro 内核的形式存在。\n它支持 CHD、CUE/BIN 和 ISO 格式的 CD-ROM，以及 D77、D88、HDM、XDF、IMG 和 MFM 格式的软盘。它还提供状态保存、回放、着色器图形滤镜、AVI 格式视频录制、屏幕截图和 VGM 音频录制功能。\n此外，Geartowns 还集成了包含反汇编器、断点和内存检查工具的调试器。MCP 服务器还可以将 AI 助手连接到这些工具，以方便游戏的分析和调试。该模拟器需要 FM Towns 的系统 ROM，并根据 GNU GPL v3 许可证分发。\n更新内容如下：\n🖥️ 新增 EA、Fresh 和 486DX4 型号\n🎮 所有游戏的全局按键映射\n💾 “记住驱动器”选项，用于恢复磁盘\n🖱️ 将捕获鼠标与游戏焦点分开\n📦 Nintendo Switch 2 libretro 内核\n🐛 许多漏洞修复和改进",
+      "originalContent": "Geartowns est un émulateur open source du Fujitsu FM Towns / FM Towns Marty, écrit en C++ et disponible pour Windows, macOS, Linux et BSD. Il prend également la forme d'un cœur Libretro compatible avec RetroArch.\n\nIl prend en charge les CD-ROM aux formats CHD, CUE/BIN et ISO, ainsi que les disquettes aux formats D77, D88, HDM, XDF, IMG et MFM. Il propose également les sauvegardes d'état, le rembobinage, les filtres graphiques par shaders, la capture vidéo au format AVI, les captures d'écran et l'enregistrement audio VGM.\n\nGeartowns intègre par ailleurs un débogueur avec désassembleur, points d'arrêt et outils d'inspection de la mémoire. Un serveur MCP permet également de connecter des assistants IA à ces outils pour faciliter l'analyse et le débogage des jeux. L'émulateur nécessite les ROM système du FM Towns et est distribué sous licence GNU GPL v3.\n\nLes changements sont:\n🖥️ Added EA, Fresh and 486DX4 models\n🎮 Global key mappings for all games\n💾 Remember Drives option to restore disks\n🖱️ Separate Capture Mouse from Game Focus\n📦 Nintendo Switch 2 libretro core\n🐛 Many bug fixes and improvements",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [
+        "geartowns_pc"
+      ],
+      "contentHash": "43ebda3d6311f5ea6e5dacc075e6c4aaa9a3d86fdd06b8c637d658e4790a10cc",
+      "translationPending": false
+    },
+    {
       "id": "android-release-fbneo_core-latest",
       "title": "【Android更新】FinalBurn Neo (RetroArch 核心) latest",
       "originalTitle": "FinalBurn Neo (RetroArch 核心) latest Android release",
       "category": "android_update",
       "categoryLabel": "Android更新",
       "kind": "emulator",
-      "publishedAt": "2026-11-28T19:40:14Z",
+      "publishedAt": "2026-11-28T21:34:31Z",
       "sourceName": "EmuHub 版本追踪",
       "sourceUrl": "https://github.com/finalburnneo/FBNeo/releases/tag/latest",
       "imageUrl": "asset://assets/emulators/fbneo_core.png",
       "officialUrl": "https://github.com/finalburnneo/FBNeo",
       "summary": "FinalBurn Neo (RetroArch 核心) 发布 Android 新版本 latest，发布日期为2026年11月28日。点击查看官方版本信息与更新说明。",
-      "content": "FinalBurn Neo (RetroArch 核心) 已发布 Android 最新版本 latest。\n\n发布日期：2026年11月28日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n说明\n• Macos 和 linux 独立端口没有积极维护,可能缺少重要特征,使用我们的 libretro 端口或运行窗口通过葡萄酒/越野来建造 r被认为是这些平台的安全选择\n• 马可斯建筑可能首先需要运行 `xattr -dr com.apple.quarantine FinalBurn Neo.app` 为避免出现 \"FinalBurn Neo 已损坏\"错误\n\n上个晚上以来的承诺\n• d_y2.cpp: socd 支持 (barbudreadmon) (中文(简体) ).",
-      "originalContent": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• d_y2.cpp: socd support (barbudreadmon)",
+      "content": "FinalBurn Neo (RetroArch 核心) 已发布 Android 最新版本 latest。\n\n发布日期：2026年11月28日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n说明\n• macos和linux独立端口没有积极维护,可能缺少重要特征,使用我们的libretro端口或通过葡萄酒/十字路口建造的运行窗口 r被认为是这些平台的安全选择\n• 可能首先需要运行的马可建筑 `xattr -dr com.apple.quarantine FinalBurn Neo.app` 从终点站出发,以避免出现 \"FinalBurn Neo 已损坏“ 错误\n\n自前一晚以来\n• 忘了这个(barbudreadmon)",
+      "originalContent": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• oops, forgot this one (barbudreadmon)",
       "platforms": [
         "android"
       ],
@@ -30,7 +233,7 @@
         "fbneo_core",
         "fbneo_neogeo"
       ],
-      "contentHash": "d7956ae5e5cedc97f0182fbc6cb5d242b6c5c930c3bfb31e4c7b4f1057fb4719",
+      "contentHash": "b01ac1a576ba77583b857a4d1dd1a857b812d06e472ef224902e34ab8863fc31",
       "translationPending": false
     },
     {
@@ -97,30 +300,6 @@
       "platforms": [],
       "relatedEmulatorIds": [],
       "contentHash": "cc93ae033422b3135a1216e480a76e47efb5d0f460acb3b80644c1bf0e08b48d",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-duckstation-preview",
-      "title": "【Android更新】DuckStation preview",
-      "originalTitle": "DuckStation preview Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-11-28T16:26:03Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/stenzek/duckstation/releases/tag/preview",
-      "imageUrl": "asset://assets/emulators/duckstation.png",
-      "officialUrl": "https://github.com/stenzek/duckstation",
-      "summary": "DuckStation 发布 Android 新版本 preview，发布日期为2026年11月28日。点击查看官方版本信息与更新说明。",
-      "content": "DuckStation 已发布 Android 最新版本 preview。\n\n发布日期：2026年11月28日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n提交\n• 添加“ Mute on Focus Loss” 选项( Stenzek)（https://github.com/stenzek/duckstation/commit/47b2db406ddc8f64779bbf0ed871a2b0cbfabb25）)",
-      "originalContent": "## Commits\n- Add 'Mute On Focus Loss' option ([Stenzek](https://github.com/stenzek/duckstation/commit/47b2db406ddc8f64779bbf0ed871a2b0cbfabb25))",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "duckstation"
-      ],
-      "contentHash": "714dbbaff84f5d354dc644d8415dc6837b125337cc0c6371620d76f633e9837d",
       "translationPending": false
     },
     {
@@ -889,30 +1068,6 @@
         "supermodel_pc"
       ],
       "contentHash": "a44bbf371360b645f72acd053c47980a5d6fbb86ace96be737ec51fcd40f7754",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-bachata_s4-jit-v1-2-0-3",
-      "title": "【Android更新】Bachata S4 jit-v1.2.0-3",
-      "originalTitle": "Bachata S4 jit-v1.2.0-3 Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-11-26T09:29:34Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/JICA98/Bachata-S4/releases/tag/jit-v1.2.0-3",
-      "imageUrl": "asset://assets/emulators/bachata_s4.png",
-      "officialUrl": "https://github.com/JICA98/Bachata-S4",
-      "summary": "Bachata S4 发布 Android 新版本 jit-v1.2.0-3，发布日期为2026年11月26日。点击查看官方版本信息与更新说明。",
-      "content": "Bachata S4 已发布 Android 最新版本 jit-v1.2.0-3。\n\n发布日期：2026年11月26日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n巴恰塔S4号 1.2.0\n\n应用存储 : 1.2.0 (124) 捆绑 games.bachatas4只有翻译。\nGitHub (侧载): BachataS4 JIT 1.2.0 (3),捆绑 games.bachatas4.jit.\n资料来源:排放金属。 4778beed8 (=金属释放装置)。\n\nNew\n• 原生金属渲染器,警告并默认关闭。 在设置 > 运行时间 > 中打开\n\"天然金属制造器(实验)\". 它从下一个游戏发布时开始适用。 MoltenVK 留下来\n默认渲染器。 金属只在血液中试验过 有些游戏可能错误地或没有从Metal开始;如果有,就关掉。\n\n业绩\n^ MoltenVK队列提交是iOS上的同步:模拟器不再在每次提交上等待。\n· 金属遮蔽器编译使用QoS运行的工人,因此他们与游戏线条的竞争较少。\n\n固定器(金属渲染器)\n• 将待决的GPU写作目标拖住的页面写作保护;GPU在包裹的嘉宾页面被卸载之前等待(战争之神三号靴故障)。\n• 影印机HLE将元素从目的地缓冲器上扔下。\n• 当图纸绑定时,只读的宾客小数据会被复制。\n• 缓冲写跳过它覆盖的图像的回写。\n• 等待等待等待等待结束提交排队的GPU工作。\n• 大型瓦片使目标只按要求返回客人记忆。\n\nJIT 构建( 只有 GitHub)\n安装侧载工具(SideStore, AltStore 或类似),由它重新签名。 JIT需要一个\n附加为调试器的 JIT 启用器( StikDebug 样式); 没有它运行在解释器上。\n文件 : BachataS4-JIT-1.2.0-3.ipa,权利(重新签字者), .ipa.sha256.\n\n安装\n\n用 SideStore 安装,然后用 StikDebug 打开 JIT。 在 StikDebug 中,指定 universal.js 脚本给巴恰塔S4 JIT一次。\n建议设立付费开发商账户。 免费账户可能无法获得大型游戏所需的额外内存。\n步步指南: INSTALL.md（https://github.com/JICA98/Bachata-S4/releases/download/jit-v1.2.0-3/INSTALL.md）",
-      "originalContent": "# BachataS4 1.2.0\r\n\r\nApp Store: 1.2.0 (124), bundle games.bachatas4, interpreter only.\r\nGitHub (sideload): BachataS4 JIT 1.2.0 (3), bundle games.bachatas4.jit.\r\nSource: release-metal 4778beed8 (= metal-release-fixes).\r\n\r\n## New\r\n- Native Metal renderer, EXPERIMENTAL and off by default. Turn it on in Settings > Runtime >\r\n  \"Native Metal renderer (Experimental)\". It applies from the next game launch. MoltenVK stays\r\n  the default renderer. Metal has been tested on Bloodborne only. Some games may render wrongly or not start with Metal; switch it off if so.\r\n\r\n## Performance\r\n- MoltenVK queue submits are asynchronous on iOS: the emulator no longer waits on each submit.\r\n- Metal shader compile workers run at utility QoS, so they compete less with the game threads.\r\n\r\n## Fixes (Metal renderer)\r\n- Write protection of pages a pending GPU write targets is held back; the GPU is waited for before wrapped guest pages are unmapped (God of War III boot fault).\r\n- The copy-shader HLE drops elements past the destination buffer.\r\n- Small read-only guest data is copied when a draw binds it.\r\n- A buffer write skips the write-back of images it covers.\r\n- A wait that a pending fence ends submits the queued GPU work.\r\n- Large tiled render targets go back to guest memory only on demand.\r\n\r\n## JIT build (GitHub only)\r\nInstall with a sideloading tool (SideStore, AltStore or similar), which re-signs it. JIT needs a\r\nJIT enabler that attaches as a debugger (StikDebug style); without one it runs on the interpreter.\r\nFiles: BachataS4-JIT-1.2.0-3.ipa, .entitlements (for re-signers), .ipa.sha256.\r\n\r\n## Install\r\n\r\nInstall with SideStore, then turn on JIT with StikDebug. In StikDebug, assign the universal.js script to BachataS4 JIT once.\r\nA paid developer account is recommended. A free account may not get the extra memory that large games need.\r\nStep-by-step guide: [INSTALL.md](https://github.com/JICA98/Bachata-S4/releases/download/jit-v1.2.0-3/INSTALL.md)",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "bachata_s4"
-      ],
-      "contentHash": "8b9efa58ed043ab17d02cba14dfe56f2cbdfb83d685e085de44212fdf086ba4c",
       "translationPending": false
     },
     {
@@ -3343,15 +3498,15 @@
       "imageUrl": "asset://assets/emulators/winlator_ludashi.png",
       "officialUrl": "https://github.com/StevenMXZ/Winlator-Ludashi",
       "summary": "Winlator Ludashi 发布 Android 新版本 5-0-h，发布日期为2026年11月14日。点击查看官方版本信息与更新说明。",
-      "content": "Winlator Ludashi 已发布 Android 最新版本 5-0-h。\n\n发布日期：2026年11月14日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n有什么新情况:\n添加了 GOG 和。 itch.io 集成,包括登录、库、下载、安装和游戏细节\n\\ - 导致控制器回归的还原承诺。\n\\ — 游戏中处理黑色覆盖的 QQ 中的固定空窗口组成\n\\ — 在 QQ 的一些游戏中固定窗口定位\n& - 影响非团队游戏的固定保存对话框和生命周期崩溃\n\\ - 在设置中添加存储管理, 备份/ 备份\n\\ - 改进了 QQ光标处理, 处理重复光标并允许移动到屏幕边缘以外, 匹配 X11\n\\ - 添加重试, 不同步启动, 并在 Steam Cloud 失败后取消选项。\n\\ - 添加 Steam 库缓存、 固定重装反馈和不必要的重装a\n\\ — 修复一个安装- 定稿错误, 可能让下载卡在 100% 上。\n\\ - 固定的可再分配的静态安装参数\n\\ - 允许游戏直接离线发布\n\\- 固定 Steam QR 编码登录和账户识别。\n\\- 固定下载对一些游戏毫无作用, 包括Castle Crashers.\n\\- 减少 Steam 游戏细节 UI 工作, 并取消废弃的解决冻结的请求。\n\\ - 为缺失的Steam图标和封面添加了艺术品折叠。\n\\ - 改善对不同 的支援。\n\\- 使用 QQ 模式时未应用已固定配置的 CPU 亲和度\n\\ - 在快捷键设置和游戏中边栏中添加隐藏鼠标光标选项。\n\\ — 调整了 QQ 启动以使用 X11 应用程序窗口检查以固定无限加载问题\n\\ - 更新了用于修复 sims 设备崩溃的 ALSA 插件\n\\ - 返回时修补丢失选定游戏的横向库。\n\\ - 添加全局未安装过滤器和手动添加到库动作中\n\\ - 为Steam、 GOG 和 itch.io\n\\ - 在游戏中配置文件选择器旁恢复了原控件编辑按钮。",
-      "originalContent": "What's new:\r\n\\- Added GoG and itch.io integration, including login, libraries, downloads, installation and game details\r\n\\- Reverted commit of causing controller regressions.\r\n\\- Fixed empty-window composition in X++ addressing black overlays in games \r\n\\- Fixed window positioning in some games in X++\r\n\\- Fixed save-dialog and lifecycle crashes affecting non-Steam games\r\n\\- Added storage management in settings, and backup/restore\r\n\\- Improved X++ cursor handling to address duplicate cursors and allow movement beyond screen edges, matching X11\r\n\\- Added retry, Start without syncing, and Cancel options after Steam Cloud failures.\r\n\\- Added Steam library caching, fixed reload feedback and unnecessary reloada\r\n\\- Fixed an installation-finalization error that could leave downloads stuck at 100%\r\n\\- Fixed silent-install arguments for older redistributables\r\n\\- Allowed direct offline launch for games\r\n\\- Fixed Steam QR-code login and account identification.\r\n\\- Fixed downloads doing nothing for some games, including Castle Crashers.\r\n\\- Reduced Steam game-details UI work and cancelled abandoned requests to address freezes.\r\n\\- Added artwork fallbacks for missing Steam icons and covers.\r\n\\- improved support for differents Lossless Scaling DLL.\r\n\\- Fixed configured CPU affinity not being applied when X++ mode is used\r\n\\- Added Hide mouse cursor option in shortcut settings and the in-game sidebar.\r\n\\- Adjusted X++ startup to use X11 application-window checks for fix infinite loading issues\r\n\\- Updated the ALSA plugin for fix crash on sims devices \r\n\\- Fixed the horizontal library losing the selected game when returning.\r\n\\- Added a global Uninstalled filter and manual Add to library actions\r\n\\- Added download notifications for Steam, GOG and itch.io\r\n\\- Restored the original controls-editor button beside the in-game profile selector.",
+      "content": "Winlator Ludashi 已发布 Android 最新版本 5-0-h。\n\n发布日期：2026年11月14日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n新功能：\n\\- 添加了 GoG 和 itch.io 集成，包括登录、库、下载、安装和游戏详情\n\\- 还原了导致控制器回归的提交。\n\\- 修复了 X++ 中的空窗口合成问题，解决了游戏中的黑色叠加层问题\n\\- 修复了 X++ 中某些游戏的窗口定位问题\n\\- 修复了影响非 Steam 游戏的保存对话框和生命周期崩溃问题\n\\- 在设置中添加了存储管理以及备份/还原功能\n\\- 改进了 X++ 光标处理，以解决重复光标问题，并允许光标移动到屏幕边缘之外，与 X11 保持一致\n\\- 添加了 Steam 云端出现故障后的“重试”、“不进行同步启动”和“取消”选项。\n\\- 添加了 Steam 库缓存，修复了重新加载反馈和不必要的重新加载\n\\- 修复了可能导致下载卡在 100% 的安装完成错误\n\\- 修复了旧版可再发行组件的静默安装参数\n\\- 允许游戏直接离线启动\n\\- 修复了 Steam 二维码登录和账户识别问题。\n\\- 修复了某些游戏（包括《城堡毁灭者》）的下载无反应问题。\n\\- 减少了 Steam 游戏详情 UI 的工作量，并取消了已放弃的请求，以解决卡顿问题。\n\\- 为缺失的 Steam 图标和封面添加了备用美术资源。\n\\- 改进了对不同无损缩放 DLL 的支持。\n\\- 修复了在使用 X++ 模式时未应用已配置的 CPU 亲和性的问题\n\\- 在快捷方式设置和游戏内侧边栏中添加了“隐藏鼠标光标”选项。\n\\- 调整了 X++ 启动过程，使用 X11 应用程序窗口检查来修复无限加载问题\n\\- 更新了 ALSA 插件，以修复某些设备上的崩溃问题\n\\- 修复了横向库在返回时丢失所选游戏的问题。\n\\- 添加了全局“已卸载”筛选器和手动“添加到库”操作\n\\- 添加了 Steam、GOG 和 itch.io 的下载通知\n\\- 恢复了游戏内配置文件选择器旁边的原始“控制编辑器”按钮。",
+      "originalContent": "What's new:\r\n\\- Added GoG and itch.io integration, including login, libraries, downloads, installation and game details\r\n\\- Reverted commit of causing controller regressions.\r\n\\- Fixed empty-window composition in X++ addressing black overlays in games \r\n\\- Fixed window positioning in some games in X++\r\n\\- Fixed save-dialog and lifecycle crashes affecting non-Steam games\r\n\\- Added storage management in settings, and backup/restore\r\n\\- Improved X++ cursor handling to address duplicate cursors and allow movement beyond screen edges, matching X11\r\n\\- Added retry, Start without syncing, and Cancel options after Steam Cloud failures.\r\n\\- Added Steam library caching, fixed reload feedback and unnecessary reloada\r\n\\- Fixed an installation-finalization error that could leave downloads stuck at 100%\r\n\\- Fixed silent-install arguments for older redistributables\r\n\\- Allowed direct offline launch for games\r\n\\- Fixed Steam QR-code login and account identification.\r\n\\- Fixed downloads doing nothing for some games, including Castle Crashers.\r\n\\- Reduced Steam game-details UI work and cancelled abandoned requests to address freezes.\r\n\\- Added artwork fallbacks for missing Steam icons and covers.\r\n\\- improved support for differents Lossless Scaling DLL.\r\n\\- Fixed configured CPU affinity not being applied when X++ mode is used\r\n\\- Added Hide mouse cursor option in shortcut settings and the in-game sidebar.\r\n\\- Adjusted X++ startup to use X11 application-window checks for fix infinite loading issues\r\n\\- Updated the ALSA plugin for fix crash on some devices \r\n\\- Fixed the horizontal library losing the selected game when returning.\r\n\\- Added a global Uninstalled filter and manual Add to library actions\r\n\\- Added download notifications for Steam, GOG and itch.io\r\n\\- Restored the original controls-editor button beside the in-game profile selector.",
       "platforms": [
         "android"
       ],
       "relatedEmulatorIds": [
         "winlator_ludashi"
       ],
-      "contentHash": "40b9b55b4f8098a0ffdb1864085e17b1922d6fe214e9dacfb1a49e17a2f27387",
+      "contentHash": "9c0fa3decc79d954f1b2dd68e62e5c9293dfbc5976bef77ef3366d3afcfcf4da",
       "translationPending": false
     },
     {
@@ -19845,26 +20000,6 @@
       ],
       "relatedEmulatorIds": [],
       "contentHash": "0820d3bf917018c7b86a30d77d6899bbb00aea19bc3724a06fae88926a202deb",
-      "translationPending": false
-    },
-    {
-      "id": "136392",
-      "title": "【家用机】Sandopolis v0.1.0 alpha 8",
-      "originalTitle": "[Consoles de salon] Sandopolis v0.1.0 alpha 8",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "emulator",
-      "publishedAt": "2026-08-30T20:51:25Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/136392-consoles-de-salon-sandopolis-v0-1-0-alpha-8/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/08/sandopolis.jpg",
-      "officialUrl": "https://github.com/pixel-clover/sandopolis",
-      "summary": "Sandopolis是一款正在开发的世嘉跨平台模拟器，能够模拟Mega Drive/Genesis、Master System、Game Gear和SG-1000。它是在Zig开发的，特别便携，可以在Zig兼容的平台上编译 。它还提供可配置的GUI ，包括控件、快捷方式和渲染的不同设置。Sandopolis有桌面版，但也可以直接在网络浏览器中工作 ，项目仍处于早期阶段，兼容性尚不完善，可能发生变化。 它是根据麻省理工学院的许可证分发的。",
-      "content": "Sandopolis是一款正在开发的世嘉跨平台模拟器，能够模拟Mega Drive/Genesis、Master System、Game Gear和SG-1000。它是在Zig开发的，特别便携，可以在Zig兼容的平台上编译\n。它还提供可配置的GUI ，包括控件、快捷方式和渲染的不同设置。Sandopolis有桌面版，但也可以直接在网络浏览器中工作\n，项目仍处于早期阶段，兼容性尚不完善，可能发生变化。 它是根据麻省理工学院的许可证分发的。\n\n此处为在线版本。",
-      "originalContent": "Sandopolis est un émulateur Sega multiplateforme en développement, capable d’émuler la Mega Drive/Genesis, la Master System, la Game Gear et la SG-1000. Développé en Zig, il se veut particulièrement portable et peut être compilé sur les plateformes compatibles avec Zig. Il propose également une interface graphique configurable, avec notamment différents réglages pour les contrôles, les raccourcis et le rendu. Sandopolis existe en version desktop, mais peut également fonctionner directement dans un navigateur web. Le projet est encore à un stade précoce, avec une compatibilité qui n’est donc pas encore parfaite et des changements susceptibles d’intervenir. Il est distribué sous licence MIT.\n\nVersion online ici.",
-      "platforms": [],
-      "relatedEmulatorIds": [],
-      "contentHash": "b56f2828bb516684d1926534768a0bafe4f18b5b771492fd1b267b1638210951",
       "translationPending": false
     }
   ]
