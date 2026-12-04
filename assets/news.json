@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T15:18:52.650884Z",
+  "generatedAt": "2026-12-04T13:29:58.745127Z",
   "retentionDays": 90,
   "source": {
     "name": "Emu-France",
@@ -8,6 +8,147 @@
     "feedUrl": "https://www.emu-france.com/flux/rss/"
   },
   "articles": [
+    {
+      "id": "android-release-duckstation-preview",
+      "title": "【Android更新】DuckStation preview",
+      "originalTitle": "DuckStation preview Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-04T10:42:25Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/stenzek/duckstation/releases/tag/preview",
+      "imageUrl": "asset://assets/emulators/duckstation.png",
+      "officialUrl": "https://github.com/stenzek/duckstation",
+      "summary": "DuckStation 发布 Android 新版本 preview，发布日期为2026年12月04日。点击查看官方版本信息与更新说明。",
+      "content": "DuckStation 已发布 Android 最新版本 preview。\n\n发布日期：2026年12月04日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n提交\n• 命名 VolumeSweep 填充字节 (Stenzek（https://github.com/stenzek/duckstation/commit/ff0d7eb1a2925bdee37ab1ab9c347844d63a4051）)\n• 添加 AllocatePages()/ReleasePages() (Stenzek（https://github.com/stenzek/duckstation/commit/0f3c9d1660b84b1ba34f7cf7c24590ca8c7253d6）)\n• d936642：CPU/重编译器：使用访客指令为 perf jitdumps 添加注释（Stenzek）\n• a13f19a：CPU/重编译器：通过共享函数刷新传入的加载延迟（Stenzek）\n• e7fff0a：CPU/重编译器：在可能访问快速内存的站点进行内联暂存器检查（Stenzek）\n• 08bec90：CPU/重编译器：识别 LUT fastmem 模式下的暂存器故障（Stenzek）\n• 将暂存器和指令高速缓存移至状态中的 PGXP 值之前（Stenzek（https://github.com/stenzek/duckstation/commit/5d8323c587eb3c52541fd1887baa8c13928baf7a））",
+      "originalContent": "## Commits\n- Name VolumeSweep padding byte ([Stenzek](https://github.com/stenzek/duckstation/commit/ff0d7eb1a2925bdee37ab1ab9c347844d63a4051))\n- Add AllocatePages()/ReleasePages() ([Stenzek](https://github.com/stenzek/duckstation/commit/0f3c9d1660b84b1ba34f7cf7c24590ca8c7253d6))\n- d936642: CPU/Recompiler: Annotate perf jitdumps with guest instructions (Stenzek)\n- a13f19a: CPU/Recompiler: Flush incoming load delay through a shared function (Stenzek)\n- e7fff0a: CPU/Recompiler: Inline scratchpad checks at fastmem sites likely to access it (Stenzek)\n- 08bec90: CPU/Recompiler: Identify scratchpad faults in LUT fastmem mode (Stenzek)\n- Move scratchpad and icache before PGXP values in State ([Stenzek](https://github.com/stenzek/duckstation/commit/5d8323c587eb3c52541fd1887baa8c13928baf7a))",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "duckstation"
+      ],
+      "contentHash": "fcc41882c5ad02dff5821ed747603e9306f1b275a78f6a0378cf78ae15f118ce",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-fbneo_core-latest",
+      "title": "【Android更新】FinalBurn Neo (RetroArch 核心) latest",
+      "originalTitle": "FinalBurn Neo (RetroArch 核心) latest Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-04T10:17:27Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/finalburnneo/FBNeo/releases/tag/latest",
+      "imageUrl": "asset://assets/emulators/fbneo_core.png",
+      "officialUrl": "https://github.com/finalburnneo/FBNeo",
+      "summary": "FinalBurn Neo (RetroArch 核心) 发布 Android 新版本 latest，发布日期为2026年12月04日。点击查看官方版本信息与更新说明。",
+      "content": "FinalBurn Neo (RetroArch 核心) 已发布 Android 最新版本 latest。\n\n发布日期：2026年12月04日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n说明\n• macos和linux独立端口没有积极维护,可能缺少重要特征,使用我们的libretro端口或通过葡萄酒/十字路口建造的运行窗口 r被认为是这些平台的安全选择\n• 可能首先需要运行的马可建筑 `xattr -dr com.apple.quarantine FinalBurn Neo.app` 从终点站出发,以避免出现 \"FinalBurn Neo 已损坏“ 错误\n\n自前一晚以来\n• i960:在返回时使用中断线(barbudreadmon)",
+      "originalContent": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• i960: take a held interrupt line on return from an interrupt (barbudreadmon)",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "fbneo_core",
+        "fbneo_neogeo"
+      ],
+      "contentHash": "210df6281724d30254d0c942efbd1b686754e457f11071f726886735697fe412",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-azahar_plus-AZAHAR-PLUS-2127-1-A",
+      "title": "【Android更新】AzaharPlus AZAHAR_PLUS_2127_1_A",
+      "originalTitle": "AzaharPlus AZAHAR_PLUS_2127_1_A Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-04T07:47:02Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/AzaharPlus/AzaharPlus/releases/tag/AZAHAR_PLUS_2127_1_A",
+      "imageUrl": "asset://assets/emulators/azahar_plus.png",
+      "officialUrl": "https://github.com/AzaharPlus/AzaharPlus",
+      "summary": "AzaharPlus 发布 Android 新版本 AZAHAR_PLUS_2127_1_A，发布日期为2026年12月04日。点击查看官方版本信息与更新说明。",
+      "content": "AzaharPlus 已发布 Android 最新版本 AZAHAR_PLUS_2127_1_A。\n\n发布日期：2026年12月04日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nAzaharPlus 2127.1-A与Azahar 2127.1相同，但以下方面除外：\n\n• 与所有游戏文件兼容。如果某个文件适用于任何Citra分支，那么它也适用于AzaharPlus。\n• 可从官方服务器下载系统文件。无需使用真正的3DS。\n• 与较旧的CPU兼容（无需SSE4.2）\n• 与Android 9兼容\n• ZipPass：通过zip文件交换StreetPass数据的新方式\n• 内置作弊码\n• Amiibo生成\n• 与其他Citra分支的联机兼容性更好\n• cia文件（游戏、更新和DLC）可以像cci/3ds文件一样放置在游戏文件夹中，而无需安装\n• cci/3ds游戏显示在3ds主屏幕上，就像它们已安装一样\n\n关于cia文件。\n\n现在，它们可以像cci/3ds文件一样被放置在游戏文件夹中。它们将被考虑在内，无需安装。\n对于加密文件，在首次启动时必须处理一层加密。这可能需要一点时间，尤其是对于大文件。\n仍然可以像往常一样安装cia文件。\n\nAndroid版本有两种类型。\n• 替换：它与Azahar具有相同的应用程序ID，因此它将在设备上替换Azahar。\n其显示名称为“AzaharPlus”，图标背景为蓝色。\n如果您还有其他以Azahar为目标的应用程序（例如前端），请使用此应用程序。\n\n• 共存：它具有新的应用程序 ID，因此可以与 Azahar 共存，不会出现问题。\n其显示名称为“+AzaharPlus+”，图标背景为红色。",
+      "originalContent": "AzaharPlus 2127.1-A is the same as Azahar 2127.1 except for this:\r\n\r\n- Compatibility with all game files. If a file works with any Citra fork, it works with AzaharPlus.\r\n- Ability to download system files from official servers. No need for an actual 3DS.\r\n- Compatibility with older CPUs (no SSE4.2 required)\r\n- Compatibility with Android 9\r\n- ZipPass: A new way to exchange StreetPass data through zip files\r\n- Built in cheats\r\n- Amiibo generation\r\n- Better multiplayer compatibility with other Citra forks\r\n- cia files (games, updates and DLCs) can be placed in the game folder like cci/3ds files instead of being installed\r\n- cci/3ds games appear on the 3ds home screen as if they were installed\r\n\r\nAbout cia files.\r\n\r\nThey can now be placed in the game folder like cci/3ds files. They will be taken into account without needing to be installed.\r\nIn the case of encrypted files, one layer of encryption will have to be dealt with once at the first startup. It can take a moment, especially for big files.\r\nIt is still possible to install cia files as normal.\r\n\r\nThe Android build is available in 2 flavors.\r\n\r\n- Replace: It has the same application id as Azahar, so it will replace it on the device.\r\nIts display name is \"AzaharPlus\" and its icon background is blue.\r\nUse this one if you have other apps that target Azahar, like a frontend for example.\r\n\r\n- Coexist: It has a new application id so it can coexist with Azahar without issues.\r\nIts display name is \"+AzaharPlus+\" and its icon background is red.",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "azahar_plus"
+      ],
+      "contentHash": "136174de584ba143dd35431a9d54e8903679e7b69e0145157fc06223bb3972c7",
+      "translationPending": false
+    },
+    {
+      "id": "145542",
+      "title": "【家用机】5DO v1.21.3",
+      "originalTitle": "[Consoles de salon] 5DO v1.21.3",
+      "category": "home_console",
+      "categoryLabel": "家用机",
+      "kind": "emulator",
+      "publishedAt": "2026-12-04T07:17:03Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/145542-consoles-de-salon-5do-v1-21-3/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/12/5do.png",
+      "officialUrl": "https://github.com/purelogiccode/5DO",
+      "summary": "5DO 是使用 C#/.NET 开发的 3DO Interactive Multiplayer 游戏机的开源模拟器。它基于 FreeDO 模拟核心，提供跨平台图形界面和命令行操作。该项目注重模拟的准确性、兼容性和结果的可重复性。 。它还集成了许多功能，包括存档管理、作弊、倒带、图形滤镜、RetroAchievements成就和联网游戏。 [wpfilebase tag=file id=8559 tpl=simple3 /]",
+      "content": "5DO 是使用 C#/.NET 开发的 3DO Interactive Multiplayer 游戏机的开源模拟器。它基于 FreeDO 模拟核心，提供跨平台图形界面和命令行操作。该项目注重模拟的准确性、兼容性和结果的可重复性。\n。它还集成了许多功能，包括存档管理、作弊、倒带、图形滤镜、RetroAchievements成就和联网游戏。\n\n[wpfilebase tag=file id=8559 tpl=simple3 /]",
+      "originalContent": "5DO est un émulateur open source de la console 3DO Interactive Multiplayer, développé en C#/.NET. Basé sur le cœur d'émulation FreeDO, il propose une interface graphique multiplateforme ainsi qu'un fonctionnement en ligne de commande. Le projet met l'accent sur la précision de l'émulation, la compatibilité et la reproductibilité des résultats. Il intègre également de nombreuses fonctionnalités, notamment la gestion des sauvegardes, des cheats, du rembobinage, des filtres graphiques, des succès RetroAchievements et du jeu en réseau.\n\n[wpfilebase tag=file id=8559 tpl=simple3 /]",
+      "platforms": [],
+      "relatedEmulatorIds": [],
+      "contentHash": "20d5cafd3c2997f10ebb4de919234444eaa66c9b559a6c15d08b37dc3660d8c6",
+      "translationPending": false
+    },
+    {
+      "id": "145537",
+      "title": "【家用机】NxEmu v0.8.0 build 1152",
+      "originalTitle": "[Consoles de salon] NxEmu v0.8.0 build 1152",
+      "category": "home_console",
+      "categoryLabel": "家用机",
+      "kind": "emulator",
+      "publishedAt": "2026-12-04T07:09:52Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/145537-consoles-de-salon-nxemu-v0-8-0-build-1152/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/09/nxemu.png",
+      "officialUrl": "https://www.nxemu.com/",
+      "summary": "NXEmu 是一款使用 C++ 编写的适用于 Windows 的开源 Nintendo Switch 模拟器。它目前仍处于早期阶段。N3XOX1 于 2018 年开始着手开发 NXEmu，并以缓慢但稳定的步伐取得进展。现在，该模拟器已经能够显示图形，作者认为这是展示迄今为止所取得成果的绝佳时机。 变更内容： • 除了 Windows 外，还新增了对 Android、Linux 和 macOS 的支持。",
+      "content": "NXEmu 是一款使用 C++ 编写的适用于 Windows 的开源 Nintendo Switch 模拟器。它目前仍处于早期阶段。N3XOX1 于 2018 年开始着手开发 NXEmu，并以缓慢但稳定的步伐取得进展。现在，该模拟器已经能够显示图形，作者认为这是展示迄今为止所取得成果的绝佳时机。\n变更内容：\n\n• 除了 Windows 外，还新增了对 Android、Linux 和 macOS 的支持。\n• 将 Sciter 替换为 RmlUi，以实现跨平台统一界面。\n• 新增浅色和深色主题、多语言支持和游戏详情面板。\n• 新增游戏库搜索、排序和实时性能叠加层。\n• 引入了可共享的着色器方案（.nxshader），以减少着色器编译过程中的卡顿现象。\n• 改进了着色器缓存的压缩、管理和可靠性。\n• 添加了针对每款游戏的设置，包括分辨率、图形精度、对接/掌机模式和语言。\n• 简化了更新、DLC 和模组管理。\n• 引入了新的 .nxpatch 格式，使游戏补丁更加灵活。\n• 添加了内置的模组支持，包括《塞尔达传说：王国之泪》的 60 帧补丁。\n• 通过额外的操作系统服务实现，提高了游戏兼容性。\n• 降低了内存占用，并提升了 x64 和 ARM64 上的 CPU 模拟性能。\n• 优化了 CPU/GPU 内存共享、图形命令处理和 Vulkan 渲染。\n• 添加了针对每款游戏的加速黑客功能，以提升性能。\n• 在 Android 和 Apple Silicon 上新增了原生代码执行 (NCE) 功能，并为 macOS 新增了 Metal 后端。\n\n详情请见此处。",
+      "originalContent": "NXEmu est un émulateur Nintendo Switch open-source écrit en C++ pour Windows. Il en est encore à un stade précoce. N3XOX1 a commencé à travailler sur NXEmu en 2018 avec des progrès lents mais constants. Maintenant qu'il affiche des graphismes, l'auteur pense que c'est le bon moment pour montrer ce qu'il a réalisé jusqu'à présent.\n\nLes changements:\n\n- Added support for Android, Linux and macOS alongside Windows.\n- Replaced Sciter with RmlUi for a unified interface across all platforms.\n- Added light and dark themes, multi-language support and a game details panel.\n- Added game library searching, sorting and a real-time performance overlay.\n- Introduced shareable shader recipes (.nxshader) to reduce shader compilation stuttering.\n- Improved shader cache compression, management and reliability.\n- Added per-game settings for resolution, graphics accuracy, docked/handheld mode and language.\n- Simplified update, DLC and mod management.\n- Introduced a new .nxpatch format for more flexible game patches.\n- Added built-in mod support, including a 60 FPS patch for The Legend of Zelda: Tears of the Kingdom.\n- Improved game compatibility with additional operating system service implementations.\n- Reduced memory usage and improved CPU emulation performance on x64 and ARM64.\n- Optimized CPU/GPU memory sharing, graphics command processing and Vulkan rendering.\n- Added per-game speed hacks for improved performance.\n- Added native code execution (NCE) on Android and Apple Silicon, alongside a new Metal backend for macOS.\n\nExplications ici.",
+      "platforms": [
+        "android",
+        "pc"
+      ],
+      "relatedEmulatorIds": [
+        "nxemu",
+        "xemu"
+      ],
+      "contentHash": "d1b1cb343ba5f85c06a4af9f122719c0eacfd3137dd1d171ea6b4497fd7e8d72",
+      "translationPending": false
+    },
+    {
+      "id": "145532",
+      "title": "【电脑】AMULET v0.1.0",
+      "originalTitle": "[Ordi.] AMULET v0.1.0",
+      "category": "computer",
+      "categoryLabel": "电脑",
+      "kind": "tool",
+      "publishedAt": "2026-12-03T19:24:04Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/145532-ordi-amulet-v0-1-0/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/12/AMULET.png",
+      "officialUrl": "https://polytricity.itch.io/amulet",
+      "summary": "AMULET 是由 Polytricity 开发的适用于 Windows 的 Amiga 模拟器。它提供了一个灵感源自 Amiga 环境的界面，并集成了完整的调试器。它尤其允许直接运行软盘镜像和 WHDLoad 游戏，无需进行复杂的配置。 它支持 Amiga 500、600 和 1200 以及 CD32。它还集成了多种开发工具、状态保存管理和各种显示选项。",
+      "content": "AMULET 是由 Polytricity 开发的适用于 Windows 的 Amiga 模拟器。它提供了一个灵感源自 Amiga 环境的界面，并集成了完整的调试器。它尤其允许直接运行软盘镜像和 WHDLoad 游戏，无需进行复杂的配置。\n它支持 Amiga 500、600 和 1200 以及 CD32。它还集成了多种开发工具、状态保存管理和各种显示选项。\n\n该模拟器使用 AROS 作为 Kickstart 的免费替代品，但也可以自动检测系统中存在的原始 ROM。",
+      "originalContent": "AMULET est un émulateur Amiga pour Windows, développé par Polytricity. Il propose une interface inspirée de l'environnement Amiga et intègre un débogueur complet. Il permet notamment de lancer directement des images disquettes et des jeux WHDLoad, sans configuration complexe.\n\nIl prend en charge les Amiga 500, 600 et 1200 ainsi que le CD32. Il intègre également plusieurs outils de développement, la gestion des sauvegardes d'état et différentes options d'affichage.\n\nL'émulateur utilise AROS comme remplacement libre du Kickstart, mais peut également détecter automatiquement les ROMs originales présentes sur le système.",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [],
+      "contentHash": "0f6ae10dea615506f47bc10c6bc069dd0e68200c23926a1b116f03633ba6dc93",
+      "translationPending": false
+    },
     {
       "id": "145529",
       "title": "【其他】IV/Play v2.19",
@@ -28,30 +169,6 @@
         "play_ps2"
       ],
       "contentHash": "95f024d2ec5339f2a250a0545835165bc37be17ccd367516edafbff029a625f5",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-armsx3-1-7-5",
-      "title": "【Android更新】ARMSX3 1.7.5",
-      "originalTitle": "ARMSX3 1.7.5 Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-03T14:49:53Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/ARMSX2/ARMSX3/releases/tag/1.7.5",
-      "imageUrl": "asset://assets/emulators/armsx3.png",
-      "officialUrl": "https://github.com/ARMSX2/ARMSX3",
-      "summary": "ARMSX3 发布 Android 新版本 1.7.5，发布日期为2026年12月03日。点击查看官方版本信息与更新说明。",
-      "content": "ARMSX3 已发布 Android 最新版本 1.7.5。\n\n发布日期：2026年12月03日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nARMSX3 1.7.5\n\n\n\n岭地赛车7和RSX\n\n\n\nRidge Racer 7可以在装入屏幕上被仍然播放的音乐所冻结,或者以\"已死亡的FIFO命令队列状态\"停止。 它现在通过菜单播放,加载屏幕和种族,bug复制并测试了Dimensity 9500. 感谢用户miguel8394进行广泛的测试!\n\n\n\n• RSX读取了游戏的指令,就像PS3一样:PS3的图形芯片在游戏指令列表中提前读取,所以当游戏移动到下帧时,芯片就有了 游戏可以从它留下的框架开始写作。 ARMSX3'现在的RSX也以同样的方式跟随游戏,即使它仍在等待游戏中。\n\n\n\n^ 不仅有\"岭地赛车\"7:任何以这种方式交出其相框的游戏都会得到相同的固定。\n\n\n\nNew\n-拉尤特跟着 ARMSX3语言: 选取阿拉伯语或波斯语 ARMSX3 应用软件读取左到右 选择其他语言 它读取左到右 无论你的电话用什么语言 这包括远程游戏取景器和第二个屏幕面板。\n\n\n\n• XMB Mode在每种语言中都保持左到右,如控制台,以及它的通知和键盘。 触摸控制器从不镜像。\n\n\n\n修复内容\n• LEGO Batman 2:DC Super Heroes从游戏数据库获得3072 MB的视频内存,因此它在可以用出视频内存错误而停止的地方进行游戏。\n\n\n\n· 粘接Tap L3/R3:在棍子上任意一滴都点击。 在一个固定的棍子上,只有中央附近的一个水龙头用来计数,而其他水龙头则把棍子捏住。\n\n\n\n\n\n^ 远程游戏:应用程序启动后的第一个在线邀请包括您路由器打开的端口,因此严格网络上的朋友与第一个代码连接。\n\n\n\n^ GPU 驱动程序限制:当GPU 驱动程序无法一并绘制到游戏需要时(有的马里老司机),游戏会以\"GPU 驱动程序限制\"结束,并在您lagua中解释 g,在app和XMB Mode中,包括更新的驱动程序可以解除限制。 它曾表示\"验证失败(对象:0x0)\".\n\n\n\n^ 更小的日志:设置事件队列的游戏会多次在一个帧中进行,例如Ridge Racer 7,保持它们的日志小。\n\n从 RPCS3\n• 保存状态加载,而不读取或解压缩同一数据两次(@Kraven1109,#20179)。\n\n<img宽=\"1920\"高=\"1080\" alt=\"影像\" src=\".https://github.com/user-attachments/assets/66d35e41-74b5-49ed-9a9c-94…",
-      "originalContent": "# ARMSX3 1.7.5\r\n\r\n<img width=\"2400\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1fbdcaae-20ff-4671-8602-012240ba3bc3\" />\r\n\r\n## Ridge Racer 7 and the RSX\r\n\r\n<img width=\"2400\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/133ed7fc-05a9-49cc-885f-cb0e37eba6b1\" />\r\n\r\nRidge Racer 7 could freeze on a loading screen with the music still playing, or stop with \"Dead FIFO commands queue state\". It now plays through its menus, loading screens and races, bug reproduced and tested on a Dimensity 9500. Thanks to user miguel8394 for extensive testing! \r\n\r\n<img width=\"2400\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/fc32eec4-3c9d-4146-9f17-97c02b29af21\" />\r\n\r\n- **The RSX reads a game's commands the way the PS3 does:** the PS3's graphics chip reads ahead in a game's command list, so the moment a game moves on to its next frame, the chip has already followed it there, and the game can start writing over the frame it left. ARMSX3's RSX now follows the game the same way, even while it is still waiting on the game.\r\n\r\n<img width=\"2400\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/4ae8b0f4-75ca-4c8d-a80f-9d72d7a18957\" />\r\n\r\n- **Not only Ridge Racer 7:** any game that hands over its frames this way gets the same fix.\r\n\r\n<img width=\"2400\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/4d68eadb-7eea-4a0a-baa2-a06efc8857aa\" />\r\n\r\n## New\r\n-**Layout follows ARMSX3's language:** pick Arabic or Persian in ARMSX3 and the app reads right to left, pick any other language and it reads left to right, whatever language your phone uses. This includes the Remote Play viewer and the second screen panel.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/8b7ad030-d377-4abd-856a-09cbc5538825\" />\r\n\r\n- **XMB Mode stays left to right** in every language, like the console, with its notices and keyboard. Touch controls never mirror.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/3c2c1d1c-3860-475a-a566-f484a2210a25\" />\r\n\r\n## Fixes\r\n- **LEGO Batman 2: DC Super Heroes** gets 3072 MB of video memory from the game database, so it plays on where it could stop with an out of video memory error.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/064bf54e-4a94-4a41-9936-7133936bb879\" />\r\n\r\n- **Stick Tap L3/R3:** a tap anywhere on a stick clicks it. On a fixed stick, only a tap near the very center used to count, and other taps nudged the stick.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/65607c2c-192c-4aca-a5fa-3825e41f5a1d\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/375e8304-3368-4c01-b446-568821525bfe\" />\r\n\r\n- **Remote Play:** the first online invite after the app starts includes the port your router opens, so friends on strict networks connect with the first code.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b44d62b1-6c49-4e3b-98e5-9623e2c22d49\" />\r\n\r\n- **GPU driver limit:** when a GPU driver can't draw as much at once as a game needs (some older Mali drivers), the game stops with \"GPU driver limit\" and an explanation in your language, in the app and in XMB Mode, including that a newer driver may lift the limit. It used to say \"Verification failed (object: 0x0)\".\r\n\r\n<img width=\"2000\" height=\"900\" alt=\"image\" src=\"https://github.com/user-attachments/assets/679abe06-c34e-4a5d-a6d2-ba08cb2648ac\" />\r\n\r\n- **Smaller logs:** games that set up event queues many times a frame, such as Ridge Racer 7, keep their logs small.\r\n\r\n## From RPCS3\r\n- **Save states** load without reading or decompressing the same data twice (@Kraven1109, #20179).\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/66d35e41-74b5-49ed-9a9c-94…",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "armsx3"
-      ],
-      "contentHash": "96cae6a9ba3436785c569696278eb516fa09728888df9d0110d2dfafca0cb186",
       "translationPending": false
     },
     {
@@ -257,30 +374,6 @@
       "translationPending": false
     },
     {
-      "id": "android-release-duckstation-preview",
-      "title": "【Android更新】DuckStation preview",
-      "originalTitle": "DuckStation preview Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-03T11:12:12Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/stenzek/duckstation/releases/tag/preview",
-      "imageUrl": "asset://assets/emulators/duckstation.png",
-      "officialUrl": "https://github.com/stenzek/duckstation",
-      "summary": "DuckStation 发布 Android 新版本 preview，发布日期为2026年12月03日。点击查看官方版本信息与更新说明。",
-      "content": "DuckStation 已发布 Android 最新版本 preview。\n\n发布日期：2026年12月03日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n提交\n• f0e2f08: CPU/ PGXP: 在 ADD/ SUB( Stenzek) 中不要丢弃本地零操作的分数\n• 添加启用WindowsPGXP补丁元数据(Stenzek)（https://github.com/stenzek/duckstation/commit/a801913a70f573ccbceaac85cf17457fb6775cb8）)\n• 重置时删除调试设置( Stenzek)（https://github.com/stenzek/duckstation/commit/d729d09832510e77dcc06702de2535731c134688）)\n• 禁用 Syphon Filter 3 US (Stenzek) 的顶点缓存（https://github.com/stenzek/duckstation/commit/9b8fed63ad491e5427216d05fd78e2408eb3643c）)",
-      "originalContent": "## Commits\n- f0e2f08: CPU/PGXP: Don't drop fractions of a natively zero operand in ADD/SUB (Stenzek)\n- Add EnableWithPGXP patch metadata ([Stenzek](https://github.com/stenzek/duckstation/commit/a801913a70f573ccbceaac85cf17457fb6775cb8))\n- Remove debugging settings when resetting ([Stenzek](https://github.com/stenzek/duckstation/commit/d729d09832510e77dcc06702de2535731c134688))\n- Disable vertex cache for Syphon Filter 3 US ([Stenzek](https://github.com/stenzek/duckstation/commit/9b8fed63ad491e5427216d05fd78e2408eb3643c))",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "duckstation"
-      ],
-      "contentHash": "8a33f71bd7275875d4fac91143e1a974015415cf3dee42d6d4293fd07b30d1ea",
-      "translationPending": false
-    },
-    {
       "id": "android-release-emucorev-0-2-9",
       "title": "【Android更新】EmuCoreV 0.2.9",
       "originalTitle": "EmuCoreV 0.2.9 Android release",
@@ -302,31 +395,6 @@
         "emucorev"
       ],
       "contentHash": "1998814da41e2fc9fd32a0ff3e9c0f55cca3e9363297af2e6e2a062f6782bceb",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-fbneo_core-latest",
-      "title": "【Android更新】FinalBurn Neo (RetroArch 核心) latest",
-      "originalTitle": "FinalBurn Neo (RetroArch 核心) latest Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-03T07:20:38Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/finalburnneo/FBNeo/releases/tag/latest",
-      "imageUrl": "asset://assets/emulators/fbneo_core.png",
-      "officialUrl": "https://github.com/finalburnneo/FBNeo",
-      "summary": "FinalBurn Neo (RetroArch 核心) 发布 Android 新版本 latest，发布日期为2026年12月03日。点击查看官方版本信息与更新说明。",
-      "content": "FinalBurn Neo (RetroArch 核心) 已发布 Android 最新版本 latest。\n\n发布日期：2026年12月03日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n说明\n• Macos 和 linux 独立端口没有积极维护,可能缺少重要特征,使用我们的 libretro 端口或运行窗口通过葡萄酒/越野来建造 r被认为是这些平台的安全选择\n• 马可斯建筑可能首先需要运行 `xattr -dr com.apple.quarantine FinalBurn Neo.app` 为避免出现 \"FinalBurn Neo 已损坏\"错误\n\n上个晚上以来的承诺\n• i960:在比特上测试NaN和无限(barbudreadmon)",
-      "originalContent": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• i960: test NaN and infinity on the bits (barbudreadmon)",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "fbneo_core",
-        "fbneo_neogeo"
-      ],
-      "contentHash": "9ac52931fe1b8d261ec19858cc4a9abb54530ef2e6e80112b71009f21805324c",
       "translationPending": false
     },
     {
@@ -6182,30 +6250,6 @@
       "platforms": [],
       "relatedEmulatorIds": [],
       "contentHash": "033873792693bc950d05a4f770b2100c287fc7a34d26c15af815ff5f725b7d93",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-sameboy_core-1-0-5",
-      "title": "【Android更新】SameBoy (核心仓库) 1.0.5",
-      "originalTitle": "SameBoy (核心仓库) 1.0.5 Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-11-02T21:54:44Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/LIJI32/SameBoy/releases/tag/v1.0.5",
-      "imageUrl": "asset://assets/emulators/sameboy_core.png",
-      "officialUrl": "https://github.com/LIJI32/SameBoy",
-      "summary": "SameBoy (核心仓库) 发布 Android 新版本 1.0.5，发布日期为2026年11月02日。点击查看官方版本信息与更新说明。",
-      "content": "SameBoy (核心仓库) 已发布 Android 最新版本 1.0.5。\n\n发布日期：2026年11月02日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n此版本向后兼容SameBoy 0.14.3和更新版本中的保存状态，以及从任何符合BESS标准的仿真器中保存状态\n\n新增/改进的功能\n•更好的iOS ZIP文件兼容性\n•为Cocoa前端的VRAM和内存查看器添加了键盘快捷方式\n• VRAM查看器选项卡可以使用^ 1 - ^ 4切换\n• `0x`现在可以在调试器和内存查看器中用作替代的十六进制前缀\n\n准确性改进/修复\n•更准确地模拟无效的MLT_REQ SGB命令\n•修复了某些Game Boy打印机边距配置未正确模拟的错误\n•在同步到主机模式下模拟RTC墨盒时，如果ROM指示， RTC现在将正确停止\n•改进的Game Boy打印机精度和计时\n•更逼真的红外模拟，修复某些游戏中的红外功能\n•改进了DAC仿真，特别是在GBC之前的型号上\n•改进了LFSR对前GBC模型的踩踏\n•在GBC之前的型号上，模拟正方形频道计时器到期后“在后台”继续运行的怪癖\n•在GBC之前的型号上，方形通道的占空比现在在频率时钟之间锁定\n•改进了对受影响模型上的Wave RAM损坏的仿真\n•在GBC之前的模型上正确模拟噪声信道背景行为\n感谢Jeff Lynn（https://github.com/jefffm）为本次版本的APU改进做出了许多贡献！\n\n错误修复\n•修复iOS 27上的打印机模拟和UI\n•无效的SGB多人模式现已正确保存并从状态加载\n•修复了WX写入会损坏Game Boy摄像头状态的错误\n•涉及RTC、HuC1和TPP墨盒BESS序列化的各种修复\n•修复了在没有盒式磁带RAM的情况下运行ROM时导致作弊搜索无法扫描HRAM的错误\n•修复了运行带有墨盒电池但没有RTC的ROM时导致libretro前端崩溃的回归问题\n•修复了在使用`libpng`的系统上在SDL前端拍摄屏幕截图时的内存泄漏问题\n•修复了可能导致没有扩展名的ROM文件名在Windows上从不正确的路径读取和写入的问题\n•修复了SameBoy在Windows上从某些长Unicode路径运行时行为不正确的问题\n•修复了SDL端口中Wine的屏幕截图\n•改进了Game Boy打印机状态的序列化\n•修复了某些Game Genie代码未正确解读的错误\n•修复了以下问题：如果两个匹配的16位结果重叠，则搜索作弊可能会返回较少的结果\n•摄像头和隆隆声状态现已BESS序列化\n•修复了欺骗修改墨盒RAM地址会忽略其配置库的错误\n•修复了夏令时会干扰Workboy内部时钟预期行为的错误\n•修复了加载状态可能连接前端可能不支持的附件的错误\n•修复了重置Game Boy会断开连接的配件连接的错误\n•修复了导致保存到AIFF和WAV文件的录音使用稍微无效的标题的错误\n•修复了使用作弊搜索时的内存泄漏问题\n• SDL的`--model`标记错误地将MGB作为伤害处理\n•修复了SDL前端Cheats菜单中的内存泄漏问题\n•改进了ISX ROM的验证\n•修复了可能触发幻象按钮按下的错误，在极少数情况下可能会触发Cocoa和iOS前端的游戏重置\n•修复了在Cocoa Memory Viewer中处理大量选择时可能发生的崩溃问题\n•修复了在没有墨盒RAM的情况下尝试更换内存查看器中的墨盒RAM组时可能出现的崩溃问题\n•修复了尝试在Cocoa前端重命名调色板时可能出现的冻结，并且已经存在共享相同名称或前缀的调色板\n•修复了重新打开ROM后无法删除Cocoa或SDL前端中的最后一个作弊代码的错误\n•在处理WIT时，改善Cocoa和iOS前端的音频质量……",
-      "originalContent": "This version is backwards compatible with save states from SameBoy 0.14.3 and newer, as well as save states from any BESS compliant emulator\r\n\r\n## New/Improved Features\r\n* Better ZIP file compatibility in iOS\r\n* Added keyboard shortcuts for the VRAM and Memory Viewers in the Cocoa frontends\r\n  * VRAM Viewer tabs can be switched using ^1 - ^4\r\n* `0x` can now be used an an alternative hexadecimal prefix in the debugger and Memory Viewer\r\n\r\n## Accuracy Improvements/Fixes\r\n* More accurate emulation of invalid MLT_REQ SGB commands\r\n* Fixed a bug where certain Game Boy Printer margin configurations were not emulated correctly\r\n* When emulating an RTC cartridge in Sync-to-Host mode, the RTC will now correctly halt if instructed by the ROM\r\n* Improved Game Boy Printer accuracy and timings\r\n* More realistic IR emulation, fixes IR features in certain games\r\n* Improved DAC emulation, especially on pre-GBC models\r\n* Improved LFSR stepping on pre-GBC models\r\n* Emulate a quirk where square channels keep running \"in the background\" after their timer expired on pre-GBC models\r\n* On pre-GBC models, the duty cycle of square channels is now latched between frequency clocks\r\n* Improved emulation of Wave RAM corruption on affected models\r\n* Correctly emulate noise channel background behavior on pre-GBC models\r\n\r\nThanks to [Jeff Lynn](https://github.com/jefffm) for contributing many of this release's APU improvements!\r\n\r\n## Bug Fixes\r\n* Fix Printer emulation and UI on iOS 27\r\n* Invalid SGB multiplayer modes are now correctly saved and loaded from states\r\n* Fixed a bug where WX writes would corrupt the Game Boy Camera state\r\n* Various fixes involving BESS serialization of RTC, HuC1, and TPP cartridges\r\n* Fixed a bug that caused Cheat Search to not scan HRAM when running ROMs without cartridge RAM\r\n* Fixed a regression that caused the libretro frontend to crash when running ROMs that has a cartridge battery but no RTC\r\n* Fixed a memory leak when taking screenshots in the SDL frontend on systems that use `libpng`\r\n* Fixed an issue that could cause ROMs filenames with no extensions to read and write from incorrect paths on Windows\r\n* Fixed an issue where SameBoy would behave incorrect when running from certain long Unicode paths on Windows\r\n* Fixed screenshots on Wine in the SDL port\r\n* Improved serialization of the Game Boy Printer state\r\n* Fixed a bug where certain Game Genie codes where not interpreted correctly\r\n* Fixed an issue where searching for cheats might return less results if two matching 16-bit results are overlapping\r\n* The camera and rumble states are now BESS-serialized\r\n* Fixed a bug where cheats modifying cartridge RAM addresses would ignore their configured bank\r\n* Fixed a bug where DST would interfere with the intended behavior of the Workboy's internal clock\r\n* Fixed a bug where loading states could connect an accessory that might have not been supported by the frontend\r\n* Fixed a bug where resetting the Game Boy would disconnect a connected accessory\r\n* Fixed errors that caused audio recordings saved to AIFF and WAV files to use slightly invalid headers\r\n* Fixed a memory leak when using Cheat Search\r\n* SDL's `--model` flag incorrectly handled MGB as DMG\r\n* Fixed a memory leak in the SDL frontend's Cheats menu\r\n* Improved validation of ISX ROMs\r\n* Fixed a bug that could trigger phantom button presses, which in rare occasions could trigger game resets in the Cocoa and iOS frontends\r\n* Fixed a crash that could happen when handling with large selections in the Cocoa Memory Viewer\r\n* Fixed a potential crash when trying to change Cartridge RAM banks in the Memory Viewer while there is no Cartridge RAM\r\n* Fixed a potential freeze when trying to rename a palette in the Cocoa frontend and there are already palettes sharing the same name or prefix\r\n* Fixed a bug where deleting the last cheat code in the Cocoa or SDL frontends would not persist after reopening the ROM\r\n* Improved audio quality in the Cocoa and iOS frontends when dealing wit…",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "sameboy_core"
-      ],
-      "contentHash": "805da1f806d12b13b544c125b706ca517dfc0459cd8f8d27c3e6e7a80a079c48",
       "translationPending": false
     },
     {
@@ -19898,138 +19942,6 @@
       "platforms": [],
       "relatedEmulatorIds": [],
       "contentHash": "7531e31373ffd8b019c6a65722c07fbd813061f568d22da21bf5f842b794f907",
-      "translationPending": false
-    },
-    {
-      "id": "136624",
-      "title": "【家用机】KytyPS5 r260905",
-      "originalTitle": "[Consoles de salon] KytyPS5 r260905",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "emulator",
-      "publishedAt": "2026-09-05T10:24:41Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/136624-consoles-de-salon-kytyps5-r260905/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/07/kytyPS5-scaled.png",
-      "officialUrl": "https://github.com/Nmzik/KytyPS5",
-      "summary": "KytyPS5项目是由Nmzik开发的PlayStation 5 Windows模拟器，它基于InoriRus创建的原始Kyty的深度修改版本。它旨在提供比原始项目更高的PS5兼容性，专注于游戏启动、稳定性和渐进式支持 sive of commercial titles.模拟器设计为无需外部LLE模块即可工作，这简化了其使用并减少了技术依赖性。",
-      "content": "KytyPS5项目是由Nmzik开发的PlayStation 5 Windows模拟器，它基于InoriRus创建的原始Kyty的深度修改版本。它旨在提供比原始项目更高的PS5兼容性，专注于游戏启动、稳定性和渐进式支持\nsive of commercial titles.模拟器设计为无需外部LLE模块即可工作，这简化了其使用并减少了技术依赖性。开发人员表示，该项目仍处于实验阶段，但已经能够推出一些2D游戏和几款3D游戏，目标明确：提高兼容性\n在关注性能或图形准确性之前。\nKytyPS5仅在Windows上运行，似乎主要针对NVIDIA显卡进行了优化，尽管其他GPU可能具有不同的结果\n。该项目采取务实的方法：它首先寻求开始游戏，即使这意味着在第一个版本中牺牲视觉保真度或执行速度。代码积极开发，频繁更新，使其成为目前最具活力的PS5项目之一\n。开发人员强调了对透明度的渴望，明确感谢InoriRus的原始项目，同时假设对代码进行了重大重写和重新设计。\n总而言之， KytyPS5是第一代Kyty的非官方但假设的延续，后者转变为现代PS5模拟器，更雄心勃勃，更具功能性，旨在成为索尼游戏机模拟的参考。\n\n变更内容：\n•渲染器：扩大缓冲区回读窗口\n•渲染器：增加重复加入的缓冲区范围（ PERF ）\n•渲染器：从管道键中删除动态绘制状态\n\n（从此分叉编译的临时版本正在等待正式发布。）",
-      "originalContent": "Le projet KytyPS5 est un émulateur PlayStation 5 pour Windows, développé par Nmzik, qui s’appuie sur une version profondément modifiée du Kyty original créé par InoriRus. Il vise à offrir une compatibilité PS5 nettement supérieure à celle du projet initial, en se concentrant sur le démarrage des jeux, la stabilité et la prise en charge progressive des titres commerciaux. L’émulateur est conçu pour fonctionner sans modules LLE externes, ce qui simplifie son utilisation et réduit les dépendances techniques. Le développeur indique que le projet est encore en phase expérimentale, mais déjà capable de lancer certains jeux 2D et plusieurs jeux 3D, avec un objectif clair: améliorer la compatibilité avant de se concentrer sur les performances ou la précision graphique.\n\nKytyPS5 fonctionne exclusivement sous Windows et semble optimisé en priorité pour les cartes graphiques NVIDIA, même si d’autres GPU peuvent fonctionner avec des résultats variables. Le projet adopte une approche pragmatique: il cherche d’abord à faire démarrer les jeux, quitte à sacrifier la fidélité visuelle ou la vitesse d’exécution dans les premières versions. Le code est activement développé, avec des mises à jour fréquentes, ce qui en fait l’un des projets PS5 les plus dynamiques actuellement disponibles. Le développeur met en avant une volonté de transparence, en remerciant explicitement InoriRus pour le projet original, tout en assumant une réécriture et une refonte majeure du code.\n\nEn résumé, KytyPS5 est une continuation non officielle mais assumée du premier Kyty, transformée en un émulateur PS5 moderne, plus ambitieux et plus fonctionnel, qui cherche à devenir une référence dans l’émulation de la console de Sony.\n\nLes changements:\n- renderer: widen buffer readback windows\n- renderer: grow repeatedly joined buffer ranges (perf)\n- renderer: remove dynamic draw state from pipeline keys\n\n(Temporary build compiled from this fork pending official releases.)",
-      "platforms": [
-        "pc"
-      ],
-      "relatedEmulatorIds": [
-        "kytyps5_pc"
-      ],
-      "contentHash": "bde7182111f9ce7968f6005ef6ac6aa5233c5a7c66ae344fb0c34f8e6582f27d",
-      "translationPending": false
-    },
-    {
-      "id": "136622",
-      "title": "【其他】NgpCraft Emulator v3.6",
-      "originalTitle": "[Consoles portables] NgpCraft Emulator v3.6",
-      "category": "other",
-      "categoryLabel": "其他",
-      "kind": "emulator",
-      "publishedAt": "2026-09-05T10:22:14Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/136622-consoles-portables-ngpcraft-emulator-v3-6/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/07/NgpCraft.png",
-      "officialUrl": "https://github.com/Tixul/Ngpcraft_emulator",
-      "summary": "Ngpcraft是一款Neo Geo Pocket和Neo Geo Pocket Color模拟器，将原生C + +心脏的速度与PyQt6 GUI的优雅相结合。它的引擎经过精心校准到原始硬件，调整每个微处理器周期和闪存访问时间，用于Densha等自主时钟游戏 Go终于以每秒30帧的速度拍摄了。 得益于带有封面缩略图的动态库、高级搜索、按游戏时间排序和收藏夹管理，游戏体验特别整洁 。",
-      "content": "Ngpcraft是一款Neo Geo Pocket和Neo Geo Pocket Color模拟器，将原生C + +心脏的速度与PyQt6 GUI的优雅相结合。它的引擎经过精心校准到原始硬件，调整每个微处理器周期和闪存访问时间，用于Densha等自主时钟游戏\nGo终于以每秒30帧的速度拍摄了。\n得益于带有封面缩略图的动态库、高级搜索、按游戏时间排序和收藏夹管理，游戏体验特别整洁\n。控制台使用其原始介绍序列复制官方BIOS启动，将按钮堆栈保持在内存中，以保持日期和RTC时钟最新，甚至允许在正确的时间触发游戏内闹钟。\n为了视觉和硬件舒适性，该软件通过窗口或全屏调整大小，各种视频过滤器（ LCD网格， CRT ，扫描线） ，无需重新启动的暗色和亮色主题管理，以及对Xbox控制器（ XInput ）的完全支持，可在原理图上进行可调的自动点火和直观的重新映射\n控制台显示屏。\n部分功能方面，您有每场比赛保存状态的8个位置，内部NVRAM保存，实时倒带选项（使用10-30秒缓冲区倒带） ，逐帧逐步，一键截图（ F12 ）以及从0.25 ×到4 ×的加速或慢动作\n。即使是黑色和白色墨盒，在袖珍色模式下旋转时也会自动调色板。\n最后，它是开发和保存ROM的绝佳工具：其引擎集成了真正完整的调试器（断点、堆栈检查、RAM搜索、VGM音频导出）、400帧的自动分析模块测试游戏而不会崩溃，以及CA中的超详细崩溃报告生成器\n指令出错的秒数。",
-      "originalContent": "Ngpcraft est un émulateur Neo Geo Pocket et Neo Geo Pocket Color qui combine la vitesse d'un cœur natif en C++ avec l'élégance d'une interface graphique en PyQt6. Son moteur est méticuleusement calibré sur le matériel d'origine, ajustant chaque cycle microprocesseur et temps d'accès à la mémoire flash pour que des jeux auto-cadencés comme Densha de Go tournent enfin à leurs 30 images par seconde réelles.\n\nL'expérience de jeu y est particulièrement soignée grâce à une bibliothèque dynamique avec vignettes de pochettes, recherche avancée, tri par temps de jeu et gestion des favoris. La console reproduit le démarrage BIOS officiel avec sa séquence d'intro originale, garde en mémoire la pile bouton pour maintenir la date et l'horloge RTC à jour, et permet même de déclencher les alarmes intégrées aux jeux au bon moment.\n\nPour le confort visuel et matériel, le logiciel s'adapte à vos envies grâce à un redimensionnement fenêtré ou plein écran, divers filtres vidéo (LCD-grid, CRT, scanlines), la gestion des thèmes sombre et clair sans redémarrage, ainsi qu'une prise en charge complète des manettes Xbox (XInput) avec autofire réglable et remappage intuitif sur un schéma visuel de la console.\n\nCôté fonctionnalités en partie, vous disposez de 8 emplacements de save states par jeu, de sauvegardes internes NVRAM, d'une option de rembobinage en direct (rewind avec tampon de 10 à 30 secondes), du pas-à-pas image par image, de la capture d'écran d'un clic (F12) et de l'accélération ou du ralenti de 0,25× à 4×. Même les cartouches noir et blanc profitent d'une palette de colorisation automatique lorsqu'elles tournent en mode Pocket Color.\n\nEnfin, c'est un outil formidable pour le développement et la préservation de ROMs: son moteur intègre un véritable débogueur complet (points d'arrêt, inspection de la pile, recherche RAM, export audio VGM), un module d'analyse automatique testant les jeux sur 400 frames sans planter, ainsi qu'un générateur de rapports de crash ultra-détaillés en cas d'erreur sur une instruction.",
-      "platforms": [],
-      "relatedEmulatorIds": [
-        "ngpcraft_pc"
-      ],
-      "contentHash": "62b205065b8dfecdc0a8f33c8bebccbe3f43c4e89003c6b4c303e28e205819b1",
-      "translationPending": false
-    },
-    {
-      "id": "136611",
-      "title": "【家用机】KytyPlus v3.2",
-      "originalTitle": "[Consoles de salon] KytyPlus v3.2",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "emulator",
-      "publishedAt": "2026-09-05T06:08:58Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/136611-consoles-de-salon-kytyplus-v3-2/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/08/kytyplus-scaled.png",
-      "officialUrl": "https://github.com/Coder787-source/KytyPlus",
-      "summary": "KytyPlus是KytyPS5的一个分支，它本身源自最初的Kyty项目。它恢复了对PlayStation 5的模拟，同时增加了几项改进，包括通过shadPS4对PS4游戏的实验性支持， 1.0 FSR ， Vulkan缓存以保留已编译的流水线和不同的命运优化 集成GPU (iGPU)。 它还允许从其界面安装PKG文件，并提供PS4和PS5游戏的统一管理。 该项目仍在开发中，许多游戏可能会出现崩溃、黑屏或图形问题。",
-      "content": "KytyPlus是KytyPS5的一个分支，它本身源自最初的Kyty项目。它恢复了对PlayStation 5的模拟，同时增加了几项改进，包括通过shadPS4对PS4游戏的实验性支持， 1.0 FSR ， Vulkan缓存以保留已编译的流水线和不同的命运优化\n集成GPU (iGPU)。 它还允许从其界面安装PKG文件，并提供PS4和PS5游戏的统一管理。 该项目仍在开发中，许多游戏可能会出现崩溃、黑屏或图形问题。\n\nhttps://www.youtube.com/watch?v=1vXa9zByq68\n\n变更内容：\n\n新功能：\n🌐 网络\n添加：一个真正的HTTP/1.1客户端。sceHttpSendRequest现在实际连接： DNS解析、TCP连接、请求发送和通过现有网络栈解析完整状态/标头/正文响应（ 16 MiB正文安全上限）。 游戏的网络工作线程不再因无法完成的请求而停滞。\n添加： sceHttpWaitRequest现在会在其监视的请求完成后立即唤醒，而不是空闲睡眠到超时。\n\n📜 日志记录\n添加：重复行折叠。 连续相同的日志行被写入一次，然后当不同的行到达（或关闭）时， [上一条消息重复N次]。 什么都不会丢失—但失控的存根不再能生成多GB日志；相同的信息以千字节为单位。\n\n修复了错误：\n🗂️ 文件处理（ PKG/PFS ）\n修复： PFS信息节点中的零块指针再次被视为“未使用” — v3.1边界检查意外更改使其有效，这可能会将超级块读取为未以-1终止块列表的图像上的文件数据。 被新的解析器测试套件捕获。\n\n🎨 图形\n已修复：驱动程序更新后， Vulkan管道缓存不再丢弃。缓存标头标识设备（供应商/设备ID ） ；驱动程序UUID仅标识缓存格式，因此缓存现在在驱动程序版本之间进行验证和重复使用，驱动程序验证单个条目\n。.uuid sidecar文件写在缓存旁边进行调试。\n\n🔧 兼容性\n修复： Oodle核心发现现在还在Linux/macOS上搜索模拟器的可执行文件目录（与Windows不同， dlopen不会本机搜索它）。 KYTY_OODLE_LIB仍然覆盖所有内容。",
-      "originalContent": "KytyPlus est un fork de KytyPS5, lui-même dérivé du projet original Kyty. Il reprend son émulation de la PlayStation 5 tout en ajoutant plusieurs améliorations, notamment le support expérimental des jeux PS4 via shadPS4, le FSR 1.0, un cache Vulkan permettant de conserver les pipelines compilés et différentes optimisations destinées aux GPU intégrés (iGPU). Il permet également l’installation des fichiers PKG depuis son interface et propose une gestion unifiée des jeux PS4 et PS5. Le projet est encore en développement et de nombreux jeux peuvent rencontrer des plantages, des écrans noirs ou des problèmes graphiques.\n\nhttps://www.youtube.com/watch?v=1vXa9zByq68\n\nLes changements:\n\nNew features:\n🌐 Networking\nAdded: A real HTTP/1.1 client. sceHttpSendRequest now actually connects: DNS resolve, TCP connect, request send, and full status/headers/body response parsing over the existing netstack (16 MiB body safety cap). Games' network worker threads no longer stall on requests that can never complete.\nAdded: sceHttpWaitRequest now wakes as soon as the request it watches completes, instead of idle-sleeping to the timeout.\n\n📜 Logging\nAdded: Duplicate-line collapsing. Consecutive identical log lines are written once, followed by [previous message repeated N times] when a different line arrives (or on shutdown). Nothing is lost — but a runaway stub can no longer produce a multi-GB log; the same information fits in kilobytes.\n\nBug fixes:\n🗂️ File handling (PKG / PFS)\nFixed: Zero block pointers in PFS inodes are treated as \"unused\" again — the v3.1 bounds-check change accidentally made them valid, which could read the superblock as file data on images that don't terminate block lists with -1. Caught by the new parser test suite.\n\n🎨 Graphics\nFixed: The Vulkan pipeline cache is no longer discarded after a driver update. The cache header identifies the device (vendor/device ID); the driver UUID only identifies the cache format, so the cache is now validated and reused across driver versions, with the driver validating individual entries. A .uuid sidecar file is written next to the cache for debugging.\n\n🔧 Compatibility\nFixed: Oodle core discovery now also searches the emulator's executable directory on Linux/macOS (dlopen does not search it natively, unlike Windows). KYTY_OODLE_LIB still overrides everything.",
-      "platforms": [],
-      "relatedEmulatorIds": [],
-      "contentHash": "6ebe25ea39fa6a097f5f5637116d28874cdfac32b0ce9a55268480b1865b934c",
-      "translationPending": false
-    },
-    {
-      "id": "136606",
-      "title": "【家用机】PS5PCEM v0.3.0 alpha 3",
-      "originalTitle": "[Consoles de salon] PS5PCEM v0.3.0 alpha 3",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "emulator",
-      "publishedAt": "2026-09-05T05:59:47Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/136606-consoles-de-salon-ps5pcem-v0-3-0-alpha-3/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/09/PS5PCEM-menu.png",
-      "officialUrl": "https://github.com/iStark/PS5PCEM",
-      "summary": "PS5PCEM是一个实验性的PlayStation 5模拟器和互操作性研究项目，由Zig开发。 这包括x86-64代码的本地执行，加载解密的PS5可执行文件，执行AGC图形命令，将RDNA2着色器转换为SPIR-V ，以及通过Vulkan渲染。 功能 •在Windows上本机执行来宾x86-64代码。 •加载ELF/自执行文件、重新定位、模块链接和TLS管理。 •多个PS5固件功能的HLE。 •执行GPU的AGC命令流程。",
-      "content": "PS5PCEM是一个实验性的PlayStation 5模拟器和互操作性研究项目，由Zig开发。 这包括x86-64代码的本地执行，加载解密的PS5可执行文件，执行AGC图形命令，将RDNA2着色器转换为SPIR-V ，以及通过Vulkan渲染。\n\n功能\n•在Windows上本机执行来宾x86-64代码。\n•加载ELF/自执行文件、重新定位、模块链接和TLS管理。\n•多个PS5固件功能的HLE。\n•执行GPU的AGC命令流程。\n•将RDNA2着色器逐渐转换为SPIR-V。\n•具有渲染目标、深度/模板和MSAA管理的Vulkan渲染。\n•管理GPU内存和纹理，包括detiling。\n• VideoOut Vulkan支持。\n•通过FFmpeg播放音频和H.264/AAC。\n•通过HID支持DualSense和DualShock控制器。\n• XInput支持和键盘。\n•按标题管理备份。\n•具有本地封面、控制器配置文件和直接游戏启动的本机Windows启动器。\n•发射器中最多可以保存八个最近的标题。\n•一些游戏现在可以玩了，有些已经可以玩了，但兼容性、性能、图形、音频和稳定性仍然取决于游戏和硬件。\n\n达到不同操作级别的游戏\n•《终结者2D ：无缘无故》\n• Jets 'n' Guns 2\n• Asterix & Obelix ：全力以赴！\n• The Precinct\n•猫咪任务III\n•侏罗纪公园经典游戏系列\n\n项目提供的渔获量和结果是开发结果，不一定构成一般兼容性的指示。\n\n配置\n• Windows 10 2004或更高版本。\n• x86-64处理器。\n• Vulkan 1.2.兼容GPU\n\n开发\nPS5PCEM以Zig开发，并在GNU GPL v3或更高版本的许可证下分发。\n\n该项目不为控制台提供游戏、PS5固件、密钥或系统库。\n\n项目状态\nPS5PCEM仍在积极开发中。PS5模拟仍然不完整，游戏之间的兼容性差异很大。但是，该项目已经具备了PS5架构的几个重要元素的功能实现，包括x86-64执行、RDNA2/AGC图形系统、着色器转换和\nndu Vulkan.",
-      "originalContent": "PS5PCEM est un émulateur PlayStation 5 expérimental et un projet de recherche sur l’interopérabilité, développé en Zig. Il permet notamment l’exécution native de code x86-64, le chargement d’exécutables PS5 déchiffrés, l’exécution de commandes graphiques AGC, la traduction de shaders RDNA2 vers SPIR-V et le rendu via Vulkan.\n\nFonctionnalités\n- Exécution native du code x86-64 invité sous Windows.\n- Chargement des exécutables ELF/SELF, relocation, liaison des modules et gestion du TLS.\n- HLE de plusieurs fonctions du firmware PS5.\n- Exécution des flux de commandes AGC pour le GPU.\n- Traduction progressive des shaders RDNA2 vers SPIR-V.\n- Rendu Vulkan avec gestion des render targets, du depth/stencil et du MSAA.\n- Gestion de la mémoire GPU et des textures avec notamment le detiling.\n- Prise en charge du VideoOut Vulkan.\n- Audio hôte et lecture H.264/AAC via FFmpeg.\n- Support des contrôleurs DualSense et DualShock via HID.\n- Support XInput et clavier.\n- Gestion des sauvegardes par titre.\n- Lanceur Windows natif avec jaquettes locales, profils de contrôleurs et lancement direct des jeux.\n- Jusqu’à huit titres récents peuvent être conservés dans le lanceur.\n- Plusieurs jeux atteignent désormais le gameplay et certains sont déjà jouables, mais la compatibilité, les performances, les graphismes, l’audio et la stabilité restent variables selon les titres et le matériel.\n\nJeux ayant atteint différents niveaux de fonctionnement\n- Terminator 2D: No Fate\n- Jets 'n' Guns 2\n- Asterix & Obelix: Slap Them All!\n- The Precinct\n- Cat Quest III\n- Jurassic Park Classic Games Collection\n\nLes captures et résultats présentés par le projet sont des résultats de développement et ne constituent pas nécessairement des indications de compatibilité générale.\n\nConfiguration\n- Windows 10 version 2004 ou ultérieure.\n- Processeur x86-64.\n- GPU compatible Vulkan 1.2.\n\nDéveloppement\nPS5PCEM est développé en Zig et est distribué sous licence GNU GPL v3 ou ultérieure.\n\nLe projet ne fournit ni jeux, ni firmware PS5, ni clés, ni bibliothèques système de la console.\n\nÉtat du projet\nPS5PCEM est toujours en développement actif. L’émulation PS5 reste incomplète et la compatibilité varie fortement selon les jeux. Le projet dispose néanmoins déjà d’une implémentation fonctionnelle de plusieurs éléments importants de l’architecture PS5, notamment l’exécution x86-64, le système graphique RDNA2/AGC, la traduction des shaders et le rendu Vulkan.",
-      "platforms": [
-        "pc"
-      ],
-      "relatedEmulatorIds": [],
-      "contentHash": "3df55f3db1203777c11f7cdc15eaca57d756839a7585bb624e76a38a9f41df3d",
-      "translationPending": false
-    },
-    {
-      "id": "136604",
-      "title": "【电脑】SugarBox v2.1.1",
-      "originalTitle": "[Ordi.] SugarBox v2.1.1",
-      "category": "computer",
-      "categoryLabel": "电脑",
-      "kind": "emulator",
-      "publishedAt": "2026-09-05T05:52:38Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/136604-ordi-sugarbox-v2-1-1/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2015/04/sugarbox1-300x247.jpg",
-      "officialUrl": "http://sugarbox.free.fr/",
-      "summary": "这是一款非常好的Amstrad CPC模拟器（ 464/664/6128和兼容） ，适用于Thomas Guillemin设计的Windows。 糖盒因其易于使用而令人愉快。 变更内容： 🐞 新增： VS代码的DAP调试器 •在Sugarbox/debugers/下添加了一个TCP DebugServer （基于TCP的JSON ） ，具有完整的协议，涵盖寄存器、内存、断点、快照（ .sna ）、键盘输入和硬件状态（ CRTC/GA/P…",
-      "content": "这是一款非常好的Amstrad CPC模拟器（ 464/664/6128和兼容） ，适用于Thomas Guillemin设计的Windows。 糖盒因其易于使用而令人愉快。\n\n变更内容：\n🐞 新增： VS代码的DAP调试器\n•在Sugarbox/debugers/下添加了一个TCP DebugServer （基于TCP的JSON ） ，具有完整的协议，涵盖寄存器、内存、断点、快照（ .sna ）、键盘输入和硬件状态（ CRTC/GA/PPI/PSG/FDC/Tape ）。\n•集成了amstrad-cpc-debug VS代码扩展（新的Git子模块）。\n•删除了旧的DebugSocket和部分实现的旧调试器（清理）。\n•添加了pytest集成测试套件（协议、步骤、评估）。\n\n⚙️ CPCCore\n•新的调试接口（ IDebug ） ：断点、内存显示、同步快照加载（ LoadSnapshotNow ） ，即使在暂停时也可以使用。\n•添加了ED FF中断操作码（标准RASM ）和对RASM调试块的支持。\n•键盘操作的全面返工（ Raspberry Pi键盘支持、功能键、为测试而暴露的真实键盘状态）。\n•重命名调试接口，使其不再与gdb术语绑定。\n•其他修复： IMedia上缺少虚拟析构函数，通过外部命令加载磁盘刷新，暂时禁用WAV/TCN回归测试。\n\n🔧 CI/构建\n•修复了macOS内部版本（从较新的Xcode SDK → dylib存根解决方法中删除了AGL框架）。\n•在所有工作流程中碰撞到Node.js 24和actions/checkout @ v4。",
-      "originalContent": "Il s'agit d'un très bon émulateur Amstrad CPC (464/664/6128 et compatibles) pour Windows conçu par Thomas Guillemin. Sugarbox est agréable pour sa simplicité d'utilisation.\n\nLes changements:\n🐞 New: DAP debugger for VS Code\n- Added a TCP DebugServer (JSON over TCP) under Sugarbox/debugers/, with a full protocol covering registers, memory, breakpoints, snapshots (.sna), keyboard input, and hardware state (CRTC/GA/PPI/PSG/FDC/Tape).\n- Integrated the amstrad-cpc-debug VS Code extension (new Git submodule).\n- Removed the old DebugSocket and the partially-implemented legacy debuggers (cleanup).\n- Added a pytest integration test suite (protocol, step, evaluate).\n\n⚙️ CPCCore\n- New debug interface (IDebug): breakpoints, memory display, synchronous snapshot loading (LoadSnapshotNow) usable even while paused.\n- Added the ED FF break opcode (RASM standard) and support for RASM debug chunks.\n- Full rework of keyboard handling (Raspberry Pi keyboard support, function keys, real keyboard state exposed for tests).\n- Renamed the debug interface so it's no longer tied to gdb terminology.\n- Misc fixes: missing virtual destructor on IMedia, disk refresh on load via external command, temporarily disabled WAV/TCN regression tests.\n\n🔧 CI / Build\n- Fixed macOS build (AGL framework removed from the newer Xcode SDK → dylib stub workaround).\n- Bumped to Node.js 24 and actions/checkout@v4 across all workflows.",
-      "platforms": [
-        "pc"
-      ],
-      "relatedEmulatorIds": [],
-      "contentHash": "c294e805b6208ab7758bf88d1e9576c00e9a250f5f5e1cf56f61c3b4050b3977",
-      "translationPending": false
-    },
-    {
-      "id": "136597",
-      "title": "【电脑】Crossrunner v1.2",
-      "originalTitle": "[Ordi.] Crossrunner v1.2",
-      "category": "computer",
-      "categoryLabel": "电脑",
-      "kind": "emulator",
-      "publishedAt": "2026-09-04T21:09:47Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/136597-ordi-crossrunner-v1-2/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2024/01/crossrunner.png",
-      "officialUrl": "https://www.crossrunner.gs/",
-      "summary": "Crossrunner是一款Apple IIGS模拟器和交叉开发环境。 它提供每个循环的精确仿真和用户友好的界面。 变更内容： •已修复： IWM减速问题 •已修复： IWM数据损坏问题 •提高仿真精度 •添加了Apple MIDI接口模拟 •添加了MIDI模拟护照 •添加了Ultraterm仿真 •已添加Mac端口-需要macOS 14.0或更高版本（仅限Apple Silicon ）",
-      "content": "Crossrunner是一款Apple IIGS模拟器和交叉开发环境。\n\n它提供每个循环的精确仿真和用户友好的界面。\n\n变更内容：\n•已修复： IWM减速问题\n•已修复： IWM数据损坏问题\n•提高仿真精度\n•添加了Apple MIDI接口模拟\n•添加了MIDI模拟护照\n•添加了Ultraterm仿真\n•已添加Mac端口-需要macOS 14.0或更高版本（仅限Apple Silicon ）",
-      "originalContent": "Crossrunner est un émulateur Apple IIGS et un environnement de développement croisé.\n\nIl propose une émulation précise par cycle et une interface conviviale.\n\nLes changements:\n- Fixed: IWM slowdown issue\n- Fixed: IWM data corruption issue\n- Improved emulation accuracy\n- Added Apple MIDI interface emulation\n- Added Passport MIDI emulation\n- Added Ultraterm emulation\n- Added Mac port - requires macOS 14.0 or later (Apple Silicon only)",
-      "platforms": [
-        "pc"
-      ],
-      "relatedEmulatorIds": [],
-      "contentHash": "76a44d8f91d94465202279e00b8025f392e08369b82388166702894bf6066fbe",
       "translationPending": false
     }
   ]
