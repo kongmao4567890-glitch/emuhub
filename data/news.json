@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T13:29:58.745127Z",
+  "generatedAt": "2026-12-05T08:24:17.471669Z",
   "retentionDays": 90,
   "source": {
     "name": "Emu-France",
@@ -9,44 +9,20 @@
   },
   "articles": [
     {
-      "id": "android-release-duckstation-preview",
-      "title": "【Android更新】DuckStation preview",
-      "originalTitle": "DuckStation preview Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-04T10:42:25Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/stenzek/duckstation/releases/tag/preview",
-      "imageUrl": "asset://assets/emulators/duckstation.png",
-      "officialUrl": "https://github.com/stenzek/duckstation",
-      "summary": "DuckStation 发布 Android 新版本 preview，发布日期为2026年12月04日。点击查看官方版本信息与更新说明。",
-      "content": "DuckStation 已发布 Android 最新版本 preview。\n\n发布日期：2026年12月04日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n提交\n• 命名 VolumeSweep 填充字节 (Stenzek（https://github.com/stenzek/duckstation/commit/ff0d7eb1a2925bdee37ab1ab9c347844d63a4051）)\n• 添加 AllocatePages()/ReleasePages() (Stenzek（https://github.com/stenzek/duckstation/commit/0f3c9d1660b84b1ba34f7cf7c24590ca8c7253d6）)\n• d936642：CPU/重编译器：使用访客指令为 perf jitdumps 添加注释（Stenzek）\n• a13f19a：CPU/重编译器：通过共享函数刷新传入的加载延迟（Stenzek）\n• e7fff0a：CPU/重编译器：在可能访问快速内存的站点进行内联暂存器检查（Stenzek）\n• 08bec90：CPU/重编译器：识别 LUT fastmem 模式下的暂存器故障（Stenzek）\n• 将暂存器和指令高速缓存移至状态中的 PGXP 值之前（Stenzek（https://github.com/stenzek/duckstation/commit/5d8323c587eb3c52541fd1887baa8c13928baf7a））",
-      "originalContent": "## Commits\n- Name VolumeSweep padding byte ([Stenzek](https://github.com/stenzek/duckstation/commit/ff0d7eb1a2925bdee37ab1ab9c347844d63a4051))\n- Add AllocatePages()/ReleasePages() ([Stenzek](https://github.com/stenzek/duckstation/commit/0f3c9d1660b84b1ba34f7cf7c24590ca8c7253d6))\n- d936642: CPU/Recompiler: Annotate perf jitdumps with guest instructions (Stenzek)\n- a13f19a: CPU/Recompiler: Flush incoming load delay through a shared function (Stenzek)\n- e7fff0a: CPU/Recompiler: Inline scratchpad checks at fastmem sites likely to access it (Stenzek)\n- 08bec90: CPU/Recompiler: Identify scratchpad faults in LUT fastmem mode (Stenzek)\n- Move scratchpad and icache before PGXP values in State ([Stenzek](https://github.com/stenzek/duckstation/commit/5d8323c587eb3c52541fd1887baa8c13928baf7a))",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "duckstation"
-      ],
-      "contentHash": "fcc41882c5ad02dff5821ed747603e9306f1b275a78f6a0378cf78ae15f118ce",
-      "translationPending": false
-    },
-    {
       "id": "android-release-fbneo_core-latest",
       "title": "【Android更新】FinalBurn Neo (RetroArch 核心) latest",
       "originalTitle": "FinalBurn Neo (RetroArch 核心) latest Android release",
       "category": "android_update",
       "categoryLabel": "Android更新",
       "kind": "emulator",
-      "publishedAt": "2026-12-04T10:17:27Z",
+      "publishedAt": "2026-12-05T07:40:10Z",
       "sourceName": "EmuHub 版本追踪",
       "sourceUrl": "https://github.com/finalburnneo/FBNeo/releases/tag/latest",
       "imageUrl": "asset://assets/emulators/fbneo_core.png",
       "officialUrl": "https://github.com/finalburnneo/FBNeo",
-      "summary": "FinalBurn Neo (RetroArch 核心) 发布 Android 新版本 latest，发布日期为2026年12月04日。点击查看官方版本信息与更新说明。",
-      "content": "FinalBurn Neo (RetroArch 核心) 已发布 Android 最新版本 latest。\n\n发布日期：2026年12月04日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n说明\n• macos和linux独立端口没有积极维护,可能缺少重要特征,使用我们的libretro端口或通过葡萄酒/十字路口建造的运行窗口 r被认为是这些平台的安全选择\n• 可能首先需要运行的马可建筑 `xattr -dr com.apple.quarantine FinalBurn Neo.app` 从终点站出发,以避免出现 \"FinalBurn Neo 已损坏“ 错误\n\n自前一晚以来\n• i960:在返回时使用中断线(barbudreadmon)",
-      "originalContent": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• i960: take a held interrupt line on return from an interrupt (barbudreadmon)",
+      "summary": "FinalBurn Neo (RetroArch 核心) 发布 Android 新版本 latest，发布日期为2026年12月05日。点击查看官方版本信息与更新说明。",
+      "content": "FinalBurn Neo (RetroArch 核心) 已发布 Android 最新版本 latest。\n\n发布日期：2026年12月05日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n说明\n• macos和linux独立端口没有积极维护,可能缺少重要特征,使用我们的libretro端口或通过葡萄酒/十字路口建造的运行窗口 r被认为是这些平台的安全选择\n• 可能首先需要运行的马可建筑 `xattr -dr com.apple.quarantine FinalBurn Neo.app` 从终点站出发,以避免出现 \"FinalBurn Neo 已损坏“ 错误\n\n自前一晚以来\n• 添加暗幕跟踪者EX和吸血鬼EX RC1(# 2919)(史蒂夫·戈登)\n• mips3:支持虚拟地址欺骗(barbudreadmon)",
+      "originalContent": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• Add Darkstalkers EX and Vampire EX RC1 (#2919) (Steve Gordon)\n• mips3: support for virtual address cheats (barbudreadmon)",
       "platforms": [
         "android"
       ],
@@ -54,7 +30,345 @@
         "fbneo_core",
         "fbneo_neogeo"
       ],
-      "contentHash": "210df6281724d30254d0c942efbd1b686754e457f11071f726886735697fe412",
+      "contentHash": "65d9e110e22ee636e9b94a42b75bece4d115f28d7a70583c3593f538b3b8cb65",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-duckstation-preview",
+      "title": "【Android更新】DuckStation preview",
+      "originalTitle": "DuckStation preview Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-05T05:07:56Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/stenzek/duckstation/releases/tag/preview",
+      "imageUrl": "asset://assets/emulators/duckstation.png",
+      "officialUrl": "https://github.com/stenzek/duckstation",
+      "summary": "DuckStation 发布 Android 新版本 preview，发布日期为2026年12月05日。点击查看官方版本信息与更新说明。",
+      "content": "DuckStation 已发布 Android 最新版本 preview。\n\n发布日期：2026年12月05日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n提交\n• 使用 2 的幂次方音频 FIFO 大小 (Stenzek（https://github.com/stenzek/duckstation/commit/90a29269b8debe71fc9d5cf535ee7e7b92d63e1d）)\n• 为下一个 ADSR 阶段使用查找表 (Stenzek（https://github.com/stenzek/duckstation/commit/949bace2214432d4ae3ddf637e0e906b00057c63）)\n• 对音量应用和混音进行向量化（Stenzek（https://github.com/stenzek/duckstation/commit/f3ca7aca899954d8296856f3a933acfbce89f4b7））\n• 将内存卡更换 OSD 消息折叠为一条消息（Stenzek（https://github.com/stenzek/duckstation/commit/a7faa60458ea10faf2d120519ce37f1d87de7992））\n• 分离出不带兼容性处理的 DoMemoryState()（Stenzek（https://github.com/stenzek/duckstation/commit/1fb3fb1be29f7eded6f5a39951af7eeff3a90aff））\n• b0c4598：SPU/GPU：不要对混响重采样缓冲区和绘制偏移量 X 进行两次序列化（Stenzek）\n• 为整数类型添加 DoClamped() （Stenzek（https://github.com/stenzek/duckstation/commit/1dc2f11f465f2673f8bcdf4347577afb87c3f314））\n• 加载状态时验证扇区缓冲区并钳制索引（Stenzek（https://github.com/stenzek/duckstation/commit/2b6c56fe8ce8840ec0096e714766817fbdfbfda4））\n• 修复在覆盖待处理命令时读取越界命令信息的问题（Stenzek（https://github.com/stenzek/duckstation/commit/49a1c2522b3615a11d7c8ff4ade1d7ee05f38914））\n• 拒绝具有无效待处理 VRAM 写操作的存档状态（Stenzek（https://github.com/stenzek/duckstation/commit/ed6e0b30bbe6feae25ad4e6cf719b7dc947a2ae5））\n• 0b38640：GPU/TextureCache：从存档状态中丢弃越界的 VRAM 写操作（Stenzek）\n• 拒绝无效的控制器类型，并重置状态中无效的多分接传输（Stenzek（https://github.com/stenzek/duckstation/commit/d38fa680690c116cfd9c40fd4a4b01afd0325773））\n• 加载状态时限制闪存数据大小（Stenzek（https://github.com/stenzek/duckstation/commit/69aa430a4232eafefd19a965d6a20e592e314134））\n• 拒绝具有无效 CPU 超频的存档状态（Stenzek（https://github.com/stenzek/duckstation/commit/ca669a2a8832b6b409c99011819c8b82185f40c9））\n• 禁用《钟楼》游戏的快速前进记忆卡访问（Stenzek（https://github.com/stenzek/duckstation/commit/0a934d33f075f339e9a19c7073d8315c2ceb689f））",
+      "originalContent": "## Commits\n- Use a power-of-two audio FIFO size ([Stenzek](https://github.com/stenzek/duckstation/commit/90a29269b8debe71fc9d5cf535ee7e7b92d63e1d))\n- Use a lookup table for the next ADSR phase ([Stenzek](https://github.com/stenzek/duckstation/commit/949bace2214432d4ae3ddf637e0e906b00057c63))\n- Vectorize volume application and mixing ([Stenzek](https://github.com/stenzek/duckstation/commit/f3ca7aca899954d8296856f3a933acfbce89f4b7))\n- Collapse memory card change OSD messages into a single message ([Stenzek](https://github.com/stenzek/duckstation/commit/a7faa60458ea10faf2d120519ce37f1d87de7992))\n- Split out DoMemoryState() without compatibility handling ([Stenzek](https://github.com/stenzek/duckstation/commit/1fb3fb1be29f7eded6f5a39951af7eeff3a90aff))\n- b0c4598: SPU/GPU: Don't serialize reverb resample buffers and drawing offset X twice (Stenzek)\n- Add DoClamped() for integral types ([Stenzek](https://github.com/stenzek/duckstation/commit/1dc2f11f465f2673f8bcdf4347577afb87c3f314))\n- Validate sector buffers and clamp indices when loading states ([Stenzek](https://github.com/stenzek/duckstation/commit/2b6c56fe8ce8840ec0096e714766817fbdfbfda4))\n- Fix out-of-bounds command info read when overriding a pending command ([Stenzek](https://github.com/stenzek/duckstation/commit/49a1c2522b3615a11d7c8ff4ade1d7ee05f38914))\n- Reject save states with an invalid pending VRAM write ([Stenzek](https://github.com/stenzek/duckstation/commit/ed6e0b30bbe6feae25ad4e6cf719b7dc947a2ae5))\n- 0b38640: GPU/TextureCache: Drop out-of-bounds VRAM writes from save states (Stenzek)\n- Reject invalid controller types and reset invalid multitap transfers in states ([Stenzek](https://github.com/stenzek/duckstation/commit/d38fa680690c116cfd9c40fd4a4b01afd0325773))\n- Clamp flash data size when loading states ([Stenzek](https://github.com/stenzek/duckstation/commit/69aa430a4232eafefd19a965d6a20e592e314134))\n- Reject save states with an invalid CPU overclock ([Stenzek](https://github.com/stenzek/duckstation/commit/ca669a2a8832b6b409c99011819c8b82185f40c9))\n- Disable fast forward memory card access for Clock Tower games ([Stenzek](https://github.com/stenzek/duckstation/commit/0a934d33f075f339e9a19c7073d8315c2ceb689f))",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "duckstation"
+      ],
+      "contentHash": "2338b2f46037b19269539fb7d23ddda2cc5e8986c188fee67594c3d37a45bd63",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-armsx2-3-0-2",
+      "title": "【Android更新】ARMSX2 3.0.2",
+      "originalTitle": "ARMSX2 3.0.2 Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-05T00:18:55Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/ARMSX2/ARMSX2/releases/tag/3.0.2",
+      "imageUrl": "asset://assets/emulators/armsx2.png",
+      "officialUrl": "https://github.com/ARMSX2/ARMSX2",
+      "summary": "ARMSX2 发布 Android 新版本 3.0.2，发布日期为2026年12月05日。点击查看官方版本信息与更新说明。",
+      "content": "ARMSX2 已发布 Android 最新版本 3.0.2。\n\n发布日期：2026年12月05日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nARMSX2 3.0.2\n\n\n\n有什么新情况:\n\n克拉舍双生。 从 2.9.7地面,草地和海洋 都可以显示为灰蓝色 他们再次用全色绘制: VU0 现在在游戏交出下一批数据之前赶上 EE。 由 @ bmdhacks 完成。\n\n\n\n龙问八。 从 2.9.6地面可以画在前面的悬崖上 画图表示渲染器记得(新在 2.9.6)可以混合那些只在它们是否写入深度上有差异的画,所以一个悬崖可以在没有深度的情况下绘制。 这些画图现在有他们自己的状态, 也解决了其他游戏中相同的混杂问题。 由 @ bmdhacks 完成。\n\n阿德雷诺6xx与特鲁尼普。 从 2.9.4,一些游戏可以在Adreno 6xx GPUs(Snapdragon 845,855,888等)上与特尼普驱动程序发生GPU错误而停止。 这些GPU现在处理 批量绘制的方式 阿德雷诺650已经做了。 由@bmdhacks完成。\n\n在视频中保存状态。 在游戏视频播放时装入保存状态可能会崩溃 ARMSX2或者在录影带里显示破碎的 脱色块 这些州现在把视频取出来 由 @bmdhacks完成。\n\n\n\nMTVU和拯救国家。 打开 MTVU 时, 保存 PS2 用于解析 VU1 图形数据的几个值, 因此一些图形在装入状态后可能会出错。 现在它们被保存,当MTVU打开或关闭时,无论是由你还是作为游戏开始的游戏数据库,它们都会被背过。 ARMSX2 也忽略了真实的PS2忽略的这些解包设置的写法,如在控制台上测试。 使用 MTVU, VU0 的写法可能改变 VU1 的写法。 @ bmdhacks 完成\n\n游戏屏幕。 ARMSX2 可能会在再次设置游戏屏幕时崩溃。 它现在把屏幕拿干净,远程游戏的观看器也有同样的修补。\n\nPS2 Mode的游戏中菜单。 屏幕上显示, OSD 颜色和 OSD 位置只能到达他们开始的屏幕旁边的选择 : 屏幕上显示, 一旦从 Full 上移走, 只在 Minimal 之间 和关闭。 现在所有三个都走进 每一个选择,双向。 PS2 模式中不再列出快速菜单侧面, 其菜单不会停靠在侧面上, 因此设置没有做。 由 @ jpolo1224 完成。\n\n\n\n框架生成\n\n平衡的帧。 在一个每个游戏帧刷新两次以上的屏幕上,真实和生成的帧从背面出来,然后画面等待:一个在120赫兹屏幕s上的30 fps游戏 以8米和25米的轮速来测试 现在每个帧都显示在同一时间, 16.7 由 @bmdhacks 完成。\n\n\n\n马里使用malix2. 框架生成器现在运行在马里 GPU 上, 带有malisx2 驱动程序, 无论 GPU 具有它所需要的特性。 由 @ bmdhacks 完成。\n\n\n\n启动失败后重新尝试。 如果帧生成无法启动, 例如在驱动器上没有它所需要的功能, 它会一直停留到 ARMSX2 被重新启动了, 即使你换成了一个拥有它们的驱动程序。 现在,每一次你重新开始尝试的游戏,所以在驱动程序更改后,下一场游戏可以使用帧生成用O.",
+      "originalContent": "# ARMSX2 3.0.2\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e9bedb4c-612c-44e9-9a1c-ea628c0602be\" />\r\n\r\n## What's new:\r\n\r\n**Crash Twinsanity.** Since 2.9.7, the ground, grass and sea could show as flat grey-blue. They draw in full colour again: VU0 now catches up with the EE before the game hands it the next batch of data. done by @bmdhacks\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/9e18e926-6b7d-4fa8-a2be-eded532d26d4\" />\r\n\r\n**Dragon Quest VIII.** Since 2.9.6, the ground could paint over the cliffs in front of it. The draw states the renderer remembers (new in 2.9.6) could mix up draws that differ only in whether they write depth, so a cliff could be drawn without its depth. Those draws now get states of their own, which fixes the same mix-up in other games too. done by @bmdhacks\r\n\r\n**Adreno 6xx with Turnip.** Since 2.9.4, some games could stop with a GPU error on Adreno 6xx GPUs (Snapdragon 845, 855, 888 and others) with the Turnip driver. These GPUs now handle batched draws the way the Adreno 650 already did. The Adreno 613 doesn't need this and stays as it was. done by @bmdhacks\r\n\r\n**Save states during videos.** Loading a save state made while a game's video was playing could crash ARMSX2, or show broken, off-colour blocks in the video. These states now pick the video up exactly where it was. States made with earlier versions load without crashing too. done by @bmdhacks\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/3e5c0366-1047-4a3b-926c-1af15e680922\" />\r\n\r\n**MTVU and save states.** With MTVU on, save states missed a few values the PS2 uses to unpack graphics data for VU1, so some graphics could come out wrong after loading a state. They're saved now, and carried across when MTVU is turned on or off, whether by you or by the game database as a game starts. ARMSX2 also ignores the writes to these unpack settings that a real PS2 ignores, as tested on the console. With MTVU on, such a write meant for VU0 could change VU1's. done by @bmdhacks\r\n\r\n**The game screen.** ARMSX2 could sometimes crash while setting the game screen up again. It now hands the screen over cleanly, and Remote Play's viewer has the same fix. done by @bmdhacks\r\n\r\n**PS2 Mode's in-game menu.** On-screen display, OSD Color and OSD Position could only reach the choices right next to the one they started on: On-screen display, once moved off Full, only went between Minimal and Off. All three now step through every choice, both ways. Quick menu side is no longer listed in PS2 Mode, whose menu doesn't dock to a side, so the setting did nothing there. done by @jpolo1224\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ba0a09e4-fd43-41b7-a771-2f611b0fca14\" />\r\n\r\n## Frame generation\r\n\r\n**Evenly spaced frames.** On a screen that refreshes more than twice per game frame, the real and generated frames came out back to back and then the picture waited: a 30 fps game at 2x on a 120 Hz screen showed them for 8 and 25 ms in turn. Every frame is now shown for the same time, 16.7 ms in that example, so motion is smoother. done by @bmdhacks\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a6b6ca47-b5d4-459b-9207-2ebf637b0f5b\" />\r\n\r\n**Mali with malisx2.** Frame generation now runs on Mali GPUs with the malisx2 driver, wherever the GPU has the features it needs. done by @bmdhacks\r\n\r\n<img width=\"3000\" height=\"4000\" alt=\"image\" src=\"https://github.com/user-attachments/assets/8c82b957-09ea-4fe8-bb99-6e45199a1736\" />\r\n\r\n**A fresh try after a failed start.** If frame generation couldn't start, for example on a driver without the features it needs, it stayed off until ARMSX2 was restarted, even after you changed to a driver that has them. Now each game you start tries again, so after a driver change the next game can use frame generation witho…",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "armsx2"
+      ],
+      "contentHash": "48191c70fc90ef1fbb6d343579a12e2148260631d45330602f481d82db616e49",
+      "translationPending": false
+    },
+    {
+      "id": "145589",
+      "title": "【多系统】Azahar YW v0.6.3",
+      "originalTitle": "[Consoles portables] Azahar YW v0.6.3",
+      "category": "multi_system",
+      "categoryLabel": "多系统",
+      "kind": "emulator",
+      "publishedAt": "2026-12-04T15:47:51Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/145589-consoles-portables-azahar-yw-v0-6-3/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/12/Azahar-YW.png",
+      "officialUrl": "https://github.com/AlexanderGG-0520/alec-ofc-azhr",
+      "summary": "Azahar YW 是 Azahar 的非官方分叉版本，后者是一款由 AlexanderGG-0520 开发的任天堂 3DS 开源模拟器，主要用于提升妖怪手表系列游戏的兼容性。 。该版本特别针对该系列进行了多项修复，改进了对 StreetPass 和 NFC 的支持，提供了对 Level256 Network 的实验性支持，并对性能、稳定性和本地多人游戏进行了多项改进。",
+      "content": "Azahar YW 是 Azahar 的非官方分叉版本，后者是一款由 AlexanderGG-0520 开发的任天堂 3DS 开源模拟器，主要用于提升妖怪手表系列游戏的兼容性。\n。该版本特别针对该系列进行了多项修复，改进了对 StreetPass 和 NFC 的支持，提供了对 Level256 Network 的实验性支持，并对性能、稳定性和本地多人游戏进行了多项改进。它仍与 3DS 的其他游戏兼容，并可在 Windows、Linux、macOS 和 Android 系统上运行。",
+      "originalContent": "Azahar YW est un fork non officiel d'Azahar, un émulateur open source de Nintendo 3DS, développé par AlexanderGG-0520 et principalement destiné à améliorer la compatibilité des jeux de la série Yo-kai Watch. Il apporte notamment des correctifs spécifiques à la série, une meilleure prise en charge du StreetPass et du NFC, un support expérimental de Level256 Network ainsi que diverses améliorations des performances, de la stabilité et du multijoueur local. Il reste compatible avec les autres jeux 3DS et fonctionne sous Windows, Linux, macOS et Android.",
+      "platforms": [
+        "android",
+        "pc"
+      ],
+      "relatedEmulatorIds": [
+        "azahar"
+      ],
+      "contentHash": "9c9ee86a4ebb184ba026e8bcb4d0679ab1e3b445edddea340e71dfc653a56cc6",
+      "translationPending": false
+    },
+    {
+      "id": "145586",
+      "title": "【工具】AFK-Echo (2026/12/04)",
+      "originalTitle": "[Utilitaires Multi-systemes] AFK-Echo (2026/12/04)",
+      "category": "tools",
+      "categoryLabel": "工具",
+      "kind": "tool",
+      "publishedAt": "2026-12-04T15:41:51Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/145586-utilitaires-multi-systemes-afk-echo-2026-12-04/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/12/afk.png",
+      "officialUrl": "https://github.com/Jethog33/AFK-Echo",
+      "summary": "AFK Echo 是一个用于集中管理和启动模拟器的开源界面，将 60 余种系统整合到一个统一的环境中。它允许您下载和配置模拟器、管理游戏库、显示封面以及直接从通用界面启动游戏。 。该软件还集成了手柄、收藏夹和 RetroAchievements 成就的管理功能。它既支持家用游戏机和掌机，也支持微型计算机和街机系统。",
+      "content": "AFK Echo 是一个用于集中管理和启动模拟器的开源界面，将 60 余种系统整合到一个统一的环境中。它允许您下载和配置模拟器、管理游戏库、显示封面以及直接从通用界面启动游戏。\n。该软件还集成了手柄、收藏夹和 RetroAchievements 成就的管理功能。它既支持家用游戏机和掌机，也支持微型计算机和街机系统。",
+      "originalContent": "AFK Echo est une interface open source de centralisation et de lancement d'émulateurs, regroupant plus de 60 systèmes dans un environnement unique. Elle permet de télécharger et de configurer les émulateurs, de gérer ses bibliothèques de jeux, d'afficher les jaquettes et de lancer directement ses titres depuis une interface commune. Le logiciel intègre également la gestion des manettes, des favoris et des succès RetroAchievements. Il prend en charge aussi bien les consoles de salon et portables que les micro-ordinateurs et les systèmes d'arcade.",
+      "platforms": [],
+      "relatedEmulatorIds": [],
+      "contentHash": "bbc02e4d69d0f925093bcdc3bdaa743d1e83577b18c9066b09e0574f340fec98",
+      "translationPending": false
+    },
+    {
+      "id": "145583",
+      "title": "【家用机】PlaydiaEmu (2026/11/30)",
+      "originalTitle": "[Consoles de salon] PlaydiaEmu (2026/11/30)",
+      "category": "home_console",
+      "categoryLabel": "家用机",
+      "kind": "emulator",
+      "publishedAt": "2026-12-04T15:34:01Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/145583-consoles-de-salon-playdiaemu-2026-11-30/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/12/playdiaemu.png",
+      "officialUrl": "https://github.com/WizzardSK/playem-libretro",
+      "summary": "PlaydiaEmu 是万代 Playdia 游戏机的开源模拟器，由 WizzardSK 使用 Rust 语言开发。它重现了这款 20 世纪 90 年代日本游戏机的运行方式，其游戏主要基于 CD-XA 格式的互动视频片段。 它使用高级仿真 (HLE) 来解码音频和视频内容，无需 BIOS。它通过 Libretro 与 RetroArch 兼容，还可以借助 WebAssembly 以独立模式和在浏览器中运行。",
+      "content": "PlaydiaEmu 是万代 Playdia 游戏机的开源模拟器，由 WizzardSK 使用 Rust 语言开发。它重现了这款 20 世纪 90 年代日本游戏机的运行方式，其游戏主要基于 CD-XA 格式的互动视频片段。\n它使用高级仿真 (HLE) 来解码音频和视频内容，无需 BIOS。它通过 Libretro 与 RetroArch 兼容，还可以借助 WebAssembly 以独立模式和在浏览器中运行。",
+      "originalContent": "PlaydiaEmu est un émulateur open source de la console Bandai Playdia, développé en Rust par WizzardSK. Il reproduit le fonctionnement de cette console japonaise des années 1990, dont les jeux reposent principalement sur des séquences vidéo interactives au format CD-XA.\n\nIl utilise une émulation de haut niveau (HLE) pour décoder les contenus audio et vidéo, sans nécessiter de BIOS. Compatible avec RetroArch via Libretro, il peut également fonctionner de manière autonome et dans un navigateur grâce à WebAssembly.",
+      "platforms": [],
+      "relatedEmulatorIds": [
+        "play_ps2"
+      ],
+      "contentHash": "a35517fcec01156d7117f7234d9da7ce438ce8b095b62d6c705363fc383cdce7",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-emucorev-0-3-0",
+      "title": "【Android更新】EmuCoreV 0.3.0",
+      "originalTitle": "EmuCoreV 0.3.0 Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-04T15:16:04Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/sashkinbro/EmuCoreV/releases/tag/v0.3.0",
+      "imageUrl": "asset://assets/emulators/emucorev.png",
+      "officialUrl": "https://github.com/sashkinbro/EmuCoreV",
+      "summary": "EmuCoreV 发布 Android 新版本 0.3.0，发布日期为2026年12月04日。点击查看官方版本信息与更新说明。",
+      "content": "EmuCoreV 已发布 Android 最新版本 0.3.0。\n\n发布日期：2026年12月04日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n完整更改日志 : https://github.com/sashkinbro/EmuCoreV/compare/v0.2.9...v0.3.0\n\n有什么新情况: 0.3.0\n\n• UI 修正\n\n• 核心补救和改进",
+      "originalContent": "**Full Changelog**: https://github.com/sashkinbro/EmuCoreV/compare/v0.2.9...v0.3.0\r\n\r\nWhat's new: 0.3.0\r\n\r\n- UI fixes\r\n\r\n- Core fixes and improvements",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "emucorev"
+      ],
+      "contentHash": "7b3b7d2dad4f9d9513ec8f47c374b329f1d2641d4e610a2124c5333ee1ad1e1d",
+      "translationPending": false
+    },
+    {
+      "id": "145578",
+      "title": "【家用机】Kega Refusion v0.51.0",
+      "originalTitle": "[Consoles de salon] Kega Refusion v0.51.0",
+      "category": "home_console",
+      "categoryLabel": "家用机",
+      "kind": "tool",
+      "publishedAt": "2026-12-04T14:51:44Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/145578-consoles-de-salon-kega-refusion-v0-51-0/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/12/refusion.png",
+      "officialUrl": "https://github.com/citrongames/Kega-Refusion",
+      "summary": "Kega Refusion 是一款适用于 Windows 和 Linux 的世嘉系统开源模拟器，灵感源自 Kega Fusion。该模拟器基于 Genesis Plus GX 内核的修改版本，内置对 32X 的支持，提供现代化界面和多项旨在提升游戏体验的功能，包括快退、存档等。 快速保存、图形滤镜、网络游戏和 RetroAchievements 集成。该项目还受益于调试工具和 Lua 脚本。",
+      "content": "Kega Refusion 是一款适用于 Windows 和 Linux 的世嘉系统开源模拟器，灵感源自 Kega Fusion。该模拟器基于 Genesis Plus GX 内核的修改版本，内置对 32X 的支持，提供现代化界面和多项旨在提升游戏体验的功能，包括快退、存档等。\n快速保存、图形滤镜、网络游戏和 RetroAchievements 集成。该项目还受益于调试工具和 Lua 脚本。\n它主要模拟 Mega Drive、Master System、Game Gear、SG-1000、Mega-CD 以及 Sega Pico 和 Yamaha Copera。对 32X、Paprium 和 Mega LD 的支持仍处于试验阶段。\n尽管该项目在名称上提到了 Kega Fusion，但它并不是 Kega Fusion 的升级版，也与 Kega Fusion 没有直接关联。其架构和运行方式更接近 Genesis Plus GX，特别是沿用了后者的模拟核心。",
+      "originalContent": "Kega Refusion est un émulateur open source de systèmes Sega pour Windows et Linux, inspiré de Kega Fusion. Basé sur une version modifiée du cœur de Genesis Plus GX, avec une prise en charge intégrée de la 32X, il propose une interface moderne et de nombreuses fonctionnalités destinées à améliorer l'expérience de jeu, notamment le rembobinage, les sauvegardes rapides, les filtres graphiques, le jeu en réseau et l'intégration de RetroAchievements. Le projet bénéficie également d'outils de débogage et de scripts Lua.\nIl émule notamment la Mega Drive, la Master System, la Game Gear, la SG-1000, le Mega-CD, ainsi que la Sega Pico et la Yamaha Copera. La prise en charge de la 32X, de Paprium et du Mega LD reste expérimentale.\n\nMalgré son nom et sa référence à Kega Fusion, le projet n'en constitue pas une évolution et n'entretient pas de lien direct avec celui-ci. Son architecture et son fonctionnement se rapprochent davantage de Genesis Plus GX, dont il reprend notamment le cœur d'émulation.",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [],
+      "contentHash": "e64559515493d53baf9fb7b2c91cc7e2102fff352ef93cb2fec3539d881cf23e",
+      "translationPending": false
+    },
+    {
+      "id": "145575",
+      "title": "【工具】OpenRetro v1.5.x",
+      "originalTitle": "[Utilitaires Multi-systemes] OpenRetro v1.5.x",
+      "category": "tools",
+      "categoryLabel": "工具",
+      "kind": "tool",
+      "publishedAt": "2026-12-04T14:42:08Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/145575-utilitaires-multi-systemes-openretro-v1-5-x/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/10/openretro.png",
+      "officialUrl": "https://github.com/kauanbgs/openretro",
+      "summary": "OpenRetro 是一款专用于复古游戏的 Windows 开源前端。它允许您集中管理游戏库，管理游戏的元数据和封面，然后通过一个统一的界面启动游戏。 它将 RetroArch 集成到一个专为该项目设计的精简版本中，不包含其常规界面。所需的 Libretro 内核会自动下载，兼容的游戏会直接在 OpenRetro 窗口中运行。 。该软件还支持 RPCS3，用于模拟 PlayStation 3，并允许添加外部模拟器。",
+      "content": "OpenRetro 是一款专用于复古游戏的 Windows 开源前端。它允许您集中管理游戏库，管理游戏的元数据和封面，然后通过一个统一的界面启动游戏。\n它将 RetroArch 集成到一个专为该项目设计的精简版本中，不包含其常规界面。所需的 Libretro 内核会自动下载，兼容的游戏会直接在 OpenRetro 窗口中运行。\n。该软件还支持 RPCS3，用于模拟 PlayStation 3，并允许添加外部模拟器。\nOpenRetro 提供多项附加功能：根据游戏的不同，可支持最多四名玩家的本地多人游戏；通过连接至同一 Wi-Fi 网络的手机上的浏览器进行远程游戏；派对模式允许三名访客加入 PC 上托管的游戏。\n. 某些系统还支持在线游戏，此时每位参与者都在自己的电脑上运行游戏。“大画面”模式便于使用手柄在电视上游玩，而自动存档功能则允许在兼容的系统上继续游戏。",
+      "originalContent": "OpenRetro est un frontend open source pour Windows dédié aux jeux rétro. Il permet de centraliser sa bibliothèque de jeux, de gérer leurs métadonnées et leurs jaquettes, puis de lancer les jeux depuis une interface unique.\n\nIl intègre RetroArch dans une version minimaliste spécialement conçue pour le projet, sans son interface habituelle. Les cœurs Libretro nécessaires sont téléchargés automatiquement, et les jeux compatibles s'exécutent directement dans la fenêtre d'OpenRetro. Le logiciel prend également en charge RPCS3 pour l'émulation PlayStation 3 et permet d'ajouter des émulateurs externes.\n\nOpenRetro propose plusieurs fonctions complémentaires: multijoueur local jusqu'à quatre joueurs selon les jeux, jeu à distance depuis un navigateur sur téléphone connecté au même réseau Wi-Fi, et mode Party permettant à trois invités de rejoindre une partie hébergée sur le PC. Le jeu en ligne est également disponible pour certains systèmes, chaque participant exécutant alors le jeu sur son propre ordinateur. Un mode Big Picture facilite l'utilisation sur téléviseur avec une manette, tandis que les sauvegardes d'état automatiques permettent de reprendre une partie sur les systèmes compatibles.",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [],
+      "contentHash": "eb577073f25195f4302716d53110e634f139895b6e815b3adb743b26d637b253",
+      "translationPending": false
+    },
+    {
+      "id": "145573",
+      "title": "【工具】ReEmu v0.1.20",
+      "originalTitle": "[Utilitaires Multi-systemes] ReEmu v0.1.20",
+      "category": "tools",
+      "categoryLabel": "工具",
+      "kind": "tool",
+      "publishedAt": "2026-12-04T14:40:18Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/145573-utilitaires-multi-systemes-reemu-v0-1-20/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/10/reemu-scaled.png",
+      "officialUrl": "https://kluis6.github.io/reemu/",
+      "summary": "ReEmu 是一款开源前端，可将复古游戏库集中到一个现代图形界面中并进行整理，且完全支持手柄操作。它依赖于 Libretro 内核来确保对众多系统的模拟，但其本身并非模拟器。 它特别提供游戏收藏的自动分析、游戏封面和相关信息的获取、核心和 BIOS 的管理，以及着色器、边框和即时存档（Save States）的配置。它还集成了收藏夹系统、历史记录和游戏时间跟踪功能。",
+      "content": "ReEmu 是一款开源前端，可将复古游戏库集中到一个现代图形界面中并进行整理，且完全支持手柄操作。它依赖于 Libretro 内核来确保对众多系统的模拟，但其本身并非模拟器。\n它特别提供游戏收藏的自动分析、游戏封面和相关信息的获取、核心和 BIOS 的管理，以及着色器、边框和即时存档（Save States）的配置。它还集成了收藏夹系统、历史记录和游戏时间跟踪功能。\n该软件支持众多平台，包括任天堂、世嘉、索尼和 NEC 的游戏机、街机以及多款复古电脑。",
+      "originalContent": "ReEmu est un frontend open source permettant de centraliser et d'organiser une bibliothèque de jeux rétro dans une interface graphique moderne, entièrement utilisable à la manette. Il s'appuie sur les cores Libretro pour assurer l'émulation de nombreux systèmes, sans être lui-même un émulateur.\n\nIl propose notamment l'analyse automatique des collections de jeux, la récupération des jaquettes et des informations associées, la gestion des cores et des BIOS, ainsi que la configuration des shaders, des Bezels et des sauvegardes instantanées (Save States). Il intègre également un système de favoris, un historique et un suivi du temps de jeu.\n\nDe nombreuses plateformes sont prises en charge, notamment les consoles Nintendo, Sega, Sony et NEC, les systèmes d'arcade ainsi que plusieurs ordinateurs rétro.",
+      "platforms": [],
+      "relatedEmulatorIds": [],
+      "contentHash": "9fc4cd2139fae531b3512878a2824f16de7d93dcf876ef8bd130254c1bfe65eb",
+      "translationPending": false
+    },
+    {
+      "id": "145569",
+      "title": "【工具】AmigaLive v1.0.3 build 351",
+      "originalTitle": "[Utilitaires Multi-systemes] AmigaLive v1.0.3 build 351",
+      "category": "tools",
+      "categoryLabel": "工具",
+      "kind": "tool",
+      "publishedAt": "2026-12-04T14:32:50Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/145569-utilitaires-multi-systemes-amigalive-v1-0-3-build-351/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/11/amigalive.png",
+      "officialUrl": "https://www.amigalive.com/",
+      "summary": "AmigaLive 是一款专门用于 Amiga 仿真的前端程序，主要面向在线多人游戏。它将 FS-UAE 模拟器直接集成到软件包中，并支持多名玩家远程共享同一局游戏，最多可容纳八名参与者。 。它包含一个游戏目录，以及组织在线对局和锦标赛所需的功能。它还提供单人模式。兼容 Windows、Linux 和 macOS。",
+      "content": "AmigaLive 是一款专门用于 Amiga 仿真的前端程序，主要面向在线多人游戏。它将 FS-UAE 模拟器直接集成到软件包中，并支持多名玩家远程共享同一局游戏，最多可容纳八名参与者。\n。它包含一个游戏目录，以及组织在线对局和锦标赛所需的功能。它还提供单人模式。兼容 Windows、Linux 和 macOS。",
+      "originalContent": "AmigaLive est un frontend dédié à l'émulation Amiga, principalement orienté vers le jeu en multijoueur en ligne. Il intègre directement l'émulateur FS-UAE dans son package et permet à plusieurs joueurs de partager une même partie à distance, avec la prise en charge de jeux pouvant accueillir jusqu'à huit participants. Il intègre un catalogue de jeux ainsi que les fonctionnalités nécessaires à l'organisation de parties en ligne et de tournois. Il propose également un mode solo. Compatible avec Windows, Linux et macOS.",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [],
+      "contentHash": "0e101d406e97045a8ae1e5c4a4f06ea1c168ca5dffbe64a380e5902e61a0aa9c",
+      "translationPending": false
+    },
+    {
+      "id": "145567",
+      "title": "【工具】DSMaster v0.4.x",
+      "originalTitle": "[Utilitaires Divers] DSMaster v0.4.x",
+      "category": "tools",
+      "categoryLabel": "工具",
+      "kind": "tool",
+      "publishedAt": "2026-12-04T14:29:23Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/145567-utilitaires-divers-dsmaster-v0-4-x/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/12/dsmaster.jpg",
+      "officialUrl": "https://github.com/tassak-dozu/dsMaster/",
+      "summary": "DSMaster（由 vnumex 开发）是一款使用 Rust 编写的轻量级 Windows 应用程序，配备 GPUI 界面，用于管理和模拟通过 USB 或蓝牙连接的 DualSense 和 DualSense Edge 手柄，包括 Xbox 360、DualShock 4 和虚拟 DualSense 模拟、重复输入屏蔽、自适应扳机配置、震动、LE DS、音频/麦克风/触觉反馈、陀螺仪、Flick Stick、游戏配置文件以及 Cemu…",
+      "content": "DSMaster（由 vnumex 开发）是一款使用 Rust 编写的轻量级 Windows 应用程序，配备 GPUI 界面，用于管理和模拟通过 USB 或蓝牙连接的 DualSense 和 DualSense Edge 手柄，包括 Xbox 360、DualShock 4 和虚拟 DualSense 模拟、重复输入屏蔽、自适应扳机配置、震动、LE\nDS、音频/麦克风/触觉反馈、陀螺仪、Flick Stick、游戏配置文件以及 CemuHook/DSU 和 DSX 服务器。",
+      "originalContent": "DSMaster (développé par vnumex) est une application Windows légère écrite en Rust avec une interface GPUI pour gérer et émuler les manettes DualSense et DualSense Edge en USB ou Bluetooth, incluant l'émulation Xbox 360, DualShock 4 et DualSense virtuelle, le masquage des doublons d'entrées, la configuration des gâchettes adaptatives, vibrations, LEDs, audio/micro/retour haptique, gyroscope, Flick Stick, profils par jeu ainsi que des serveurs CemuHook/DSU et DSX.",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [],
+      "contentHash": "f2fa97f9c79b2c8c38671aa0f390ac9f5d3cfd4763275f244af246e9f7c436f0",
+      "translationPending": false
+    },
+    {
+      "id": "145565",
+      "title": "【电脑】Y2KBox (2026/12/04)",
+      "originalTitle": "[Ordi.] Y2KBox (2026/12/04)",
+      "category": "computer",
+      "categoryLabel": "电脑",
+      "kind": "emulator",
+      "publishedAt": "2026-12-04T14:28:19Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/145565-ordi-y2kbox-2026-12-04/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/11/Y2KBox.jpg",
+      "officialUrl": "https://github.com/AhayriSG/Y2KBox/",
+      "summary": "Y2KBox 是 QEMU 的精简版和专用版，旨在运行 Windows XP 时代的 PC 游戏（2000 年代），并具备 3D 图形加速功能。 该项目旨在重现这一代 PC 的使用体验，同时允许在现代版本的 Windows 上运行游戏，而无需使用 Hyper-V、WHPX 或专有虚拟化 API。不过，该项目仍保留了适用于 Linux 的 KVM。",
+      "content": "Y2KBox 是 QEMU 的精简版和专用版，旨在运行 Windows XP 时代的 PC 游戏（2000 年代），并具备 3D 图形加速功能。\n该项目旨在重现这一代 PC 的使用体验，同时允许在现代版本的 Windows 上运行游戏，而无需使用 Hyper-V、WHPX 或专有虚拟化 API。不过，该项目仍保留了适用于 Linux 的 KVM。\n虚拟机配置为预定义配置：32 位 Windows XP（SP3）、单核 Pentium 4 Northwood 处理器和 2 GB 内存。图形仿真基于具有 3D 加速功能的 VMware SVGA II 显卡，尤其适用于 Direct3D 8.1 和 Direct3D 9.0c. 游戏。\n多款游戏已经能够正常运行，即使不使用虚拟化硬件加速（TCG）也是如此。该项目还包含对一些 VMware 独有模拟问题的修复。\nY2KBox 具有图形界面，可用于管理虚拟机及其 CD/DVD 和软盘介质。它还兼容 LaunchBox 和 ES-DE 前端。\n3D 加速仍在开发中，Linux 支持尚未经过充分测试。此外，该项目的作者正在寻找一名熟悉 C 语言和 QEMU 的开发者来接手该项目并继续开发。",
+      "originalContent": "Y2KBox est une version allégée et spécialisée de QEMU, destinée à faire fonctionner des jeux PC de l'époque de Windows XP (années 2000), avec accélération graphique 3D.\n\nLe projet cherche à reproduire l'expérience d'un PC de cette génération, tout en permettant de jouer sur les versions modernes de Windows sans recourir à Hyper-V, WHPX ou aux API propriétaires de virtualisation. Il conserve néanmoins KVM pour Linux.\n\nLa configuration de la machine virtuelle est prédéfinie: Windows XP 32 bits (SP3), processeur Pentium 4 Northwood à un seul cœur et 2 Go de mémoire vive. L'émulation graphique repose sur une carte VMware SVGA II avec accélération 3D, notamment pour les jeux Direct3D 8.1 et Direct3D 9.0c.\n\nPlusieurs jeux fonctionnent déjà correctement, y compris sans accélération matérielle de la virtualisation (TCG). Le projet intègre également des corrections de certains problèmes propres à l'émulation VMware.\n\nY2KBox dispose d'une interface graphique permettant de gérer la machine virtuelle et ses supports CD/DVD et disquettes. Il est également compatible avec les frontends LaunchBox et ES-DE.\n\nL'accélération 3D reste en développement et le support Linux n'a pas encore été correctement testé. Son auteur recherche d'ailleurs un développeur connaissant C et QEMU pour reprendre le projet et poursuivre son développement.",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [],
+      "contentHash": "3b9d2f475a9ff1ba0638bf7e6d978cf47cf42c3a43fc640ccd2d5550d55b73a7",
+      "translationPending": false
+    },
+    {
+      "id": "145563",
+      "title": "【家用机】KytyPlus v5.9",
+      "originalTitle": "[Consoles de salon] KytyPlus v5.9",
+      "category": "home_console",
+      "categoryLabel": "家用机",
+      "kind": "emulator",
+      "publishedAt": "2026-12-04T14:24:23Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/145563-consoles-de-salon-kytyplus-v5-9/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/08/kytyplus-scaled.png",
+      "officialUrl": "https://github.com/Coder787-source/KytyPlus",
+      "summary": "KytyPlus 是 KytyPS5 的一个分支，而 KytyPS5 本身又源自最初的 Kyty 项目。它沿用了 PlayStation 5 模拟功能，同时还增加了一些改进，包括通过 shadPS4 对 PS4 游戏提供实验性支持、FSR 1.0、用于保留已编译管线的 Vulkan 缓存以及各种优化。 集成显卡（iGPU）的解决方案。它还允许通过其界面安装 PKG 文件，并提供 PS4 和 PS5 游戏的统一管理。",
+      "content": "KytyPlus 是 KytyPS5 的一个分支，而 KytyPS5 本身又源自最初的 Kyty 项目。它沿用了 PlayStation 5 模拟功能，同时还增加了一些改进，包括通过 shadPS4 对 PS4 游戏提供实验性支持、FSR 1.0、用于保留已编译管线的 Vulkan 缓存以及各种优化。\n集成显卡（iGPU）的解决方案。它还允许通过其界面安装 PKG 文件，并提供 PS4 和 PS5 游戏的统一管理。该项目仍在开发中，许多游戏可能会遇到崩溃、黑屏或图形问题。\n\nhttps://www.youtube.com/watch?v=1vXa9zByq68",
+      "originalContent": "KytyPlus est un fork de KytyPS5, lui-même dérivé du projet original Kyty. Il reprend son émulation de la PlayStation 5 tout en ajoutant plusieurs améliorations, notamment le support expérimental des jeux PS4 via shadPS4, le FSR 1.0, un cache Vulkan permettant de conserver les pipelines compilés et différentes optimisations destinées aux GPU intégrés (iGPU). Il permet également l’installation des fichiers PKG depuis son interface et propose une gestion unifiée des jeux PS4 et PS5. Le projet est encore en développement et de nombreux jeux peuvent rencontrer des plantages, des écrans noirs ou des problèmes graphiques.\n\nhttps://www.youtube.com/watch?v=1vXa9zByq68",
+      "platforms": [],
+      "relatedEmulatorIds": [
+        "kyty_pc",
+        "kytyplus_pc",
+        "kyty_ps5_pc"
+      ],
+      "contentHash": "1636e6b17e6f2d9e39820879118906999f66c53be31d9792c9aa1cd081f50361",
+      "translationPending": false
+    },
+    {
+      "id": "145559",
+      "title": "【工具】OpenEmux v1.26",
+      "originalTitle": "[Utilitaires Multi-systemes] OpenEmux v1.26",
+      "category": "tools",
+      "categoryLabel": "工具",
+      "kind": "tool",
+      "publishedAt": "2026-12-04T14:12:36Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/145559-utilitaires-multi-systemes-openemux-v1-26/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/10/openemux.png",
+      "officialUrl": "https://openemux.libre-apps.org/fr/",
+      "summary": "OpenEmux 是一款受 OpenEmu 启发而开发的免费开源图形界面，旨在简化 RetroArch 的使用。此前端界面使用 Python 开发，并采用了 GTK4 和 libadwaita，可按系统浏览和整理复古游戏库，并显示从 Li 缩略图库中获取的游戏封面。 bretro. OpenEmux 依靠 RetroArch 进行模拟，并通过统一界面简化其配置。",
+      "content": "OpenEmux 是一款受 OpenEmu 启发而开发的免费开源图形界面，旨在简化 RetroArch 的使用。此前端界面使用 Python 开发，并采用了 GTK4 和 libadwaita，可按系统浏览和整理复古游戏库，并显示从 Li 缩略图库中获取的游戏封面。\nbretro.\nOpenEmux 依靠 RetroArch 进行模拟，并通过统一界面简化其配置。它特别允许用户定义游戏目录、检查所需 BIOS 是否存在、为每个系统配置键盘和手柄控制，以及管理着色器。\n。首次启动时，应用程序会准备好运行环境并下载所需的 Libretro 内核。\n该项目最初是为 Linux 设计的，但也提供 Windows 版本，以便携式存档和安装程序的形式分发，其中集成了必要的依赖项，此外还提供 Android 版本。Windows 移植版本与最初的 Linux 平台分开开发和测试。\nOpenEmux 不提供任何游戏或 BIOS。该项目根据 MIT 许可证分发，与 RetroArch 和嵌入式第三方组件的专属许可证无关。",
+      "originalContent": "OpenEmux est une interface graphique libre et open source inspirée d'OpenEmu, conçue pour simplifier l'utilisation de RetroArch. Développé en Python avec GTK4 et libadwaita, ce frontend permet de parcourir et d'organiser une bibliothèque de jeux rétro par système, avec affichage des jaquettes récupérées depuis les dépôts de miniatures de Libretro.\n\nOpenEmux s'appuie sur RetroArch pour l'émulation et facilite sa configuration depuis une interface unifiée. Il permet notamment de définir les répertoires de jeux, de vérifier la présence des BIOS requis, de configurer les commandes clavier et manette pour chaque système et de gérer les shaders. Lors du premier lancement, l'application prépare son environnement et télécharge les cœurs Libretro nécessaires.\n\nInitialement conçu pour Linux, le projet propose également une version pour Windows, distribuée sous forme d'archive portable et d'installateur, intégrant les dépendances nécessaires, ainsi qu'une version pour Android. Le portage Windows est développé et testé séparément de la plateforme Linux d'origine.\n\nOpenEmux ne fournit aucun jeu ni BIOS. Le projet est distribué sous licence MIT, indépendamment des licences propres à RetroArch et aux composants tiers embarqués.",
+      "platforms": [
+        "android",
+        "pc"
+      ],
+      "relatedEmulatorIds": [
+        "openemu_mac"
+      ],
+      "contentHash": "cbef8eec756da58d9cd08fe7e2037b6995cf9b87af30f82e39fb43210ee5c304",
+      "translationPending": false
+    },
+    {
+      "id": "145556",
+      "title": "【其他】Mini sac de GIT (2026/12/04)",
+      "originalTitle": "[www] Mini sac de GIT (2026/12/04)",
+      "category": "other",
+      "categoryLabel": "其他",
+      "kind": "emulator",
+      "publishedAt": "2026-12-04T14:11:13Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/145556-www-mini-sac-de-git-2026-12-04/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2017/07/git.png",
+      "officialUrl": "",
+      "summary": "以下是正在开发的最新模拟器，以及更新频率最高的模拟器。",
+      "content": "以下是正在开发的最新模拟器，以及更新频率最高的模拟器。",
+      "originalContent": "Voici les derniers émulateurs en développement, ainsi que ceux bénéficiant des mises à jour les plus fréquentes.",
+      "platforms": [],
+      "relatedEmulatorIds": [],
+      "contentHash": "b1d75aadc48edc0b891b7f86a5380d15bf965b9cdebada4bbe705ace5119a0d4",
       "translationPending": false
     },
     {
@@ -374,30 +688,6 @@
       "translationPending": false
     },
     {
-      "id": "android-release-emucorev-0-2-9",
-      "title": "【Android更新】EmuCoreV 0.2.9",
-      "originalTitle": "EmuCoreV 0.2.9 Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-03T10:00:53Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/sashkinbro/EmuCoreV/releases/tag/v0.2.9",
-      "imageUrl": "asset://assets/emulators/emucorev.png",
-      "officialUrl": "https://github.com/sashkinbro/EmuCoreV",
-      "summary": "EmuCoreV 发布 Android 新版本 0.2.9，发布日期为2026年12月03日。点击查看官方版本信息与更新说明。",
-      "content": "EmuCoreV 已发布 Android 最新版本 0.2.9。\n\n发布日期：2026年12月03日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n完整更改日志 : https://github.com/sashkinbro/EmuCoreV/compare/v0.2.8...v0.2.9\n\n有什么新情况: 0.2.9\n\n• 蝙蝠侠开始时固定了冻结:Arkham Origins Blackgate\n\n• 在发射边境地2时修复坠毁\n\n• 其他修正和改进",
-      "originalContent": "**Full Changelog**: https://github.com/sashkinbro/EmuCoreV/compare/v0.2.8...v0.2.9\r\n\r\nWhat's new: 0.2.9\r\n\r\n- Fixed a freeze at the beginning of Batman: Arkham Origins Blackgate\r\n\r\n- Fixed a crash when launching Borderlands 2\r\n\r\n- Other fixes and improvements",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "emucorev"
-      ],
-      "contentHash": "1998814da41e2fc9fd32a0ff3e9c0f55cca3e9363297af2e6e2a062f6782bceb",
-      "translationPending": false
-    },
-    {
       "id": "145500",
       "title": "【其他】Traf: nouveaux patchs",
       "originalTitle": "[Traduction] Traf: nouveaux patchs",
@@ -569,30 +859,6 @@
         "dosbox_x"
       ],
       "contentHash": "34cda183b8d633f1cd0feb5f019623cf4630927396672bba7bc8f9f335fd4ff1",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-armsx2-nightly-20261202",
-      "title": "【Android更新】ARMSX2 nightly-20261202",
-      "originalTitle": "ARMSX2 nightly-20261202 Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-02T05:17:33Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/ARMSX2/ARMSX2/releases/tag/nightly-20261202",
-      "imageUrl": "asset://assets/emulators/armsx2.png",
-      "officialUrl": "https://github.com/ARMSX2/ARMSX2",
-      "summary": "ARMSX2 发布 Android 新版本 nightly-20261202，发布日期为2026年12月02日。点击查看官方版本信息与更新说明。",
-      "content": "ARMSX2 已发布 Android 最新版本 nightly-20261202。\n\n发布日期：2026年12月02日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n社区测试自动夜间建设(未签名).\n\n每一次下载都命名 `ARMSX2-nightly-DATE-COMMIT-PLATFORM`,因此构建\n从不同的夜晚开始,在下载后,可以区分。\n\n• macOS arm64: macOS-arm64.tar.xz\n• Linux arm64: Linux-arm64.AppImage,4K,16K和64K页内核相同\n• Windows arm64: Windows-arm64.zip\n• RetroArch 在 Linux arm64 上显示: Linux-arm64-libretro-core.tar.zst\n• 零散千米手持设备: Linux-arm64-SDL-handheld.tar.zst (Rocknix和Batocera运行堆肥器,故取而代之的是Qt Appimage).\n• 机器人: Android-arm64.apk (作为 ARMSX2 晚上,与稳定应用一起)\n• iOS: iOS-arm64.ipa,未签名,侧载(安装为 ARMSX2 晚上,与稳定应用一起)\n\n从旧nightly? 夜行现在是一个单独的应用程序, ARMSX2 晚上,在稳定旁边。\n\n• Android:在旧夜里无法稳定地安装。 备份您的保存和内存卡, 解开旧的夜晚, 然后安装稳定的APK.\niOS:你的旧夜是 ARMSX2 iOS应用程序还有你的储蓄。 把它们复制到 ARMSX2 晚上与文件应用程序。\n\n有什么新情况\n• OSD: ARMSX2 3.0 在Android上移动\n• Android:在保留一双游戏靴时要求暂停\n• Android:在游戏暂停时等待通知\n• PS2模式:删除进口歌曲和视频\n• 关于:许可证测试数计FFmpeg的入境数\n• 关于:第三方许可证中的FFmpeg\n• 控制器预览:宽屏上页旁的读数\n• 控制器预览:从设置 > 控件和快菜单中显示自己的屏幕\n• 控制器预览:PS2模式的页面适合一个屏幕\n• PS2 模式:游戏菜单中的图标,在透明下\n• PS2模式:保存的图标在保存信息下进行;一张专辑的收听室以颜色显示\n• 控制器预览: 持有 B 出自 PS2 模式的页面; 控件计算映射到圆形的按钮\n· PS2 模式:没有黑色闪光的相册打开\n• 图标:一个装入的图标保存一段时间,所以一次再次被绘制\n• PS2 模式:在游戏菜单中透明,在重新启动下\n• 控制:设置 > 控制打开控制器预览\n• PS2模式:在设备使用时间下显示时间标记、日期标记和外观比率;一种语言\n• PS2 模式:控制标签以控制器预览结束\n• PS2 模式:打开一个设置标签而不显示名称或立方体的闪光\n• 控制器预览:用屏幕控制器自己的艺术和PS2模式绘制\n• PS2模式:先离开浏览器? 浏览器设置可以关闭\n· PS2 模式:保存的信息站在其卡片的保存上,但是打开它,在全屏幕中排出边缘\n• Android(控制):增加活控制器预览面板\n• 远程游戏:在通常的四秒钟后再次发出报价和答案\n• PS2 模式: 现在格式? 点击“是”或“否”\n• PS2模式:DVD播放器的视频遮蔽器向上查看 Vulkan 1.1函数,所以 Android 8 构建链接\n• 远程游戏:路由器搜索的评论给出需要多长时间\n• 远程游戏:应用程序启动后的第一个在线邀请也携带路由器的端口\n• PS2模式:阿拉伯文和波斯文从右到左读取,字母加入\n• PS2模式:其屏幕上键盘也从未镜像过\n• PS2模式:它的屏幕从不镜像,无论应用程序或电话读取的语言\n• Android:布局读取了道路 ARMSX2'语言读取,而不是手机'\n• 触控:可以点击屏幕上接棒的自带(L3/R3)\n• PS2模式:清空屏幕上的对话框站;页下自有项目淡出\n• PS2 模式:内存卡导入的替换 / 作为控制台对话框同时保留并保留槽提示\n• 记忆卡:作为卡片名的导入已在此询问替换或保留两者,新卡提供其插槽\n• PS2模式:菜单样式,系统配置一次列出几个设置; 只在游戏中应用重新启动( R)\n• PS2模式:在START Resume之后开始游戏菜单中的网格名称\n• PS2模式:按照BIOS的做法复制、删除和格式; 版本在...",
-      "originalContent": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- OSD: ARMSX2 3.0 on Android\n- Android: a pause asked for while a game boots is kept\n- Android: notifications wait while the game is paused\n- PS2 Mode: Delete for imported songs and videos\n- About: the licenses test counts FFmpeg's entry\n- About: FFmpeg in the third-party licenses\n- Controller Preview: the readings beside the pad on a wide screen\n- Controller Preview: a screen of its own, from Settings > Controls and the quick menu\n- Controller Preview: PS2 Mode's page fits on one screen\n- PS2 Mode: Icon in the in-game menu, under Transparent\n- PS2 Mode: the saves' icons carry on under a save's Information; an album's stand-in room in its colour\n- Controller Preview: holding B leaves PS2 Mode's page; the hold counts the button mapped to Circle\n- PS2 Mode: an album opens without a flash of black\n- Icons: an icon loaded once is kept a while, so one drawn again shows at once\n- PS2 Mode: Transparent in the in-game menu, under Restart\n- Controls: Settings > Controls opens the Controller Preview too\n- PS2 Mode: Time Notation, Date Notation and Aspect Ratio stand under Use Device Time; one Language\n- PS2 Mode: the Controls tab ends with the Controller Preview too\n- PS2 Mode: a settings tab opens without a flash of its name or of the cubes\n- Controller Preview: drawn with the on-screen controls' own art, and in PS2 Mode\n- PS2 Mode: Leave the Browser? asks first; Browser Settings can turn it off\n- PS2 Mode: a save's Information stands on its card's saves however it is opened, out to the edges in Full Screen\n- Android(controls): add live controller preview panel\n- Remote Play: offers and answers go out after the usual four seconds again\n- PS2 Mode: Format now? takes a tap on Yes or No\n- PS2 Mode: the DVD player's video shaders look up Vulkan 1.1's functions, so the Android 8 build links\n- Remote Play: the router search's comments give how long it takes\n- Remote Play: the first online invite after the app starts carries the router's port too\n- PS2 Mode: Arabic and Persian read right to left, their letters joined\n- PS2 Mode: its on-screen keyboard never mirrors either\n- PS2 Mode: its screens never mirror, whatever language the app or the phone reads in\n- Android: the layout reads the way ARMSX2's language reads, not the phone's\n- Touch controls: a tap on an on-screen stick can click it (L3 / R3)\n- PS2 Mode: a dialog stands on a cleared screen; the page's own items fade out under it\n- PS2 Mode: the memory card import's Replace / Keep both and slot prompts as the console's dialog\n- Memory Cards: an import named as a card already here asks Replace or Keep both, and a new card offers its slots\n- PS2 Mode: Menu Style, System Configuration's lists several settings at a time; Apply & Restart only in a game\n- PS2 Mode: a grid's name in the in-game menu starts after START Resume\n- PS2 Mode: Copy, Delete and Format as the BIOS does them; Version In…",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "armsx2"
-      ],
-      "contentHash": "9a9245fb4816c69d6e7a2b4a98dda7ad405042241be82f61dc9a9c14215da9eb",
       "translationPending": false
     },
     {
@@ -19793,155 +20059,6 @@
       "platforms": [],
       "relatedEmulatorIds": [],
       "contentHash": "0e804138846a2ad415e0e10d5c9df497217a5e513b3af03d3c97b943feeee7c6",
-      "translationPending": false
-    },
-    {
-      "id": "136645",
-      "title": "【家用机】Ryujinx-Nextendo v1.8.0",
-      "originalTitle": "[Consoles de salon] Ryujinx-Nextendo v1.8.0",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "emulator",
-      "publishedAt": "2026-09-05T21:48:11Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/136645-consoles-de-salon-ryujinx-nextendo-v1-8-0/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/08/nextendo.png",
-      "officialUrl": "https://github.com/NextendoNetwork/Ryujinx-Nextendo",
-      "summary": "Ryujinx-Nextendo是一款基于Ryujinx的Nintendo Switch模拟器，它已与对Nextendo Network的支持进行了本地集成， Nextendo Network是一种基于社区的私人在线服务，旨在取代任天堂的官方服务。 该项目接管了Ryujinx的核心仿真，包括CPU、GPU、音频、控件和文件系统。 Nextendo所做的更改主要涉及网络部分和用户界面。",
-      "content": "Ryujinx-Nextendo是一款基于Ryujinx的Nintendo Switch模拟器，它已与对Nextendo Network的支持进行了本地集成， Nextendo Network是一种基于社区的私人在线服务，旨在取代任天堂的官方服务。\n该项目接管了Ryujinx的核心仿真，包括CPU、GPU、音频、控件和文件系统。 Nextendo所做的更改主要涉及网络部分和用户界面。\n其目的特别是允许兼容游戏通过Nextendo网络查找在线游戏功能，而无需用户进行特殊手动配置、修改HOSTS文件或绕过SSL。\n\n这些变化是：\n\nNew Home Launcher\n•添加了新的控制台风格主屏幕。\n•游戏在网格或旋转木马中显示为封面。\n•直接在游戏封面上添加了在线玩家计数。\n•经典游戏列表仍然可用。\n•为个人资料、Discord、新闻、Mii编辑器、控制器设置和模拟器设置添加了快速访问按钮。\n•现在可以保存首选主页视图：主页、列表或网格。\n\nNextendo个人资料\n•添加了专用的Nextendo个人资料屏幕。\n•显示您的用户名、好友代码和个人资料图片。\n•添加了“好友”、“最近遇到”和“播放历史记录”选项卡。\n•添加了通过好友代码添加好友的功能。\n•可以直接从模拟器接受或拒绝好友请求。\n•无需离开模拟器即可报告玩家。\n\nMii编辑器\n•修复了关闭Mii编辑器可能会使模拟器以0 fps的速度停留在黑屏上的问题。\n•正确关闭自己的小程序现在返回到启动器。\n\n接口\n•在主启动器上添加了对自定义壁纸的支持。\n•添加了从界面设置中选择背景图像的功能。\n•新界面已完全翻译成所有20种支持的语言。\n•改进了相对日期和时间的本地化。\n\n贡献者\n•由Mars-Hermetto提供新的发射器、配置文件界面和Mii编辑器修复。",
-      "originalContent": "Ryujinx-Nextendo est un émulateur Nintendo Switch basé sur Ryujinx, auquel a été intégré nativement le support du Nextendo Network, un service en ligne privé et communautaire destiné à remplacer le service officiel de Nintendo.\n\nLe projet reprend le cœur d'émulation de Ryujinx, notamment pour le processeur, le GPU, l'audio, les contrôles et le système de fichiers. Les modifications apportées par Nextendo concernent principalement la partie réseau et l'interface utilisateur.\n\nL'objectif est notamment de permettre aux jeux compatibles de retrouver des fonctionnalités de jeu en ligne via le Nextendo Network, sans nécessiter de configuration manuelle particulière, de modification du fichier hosts ou de contournement SSL de la part de l'utilisateur.\n\nLes changements sont:\n\nNew Home Launcher\n- Added a new console-style home screen.\n- Games are displayed as covers in a grid or carousel.\n- Added online player counts directly on game covers.\n- The classic game list remains available.\n- Added quick-access buttons for the profile, Discord, news, Mii editor, controller settings and emulator settings.\n- The preferred home view can now be saved: Home, List or Grid.\n\nNextendo Profile\n- Added a dedicated Nextendo profile screen.\n- Displays your username, friend code and profile picture.\n- Added Friends, Recently Met and Play History tabs.\n- Added the ability to add friends by friend code.\n- Friend requests can be accepted or declined directly from the emulator.\n- Players can be reported without leaving the emulator.\n\nMii Editor\n- Fixed an issue where closing the Mii editor could leave the emulator stuck on a black screen at 0 FPS.\n- Applets that close themselves now correctly return to the launcher.\n\nInterface\n- Added support for custom wallpapers on the home launcher.\n- Added the ability to select a background image from Interface settings.\n- The new interface is fully translated into all 20 supported languages.\n- Improved localisation of relative dates and times.\n\nContributors\n- New launcher, profile interface and Mii editor fix contributed by Mars-Hermetto.",
-      "platforms": [],
-      "relatedEmulatorIds": [],
-      "contentHash": "05fc4739e50664776ce508260123225f7c18ab13b2da4bb2802f6e1796ea5713",
-      "translationPending": false
-    },
-    {
-      "id": "136643",
-      "title": "【家用机】NxEmu v0.7.0 build 589",
-      "originalTitle": "[Consoles de salon] NxEmu v0.7.0 build 589",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "emulator",
-      "publishedAt": "2026-09-05T21:43:45Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/136643-consoles-de-salon-nxemu-v0-7-0-build-589/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/09/nxemu.png",
-      "officialUrl": "https://www.nxemu.com/",
-      "summary": "NXEmu是一款用C + + for Windows编写的开源Nintendo Switch模拟器。 它仍处于早期阶段。 N3XOX1于2018年开始在NXEmu上工作，进展缓慢但稳定。 现在他正在展示图形，作者认为这是展示他到目前为止所取得的成就的正确时机。 变更内容： 兼容性 •通过广泛的社区测试和修复，改善了各种游戏的兼容性。 •通过测试发现的许多问题已得到解决。 配置文件和用户管理 •添加了个人资料管理器。",
-      "content": "NXEmu是一款用C + + for Windows编写的开源Nintendo Switch模拟器。 它仍处于早期阶段。 N3XOX1于2018年开始在NXEmu上工作，进展缓慢但稳定。 现在他正在展示图形，作者认为这是展示他到目前为止所取得的成就的正确时机。\n\n变更内容：\n兼容性\n•通过广泛的社区测试和修复，改善了各种游戏的兼容性。\n•通过测试发现的许多问题已得到解决。\n\n配置文件和用户管理\n•添加了个人资料管理器。\n•使用单独的保存数据创建和管理多个用户配置文件。\n•选择活动的用户配置文件。\n•分配自定义个人资料图片或使用已安装固件中的头像。\n•增加了对启动时需要配置文件选择小程序的游戏的支持。\n\n键盘小程序\n•增加了对Switch键盘小程序的支持。\n•需要文本输入的游戏现在可以正确显示和使用虚拟键盘。\n•修复了游戏先前在请求用户输入时会停顿或使用默认文本的问题。\n\n兼容性报告\n•添加了NxEmu兼容性报告系统。\n•可以提交单个游戏或一般模拟器问题的报告。\n•报告包括正在使用的NxEmu版本。\n•直接从模拟器的“帮助”菜单添加了对报告系统的访问权限。\n•可以通过专用网站管理报告。\n\n附加组件/DLC/MOD\n•可配置的附加组件目录。\n•现在可以加载更新、DLC和改装配件，而无需修改基础游戏。\n•添加了对检测到的附加组件的每场比赛管理。\n•可以启用或禁用单个DLC和MOD。\n•添加了选择应用哪个游戏更新版本的功能。\n\nLinux/Android\n•添加了CMake构建系统。\n•扩展了Linux构建基础设施。\n•已添加初始Android/ARM64基础工作。\n•为未来的Linux和Android版本奠定了基础。\n\n生活质量\n•添加了显示当前正在运行的游戏的Discord Rich Presence。\n•添加了FPS解锁以禁用速度限制。\n•通过修复Windows计时器偶尔造成的50–55 FPS下降，提高了FPS精度。\n•增加了控制器振动支持。\n•在控制器设置中添加了振动配置。\n•增加了在玩游戏期间空闲时自动隐藏鼠标光标的功能。\n•添加了从UI上下文菜单直接访问保存和修改文件夹的权限。\n\n后续步骤\n•计划将Android版本作为下一个版本的主要重点。\n•持续的Linux开发。\n•计划提供多语言支持。\n•计划的每场比赛设置。\n•计划的Amiibo支持。\n•持续的兼容性改进。\n\n此处提供说明。",
-      "originalContent": "NXEmu est un émulateur Nintendo Switch open-source écrit en C++ pour Windows. Il en est encore à un stade précoce. N3XOX1 a commencé à travailler sur NXEmu en 2018 avec des progrès lents mais constants. Maintenant qu'il affiche des graphismes, l'auteur pense que c'est le bon moment pour montrer ce qu'il a réalisé jusqu'à présent.\n\nLes changements:\n\nCompatibility\n- Compatibility improved across a wide range of games thanks to extensive community testing and fixes.\n- Numerous issues identified through testing have been addressed.\n\nProfiles & User Management\n- Added a profile manager.\n- Create and manage multiple user profiles with separate save data.\n- Select the active user profile.\n- Assign a custom profile image or use avatars from installed firmware.\n- Added support for games requiring the profile selection applet at startup.\n\nKeyboard Applet\n- Added support for the Switch keyboard applet.\n- Games requiring text input can now properly display and use the virtual keyboard.\n- Fixed issues where games would previously stall or use default text when requesting user input.\n\nCompatibility Reporting\n- Added the NxEmu compatibility reporting system.\n- Reports can be submitted for individual games or general emulator issues.\n- Reports include the NxEmu build being used.\n- Added access to the reporting system directly from the emulator's Help menu.\n- Reports can be managed through the dedicated website.\n\nAdd-ons / DLC / Mods\n- Added configurable add-on directories.\n- Updates, DLC and mods can now be loaded without modifying the base game.\n- Added per-game management of detected add-ons.\n- Individual DLC and mods can be enabled or disabled.\n- Added the ability to select which game update version is applied.\n\nLinux / Android\n- Added a CMake build system.\n- Expanded the Linux build infrastructure.\n- Added initial Android/ARM64 groundwork.\n- Foundation laid for future Linux and Android versions.\n\nQuality of Life\n- Added Discord Rich Presence displaying the currently running game.\n- Added FPS Unlock to disable the speed limiter.\n- Improved FPS accuracy by fixing occasional 50–55 FPS drops caused by the Windows timer.\n- Added controller vibration support.\n- Added vibration configuration in controller settings.\n- Added automatic mouse cursor hiding when idle during gameplay.\n- Added direct access to save and mod folders from the UI context menu.\n\nNext Steps\n- Android build planned as the main focus for the next release.\n- Continued Linux development.\n- Planned multi-language support.\n- Planned per-game settings.\n- Planned Amiibo support.\n- Continued compatibility improvements.\n\nExplications ici.",
-      "platforms": [
-        "android",
-        "pc"
-      ],
-      "relatedEmulatorIds": [
-        "xemu"
-      ],
-      "contentHash": "553dbe96310a317d86bc0b3183b388116632c4bc51c76382baa72cd6d616b7f0",
-      "translationPending": false
-    },
-    {
-      "id": "136640",
-      "title": "【家用机】NeXium (2026/09/05)",
-      "originalTitle": "[Consoles de salon] NeXium (2026/09/05)",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "emulator",
-      "publishedAt": "2026-09-05T21:34:05Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/136640-consoles-de-salon-nexium-2026-09-05/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/09/nexium-scaled.png",
-      "officialUrl": "https://nexium-emu.org/",
-      "summary": "NeXium是一款现代任天堂Switch仿真器，完全用Rust编写，它依赖于模块化架构。它结合了基于Vulkan的GPU和两个可互换的AArch64 JIT ， Dynarmic和Rustarmic ，可以在运行时动态选择 。模拟器已经允许以可玩的方式启动自制游戏，并且解密的商业容器现在可以启动到游戏的实际界面。",
-      "content": "NeXium是一款现代任天堂Switch仿真器，完全用Rust编写，它依赖于模块化架构。它结合了基于Vulkan的GPU和两个可互换的AArch64 JIT ， Dynarmic和Rustarmic ，可以在运行时动态选择\n。模拟器已经允许以可玩的方式启动自制游戏，并且解密的商业容器现在可以启动到游戏的实际界面。系统的每一层都保持足够的可见性和仪器化以进行调试，这使得Nexium成为一个既面向使用又非常适合分析的环境\n围绕交换机的技术和开发。",
-      "originalContent": "NeXium est un émulateur Nintendo Switch moderne, entièrement écrit en Rust, qui s’appuie sur une architecture modulaire. Il intègre un GPU basé sur Vulkan et deux JIT AArch64 interchangeables, Dynarmic et Rustarmic, que l’on peut choisir dynamiquement au moment de l’exécution. L’émulateur permet déjà de lancer des homebrews de manière jouable, et les conteneurs commerciaux déchiffrés démarrent désormais jusqu’à l’interface réelle des jeux. Chaque couche du système reste suffisamment visible et instrumentée pour être déboguée, ce qui fait de Nexium un environnement à la fois orienté usage et très adapté à l’analyse technique et au développement autour de la Switch.",
-      "platforms": [],
-      "relatedEmulatorIds": [
-        "nexium_pc"
-      ],
-      "contentHash": "7b2f85e0d22942ed61129afa537ea5c9ea633971eaa5e360a900037a1cc2df7c",
-      "translationPending": false
-    },
-    {
-      "id": "136635",
-      "title": "【家用机】Ruzu v0.0.1",
-      "originalTitle": "[Consoles de salon] Ruzu v0.0.1",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "emulator",
-      "publishedAt": "2026-09-05T18:10:54Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/136635-consoles-de-salon-ruzu-v0-0-1/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/09/ruzu-scaled.png",
-      "officialUrl": "https://github.com/vricosti/ruzu-emu",
-      "summary": "Ruzu是用Rust编写的任天堂Switch仿真器，旨在通过语言模型（ LLM ）确定AI是否可以实现从C + +到Rust的非常大型软件项目的完整端口。 该项目基于YUZU/Eden代码，代表了大约500,000行代码，这些代码仅在LLM的帮助下在大约六个月的时间内进行。目的不仅仅是获得一个功能程序，而是尽可能地维护原始项目的结构，并在文件之间建立对应关系 以及C + +和Rust代码的不同部分。",
-      "content": "Ruzu是用Rust编写的任天堂Switch仿真器，旨在通过语言模型（ LLM ）确定AI是否可以实现从C + +到Rust的非常大型软件项目的完整端口。\n该项目基于YUZU/Eden代码，代表了大约500,000行代码，这些代码仅在LLM的帮助下在大约六个月的时间内进行。目的不仅仅是获得一个功能程序，而是尽可能地维护原始项目的结构，并在文件之间建立对应关系\n以及C + +和Rust代码的不同部分。\nRuzu包括一个带有调度器、光纤、IPC和服务的HLE内核、一个GPU命令处理器、一个着色器重新编译器和一个JIT。ARM代码的动态重新编译由Dynarmic的Rust端口rdynarmic提供，具有本机x86-64和ARM64后端\n。该项目还包括rxbyak ，这是Xbyak的Rust端口，用于生成x86-64机器码。\n\n模拟器已经能够启动和运行商业游戏，其既定目标是实现原始C + +实现的性能。 然而，该项目仍在开发中。\nRuzu还具有图形前端和命令行前端，可以在Windows、Linux、macOS和多个BSD系统上编译。",
-      "originalContent": "Ruzu est un émulateur Nintendo Switch écrit en Rust, développé comme une expérience visant à déterminer si l'IA, via des modèles de langage (LLM), pouvait réaliser le portage complet d'un projet logiciel de très grande taille de C++ vers Rust.\n\nLe projet est basé sur le code de yuzu/Eden et représente environ 500 000 lignes de code portées exclusivement avec l'aide de LLM, sur une période d'environ six mois. L'objectif n'était pas simplement d'obtenir un programme fonctionnel, mais de conserver au maximum la structure du projet original, avec une correspondance entre les fichiers et les différentes parties du code C++ et Rust.\n\nRuzu intègre notamment un kernel HLE avec ordonnanceur, fibres, IPC et services, un processeur de commandes GPU, un recompilateur de shaders et un JIT. La recompilation dynamique du code ARM est assurée par rdynarmic, un portage Rust de Dynarmic, avec des backends natifs x86-64 et ARM64. Le projet comprend également rxbyak, un portage Rust de Xbyak pour la génération de code machine x86-64.\n\nL'émulateur est déjà capable de démarrer et d'exécuter des jeux commerciaux, avec l'objectif affiché d'atteindre les performances de l'implémentation C++ originale. Le projet reste toutefois en développement.\n\nRuzu dispose également d'un frontend graphique ainsi que d'un frontend en ligne de commande, et peut être compilé sous Windows, Linux, macOS et plusieurs systèmes BSD.",
-      "platforms": [
-        "pc"
-      ],
-      "relatedEmulatorIds": [],
-      "contentHash": "18c20a961aa1a9d9b4841db1466fda81524027ba9df3232c9eb61571d891291b",
-      "translationPending": false
-    },
-    {
-      "id": "136632",
-      "title": "【家用机】Bcan v0.08d",
-      "originalTitle": "[Consoles de salon] Bcan v0.08d",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "emulator",
-      "publishedAt": "2026-09-05T18:03:20Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/136632-consoles-de-salon-bcan-v0-08d/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/08/Bcan008b.png",
-      "officialUrl": "https://www.facebook.com/profile.php?id=61579382638861",
-      "summary": "B 'can是台湾Super A' Can控制台的模拟器，由BillyJr开发，基于MAME 0.287. 该项目接管了Super A'Can的现有仿真，旨在纠正仍然存在的问题，特别是在显示和声音方面。 BillyJr表示，他在AI的帮助下多次接管并修复了代码，并表示所有当前已知的问题都已得到修复。 源代码仍在清理中。 然后， BillyJr计划将增强功能提交给MAME。 另一个与BillyJr无关的在线模拟项目可在此处找到。",
-      "content": "B 'can是台湾Super A' Can控制台的模拟器，由BillyJr开发，基于MAME 0.287.\n该项目接管了Super A'Can的现有仿真，旨在纠正仍然存在的问题，特别是在显示和声音方面。 BillyJr表示，他在AI的帮助下多次接管并修复了代码，并表示所有当前已知的问题都已得到修复。\n源代码仍在清理中。 然后， BillyJr计划将增强功能提交给MAME。\n\n另一个与BillyJr无关的在线模拟项目可在此处找到。\n\nhttps://www.youtube.com/watch?v=Kajm0UIzfOw\n\n以下是Super A'Can模拟的历史：\n\n2002年左右\n李先生帮忙爆爆動物園从墨盒上翻转游戏。 当时，超级A 'Can几乎没有任何研究专门用于模拟。\n\n2004\nBillyJr正在寻找研究Super A'Can的人，并联系WonderSwan Cygne仿真器开发人员Tomasz Slanina （ DOX ）。 Tomasz同意在控制台上工作。\n\n然后，他将这项工作委托给了彼得·特劳纳（ Peter Trauner ） ，他是MAME/MESS早期的重要开发人员。\n\n2004年12月17日\nPeter Trauner开始从的ROM开发Super A 'Can仿真爆爆動物園。 第一个版本仍然存在几个问题，特别是在CPU 68000和6502之间的声音、旋转、缩放和通信方面。\n\n2004年12月19日\n\nPeter告诉BillyJr爆爆動物園现在可以玩了。\n由于Peter没有Super A'Can ， BillyJr直接在台湾的控制台上进行测试，以便为他提供有关硬件和显示器实际操作的信息。\n\n2005年底\n\nPeter Trauner拥有10个Super A'Can游戏的备份。\n\n2010\nMESS 0.136正式整合了Super A'Can驱动程序。 威尔伯特·波尔是这一时期的重要贡献者之一。\n\n2019\nMAME开发商Ryan Holtz正在对Super A 'Can仿真进行重大重组。 特别是，它可以纠正精灵、声音CPU、复位和停止的行为，以及与控制器的通信。 它还纠正了有关第三和第四名球员支持的假设。\n\n2021\nRyan Holtz和superctr添加了Super A'Can声音模拟的第一个版本。\n\n2023\n\nRyan Holtz和wxhsplash将68000的Boot ROM集成到仿真中。\n\n2024\nAngelo Salese开始解决许多剩余问题，包括瓦片地图、精灵、过扫描、显示图层、滚动和墨盒备份内存。\n\nMAME 0.284\nSuper A'Can最终被正式归类为在MAME工作。 列出的两个主要贡献者是Angelo Salese和Ryan Holtz。\n\n2026年7月\nBillyJr在人工智能的帮助下，以MAME 0.287为基础，接管模拟工作。 他表示，他接管了代码50多次，并纠正了所有已知问题。\n源代码仍在重组中。 这项工作完成后， BillyJr说他想将他的改进提交给MAME。\n\n变更内容：\n\nBcan 0.0.8d\n•增加了对Gamate手持游戏的支持，可自动检测已知游戏。\n•也可以手动分配未知游戏，并记住所选内容。\n•修复了Gamate屏幕截图。\n•添加了防闪烁和作弊代码支持。\n• A 'Can和Gamate现在有单独的音量设置，这些设置是独立保存的。\n•增加了默认A 'Can音量。\n•添加了音量热键和屏幕音量条。\n•使用原始正方形像素，默认显示模式现在为完美像素。\n•添加了在原始方形像素显示屏和4: 3之间自由切换的选项。\n•屏幕截图和视频录制现在遵循所选的纵横比。\n•添加了完整的命令行支持，使Bcan更易于与外部前端一起使用。\n•为全屏/窗口模式和1倍至5倍缩放添加了命令行选项。\n•修复了配置的控制器/操纵杆未连接时发生的重大减速问题。\n•模拟器现在仅在配置的游戏杆丢失时显示一次警告，同时游戏继续正常运行。\n•重新连接时，系统会再次自动检测游戏杆。\n\n命令行选项\n\n• `-f1`至`-f5` ：全屏模式， 1倍至5倍缩放。\n• `-w1`至`-w5` ：窗口模式， 1倍至5倍缩放。\n• `-s` ：使用4: 3的纵横比。\n• `-s0` ：使用原始的方形像素显示屏。\n• `-h` ：显示命令行帮助。\n•无显示参数：使用存储在`Bcan.ini`中的设置。\n\n示例\n• `Bcan.exe -f3 -s \"F:\\emulator\\roms\\acan\\game.zip\"` —以4: 3的纵横比以3倍的比例全屏启动游戏。\n• `Bcan.exe -w2 -s0 \"F:\\emulator\\roms\\acan\\game.zip\"` —使用原始方形像素显示在2x窗口中启动游戏。\n• `Bcan.exe \"F:\\emulator\\roms\\acan\\game.zip\"` —使用现有的Bcan.ini设置启动游戏。\n\n其他\n•添加了一个小复活节彩蛋：在没有游戏运行时输入Konami代码会触发惊喜。\n•修复了一场Gamate棒球比赛中导致令人不快的高频声音的速度问题。",
-      "originalContent": "B'can est un émulateur de la console taïwanaise Super A'Can, développé par BillyJr et basé sur MAME 0.287.\n\nLe projet reprend l’émulation existante de la Super A'Can et vise à corriger les problèmes encore présents, notamment au niveau de l’affichage et du son. BillyJr indique avoir repris et corrigé le code à de nombreuses reprises avec l’aide de l’IA et affirme que tous les problèmes actuellement connus ont été corrigés.\n\nLe code source est encore en cours de nettoyage. BillyJr prévoit ensuite de soumettre les améliorations à MAME.\n\nUn autre projet (non lié à BillyJr) d'émulation online est disponible ici.\n\nhttps://www.youtube.com/watch?v=Kajm0UIzfOw\n\nVoici un historique de l’émulation de la Super A'Can:\n\nVers 2002\n\nMr. Lee aide à dumper le jeu 爆爆動物園 depuis une cartouche. À cette époque, la Super A'Can reste pratiquement sans recherches consacrées à son émulation.\n\n2004\n\nBillyJr cherche quelqu’un pour étudier la Super A'Can et contacte Tomasz Slanina (dox), développeur notamment de l’émulateur WonderSwan Cygne. Tomasz accepte de travailler sur la console.\n\nIl confie ensuite le travail à Peter Trauner, développeur important des débuts de MAME/MESS.\n\n17 décembre 2004\n\nPeter Trauner commence à développer l’émulation de la Super A'Can à partir de la ROM de 爆爆動物園. La première version présente encore plusieurs problèmes, notamment au niveau du son, de la rotation, du zoom et de la communication entre les CPU 68000 et 6502.\n\n19 décembre 2004\n\nPeter annonce à BillyJr que 爆爆動物園 est désormais jouable.\n\nComme Peter ne possède pas de Super A'Can, BillyJr effectue des tests directement sur la console à Taïwan afin de lui fournir des informations sur le fonctionnement réel du matériel et de l’affichage.\n\nFin 2005\n\nPeter Trauner dispose des sauvegardes de 10 jeux Super A'Can.\n\n2010\n\nMESS 0.136 intègre officiellement le driver Super A'Can. Wilbert Pol fait partie des contributeurs importants de cette période.\n\n2019\n\nLe développeur MAME Ryan Holtz entreprend une importante réorganisation de l’émulation de la Super A'Can. Il corrige notamment le comportement des sprites, le CPU sonore, le Reset et le Halt, ainsi que la communication avec les manettes. Il corrige également l’hypothèse concernant le support des troisième et quatrième joueurs.\n\n2021\n\nRyan Holtz et superctr ajoutent une première version de l’émulation sonore de la Super A'Can.\n\n2023\n\nRyan Holtz et wxhsplash intègrent le Boot ROM du 68000 de la console dans l’émulation.\n\n2024\n\nAngelo Salese commence à traiter de nombreux problèmes restants concernant notamment les Tilemaps, les Sprites, l’Overscan, les couches d’affichage, le défilement et la mémoire de sauvegarde des cartouches.\n\nMAME 0.284\n\nLa Super A'Can est finalement classée officiellement Working dans MAME. Les deux principaux contributeurs indiqués sont Angelo Salese et Ryan Holtz.\n\nJuillet 2026\n\nBillyJr reprend le travail sur l’émulation en utilisant MAME 0.287 comme base, avec l’aide de l’IA. Il indique avoir repris le code plus de 50 fois et avoir corrigé tous les problèmes connus.\n\nLe code source est encore en cours de réorganisation. Une fois ce travail terminé, BillyJr indique vouloir soumettre ses améliorations à MAME.\n\nLes changements:\n\nBcan 0.0.8d\n- Added support for **Gamate** handheld games, with automatic detection of known games.\n- Unknown games can also be manually assigned and the selection will be remembered.\n- Fixed Gamate screenshots.\n- Added anti-flicker and cheat code support.\n- A’Can and Gamate now have separate volume settings, which are saved independently.\n- Increased the default A’Can volume.\n- Added volume hotkeys and an on-screen volume bar.\n- The default display mode is now **pixel-perfect**, using the original square pixels.\n- Added an option to freely switch between the original square-pixel display and **4:3**.\n- Screenshots and video recordings now follow the selected aspect ratio.\n- Added full **command-line support**, making Bcan easier to use with external frontends.\n- Added command-line options for fullscreen/windowed mode and 1x to 5x scaling.\n- Fixed a major slowdown that occurred when a configured controller/joystick was not connected.\n- The emulator now only displays a warning once when the configured joystick is missing, while the game continues to run normally.\n- The joystick is automatically detected again when it is reconnected.\n\nCommand-line options\n\n* `-f1` to `-f5`: fullscreen mode with 1x to 5x scaling.\n* `-w1` to `-w5`: windowed mode with 1x to 5x scaling.\n* `-s`: use 4:3 aspect ratio.\n* `-s0`: use the original square-pixel display.\n* `-h`: display command-line help.\n* Without display parameters: use the settings stored in `Bcan.ini`.\n\nExamples\n- `Bcan.exe -f3 -s \"F:\\emulator\\roms\\acan\\game.zip\"` — launch a game in fullscreen at 3x scaling with a 4:3 aspect ratio.\n- `Bcan.exe -w2 -s0 \"F:\\emulator\\roms\\acan\\game.zip\"` — launch a game in a 2x window using the original square-pixel display.\n- `Bcan.exe \"F:\\emulator\\roms\\acan\\game.zip\"` — launch a game using the existing Bcan.ini settings.\n\nOther\n- Added a small Easter egg: entering the **Konami Code** when no game is running triggers a surprise.\n- Fixed a speed issue in one Gamate baseball game that was causing an unpleasant high-frequency sound.",
-      "platforms": [],
-      "relatedEmulatorIds": [],
-      "contentHash": "42d865a86fed9d04bbf195494135c89baca0d640fbe7af66d8aeff9b44045ef5",
-      "translationPending": false
-    },
-    {
-      "id": "136630",
-      "title": "【家用机】Gecko r20260906",
-      "originalTitle": "[Consoles de salon] Gecko r20260906",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "emulator",
-      "publishedAt": "2026-09-05T16:39:48Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/136630-consoles-de-salon-gecko-r20260906/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/05/gecko.png",
-      "officialUrl": "https://github.com/ioncodes/gecko",
-      "summary": "Gecko是任天堂GameCube和Wii的现代跨平台模拟器和调试器，完全使用Rust语言开发。 该项目由单人开发商设计，没有与不可错过的Dolphin竞争的目标，仍在开发中，可能存在不兼容性，具体取决于游戏。 从技术上讲，它使用基于Cranelift的即时重新编译器，并依靠现代WGPU API进行图形渲染，这也允许将其编译为WebAssembly ，以便直接在Web浏览器中运行。",
-      "content": "Gecko是任天堂GameCube和Wii的现代跨平台模拟器和调试器，完全使用Rust语言开发。\n\n该项目由单人开发商设计，没有与不可错过的Dolphin竞争的目标，仍在开发中，可能存在不兼容性，具体取决于游戏。\n从技术上讲，它使用基于Cranelift的即时重新编译器，并依靠现代WGPU API进行图形渲染，这也允许将其编译为WebAssembly ，以便直接在Web浏览器中运行。\n除了读取ISO、RVZ或ZIP格式和管理Wii备份外，它还具有非常先进的逆向工程工具，包括优雅的egui调试界面、Lua脚本支持以及用于分析游戏代码和文件的工具箱。\n\n更新日志/大纲\n\n•修复了许多游戏\n• Savestates\n• Freecam",
-      "originalContent": "Gecko est un émulateur et débogueur multiplateforme moderne de Nintendo GameCube et Wii, entièrement développé en langage Rust.\n\nConçu par un développeur solo sans l'objectif de concurrencer l'incontournable Dolphin, ce projet est encore en cours de développement et peut présenter des incompatibilités selon les jeux.\nTechniquement, il utilise un recompilateur à la volée basé sur Cranelift et s'appuie sur l'API moderne WGPU pour son rendu graphique, ce qui lui permet également d'être compilé en WebAssembly pour tourner directement dans un navigateur web.\n\nEn plus de lire les formats ISO, RVZ ou ZIP et de gérer les sauvegardes Wii, il se distingue par des outils très poussés pour le reverse engineering, incluant une interface de débogage élégante en egui, le support de scripts Lua et une boîte à outils pour analyser le code et les fichiers des jeux.\n\nChangelog / Grandes lignes\n\n- Fixed many games\n- Savestates\n- Freecam",
-      "platforms": [],
-      "relatedEmulatorIds": [],
-      "contentHash": "632bcfca7868acde899d84da0eb7d91ba18282d7512a17dec1d5209811ed1c19",
-      "translationPending": false
-    },
-    {
-      "id": "136628",
-      "title": "【电脑】POM2 v0.9",
-      "originalTitle": "[Ordi.] POM2 v0.9",
-      "category": "computer",
-      "categoryLabel": "电脑",
-      "kind": "emulator",
-      "publishedAt": "2026-09-05T16:35:40Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/136628-ordi-pom2-v0-9/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/08/pom2-emu.png",
-      "officialUrl": "https://github.com/habib256/pom2/",
-      "summary": "POM2是一款现代化的开源Apple II模拟器，能够模拟Apple II系列中的多台机器，从Apple] [原始版本从1977年到1988年的Apple//c +。 它旨在实现非常精确的硬件仿真，在CPU周期级别实现同步视频渲染。 它支持Apple] [,] [+,//e,//e Enhanced,//c和//c + ，以及两个PAL变体，包括//c “Le Chat Mauve”。",
-      "content": "POM2是一款现代化的开源Apple II模拟器，能够模拟Apple II系列中的多台机器，从Apple] [原始版本从1977年到1988年的Apple//c +。 它旨在实现非常精确的硬件仿真，在CPU周期级别实现同步视频渲染。\n它支持Apple] [,] [+,//e,//e Enhanced,//c和//c + ，以及两个PAL变体，包括//c “Le Chat Mauve”。\n在其特点中， POM2提供复合NTSC渲染、CRT/磷光体效果、体素3D视图、倒带、许多扩展卡的仿真，如Mockingboard、Phasor、Super Serial Card、CFFA 2.0和U Ethernet ，以及对ImageWriter II打印机的支持。\n模拟器支持多种格式的Apple II软盘和媒体（ .dsk、.do、.po、.nib、.2mg、.2img、.woz、.hdv ） ，并集成了对磁盘II的忠实模拟。它还通过以太网提供网络支持，甚至可以通过WebAssembly直接在浏览器中运行。",
-      "originalContent": "POM2 est un émulateur Apple II moderne et open source, capable d’émuler plusieurs machines de la famille Apple II, de l’Apple ][ original de 1977 jusqu’à l’Apple //c+ de 1988. Il vise une émulation très précise du matériel, avec un rendu vidéo synchronisé au niveau du cycle CPU.\n\nIl prend notamment en charge l’Apple ][, ][+, //e, //e Enhanced, //c et //c+, ainsi que deux variantes PAL, dont le //c « Le Chat Mauve ».\n\nParmi ses particularités, POM2 propose un rendu NTSC composite, des effets CRT/phosphore, une vue 3D en voxels, le rewind, l’émulation de nombreuses cartes d’extension comme les Mockingboard, Phasor, Super Serial Card, CFFA 2.0 et Uthernet, ainsi que la prise en charge des imprimantes ImageWriter II.\n\nL’émulateur gère de nombreux formats de disquettes et supports Apple II (.dsk, .do, .po, .nib, .2mg, .2img, .woz, .hdv) et intègre une émulation fidèle du Disk II. Il dispose également d'un support réseau via Uthernet et peut même fonctionner directement dans un navigateur grâce à WebAssembly.",
-      "platforms": [],
-      "relatedEmulatorIds": [],
-      "contentHash": "7531e31373ffd8b019c6a65722c07fbd813061f568d22da21bf5f842b794f907",
       "translationPending": false
     }
   ]
