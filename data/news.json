@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T20:53:30.366869Z",
+  "generatedAt": "2026-12-06T08:07:48.123783Z",
   "retentionDays": 90,
   "source": {
     "name": "Emu-France",
@@ -8,6 +8,123 @@
     "feedUrl": "https://www.emu-france.com/flux/rss/"
   },
   "articles": [
+    {
+      "id": "android-release-duckstation-latest",
+      "title": "【Android更新】DuckStation latest",
+      "originalTitle": "DuckStation latest Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-06T06:44:50Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/stenzek/duckstation/releases/tag/latest",
+      "imageUrl": "asset://assets/emulators/duckstation.png",
+      "officialUrl": "https://github.com/stenzek/duckstation",
+      "summary": "DuckStation 发布 Android 新版本 latest，发布日期为2026年12月06日。点击查看官方版本信息与更新说明。",
+      "content": "DuckStation 已发布 Android 最新版本 latest。\n\n发布日期：2026年12月06日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n提交\n• ace7c7c10 GameDB: 冒险恶魔德比3D的 PGXP- CPU\n• 030a61799 CI: 使用预览发布/ 稳定发布为发布标题\n• b63169fa4 更新 duckstation-qt_ru.ts (#3834)\n• f733c78fd 内存扫描器: 校正一些标识名称\n• 63a0fdbe5 GDBServer: 使用描述函数名\n• 4a12cd931 Pad: 写入 JOY_ STAT TX 旗并开始传输时更新。\n• c68b5e2f3 测试:添加垫/多分测试\n• 7a8bdaf29 Pad: 重置时清除 JOY_ BAUD\n• 1d8f71af0 Pad: 将baud 重载因子应用到传输时间\n• 457672d21 Pad: 当设备没有ACK时, 发送一个在传输过程中排入的字节\n• 7a2483f3a Pad: 接收字节后清除 RXEN , 而不是设置在传输上\n• 19c666ef6 内存卡: 回覆 FFFF 并读取无效扇区\n• 757b2c10c 内存卡: 报告字尾字节中的错误校验和差扇区\n• e43a1fcb5 Pad: 合并多图 pad.cpp 并修正所有控制器访问\n• 761173543 Pad: 跳过内存卡状态而不是装入假卡\n• 2e2205e41 Pad: 保存字节被移出\n• cee941a85 测试:添加数字/模拟控制器测试\n• c2a958a4e 模拟控制器: 使用全部六个激活符对齐字节\n• b0a0f729b 模拟控制器: 遮住44h锁字节而不是忽略其他值\n• b207ca261 模拟控制器: 对其余配置模式命令的回复\n• 1200cdd6d 控制器: 用 ID 字节回复未知的命令\n• b87c4809b 模拟控制器: 只以模拟和配置模式发送 L3/ R3\n• de8b4d2e0 模拟控制器:修复小/大电动机振动偏差\n• f7f61d790 模拟控制器: 重置时清除模拟锁\n• 65bd3e4d0 模拟控制器: 匹配成员默认设置默认\n• e1eecf63c 模拟控制器: 离开死区时更新两根棒轴\n• 52382dabb 测试:为剩余控制器类型添加测试\n• b24a90500 JogCon: 切换到数字模式时保持配置模式\n• a3190d4be NeGconRumble: 移植模拟控制器配置模式\n• cad6700f5 GunCon: 修正倒转按钮状态比特并签名的偏移格式\n• 4aa3d4704 说明: 修正屏幕外镜头框设置并保存倒计时\n• 1a8e37bec PlayStation Mouse: 将倒转的按钮状态位元修饰并发送位元 8- 9 作为 0\n• 37541c294 DDGO 控制器: 修正过渡框架计数并默认\n• 3efbf5a2f 模拟 Joystick: 移植模拟控制器死区, L3/ R3 和未知的命令修正\n• 6007f1e04 控制器: 共享传输框架和 DualShock 配置模式协议\n• 695217c5d 输入管理器: 不要同步不同类型控制器的振动/LED状态\n• 311c40995 常见: 避免用整数向量加活性- s32 表示\n• a68e2fc75 SPU: 为关闭声音跳过混合簿记\n• 5d84efd88 SPU:在混合循环中按索引测试语音寄存位\n• a939238d7 SPU: 只使用语音掩码混合活动声音\n• 940a3f2cc Qt: 将缺失的模式 LED 绑定到乐棍和 NeGcon Rumble 中\n• 79aa8a01c Qt: 在绑定类型下放时显示控制器类型图标\n• 13048c951 Qt: 当没有控制器连接到端口时显示消息\n• 5ee220aa6 CPU/PGXP: 在 MFC0 处理器中读取 COP0 值\n• 6c16a64db CMake: 将源目录映射到《发行》中固定的绝对路径\n• 61961c566 MSBuild: 用于 clang-cl 的 Pass 固定/ pdbsourcepath 创建\n• 165bddc29 线程: 添加 KernelSemaphore: 时间等 ()\n• 6b3c9dd80 VideoThread:没有主互换链,不要闲跑\n• c84600bfd VideoThread: 添加选项以降低闲置帧率\n• 338f3e083 测试: 添加 GameShark 翻译覆盖\n• 64a5db2eb 骗局:在分离器和错误路径后修复 F6 其他/ else- if\n• dc92b11f2 骗局: F4 错失一个接一个\n• 75684cb05 欺骗: 修复52个子类型 1A/5A/9A 比较错误的寄存器\n• 155864667 骗局: 添加缺失的52个子类型 35/75/B5(注册QQ内存)\n• 20602bc6b 欺骗: 使用全部值为 90 个写作的 50 个幻灯片\n• dbf65fe9e 骗局: Truncate 51 子操作 03/43 收发机加8/16位\n• 9aecb5ced 欺骗:修复未定义的51 C9/.",
+      "originalContent": "## Commits\r\n- ace7c7c10 GameDB: PGXP-CPU for Dare Devil Derby 3D\r\n- 030a61799 CI: Use Preview Release/Stable Release for release titles\r\n- b63169fa4 Update duckstation-qt_ru.ts (#3834)\r\n- f733c78fd MemoryScanner: Correct some identifier names\r\n- 63a0fdbe5 GDBServer: Use descriptive function names\r\n- 4a12cd931 Pad: Update JOY_STAT TX flags when writing JOY_DATA and starting a transfer\r\n- c68b5e2f3 Tests: Add pad/multitap tests\r\n- 7a8bdaf29 Pad: Clear JOY_BAUD on reset\r\n- 1d8f71af0 Pad: Apply the baud reload factor to transfer timing\r\n- 457672d21 Pad: Send a byte queued during a transfer when the device doesn't ACK\r\n- 7a2483f3a Pad: Clear RXEN after receiving a byte instead of setting it on transfers\r\n- 19c666ef6 MemoryCard: Reply FFFF and end reads of invalid sectors\r\n- 757b2c10c MemoryCard: Report bad checksums and bad sectors in the write end byte\r\n- e43a1fcb5 Pad: Merge multitap into pad.cpp and fix all-controllers accesses\r\n- 761173543 Pad: Skip memory card state instead of loading into a dummy card\r\n- 2e2205e41 Pad: Save the byte being shifted out\r\n- cee941a85 Tests: Add digital/analog controller tests\r\n- c2a958a4e AnalogController: Use all six actuator alignment bytes\r\n- b0a0f729b AnalogController: Mask the 44h lock byte instead of ignoring other values\r\n- b207ca261 AnalogController: Reply to the remaining config mode commands\r\n- 1200cdd6d Controller: Reply with the ID byte to unknown commands\r\n- b87c4809b AnalogController: Only send L3/R3 in analog and config mode\r\n- de8b4d2e0 AnalogController: Fix small/large motor vibration bias being swapped\r\n- f7f61d790 AnalogController: Clear the analog lock on reset\r\n- 65bd3e4d0 AnalogController: Match the member defaults to the setting defaults\r\n- e1eecf63c AnalogController: Update both stick axes when leaving the deadzone\r\n- 52382dabb Tests: Add tests for the remaining controller types\r\n- b24a90500 JogCon: Stay in config mode when switching to digital mode\r\n- a3190d4be NeGconRumble: Port the AnalogController config mode fixes\r\n- cad6700f5 GunCon: Fix inverted button state bits and signed offset formats\r\n- 4aa3d4704 Justifier: Fix off-screen shot frame settings and save the countdown\r\n- 1a8e37bec PlayStationMouse: Fix inverted button state bits and send bits 8-9 as 0\r\n- 37541c294 DDGoController: Fix transition frame count and default\r\n- 3efbf5a2f AnalogJoystick: Port the AnalogController deadzone, L3/R3 and unknown command fixes\r\n- 6007f1e04 Controller: Share the transfer framing and DualShock config mode protocol\r\n- 695217c5d InputManager: Don't sync vibration/LED state from a controller of a different type\r\n- 311c40995 Common: Avoid phaddd in integer vector addv_s32\r\n- a68e2fc75 SPU: Skip mixing bookkeeping for off voices\r\n- 5d84efd88 SPU: Test voice register bits by index in mix loop\r\n- a939238d7 SPU: Only mix active voices using a voice mask\r\n- 940a3f2cc Qt: Add missing Mode LED bindings to joystick and NeGcon Rumble\r\n- 79aa8a01c Qt: Show controller type icons in binding type dropdown\r\n- 13048c951 Qt: Show message when no controller is connected to a port\r\n- 5ee220aa6 CPU/PGXP: Read COP0 value in MFC0 handler\r\n- 6c16a64db CMake: Map source dir to a fixed absolute path in Release builds\r\n- 61961c566 MSBuild: Pass fixed /pdbsourcepath for clang-cl Release builds\r\n- 165bddc29 Threading: Add KernelSemaphore::TimedWait()\r\n- 6b3c9dd80 VideoThread: Don't run idle without a main swap chain\r\n- c84600bfd VideoThread: Add option to reduce idle frame rate when inactive\r\n- 338f3e083 Tests: Add GameShark interpreter coverage\r\n- 64a5db2eb Cheats: Fix F6 else/else-if after separator and false path\r\n- dc92b11f2 Cheats: Fix F4 missing a match straight after another\r\n- 75684cb05 Cheats: Fix 52 sub-types 1A/5A/9A comparing the wrong register\r\n- 155864667 Cheats: Add missing 52 sub-types 35/75/B5 (register <= memory)\r\n- 20602bc6b Cheats: Use the full value for 50 slides of 90 writes\r\n- dbf65fe9e Cheats: Truncate 51 sub-ops 03/43 register adds to 8/16 bits\r\n- 9aecb5ced Cheats: Fix undefined 51 C9/…",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "duckstation"
+      ],
+      "contentHash": "3c50f732c8be2a4154b940726b6d742f1cbbf00370f897255660e56c6888590e",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-fbneo_core-latest",
+      "title": "【Android更新】FinalBurn Neo (RetroArch 核心) latest",
+      "originalTitle": "FinalBurn Neo (RetroArch 核心) latest Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-06T06:09:43Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/finalburnneo/FBNeo/releases/tag/latest",
+      "imageUrl": "asset://assets/emulators/fbneo_core.png",
+      "officialUrl": "https://github.com/finalburnneo/FBNeo",
+      "summary": "FinalBurn Neo (RetroArch 核心) 发布 Android 新版本 latest，发布日期为2026年12月06日。点击查看官方版本信息与更新说明。",
+      "content": "FinalBurn Neo (RetroArch 核心) 已发布 Android 最新版本 latest。\n\n发布日期：2026年12月06日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n说明\n• Macos 和 linux 独立端口没有积极维护,可能缺少重要特征,使用我们的 libretro 端口或运行窗口通过葡萄酒/越野来建造 r被认为是这些平台的安全选择\n• 马可斯建筑可能首先需要运行 `xattr -dr com.apple.quarantine FinalBurn Neo.app` 为避免出现 \"FinalBurn Neo 已损坏\"错误\n\n上个晚上以来的承诺\n• 修复“关于FB Neo”对话框中的汇编信息(fprietog)",
+      "originalContent": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• Fix for compilation info in \"About FB Neo\" dialog (fprietog)",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "fbneo_core",
+        "fbneo_neogeo"
+      ],
+      "contentHash": "30f827969a8a7ca9a4b0de39231e38f06b7cc4f68ecdd725699c20e615b49c17",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-nesd-nightly",
+      "title": "【Android更新】NESd nightly",
+      "originalTitle": "NESd nightly Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-06T01:40:31Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/jpjonte/NESd/releases/tag/nightly",
+      "imageUrl": "asset://assets/emulators/nes_emu_ex.png",
+      "officialUrl": "https://github.com/jpjonte/NESd",
+      "summary": "NESd 发布 Android 新版本 nightly，发布日期为2026年12月06日。点击查看官方版本信息与更新说明。",
+      "content": "NESd 已发布 Android 最新版本 nightly。\n\n发布日期：2026年12月06日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n已添加\n• 可绑定的“下一帧”操作\n• Android：触摸控件在按下时振动，默认启用\n• 游戏可以标记为收藏，在主菜单中排在最前面显示\n• 添加了移除精灵限制的设置\n• 桌面版和网页版：将 ROM 拖放到窗口上即可打开\n• 新增对 Waixing MMC3（映射器 74 和 192）和 TQROM（映射器 119）的支持\n• 新增对 BNROM/NINA-001（映射器 34）和带 WRAM 的 BxROM（映射器 241）的支持\n• 文件选择器可以按名称、上次播放时间或上次修改时间进行排序\n• 新增对万代分立式电路板（映射器 70 和 152）的支持\n• 新增对南京 FC-001（映射器 163）的支持\n• 新增对 Jaleco J87（映射器 87）的支持\n• 设置导出和导入\n• 新增对带有 CHR-ROM 防拷贝功能的 CNROM 的支持（Mapper 185）\n\n已修复\n• 在游戏运行时打开无效的ROM，不再会导致游戏在未保存的情况下结束\n• 修复了 Namco 163 的电池存档 RAM\n• 修复了垂直翻转的 8x16 精灵中的颜色问题\n• DMA读取现在像真实硬件一样处理总线冲突\n• 提高了 DMC DMA 的准确性\n• 改进了 PPU 读/写时序\n• 提高了精灵渲染的准确性",
+      "originalContent": "### Added\n- Bindable Next Frame action\n- Android: Touch controls vibrate on press, enabled by default\n- Games can be marked as favorite, showing up first in the main menu\n- Added setting to remove the sprite limit\n- Desktop and web: Drop a ROM onto the window to open it\n- Added support for Waixing MMC3 (Mappers 74 and 192) and TQROM (Mapper 119)\n- Added support for BNROM / NINA-001 (Mapper 34) and BxROM with WRAM (Mapper 241)\n- The file picker can be sorted by name, last played or last modified\n- Added support for Bandai discrete boards (Mappers 70 and 152)\n- Added support for Nanjing FC-001 (Mapper 163)\n- Added support for Jaleco J87 (Mapper 87)\n- Settings export and import\n- Added support for CNROM with CHR-ROM copy protection (Mapper 185)\n\n### Fixed\n- Opening an invalid ROM while a game is running no longer ends that game without saving\n- Fixed battery save RAM for Namco 163\n- Fixed colors in vertically flipped 8x16 sprites\n- DMA reads now handle bus conflicts like real hardware\n- Improved DMC DMA accuracy\n- Improved PPU read/write timing\n- Improved sprite rendering accuracy",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "nesd"
+      ],
+      "contentHash": "555534adaf16669b006eb8ee6cc523406343754f1bb737c37ecc8d30f351a65f",
+      "translationPending": false
+    },
+    {
+      "id": "145649",
+      "title": "【街机】ArcadeDuck v0.8.0 + 1.0.0 DEV",
+      "originalTitle": "[Arcade] ArcadeDuck v0.8.0 + 1.0.0 DEV",
+      "category": "arcade",
+      "categoryLabel": "街机",
+      "kind": "emulator",
+      "publishedAt": "2026-12-05T22:05:09Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/145649-arcade-arcadeduck-v0-8-0-1-0-0-dev/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/10/arcadeduck-ingame.jpg",
+      "officialUrl": "https://stilljc.github.io/ArcadeDuck-Site/",
+      "summary": "ArcadeDuck 是一款开源模拟器，专注于基于 PlayStation 1 架构的街机系统，由 StillJC 基于 DuckStation 的代码开发。 。它支持源自 PS1 的街机硬件，包括 Namco System 10/11/12、Taito G-Net、Konami GV/GQ/System 573 和 Sony ZN-1/ZN-2 等主板，以及其专用外设（JVS、轨迹球、投币器）。 。",
+      "content": "ArcadeDuck 是一款开源模拟器，专注于基于 PlayStation 1 架构的街机系统，由 StillJC 基于 DuckStation 的代码开发。\n。它支持源自 PS1 的街机硬件，包括 Namco System 10/11/12、Taito G-Net、Konami GV/GQ/System 573 和 Sony ZN-1/ZN-2 等主板，以及其专用外设（JVS、轨迹球、投币器）。\n。该软件专为街机游戏设计，可直接管理 MAME 格式的 ROM 文件，支持通过命令行启动游戏，并兼容 XML 格式的作弊码。\n与旨在模拟商用 PlayStation 的 DuckStation 不同，ArcadeDuck 整合了街机特有的功能：专用 BIOS、ROM 和 CHD 存储镜像、游戏专用控制键、投币器管理、服务按钮、轨迹球和光枪。\n。它还提供针对每款游戏的专属控制和配置方案。\n\n变更内容（稳定版/开发版）：\n\n• 添加 Linux 打包和统一的跨平台构建基础设施\n• 为物理转盘控制器添加编码器模式\n• 修复 System 573 JVS 可选构造的可移植性\n• 根据经过验证的游戏结果更新街机兼容性\n• 将稳定版本的修正合并到 System 573 集成中\n• 恢复存档状态槽位热键并更正绑定标识符\n• 修复 System 10 状态恢复、街机输入和持久性安全问题\n• 保留混合模拟和数字街机输入绑定\n• 标准化街机模拟输入配置和数字轴绑定\n• System 573：标记《梦想成真》（GC910 VER. JCA）正常运行\n• 修复 System 573 Dreams Come True 转换套件的安装\n• System 573：支持 ATAPI PLAY AUDIO(12)\n• 修正来宾视频帧率计算\n• 添加对《Hyper Bishi Bashi Champ》游戏机连接的支持\n• 显示《Hyper Bishi Bashi Champ》中的第三名玩家\n• 修复《Step Champ》的输入极性和三名玩家的控制器\n• 更新《拳击狂热》（Punch Mania）的控制和叠加标签\n• 修复 System 573 Solo Bass Mix FPGA 音频行为\n• 修正街机游戏输入映射\n• 修复 Cyber Lead LED 层渲染问题\n• 添加《拳击狂热 2》游戏机连接支持\n• 修复 DMA 期间 System 573 安全盒的时序问题\n• 添加《拳击狂热》（Punch Mania）LED 矩阵仿真和可配置显示屏\n• 添加备用 ROM 校验和支持和 Tondemo 英文翻译\n• 将《拳皇 2》（Punch Mania 2）标记为可运行\n• 添加可配置的《格斗狂热》游戏机输出叠加层\n• 修复街机数据库验证并恢复控制说明\n• 标准化 Arcade 数据库格式和控制描述\n\n如果您在启动时遇到错误，可以在此处下载必需的库和运行时软件包。",
+      "originalContent": "ArcadeDuck est un émulateur open source spécialisé dans les systèmes d'arcade basés sur l'architecture de la PlayStation 1, développé par StillJC à partir du code de DuckStation. Il prend en charge le matériel d'arcade dérivé de la PS1 — notamment les cartes Namco System 10/11/12, Taito G-Net, Konami GV/GQ/System 573 et Sony ZN-1/ZN-2 — ainsi que leurs périphériques dédiés (JVS, trackballs, monnayeurs). Pensé pour l'arcade, il gère directement les archives ROMs au format MAME, le lancement par ligne de commande et les codes de triche XML.\n\nContrairement à DuckStation, qui vise l'émulation de la PlayStation commerciale, ArcadeDuck intègre les spécificités des bornes d'arcade: BIOS dédiés, ROM et images de stockage CHD, commandes spécifiques aux jeux, gestion des monnayeurs, boutons de service, trackballs et pistolets optiques. Il propose également des profils de commandes et de configuration propres à chaque jeu.\n\nLes changements sont (stable/dev):\n\n- Add Linux packaging and unified cross-platform build infrastructure\n- Add encoder mode for physical turntable controllers\n- Fix System 573 JVS optional construction portability\n- Update arcade compatibility based on verified gameplay results\n- Merge stable release corrections into System 573 integration\n- Restore save state slot hotkeys and correct binding identifiers\n- Fix System 10 state restoration, arcade inputs and persistence safety\n- Preserve mixed analog and digital arcade input bindings\n- Standardize arcade analog input configuration and digital axis bindings\n- System 573: mark Dreams Come True (GC910 VER. JCA) working\n- Fix System 573 Dreams Come True conversion kit installation\n- System 573: support ATAPI PLAY AUDIO(12)\n- Correct guest video frame rate accounting\n- Add Hyper Bishi Bashi Champ cabinet link support\n- Expose the third player on Hyper Bishi Bashi Champ\n- Fix Step Champ input polarity and three-player controls\n- Update Punch Mania control and overlay labels\n- Fix System 573 Solo Bass Mix FPGA audio behavior\n- Correct arcade game input mappings\n- Fix Cyber Lead LED layer rendering\n- Add Punch Mania 2 cabinet link support\n- Fix System 573 security cassette timing during DMA\n- Add Punch Mania LED matrix emulation and configurable display\n- Add alternate ROM checksum support and Tondemo English translation\n- Mark Punch Mania 2 as working\n- Add configurable Fighting Mania cabinet output overlays\n- Fix arcade database validation and restore control descriptions\n- Standardize arcade database formatting and control descriptions\n\nSi vous rencontrez des erreurs au lancement, un pack de bibliothèques et runtimes nécessaires est téléchargeable ici.",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [],
+      "contentHash": "a287bade1a9fee877b4822bbc41d0ece0ba986dc6008d9007962e7d6772e11e4",
+      "translationPending": false
+    },
+    {
+      "id": "145647",
+      "title": "【家用机】Erings v1.3.0",
+      "originalTitle": "[Consoles de salon] Erings v1.3.0",
+      "category": "home_console",
+      "categoryLabel": "家用机",
+      "kind": "tool",
+      "publishedAt": "2026-12-05T22:00:56Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/145647-consoles-de-salon-erings-v1-3-0/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/07/erings-v0.3.3.png",
+      "officialUrl": "https://github.com/user-none/erings",
+      "summary": "Erings 是一款世嘉土星模拟器，其主要设计目标是成为一款简单易用的游戏播放器，而非一款完美的硬件模拟工具。它的主要目标是让您在出色的条件下畅玩大多数官方游戏，而无需担心复杂的技术设置或…… 不必要的开发功能。 该软件通过简洁的 eblitui 桌面界面运行，专为大屏幕使用而全面优化，支持单人玩家使用手柄进行导航。",
+      "content": "Erings 是一款世嘉土星模拟器，其主要设计目标是成为一款简单易用的游戏播放器，而非一款完美的硬件模拟工具。它的主要目标是让您在出色的条件下畅玩大多数官方游戏，而无需担心复杂的技术设置或……\n不必要的开发功能。\n该软件通过简洁的 eblitui 桌面界面运行，专为大屏幕使用而全面优化，支持单人玩家使用手柄进行导航。它支持 .chd 和 .cue/.bin 格式的磁盘映像，兼容 NTSC 和 PAL 制式，集成 RetroAchievements 成就系统，并自动保存您的游戏存档。\n以及您的存档状态。\n在硬件方面，它配备了 4 MB 的 RAM 扩展卡和 MPEG 卡。为了让您的生活更轻松，它包含一个 HLE BIOS，可避免搜索外部文件，同时如果您使用原版 BIOS，它还能管理区域补丁。\n。简而言之，将 Erings 切换为全屏模式，舒适地坐下，然后轻松地重新启动您最喜爱的土星游戏。\n\n改进之处如下：\n\n功能\n• 添加扩展颜色选项，以实现全范围 5 位颜色以及 8 位 VDP1 着色和混合\n• 添加网格透明度选项，使网格绘制显示为 50% 混合效果，而非棋盘格效果\n• 在游戏启动时显示包含启动阶段和核心启动进度的加载界面\n• 从 zip 文件中打开 CUE/BIN 光盘\n\n修复内容\n• 在 HLE BIOS 中匹配真实 BIOS 中断向量和处理程序布局\n\n变更\n• 并行构建 Vulkan 和 Direct3D 12 管线，以缩短图形初始化时间\n• 提升 GPU 渲染性能\n\n游戏修复\n• 《雷击 2》（T-7902H）\n• 《索尼克合集》（SONIC JAM）（MK-81079）\n• 《WAKUWAKU7》（T-1515G）\n\n[wpfilebase tag=file id=8365 tpl=simple3 /]",
+      "originalContent": "Erings est un émulateur Sega Saturn conçu avant tout comme un lecteur de jeux simple et accessible, plutôt que comme un outil d'émulation matérielle parfaite. Son objectif principal est de vous permettre de profiter de la majorité du catalogue officiel dans d'excellentes conditions, sans vous soucier de réglages techniques complexes ou de fonctionnalités de développement inutiles.\n\nFonctionnant via l'interface bureau épurée eblitui, il est totalement optimisé pour une utilisation sur grand écran avec une navigation à la manette pour un joueur solo. Il prend en charge les images disque au format .chd et .cue/.bin, gère les zones NTSC et PAL, intègre les succès RetroAchievements, et conserve automatiquement vos sauvegardes internes ainsi que vos save states d'une session à l'autre.\n\nCôté matériel, il embarque la cartouche d'extension RAM 4 Mo et la carte MPEG. Pour vous simplifier la vie, il inclut un BIOS HLE évitant la recherche de fichiers externes, tout en gérant le patch de région si vous utilisez des BIOS originaux. En résumé, passez Erings en plein écran, installez-vous confortablement et relancez vos jeux Saturn préférés en toute simplicité.\n\nLes améliorations sont les suivantes:\n\nFeatures\n- Add an expanded color option for full-range 5-bit colors and 8-bit VDP1 shading and blending\n- Add a mesh transparency option to show mesh draws as a 50% blend instead of a checkerboard\n- Show a loading screen with launch stages and core start progress while a game starts\n- Open CUE/BIN discs from zip files\n\nFixes\n- Match the real BIOS interrupt vector and handler layout in the HLE BIOS\n\nChanges\n- Build Vulkan and Direct3D 12 pipelines in parallel to reduce graphics initialization time\n- Improve GPU rendering performance\n\nGame fixes\n- THUNDERSTRIKE 2 (T-7902H)\n- SONIC JAM (MK-81079)\n- WAKUWAKU7 (T-1515G)\n\n[wpfilebase tag=file id=8365 tpl=simple3 /]",
+      "platforms": [],
+      "relatedEmulatorIds": [
+        "erings_pc"
+      ],
+      "contentHash": "7beaba01a1cc31247c00c4cae5f113d61a40855cd7691c7c14f4aba9a6821a98",
+      "translationPending": false
+    },
     {
       "id": "android-release-armsx2-nightly-20261205",
       "title": "【Android更新】ARMSX2 nightly-20261205",
@@ -30,30 +147,6 @@
         "armsx2"
       ],
       "contentHash": "3f5d58486db30a88f554097bb57fdfaa6598dfcc783b31cc5398d8463e5092d3",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-duckstation-preview",
-      "title": "【Android更新】DuckStation preview",
-      "originalTitle": "DuckStation preview Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-05T15:51:24Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/stenzek/duckstation/releases/tag/preview",
-      "imageUrl": "asset://assets/emulators/duckstation.png",
-      "officialUrl": "https://github.com/stenzek/duckstation",
-      "summary": "DuckStation 发布 Android 新版本 preview，发布日期为2026年12月05日。点击查看官方版本信息与更新说明。",
-      "content": "DuckStation 已发布 Android 最新版本 preview。\n\n发布日期：2026年12月05日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n提交\n• 错过了另一起 \" elifef \" 案(Stenzek)（https://github.com/stenzek/duckstation/commit/5151639475f01aab93e5dc15d7831b532c90b2a9）)\n• 回放前的倒数计时器(Stenzek)（https://github.com/stenzek/duckstation/commit/906f677c39b987c23f6eabf4dc0e1908d5bda911）)\n• 更新翻译字符串(Stenzek)（https://github.com/stenzek/duckstation/commit/364d3b014b03a5b58128fea8869c86c2c95f1624）)",
-      "originalContent": "## Commits\n- Missed another elifdef case ([Stenzek](https://github.com/stenzek/duckstation/commit/5151639475f01aab93e5dc15d7831b532c90b2a9))\n- Flush timestamp counters before readbacks ([Stenzek](https://github.com/stenzek/duckstation/commit/906f677c39b987c23f6eabf4dc0e1908d5bda911))\n- Update translation strings ([Stenzek](https://github.com/stenzek/duckstation/commit/364d3b014b03a5b58128fea8869c86c2c95f1624))",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "duckstation"
-      ],
-      "contentHash": "c16c7c3933191f522c07482ef377b8f498f34aaa6fad1a71c48b484606a59e79",
       "translationPending": false
     },
     {
@@ -331,31 +424,6 @@
       "platforms": [],
       "relatedEmulatorIds": [],
       "contentHash": "32dd3596113129c17f56c007263906fea48e8c9ccb47391eb3f2297c6712083f",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-fbneo_core-latest",
-      "title": "【Android更新】FinalBurn Neo (RetroArch 核心) latest",
-      "originalTitle": "FinalBurn Neo (RetroArch 核心) latest Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-05T12:59:59Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/finalburnneo/FBNeo/releases/tag/latest",
-      "imageUrl": "asset://assets/emulators/fbneo_core.png",
-      "officialUrl": "https://github.com/finalburnneo/FBNeo",
-      "summary": "FinalBurn Neo (RetroArch 核心) 发布 Android 新版本 latest，发布日期为2026年12月05日。点击查看官方版本信息与更新说明。",
-      "content": "FinalBurn Neo (RetroArch 核心) 已发布 Android 最新版本 latest。\n\n发布日期：2026年12月05日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n说明\n• Macos 和 linux 独立端口没有积极维护,可能缺少重要特征,使用我们的 libretro 端口或运行窗口通过葡萄酒/越野来建造 r被认为是这些平台的安全选择\n• 马可斯建筑可能首先需要运行 `xattr -dr com.apple.quarantine FinalBurn Neo.app` 为避免出现 \"FinalBurn Neo 已损坏\"错误\n\n上个晚上以来的承诺\n• scsp:保持样品钟相跨帧(barbudreadmon)",
-      "originalContent": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• scsp: keep the sample clock's phase across frames (barbudreadmon)",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "fbneo_core",
-        "fbneo_neogeo"
-      ],
-      "contentHash": "3a2cb403163bd8f271f80f682cd455f66551663cc338afbaf74d345c49daa663",
       "translationPending": false
     },
     {
@@ -4701,30 +4769,6 @@
         "x360_mobile"
       ],
       "contentHash": "249fe3b85f29cbeeacf9178f78020106132b4af0de8c86a1185e37b23502f147",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-nesd-nightly",
-      "title": "【Android更新】NESd nightly",
-      "originalTitle": "NESd nightly Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-11-20T08:11:16Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/jpjonte/NESd/releases/tag/nightly",
-      "imageUrl": "asset://assets/emulators/nes_emu_ex.png",
-      "officialUrl": "https://github.com/jpjonte/NESd",
-      "summary": "NESd 发布 Android 新版本 nightly，发布日期为2026年11月20日。点击查看官方版本信息与更新说明。",
-      "content": "NESd 已发布 Android 最新版本 nightly。\n\n发布日期：2026年11月20日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n已添加\n• 可捆绑的下一个框架行动\n• Android:触控在按压时震动,默认启用\n• 游戏可标为最爱,在主菜单中首先显示\n• 添加设置以删除图示限制\n• 桌面和网络:将一个ROM放入窗口打开\n• 增加支助Waixing MMC3(Mappers 74和192)和TQROM(Mapper 119)\n• 增加支助BNROM / NINA-001(Mapper 34)和BxROM(Mapper 241)\n• 文件拾取器可按名称排序、上次播放或最后一次修改\n• 增加对班代离散板的支助(马珀斯70和152)\n• 增加南京FC-001(马普163)支助\n• 增加支持Jaleco J87(马普87)\n• 设置进出口\n• 为CNROM增加保护CHR-ROM副本的支助(Mapper 185)\n\n固定\n• 在游戏运行期间打开无效的ROM,该游戏不再保存而结束\n• 为Namco公司节省固定电池\n• 垂直翻转的8x16图案中的固定颜色\n• DMA现在像真正的硬件一样处理总线冲突\n• 改进DMC DMA的准确性\n• 改进PPU的读写时间\n• 改善图示渲染准确性",
-      "originalContent": "### Added\n- Bindable Next Frame action\n- Android: Touch controls vibrate on press, enabled by default\n- Games can be marked as favorite, showing up first in the main menu\n- Added setting to remove the sprite limit\n- Desktop and web: Drop a ROM onto the window to open it\n- Added support for Waixing MMC3 (Mappers 74 and 192) and TQROM (Mapper 119)\n- Added support for BNROM / NINA-001 (Mapper 34) and BxROM with WRAM (Mapper 241)\n- The file picker can be sorted by name, last played or last modified\n- Added support for Bandai discrete boards (Mappers 70 and 152)\n- Added support for Nanjing FC-001 (Mapper 163)\n- Added support for Jaleco J87 (Mapper 87)\n- Settings export and import\n- Added support for CNROM with CHR-ROM copy protection (Mapper 185)\n\n### Fixed\n- Opening an invalid ROM while a game is running no longer ends that game without saving\n- Fixed battery save RAM for Namco 163\n- Fixed colors in vertically flipped 8x16 sprites\n- DMA reads now handle bus conflicts like real hardware\n- Improved DMC DMA accuracy\n- Improved PPU read/write timing\n- Improved sprite rendering accuracy",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "nesd"
-      ],
-      "contentHash": "93d2dae24c7a0ea76c1a8b885b6920ad51875ec562713822d3293407482310ef",
       "translationPending": false
     },
     {
@@ -20228,70 +20272,6 @@
       ],
       "relatedEmulatorIds": [],
       "contentHash": "eeef10c8250820c22d4d592c871667701c90e8d0428f82fc1af40b51271d28ba",
-      "translationPending": false
-    },
-    {
-      "id": "136670",
-      "title": "【工具】ZeuX v0.1.7",
-      "originalTitle": "[Utilitaires Multi-systemes] ZeuX v0.1.7",
-      "category": "tools",
-      "categoryLabel": "工具",
-      "kind": "tool",
-      "publishedAt": "2026-09-06T21:18:07Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/136670-utilitaires-multi-systemes-zeux-v0-1-7/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/09/zeux.png",
-      "officialUrl": "https://github.com/DougCristiano/ZeuX",
-      "summary": "ZeuX是一个现代化的轻量级前端，旨在将整个模拟体验集中在单个界面中。它可以对不同控制台的ROM进行分组，并通过可用的主模拟器启动它们，从而避免多个程序、文件夹和配置之间的混乱 ZeuX旨在快速、直观和视觉上整洁，提供一体化的仿真方法，旨在提供简单且立即可用的体验。该项目完全免费，仍处于早期开发阶段。",
-      "content": "ZeuX是一个现代化的轻量级前端，旨在将整个模拟体验集中在单个界面中。它可以对不同控制台的ROM进行分组，并通过可用的主模拟器启动它们，从而避免多个程序、文件夹和配置之间的混乱\nZeuX旨在快速、直观和视觉上整洁，提供一体化的仿真方法，旨在提供简单且立即可用的体验。该项目完全免费，仍处于早期开发阶段。",
-      "originalContent": "ZeuX est un frontend moderne et léger conçu pour centraliser toute l'expérience d'émulation dans une interface unique. Il permet de regrouper les ROMs de différentes consoles et de les lancer à travers les principaux émulateurs disponibles, évitant ainsi de jongler entre plusieurs programmes, dossiers et configurations. Conçu pour être rapide, intuitif et visuellement soigné, ZeuX propose une approche tout-en-un de l'émulation, avec pour objectif de fournir une expérience simple et immédiatement utilisable. Le projet est entièrement gratuit et se trouve encore à un stade précoce de développement.",
-      "platforms": [],
-      "relatedEmulatorIds": [],
-      "contentHash": "97d285f865a69ed14ddd7cb01fdb0c07358c6e0a2fac423b6f6669f04a26f7b1",
-      "translationPending": false
-    },
-    {
-      "id": "136667",
-      "title": "【电脑】WinUAE (Public Beta) v6.1.0 Beta 13",
-      "originalTitle": "[Ordi.] WinUAE (Public Beta) v6.1.0 Beta 13",
-      "category": "computer",
-      "categoryLabel": "电脑",
-      "kind": "emulator",
-      "publishedAt": "2026-09-06T21:07:24Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/136667-ordi-winuae-public-beta-v6-1-0-beta-13/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2016/09/winuae.png",
-      "officialUrl": "http://eab.abime.net",
-      "summary": "优秀的WinUAE的最新公测版本， Commodore Amiga仿真器。 译文由Tradu-France签名。 这里的变化。",
-      "content": "优秀的WinUAE的最新公测版本， Commodore Amiga仿真器。 译文由Tradu-France签名。\n\n这里的变化。",
-      "originalContent": "La dernière version béta publique de l'excellent WinUAE, l'émulateur Commodore Amiga. La traduction est signée Tradu-France.\n\nLes changements ici.",
-      "platforms": [],
-      "relatedEmulatorIds": [
-        "winuae_pc"
-      ],
-      "contentHash": "e91c4d638b37277b42d758256763c860e7ec6adfcac6e4275cb0bb16e2e5ba01",
-      "translationPending": false
-    },
-    {
-      "id": "136665",
-      "title": "【电脑】Copperline v0.19.0",
-      "originalTitle": "[Ordi.] Copperline v0.19.0",
-      "category": "computer",
-      "categoryLabel": "电脑",
-      "kind": "emulator",
-      "publishedAt": "2026-09-06T21:04:46Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/136665-ordi-copperline-v0-19-0/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/06/coperline.png",
-      "officialUrl": "https://copperline.dev/",
-      "summary": "Copperline是一个完全用Rust编写的Amiga模拟器。它旨在忠实地再现原始硬件的操作，精确仿真到时钟周期的水平（周期精确） 。其模块化架构便于开发，并且可以模拟机器的主要组件，例如CPU、Copper、Blitter、Paula和CIA。",
-      "content": "Copperline是一个完全用Rust编写的Amiga模拟器。它旨在忠实地再现原始硬件的操作，精确仿真到时钟周期的水平（周期精确）\n。其模块化架构便于开发，并且可以模拟机器的主要组件，例如CPU、Copper、Blitter、Paula和CIA。",
-      "originalContent": "Copperline est un émulateur Amiga écrit entièrement en Rust. Il vise à reproduire fidèlement le fonctionnement du matériel d'origine, avec une émulation précise jusqu'au niveau des cycles d'horloge (cycle-accurate). Son architecture modulaire facilite le développement et permet d'émuler les principaux composants de la machine, comme le CPU, le Copper, le Blitter, Paula et les CIA.",
-      "platforms": [],
-      "relatedEmulatorIds": [
-        "copperline_pc"
-      ],
-      "contentHash": "5c17c3a7b3dc007faaf4def2370d6c063364eacd4989755494431b4d8bd06c1f",
       "translationPending": false
     }
   ]
