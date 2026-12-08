@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T08:18:23Z",
+  "generatedAt": "2026-12-08T02:03:35Z",
   "selection": "greatest published_at across configured GitHub release channels",
   "entries": {
     "86box_pc": {
@@ -200,10 +200,10 @@
       "releaseNotes": "**Citron Upstream Commit:** [`7dc47ba`](https://github.com/citron-neo/emulator/commit/7dc47bab8469fabf810fccf88f938f4e75fe3852)\n\nThis build is based on the latest Citron emulator source code from the upstream repository.\n\n**Build Details:**\n- Platform: Windows (x64)\n- Toolchains: Clangtron and native clang-cl/MSVC ABI\n- Build Type: Nightly\n- Date: 2026-11-06"
     },
     "clock_signal_mac": {
-      "version": "2026-11-29",
-      "releaseDate": "2026-11-29T20:52:17Z",
-      "sourceUrl": "https://github.com/TomHarte/CLK/releases/tag/2026-11-29",
-      "releaseNotes": "This release:\r\n* introduces emulation of the Apple IIgs, albeit limited in scope at present: it supports floppy disks only, and does not yet do anything                                   to reproduce the characteristic colour blending of the standard IIgs monitor upon which even GS/OS relies;\r\n* no longer permanently hangs after auto-detecting a PAL title on the Atari 2600;\r\n* resolves a bug in Oric Microdisc drive selection (cf #1899 — thanks to @drpsy77!);\r\n* corrects a 68000 error with the carry flag following large arithmetic shifts right (credit to @byteshed78);\r\n* resolves various wrapping errors with the 65816 (primarily following issues and suggested solutions filed by @DirtyHarry to https://github.com/SingleStepTests/65816/);\r\n* spots some hard-coded (yuck!) titles which work exclusively or which work better on the 48kb Spectrum when automatically configuring for selected software; and\r\n* adds support for 128kb ZX Spectrum .SNA files.\r\n\r\nOn macOS it also:\r\n* adopts Apple's latest compiler, etc, with tangible benefits in terms of C++17/20 features I can use in code but also meaning that macOS 12 is now the minimum supported version;\r\n* withdraws the pre-macOS 11 approaches to joypad reading, allowing the project no longer to require any exemptions whatsoever from the full macOS sandbox; and\r\n* tweaks various interface sizes as per Apple's latest widget adjustments."
+      "version": "2026-12-07",
+      "releaseDate": "2026-12-07T16:56:40Z",
+      "sourceUrl": "https://github.com/TomHarte/CLK/releases/tag/2026-12-07",
+      "releaseNotes": "Iterating on the Apple IIgs, this release:\r\n\r\n* resolves an issue with the optional accelerated floppy disk loading when accessing the first sector in any speed zone; and\r\n* implements SCSI hard disk support for the IIgs.\r\n\r\nOn the latter: it doesn't bring that much to the table at present because of the idiosyncratic way that IIgs software is often distributed. E.g. there is a common large disk image of Wolfenstein 3d that this emulator would try to provide as a SCSI drive on the basis that it's too large to be a floppy, but the image itself has: (i) a complete ProDOS boot sector; but (ii) no bootable ProDOS on it. So even if you also insert a ProDOS floppy then the IIgs will select the Wolfenstein disk as the thing to boot from, then fail to load ProDOS after that decision has already been made.\r\n\r\nI'm in several minds about the best fix for this. Will think about it."
     },
     "clownmdemu_pc": {
       "version": "1.6.13.1",
@@ -268,17 +268,17 @@
       "downloadUrl": "https://github.com/R-YaTian/DraStic_rev_i18n/releases/download/rev260701/DraStic_r2.6.0.4a_build109_universal_rev260701.apk"
     },
     "dsperate": {
-      "version": "4.4.0",
-      "releaseDate": "2026-12-07T02:34:36Z",
-      "sourceUrl": "https://github.com/beebono/DSperate/releases/tag/v4.4.0",
-      "releaseNotes": "# DSperate v4.4.0\n\nA release about running as the handheld's own console. DSperate can now be the only frontend of a small operating system, OSperate, where it boots the DS menu or the DSi Menu at power-on and looks after sleep, the backlights, the volume, the battery, Wi-Fi and a second card slot. Most of it is switched off anywhere else, and a few parts are for everyone: a proper keyboard in the menu, a game list that stays current, and the DSi no longer being experimental.\n\n## Features\n\n- **A keyboard for typed text**: the console's nickname and message, the RetroAchievements sign-in and Wi-Fi passphrases are typed on a grid walked with the pad (A types, Y deletes, X is a space, L and R change to capitals and symbols, START finishes). It replaces the editor that cycled each character up and down.\n- **POWER CYCLE and SWAP TO DS / DSi** in the pause menu (`loader.console = ds | dsi`; `off`, the default, hides both and leaves the way out to a launcher). POWER CYCLE boots the console's own menu again; SWAP boots the other console's.\n- **A game list without dumps**: with no valid BIOS and firmware dumps, starting DSperate with no game shows the game list in place of the DS menu, and a pick starts by direct boot.\n- **A second games folder** (`paths.games_extra`): listed with `paths.games` while it is there, such as a removable card's. Its `NDS` subfolder is read too.\n- **The game list is read again each time it comes up**, so games copied over while the console is on are in it.\n- **The DSi is no longer experimental.**\n- **Under OSperate's supervisor** (`OSPERATE=1`; see OSperate's `docs/05-supervisor-contract.md`):\n  - QUIT is POWER OFF, and POWER CYCLE, SWAP and a game picked from the list start again through the supervisor.\n  - The lid, or a short press of the power key, closes the console's lid and puts the handheld to sleep once the console is asleep. Holding the key powers off.\n  - The panels' backlights, the volume keys, the power LED and the battery are the console's: the DSi Menu's brightness and volume buttons work them, and a low battery shows on the console.\n  - The console's date and time settings set the handheld's clock.\n  - The headphone jack moves the sound between the speaker and the headphones.\n  - **Wi-Fi**: choosing \"Nintendo Wi-Fi USB Connector\" in a DS game's Nintendo WFC settings, or in the DSi's Internet settings, raises DSperate's own Wi-Fi page: the networks in range, and the keyboard for the passphrase.\n  - **EJECT SD CARD 2** on the OPTIONS page while a card is in the second slot.\n\n## Fixes\n\n- The built-in access point no longer answers a search for a Nintendo Wi-Fi USB Connector. It used to answer to any name, so the search found a connector that then failed its connection test.\n- A DSi command sent to an empty SD slot now ends in a response timeout. The DSi Menu came back black from sleep waiting for it.\n- A DS direct boot hands the power chip over with the backlights on, as the firmware does. Games that only change part of that register turned the panels dark where the frontend follows them.\n- A hacked firmware dump keeps its boot copy through a game's Nintendo WFC writes.\n- The audio output is closed while the handheld sleeps, which ends an amplifier error on waking.\n- Builds with GCC 15.\n\n## Performance\n\n- **PGO profiles** refreshed for all five builds; GCC 15.1.0 (OSperate's compiler) is the new one.\n\n## Known issues\n\n- In the DSi Sound app, frames drawn by the recompiler and by the interpreter differ once the app itself is on screen (carried over from v4.0.2).\n- Kodawari Saihai Simulation: Ochanoma Pro Yakyuu DS (Japan, the 2009 release) stops at its \"initialise the card?\" dialog, which ignores input. melonDS does the same. The 2010 edition is not affected.\n- Two handhelds linked through a home router's Wi-Fi may hold only about 52 fps in local wireless; a direct hotspot or a USB-C link between them holds full speed.\n- A DS game picked from the DSi Menu's game list sets the brightness to 1 wher…"
+      "version": "4.4.1",
+      "releaseDate": "2026-12-07T08:37:41Z",
+      "sourceUrl": "https://github.com/beebono/DSperate/releases/tag/v4.4.1",
+      "releaseNotes": "# DSperate v4.4.1\n\nA small release about starting up and switching consoles. POWER CYCLE, SWAP and a game picked from the list now restart inside DSperate instead of starting it again, so the screens hold their picture until the next console draws. Under OSperate, DSperate also loads while the system boots and shows itself as soon as it is ready. It also fixes the brightness dropping to its lowest when a DS game is picked in DSi mode.\n\n## Changes\n\n- **Restarts stay in DSperate's process**: POWER CYCLE, SWAP TO DS / DSi and a game picked from the list no longer start DSperate again (or, under OSperate, hand back to the supervisor). The windows stay open, and the last picture stays on the screens, with the backlights lit, until the next console shows something other than black. A console starts with its screens dark, about half a second for the DSi and a second for the DS, and that no longer shows as a black gap. `DS_RESTART=exec` restarts the old way.\n- **`emu.boot_fast`** (off by default): a console's own menu boot, with no game named, fast-forwards silently through its logo until a button or the touch screen is pressed, or the picture has gone nearly still (the menu, or the Health and Safety screen, waiting). On the DSi a press on that screen fast-forwards the DSi Menu's loading too. `on`, or `auto` for under OSperate's supervisor only.\n- **Under OSperate's supervisor**:\n  - `OSPERATE_DISPLAY_GATE`: DSperate loads its settings, BIOS and game while the system finishes booting, and waits before it opens the screens until the system has handed them over (at most 10 s).\n  - One `startup:` line in the log gives the time since boot of the start, the screens opening and the first frame.\n\n## Fixes\n\n- A DS game picked from the game list in DSi mode no longer sets the brightness to 1 where DSperate runs the backlights (under OSperate, or with `emu.host_backlight = on`). The machine's register values after a reset were taken for the console changing its brightness. RESET, and a DS console powering itself off back to its menu, had the same fault after a DS firmware had set its own brightness.\n\n## Performance\n\n- **PGO profiles** refreshed for all five builds.\n\n## Known issues\n\n- In the DSi Sound app, frames drawn by the recompiler and by the interpreter differ once the app itself is on screen (carried over from v4.0.2).\n- Kodawari Saihai Simulation: Ochanoma Pro Yakyuu DS (Japan, the 2009 release) stops at its \"initialise the card?\" dialog, which ignores input. melonDS does the same. The 2010 edition is not affected.\n- Two handhelds linked through a home router's Wi-Fi may hold only about 52 fps in local wireless; a direct hotspot or a USB-C link between them holds full speed.\n- The Wi-Fi page does not list hidden networks or join sign-in (802.1X) networks, and WPA3-only networks are untested.\n\n## Downloads\n\nAs in v4.0.0: builds for `linux-aarch64`, `linux-armv7` and `linux-x86_64`. Each comes as a plain tarball (dynamically linked and stripped: the one to package) and a `-static` one (libstdc++ and libgcc inside, debug symbols kept).\n\nGames run without BIOS or firmware dumps: DSperate has a built-in FreeBIOS and generates a firmware. A set dumped from your own DS unlocks the firmware boot and cycle-exact SWI timing. DSi mode needs dumps from your own DSi. None is included.\n\nFull changelog: https://github.com/beebono/DSperate/compare/v4.4.0...v4.4.1"
     },
     "duckstation": {
       "version": "preview",
-      "releaseDate": "2026-12-06T11:16:38Z",
+      "releaseDate": "2026-12-07T16:42:26Z",
       "sourceUrl": "https://github.com/stenzek/duckstation/releases/tag/preview",
-      "releaseNotes": "## Commits\n- Don't try to translate Android English plurals ([Stenzek](https://github.com/stenzek/duckstation/commit/1e3905fcb2f2b6713fbd7351d3f4af521ec1603b))",
-      "devReleaseNotes": "## Commits\n- Don't try to translate Android English plurals ([Stenzek](https://github.com/stenzek/duckstation/commit/1e3905fcb2f2b6713fbd7351d3f4af521ec1603b))"
+      "releaseNotes": "## Commits\n- 95d91ac: Revert \"OpenGLDevice: Use non-coherent texture buffer mapping on Adreno\" (Stenzek)\n- Disable PGXP culling for Robin Lloyd no Bouken ([Stenzek](https://github.com/stenzek/duckstation/commit/0dd405400028d4a52a7b85bd7996ddba8fa0ef3c))",
+      "devReleaseNotes": "## Commits\n- 95d91ac: Revert \"OpenGLDevice: Use non-coherent texture buffer mapping on Adreno\" (Stenzek)\n- Disable PGXP culling for Robin Lloyd no Bouken ([Stenzek](https://github.com/stenzek/duckstation/commit/0dd405400028d4a52a7b85bd7996ddba8fa0ef3c))"
     },
     "duckstation_gpl": {
       "version": "preview",
@@ -316,11 +316,11 @@
       "downloadUrl": "https://github.com/EKA2L1/EKA2L1/releases/download/continous/EKA2L1-Android.apk"
     },
     "emucorev": {
-      "version": "0.3.2",
-      "releaseDate": "2026-12-06T22:18:41Z",
-      "sourceUrl": "https://github.com/sashkinbro/EmuCoreV/releases/tag/v0.3.2",
-      "releaseNotes": "**Full Changelog**: https://github.com/sashkinbro/EmuCoreV/compare/v0.3.1...v0.3.2\r\n\r\nWhat's new: 0.3.2\r\n\r\n- UI fixes\r\n\r\n- Core fixes and improvements",
-      "downloadUrl": "https://github.com/sashkinbro/EmuCoreV/releases/download/v0.3.2/EmuCoreV-0.3.2-parallel-v032.apk"
+      "version": "0.3.3",
+      "releaseDate": "2026-12-07T09:27:32Z",
+      "sourceUrl": "https://github.com/sashkinbro/EmuCoreV/releases/tag/v0.3.3",
+      "releaseNotes": "**Full Changelog**: https://github.com/sashkinbro/EmuCoreV/compare/v0.3.2...v0.3.3\r\n\r\nWhat's new: 0.3.3\r\n\r\n- UI fixes\r\n\r\n- Core fixes and improvements",
+      "downloadUrl": "https://github.com/sashkinbro/EmuCoreV/releases/download/v0.3.3/EmuCoreV-0.3.3-parallel-v033.apk"
     },
     "emucorex": {
       "version": "0.6.4",
@@ -350,15 +350,15 @@
     },
     "fbneo_core": {
       "version": "latest",
-      "releaseDate": "2026-12-06T17:11:59Z",
+      "releaseDate": "2026-12-07T17:32:13Z",
       "sourceUrl": "https://github.com/finalburnneo/FBNeo/releases/tag/latest",
-      "releaseNotes": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• fps counter, actually measure the time between frames rendered (dinkc64)"
+      "releaseNotes": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• d_model2.cpp: fix skisuprg dips (barbudreadmon)"
     },
     "fbneo_neogeo": {
       "version": "latest",
-      "releaseDate": "2026-12-06T17:11:59Z",
+      "releaseDate": "2026-12-07T17:32:13Z",
       "sourceUrl": "https://github.com/finalburnneo/FBNeo/releases/tag/latest",
-      "releaseNotes": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• fps counter, actually measure the time between frames rendered (dinkc64)"
+      "releaseNotes": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• d_model2.cpp: fix skisuprg dips (barbudreadmon)"
     },
     "fceux_pc": {
       "version": "2.8.0",
@@ -418,13 +418,11 @@
       "devReleaseNotes": "FS-UAE 5.0.8-dev.20261130T2307+gfa9d2c8a42, a development build of [fa9d2c8a42](https://github.com/FrodeSolheim/fs-uae/commit/fa9d2c8a4255ba9b6937ea89d25868c0a25b094c) on `main`. It is not a release.\n\nEvery push to `main` replaces the files with those of its build, under the same names, so links to them always give the latest build. The files can be checked with `sha256sum -c SHA256SUMS`; its first line names the version.\n\nThere is no source tarball (`make dist`); the \"Source code\" archives of this pre-release are of the commit."
     },
     "gamenative": {
-      "version": "1.4.2-prerelease",
-      "releaseDate": "2026-12-03T13:29:10Z",
-      "sourceUrl": "https://github.com/utkarshdalal/GameNative/releases/tag/v1.4.2-prerelease",
-      "releaseNotes": "## Downloads\r\n- **`gamenative-v1.4.2-prerelease.apk`** — Standard build. Recommended for most users.\r\n- **`gamenative-v1.4.2-prerelease-legacy-xr.apk`** — XR build for Quest headsets.\r\n\r\n\r\n## What's Changed\r\n* Anti-Cheat support in https://github.com/utkarshdalal/GameNative/pull/2548\r\n* In-Game Upscaling Support (FSR 4.1 Lite, SGSR 2, XeSS 3.0, FSR 3.1) using NPU by @joshuatam based off @michaelisomer-cyber's work in https://github.com/utkarshdalal/GameNative/pull/2554\r\n* EA and Ubisoft as standalone stores; Rockstar support for Epic in https://github.com/utkarshdalal/GameNative/pull/2509\r\n* New GNAudio option, run with pulseaudio equivalent features and lower cpu usage by @joshuatam in https://github.com/utkarshdalal/GameNative/pull/2476\r\n* Fixed Android 17 crashes in https://github.com/utkarshdalal/GameNative/pull/2520\r\n* Fixed playtime and in-game status in gamescope sessions in https://github.com/utkarshdalal/GameNative/pull/2524\r\n* Optimize: fixed Potato mode and other bugfixes in https://github.com/utkarshdalal/GameNative/pull/2510\r\n* Removed libredirect for better performance in https://github.com/utkarshdalal/GameNative/pull/2532\r\n* Cloud saves: fix *.* pattern (Loop Hero) in https://github.com/utkarshdalal/GameNative/pull/2534\r\n* HTML5: Electron apps whose main serves the page over https in https://github.com/utkarshdalal/GameNative/pull/2512\r\n* HTML5: RPG Maker MZ music starts right away on slow audio decoders by @jeremybernstein in https://github.com/utkarshdalal/GameNative/pull/2514\r\n* HTML5: Electron pages served over https on WebViews without profile support in https://github.com/utkarshdalal/GameNative/pull/2523\r\n* Fixed subscriptions not being correctly synced in https://github.com/utkarshdalal/GameNative/pull/2522\r\n* Cloud saves: sync the sibling files a Steam rule lists in https://github.com/utkarshdalal/GameNative/pull/2535\r\n* Fix lobby/invites in headless Steam online multiplayer (fixes Slay the Spire 2) in https://github.com/utkarshdalal/GameNative/pull/2536\r\n* Settings: offer USB drives that are mounted without a /storage view by @tetobot247 in https://github.com/utkarshdalal/GameNative/pull/2527\r\n* feat: Connectivity notification toggle to GameNative by @TreeNinjaPRO in https://github.com/utkarshdalal/GameNative/pull/2359\r\n* HTML5: CrossCode's A New Home DLC loads on Steam by @jeremybernstein in https://github.com/utkarshdalal/GameNative/pull/2543\r\n* HTML5: RPG Maker MV games wider than the screen fit instead of showing zoomed in by @jeremybernstein in https://github.com/utkarshdalal/GameNative/pull/2545\r\n* Fix: Soft keyboard can't type Cyrillic / CJK / accented letters by @rakkateichou in https://github.com/utkarshdalal/GameNative/pull/2547\r\n* Steam downloads: finish on USB drives mounted without a /storage view by @tetobot247 in https://github.com/utkarshdalal/GameNative/pull/2542\r\n* Fix Assetto Corsa - install .NET in https://github.com/utkarshdalal/GameNative/pull/2551\r\n* HTML5: Steam playtime and in-game status by @jeremybernstein in https://github.com/utkarshdalal/GameNative/pull/2544\r\n\r\n## New Contributors\r\n* @tetobot247 made their first contribution in https://github.com/utkarshdalal/GameNative/pull/2527\r\n* @rakkateichou made their first contribution in https://github.com/utkarshdalal/GameNative/pull/2547\r\n\r\n**Full Changelog**: https://github.com/utkarshdalal/GameNative/compare/v1.4.1...v1.4.2-prerelease",
-      "downloadUrl": "https://github.com/utkarshdalal/GameNative/releases/download/v1.4.2-prerelease/gamenative-v1.4.2-prerelease-legacy-xr.apk",
-      "devDownloadUrl": "https://github.com/utkarshdalal/GameNative/releases/download/v1.4.2-prerelease/gamenative-v1.4.2-prerelease-legacy-xr.apk",
-      "devReleaseNotes": "## Downloads\r\n- **`gamenative-v1.4.2-prerelease.apk`** — Standard build. Recommended for most users.\r\n- **`gamenative-v1.4.2-prerelease-legacy-xr.apk`** — XR build for Quest headsets.\r\n\r\n\r\n## What's Changed\r\n* Anti-Cheat support in https://github.com/utkarshdalal/GameNative/pull/2548\r\n* In-Game Upscaling Support (FSR 4.1 Lite, SGSR 2, XeSS 3.0, FSR 3.1) using NPU by @joshuatam based off @michaelisomer-cyber's work in https://github.com/utkarshdalal/GameNative/pull/2554\r\n* EA and Ubisoft as standalone stores; Rockstar support for Epic in https://github.com/utkarshdalal/GameNative/pull/2509\r\n* New GNAudio option, run with pulseaudio equivalent features and lower cpu usage by @joshuatam in https://github.com/utkarshdalal/GameNative/pull/2476\r\n* Fixed Android 17 crashes in https://github.com/utkarshdalal/GameNative/pull/2520\r\n* Fixed playtime and in-game status in gamescope sessions in https://github.com/utkarshdalal/GameNative/pull/2524\r\n* Optimize: fixed Potato mode and other bugfixes in https://github.com/utkarshdalal/GameNative/pull/2510\r\n* Removed libredirect for better performance in https://github.com/utkarshdalal/GameNative/pull/2532\r\n* Cloud saves: fix *.* pattern (Loop Hero) in https://github.com/utkarshdalal/GameNative/pull/2534\r\n* HTML5: Electron apps whose main serves the page over https in https://github.com/utkarshdalal/GameNative/pull/2512\r\n* HTML5: RPG Maker MZ music starts right away on slow audio decoders by @jeremybernstein in https://github.com/utkarshdalal/GameNative/pull/2514\r\n* HTML5: Electron pages served over https on WebViews without profile support in https://github.com/utkarshdalal/GameNative/pull/2523\r\n* Fixed subscriptions not being correctly synced in https://github.com/utkarshdalal/GameNative/pull/2522\r\n* Cloud saves: sync the sibling files a Steam rule lists in https://github.com/utkarshdalal/GameNative/pull/2535\r\n* Fix lobby/invites in headless Steam online multiplayer (fixes Slay the Spire 2) in https://github.com/utkarshdalal/GameNative/pull/2536\r\n* Settings: offer USB drives that are mounted without a /storage view by @tetobot247 in https://github.com/utkarshdalal/GameNative/pull/2527\r\n* feat: Connectivity notification toggle to GameNative by @TreeNinjaPRO in https://github.com/utkarshdalal/GameNative/pull/2359\r\n* HTML5: CrossCode's A New Home DLC loads on Steam by @jeremybernstein in https://github.com/utkarshdalal/GameNative/pull/2543\r\n* HTML5: RPG Maker MV games wider than the screen fit instead of showing zoomed in by @jeremybernstein in https://github.com/utkarshdalal/GameNative/pull/2545\r\n* Fix: Soft keyboard can't type Cyrillic / CJK / accented letters by @rakkateichou in https://github.com/utkarshdalal/GameNative/pull/2547\r\n* Steam downloads: finish on USB drives mounted without a /storage view by @tetobot247 in https://github.com/utkarshdalal/GameNative/pull/2542\r\n* Fix Assetto Corsa - install .NET in https://github.com/utkarshdalal/GameNative/pull/2551\r\n* HTML5: Steam playtime and in-game status by @jeremybernstein in https://github.com/utkarshdalal/GameNative/pull/2544\r\n\r\n## New Contributors\r\n* @tetobot247 made their first contribution in https://github.com/utkarshdalal/GameNative/pull/2527\r\n* @rakkateichou made their first contribution in https://github.com/utkarshdalal/GameNative/pull/2547\r\n\r\n**Full Changelog**: https://github.com/utkarshdalal/GameNative/compare/v1.4.1...v1.4.2-prerelease"
+      "version": "1.4.2",
+      "releaseDate": "2026-12-07T12:46:59Z",
+      "sourceUrl": "https://github.com/utkarshdalal/GameNative/releases/tag/v1.4.2",
+      "releaseNotes": "## Downloads\r\n- **`gamenative-v1.4.2.apk`** — Standard build. Recommended for most users.\r\n- **`gamenative-v1.4.2-legacy-xr.apk`** — XR build for Quest headsets.\r\n\r\n\r\n## What's Changed\r\n\r\n### From prerelease\r\n* Anti-Cheat support in https://github.com/utkarshdalal/GameNative/pull/2548\r\n* In-Game Upscaling Support (FSR 4.1 Lite, SGSR 2, XeSS 3.0, FSR 3.1) using NPU by @joshuatam based off @michaelisomer-cyber's work in https://github.com/utkarshdalal/GameNative/pull/2554\r\n* EA and Ubisoft as standalone stores; Rockstar support for Epic in https://github.com/utkarshdalal/GameNative/pull/2509\r\n* New GNAudio option, run with pulseaudio equivalent features and lower cpu usage by @joshuatam in https://github.com/utkarshdalal/GameNative/pull/2476\r\n* Fixed Android 17 crashes in https://github.com/utkarshdalal/GameNative/pull/2520\r\n* Fixed playtime and in-game status in gamescope sessions in https://github.com/utkarshdalal/GameNative/pull/2524\r\n* Optimize: fixed Potato mode and other bugfixes in https://github.com/utkarshdalal/GameNative/pull/2510\r\n* Removed libredirect for better performance in https://github.com/utkarshdalal/GameNative/pull/2532\r\n* Cloud saves: fix *.* pattern (Loop Hero) in https://github.com/utkarshdalal/GameNative/pull/2534\r\n* HTML5: Electron apps whose main serves the page over https in https://github.com/utkarshdalal/GameNative/pull/2512\r\n* HTML5: RPG Maker MZ music starts right away on slow audio decoders by @jeremybernstein in https://github.com/utkarshdalal/GameNative/pull/2514\r\n* HTML5: Electron pages served over https on WebViews without profile support in https://github.com/utkarshdalal/GameNative/pull/2523\r\n* Fixed subscriptions not being correctly synced in https://github.com/utkarshdalal/GameNative/pull/2522\r\n* Cloud saves: sync the sibling files a Steam rule lists in https://github.com/utkarshdalal/GameNative/pull/2535\r\n* Fix lobby/invites in headless Steam online multiplayer (fixes Slay the Spire 2) in https://github.com/utkarshdalal/GameNative/pull/2536\r\n* Settings: offer USB drives that are mounted without a /storage view by @tetobot247 in https://github.com/utkarshdalal/GameNative/pull/2527\r\n* feat: Connectivity notification toggle to GameNative by @TreeNinjaPRO in https://github.com/utkarshdalal/GameNative/pull/2359\r\n* HTML5: CrossCode's A New Home DLC loads on Steam by @jeremybernstein in https://github.com/utkarshdalal/GameNative/pull/2543\r\n* HTML5: RPG Maker MV games wider than the screen fit instead of showing zoomed in by @jeremybernstein in https://github.com/utkarshdalal/GameNative/pull/2545\r\n* Fix: Soft keyboard can't type Cyrillic / CJK / accented letters by @rakkateichou in https://github.com/utkarshdalal/GameNative/pull/2547\r\n* Steam downloads: finish on USB drives mounted without a /storage view by @tetobot247 in https://github.com/utkarshdalal/GameNative/pull/2542\r\n* Fix Assetto Corsa - install .NET in https://github.com/utkarshdalal/GameNative/pull/2551\r\n* HTML5: Steam playtime and in-game status by @jeremybernstein in https://github.com/utkarshdalal/GameNative/pull/2544\r\n\r\n### After prerelease\r\n* Fix four main-thread stalls reported as ANRs in https://github.com/utkarshdalal/GameNative/pull/2578\r\n* Redistributables: fix Bully, give VC++ 2005/2008 OpenMP and MFC their side-by-side assembly in https://github.com/utkarshdalal/GameNative/pull/2579\r\n* Pre-install: install XNA 3.x and older from the game's own redistributable in https://github.com/utkarshdalal/GameNative/pull/2580\r\n* Library: keep the top bar clear of side navigation buttons in https://github.com/utkarshdalal/GameNative/pull/2581\r\n* download: survive a mainland-China network (CDN fallback, pre-flight probe, host cooldown) by @laoqijun2 in https://github.com/utkarshdalal/GameNative/pull/2371\r\n\r\n## New Contributors\r\n* @tetobot247 made their first contribution in https://github.com/utkarshdalal/GameNative/pull/2527\r\n* @rakkateichou made their first contribution in https://github.com/utkarshdalal/GameNative/pull/2547\r\n* @lao…",
+      "downloadUrl": "https://github.com/utkarshdalal/GameNative/releases/download/v1.4.2/gamenative-v1.4.2-legacy-xr.apk"
     },
     "gameplay_frontend": {
       "version": "0.99",
@@ -588,10 +586,10 @@
       "sourceUrl": "https://github.com/InoriRus/Kyty/releases/tag/v0.2.0"
     },
     "kytyplus_pc": {
-      "version": "6.3",
-      "releaseDate": "2026-12-06T23:15:20Z",
-      "sourceUrl": "https://github.com/Coder787-source/KytyPlus/releases/tag/v6.3",
-      "releaseNotes": "The Windows distribution is unsigned. Windows may display security warnings when launching it. Verify the release source before running.\n\n## What's Changed\n* Fix MoltenVK mesh rasterization state and mesh position conversion by @Coder787-source in https://github.com/Coder787-source/KytyPlus/pull/29\n\n\n**Full Changelog**: https://github.com/Coder787-source/KytyPlus/compare/v6.2...v6.3"
+      "version": "6.5",
+      "releaseDate": "2026-12-07T21:23:44Z",
+      "sourceUrl": "https://github.com/Coder787-source/KytyPlus/releases/tag/v6.5",
+      "releaseNotes": "The Windows distribution is unsigned. Windows may display security warnings when launching it. Verify the release source before running.\n\n**Full Changelog**: https://github.com/Coder787-source/KytyPlus/compare/v6.4...v6.5"
     },
     "kytyps5_pc": {
       "version": "KytyPS5-2026-12-04-d3e3251",
@@ -755,7 +753,7 @@
     },
     "lightspark_pc": {
       "version": "latest",
-      "releaseDate": "2026-11-30T19:13:18Z",
+      "releaseDate": "2026-12-07T18:54:17Z",
       "sourceUrl": "https://github.com/lightspark/lightspark/releases/tag/latest",
       "releaseNotes": "This is based on the latest commit",
       "devReleaseNotes": "This is based on the latest commit"
@@ -1396,7 +1394,7 @@
     },
     "rmg_k_pc": {
       "version": "test-latest",
-      "releaseDate": "2026-12-05T16:51:14Z",
+      "releaseDate": "2026-12-07T21:00:49Z",
       "sourceUrl": "https://github.com/Jay-Day/RMG-K/releases/tag/test-latest",
       "releaseNotes": "Latest build of master. Connects to the test lobby server.",
       "devReleaseNotes": "Latest build of master. Connects to the test lobby server."
@@ -1447,20 +1445,20 @@
       "downloadUrl": "https://github.com/ouroboros420/rpcsx-ui-android/releases/download/v2026.07.08-1138/rpcsx-release.apk"
     },
     "ruffle_android": {
-      "version": "0.261130",
-      "releaseDate": "2026-11-30T14:38:40Z",
-      "sourceUrl": "https://github.com/ruffle-rs/ruffle-android/releases/tag/0.261130",
-      "releaseNotes": "## What's Changed\n* chore: Bump rust-toolchain from 1.100.0 to 1.100.1 by @dependabot[bot] in https://github.com/ruffle-rs/ruffle-android/pull/919\n* chore: Bump the gradle-minor group with 2 updates by @dependabot[bot] in https://github.com/ruffle-rs/ruffle-android/pull/918\n* chore: Bump allocator-api2 from 0.2.21 to 0.2.22 by @dependabot[bot] in https://github.com/ruffle-rs/ruffle-android/pull/922\n* chore: Bump the ruffle group across 1 directory with 9 updates by @dependabot[bot] in https://github.com/ruffle-rs/ruffle-android/pull/921\n* chore: Bump the rust-minor group across 1 directory with 25 updates by @dependabot[bot] in https://github.com/ruffle-rs/ruffle-android/pull/920\n* Bump version number by @RuffleBuild in https://github.com/ruffle-rs/ruffle-android/pull/923\n\n\n**Full Changelog**: https://github.com/ruffle-rs/ruffle-android/compare/0.261123...0.261130",
-      "downloadUrl": "https://github.com/ruffle-rs/ruffle-android/releases/download/0.261130/app-arm64-v8a-release.apk",
-      "devDownloadUrl": "https://github.com/ruffle-rs/ruffle-android/releases/download/0.261130/app-arm64-v8a-release.apk",
-      "devReleaseNotes": "## What's Changed\n* chore: Bump rust-toolchain from 1.100.0 to 1.100.1 by @dependabot[bot] in https://github.com/ruffle-rs/ruffle-android/pull/919\n* chore: Bump the gradle-minor group with 2 updates by @dependabot[bot] in https://github.com/ruffle-rs/ruffle-android/pull/918\n* chore: Bump allocator-api2 from 0.2.21 to 0.2.22 by @dependabot[bot] in https://github.com/ruffle-rs/ruffle-android/pull/922\n* chore: Bump the ruffle group across 1 directory with 9 updates by @dependabot[bot] in https://github.com/ruffle-rs/ruffle-android/pull/921\n* chore: Bump the rust-minor group across 1 directory with 25 updates by @dependabot[bot] in https://github.com/ruffle-rs/ruffle-android/pull/920\n* Bump version number by @RuffleBuild in https://github.com/ruffle-rs/ruffle-android/pull/923\n\n\n**Full Changelog**: https://github.com/ruffle-rs/ruffle-android/compare/0.261123...0.261130"
+      "version": "0.261207",
+      "releaseDate": "2026-12-07T12:40:57Z",
+      "sourceUrl": "https://github.com/ruffle-rs/ruffle-android/releases/tag/0.261207",
+      "releaseNotes": "## What's Changed\n* chore: Bump the gradle-minor group with 3 updates by @dependabot[bot] in https://github.com/ruffle-rs/ruffle-android/pull/926\n* chore: Bump the rust-minor group with 19 updates by @dependabot[bot] in https://github.com/ruffle-rs/ruffle-android/pull/927\n* chore: Bump the ruffle group across 1 directory with 9 updates by @dependabot[bot] in https://github.com/ruffle-rs/ruffle-android/pull/928\n* Bump version number by @RuffleBuild in https://github.com/ruffle-rs/ruffle-android/pull/929\n\n\n**Full Changelog**: https://github.com/ruffle-rs/ruffle-android/compare/0.261130...0.261207",
+      "downloadUrl": "https://github.com/ruffle-rs/ruffle-android/releases/download/0.261207/app-arm64-v8a-release.apk",
+      "devDownloadUrl": "https://github.com/ruffle-rs/ruffle-android/releases/download/0.261207/app-arm64-v8a-release.apk",
+      "devReleaseNotes": "## What's Changed\n* chore: Bump the gradle-minor group with 3 updates by @dependabot[bot] in https://github.com/ruffle-rs/ruffle-android/pull/926\n* chore: Bump the rust-minor group with 19 updates by @dependabot[bot] in https://github.com/ruffle-rs/ruffle-android/pull/927\n* chore: Bump the ruffle group across 1 directory with 9 updates by @dependabot[bot] in https://github.com/ruffle-rs/ruffle-android/pull/928\n* Bump version number by @RuffleBuild in https://github.com/ruffle-rs/ruffle-android/pull/929\n\n\n**Full Changelog**: https://github.com/ruffle-rs/ruffle-android/compare/0.261130...0.261207"
     },
     "ruffle_pc": {
-      "version": "nightly-2026-12-07",
-      "releaseDate": "2026-12-07T00:08:47Z",
-      "sourceUrl": "https://github.com/ruffle-rs/ruffle/releases/tag/nightly-2026-12-07",
-      "releaseNotes": "## What's Changed\n* swf: Keep the last operand of the AVM2 debug op by @otsono in https://github.com/ruffle-rs/ruffle/pull/25468\n* tests: Correct drawing_api reference against Flash Player 32 by @cmdocmd in https://github.com/ruffle-rs/ruffle/pull/24987\n\n\n**Full Changelog**: https://github.com/ruffle-rs/ruffle/compare/nightly-2026-12-06...nightly-2026-12-07",
-      "devReleaseNotes": "## What's Changed\n* swf: Keep the last operand of the AVM2 debug op by @otsono in https://github.com/ruffle-rs/ruffle/pull/25468\n* tests: Correct drawing_api reference against Flash Player 32 by @cmdocmd in https://github.com/ruffle-rs/ruffle/pull/24987\n\n\n**Full Changelog**: https://github.com/ruffle-rs/ruffle/compare/nightly-2026-12-06...nightly-2026-12-07"
+      "version": "nightly-2026-12-08",
+      "releaseDate": "2026-12-08T00:10:17Z",
+      "sourceUrl": "https://github.com/ruffle-rs/ruffle/releases/tag/nightly-2026-12-08",
+      "releaseNotes": "## What's Changed\n* chore: Bump pin-project-lite and serde_json versions by @torokati44 in https://github.com/ruffle-rs/ruffle/pull/25522\n* docs: Fix example commit message in CONTRIBUTING.md by @n-raine in https://github.com/ruffle-rs/ruffle/pull/25525\n* tests: Correct avm2_button reference against Flash Player 32 by @cmdocmd in https://github.com/ruffle-rs/ruffle/pull/24986\n* wgpu: Apply color matrix offsets to fully transparent pixels by @Redu667 in https://github.com/ruffle-rs/ruffle/pull/25047\n* build(deps): bump gloo-net from 0.7.0 to 0.8.0 by @dependabot[bot] in https://github.com/ruffle-rs/ruffle/pull/25534\n* build(deps): bump the cargo-minor group across 1 directory with 4 updates by @dependabot[bot] in https://github.com/ruffle-rs/ruffle/pull/25533\n* desktop: Bump egui to 0.37 by @torokati44 in https://github.com/ruffle-rs/ruffle/pull/24954\n* swf: Fix writing DefineBitsJPEG4 by @otsono in https://github.com/ruffle-rs/ruffle/pull/25466\n* build(deps-dev): bump the npm-minor group in /web with 6 updates by @dependabot[bot] in https://github.com/ruffle-rs/ruffle/pull/25535\n\n\n**Full Changelog**: https://github.com/ruffle-rs/ruffle/compare/nightly-2026-12-07...nightly-2026-12-08",
+      "devReleaseNotes": "## What's Changed\n* chore: Bump pin-project-lite and serde_json versions by @torokati44 in https://github.com/ruffle-rs/ruffle/pull/25522\n* docs: Fix example commit message in CONTRIBUTING.md by @n-raine in https://github.com/ruffle-rs/ruffle/pull/25525\n* tests: Correct avm2_button reference against Flash Player 32 by @cmdocmd in https://github.com/ruffle-rs/ruffle/pull/24986\n* wgpu: Apply color matrix offsets to fully transparent pixels by @Redu667 in https://github.com/ruffle-rs/ruffle/pull/25047\n* build(deps): bump gloo-net from 0.7.0 to 0.8.0 by @dependabot[bot] in https://github.com/ruffle-rs/ruffle/pull/25534\n* build(deps): bump the cargo-minor group across 1 directory with 4 updates by @dependabot[bot] in https://github.com/ruffle-rs/ruffle/pull/25533\n* desktop: Bump egui to 0.37 by @torokati44 in https://github.com/ruffle-rs/ruffle/pull/24954\n* swf: Fix writing DefineBitsJPEG4 by @otsono in https://github.com/ruffle-rs/ruffle/pull/25466\n* build(deps-dev): bump the npm-minor group in /web with 6 updates by @dependabot[bot] in https://github.com/ruffle-rs/ruffle/pull/25535\n\n\n**Full Changelog**: https://github.com/ruffle-rs/ruffle/compare/nightly-2026-12-07...nightly-2026-12-08"
     },
     "sameboy_core": {
       "version": "1.0.5",
@@ -1481,16 +1479,16 @@
       "releaseNotes": "Full Changelog: [Shadlix-shadPS4-2026-11-11-28257954df4d8c7f53e495f27b61ff12bb207032...7816b407700d6d83e266241cfdd24c61810c5afd](https://github.com/diegolix29/shadPS4/compare/Shadlix-shadPS4-2026-11-11-28257954df4d8c7f53e495f27b61ff12bb207032...7816b407700d6d83e266241cfdd24c61810c5afd)"
     },
     "shadps4_android": {
-      "version": "Pre-release-shadPS4-2026-12-05-9c7b73828ba60463ed0d81ce05f04aea9b60396c",
-      "releaseDate": "2026-12-05T18:00:21Z",
-      "sourceUrl": "https://github.com/shadps4-emu/shadPS4/releases/tag/Pre-release-shadPS4-2026-12-05-9c7b73828ba60463ed0d81ce05f04aea9b60396c",
-      "releaseNotes": "Full Changelog: [v.0.21.0...9c7b738](https://github.com/shadps4-emu/shadPS4/compare/v.0.21.0...9c7b73828ba60463ed0d81ce05f04aea9b60396c)",
-      "devReleaseNotes": "Full Changelog: [v.0.21.0...9c7b738](https://github.com/shadps4-emu/shadPS4/compare/v.0.21.0...9c7b73828ba60463ed0d81ce05f04aea9b60396c)"
+      "version": "Pre-release-shadPS4-2026-12-08-19331333115b8229803be9f4f1f2842115d1ce75",
+      "releaseDate": "2026-12-08T01:19:12Z",
+      "sourceUrl": "https://github.com/shadps4-emu/shadPS4/releases/tag/Pre-release-shadPS4-2026-12-08-19331333115b8229803be9f4f1f2842115d1ce75",
+      "releaseNotes": "Full Changelog: [v.0.21.0...1933133](https://github.com/shadps4-emu/shadPS4/compare/v.0.21.0...19331333115b8229803be9f4f1f2842115d1ce75)",
+      "devReleaseNotes": "Full Changelog: [v.0.21.0...1933133](https://github.com/shadps4-emu/shadPS4/compare/v.0.21.0...19331333115b8229803be9f4f1f2842115d1ce75)"
     },
     "shadps4_qtlauncher": {
-      "version": "shadPS4QtLauncher-2026-11-19-1c35b9b147a8e67474fba6500bdfc309bef6f8e1",
-      "releaseDate": "2026-11-19T13:36:38Z",
-      "sourceUrl": "https://github.com/shadps4-emu/shadps4-qtlauncher/releases/tag/shadPS4QtLauncher-2026-11-19-1c35b9b147a8e67474fba6500bdfc309bef6f8e1",
+      "version": "shadPS4QtLauncher-2026-12-07-cd9bd5141fc06911617f4a4dfb9dd641f06875b4",
+      "releaseDate": "2026-12-07T09:34:33Z",
+      "sourceUrl": "https://github.com/shadps4-emu/shadps4-qtlauncher/releases/tag/shadPS4QtLauncher-2026-12-07-cd9bd5141fc06911617f4a4dfb9dd641f06875b4",
       "releaseNotes": "Auto-generated release for the latest commit to main.",
       "devReleaseNotes": "Auto-generated release for the latest commit to main."
     },
@@ -1561,10 +1559,10 @@
       "releaseNotes": "A new major release of Stella is now available; first time in over two years!  Here are some of the changes:\r\n\r\n  * Enhanced ROM launcher to allow multiple images per ROM.\r\n\r\n  * Made heaps of additional images available for the ROM launcher.\r\n\r\n  * Added searching by filename for ROM launcher images.\r\n\r\n  * Added option to start random ROM.\r\n\r\n  * Added automatically enabled phosphor modes.\r\n\r\n  * Enhanced Game Properties dialog for multigame ROMs.\r\n\r\n  * Added 2nd UI theme and hotkey for toggling UI theme.\r\n\r\n  * Added bezel support (incl. Sinden Lightgun).\r\n\r\n  * Added optional type format detection based on colors used.\r\n\r\n  * Added Joy2B+ controller support.\r\n\r\n  * Added auto detection for QuadTari attached controllers.\r\n\r\n  * Enhanced Kid Vid support to play tape audio.\r\n\r\n  * Added port selection, used for controller default mapping.\r\n\r\n  * Added missing PlusROM support for E7 bankswitching.\r\n\r\n  * Enhanced movie cart (MVC) support.\r\n\r\n  * Accelerated emulation up to ~15% (ARM).\r\n\r\n  * Added limited GameLine Master Module bankswitching support.\r\n\r\n  * Added 03E0 bankswitching for Brazilian Parker Bros ROMs.\r\n\r\n  * Added WF8 bankswitching used by some certain Coleco white carts.\r\n\r\n  * Added JANE bankswitching used by Coleco's Tarzan prototype.\r\n\r\n  * Added ELF mapper for Mattress Monkeys.\r\n\r\n  * Added BUS bankswitching support for some older demos.\r\n\r\n  * Fixed broken 7800 pause key support.\r\n\r\n  * Added developer option for random hotspot peek values.\r\n\r\n  * Added user defined CPU cycle timers to debugger.\r\n\r\n  * Removed 'launcherroms' option, since it was causing some issues.\r\n\r\n  * Codebase now uses C++20 features, which means a minimum of gcc-11\r\n    or clang-10 for Linux/Mac, and Visual Studio 2022 for Windows.\r\n\r\n-Have fun!"
     },
     "supermodel_pc": {
-      "version": "0.4-20261206-git-7411eef",
-      "releaseDate": "2026-12-06T11:29:09Z",
-      "sourceUrl": "https://github.com/trzy/Supermodel/releases/tag/v0.4-20261206-git-7411eef",
-      "releaseNotes": "Automated release with builds for Windows, Linux, and macOS.\n\n**Full Changelog**: https://github.com/trzy/Supermodel/compare/v0.4-20261206-git-0bb5b8f...v0.4-20261206-git-7411eef"
+      "version": "0.4-20261207-git-69d6d73",
+      "releaseDate": "2026-12-07T19:49:38Z",
+      "sourceUrl": "https://github.com/trzy/Supermodel/releases/tag/v0.4-20261207-git-69d6d73",
+      "releaseNotes": "Automated release with builds for Windows, Linux, and macOS.\n\n**Full Changelog**: https://github.com/trzy/Supermodel/compare/v0.4-20261206-git-7411eef...v0.4-20261207-git-69d6d73"
     },
     "supermodel_ponmi": {
       "version": "20260730",
@@ -1573,11 +1571,11 @@
       "releaseNotes": "Merge 24d2ffcfc7f14229337f05f4920fe26b56633d9d"
     },
     "supersnes9x_pc": {
-      "version": "nightly-2026-12-06",
-      "releaseDate": "2026-12-06T12:08:18Z",
+      "version": "nightly-2026-12-07",
+      "releaseDate": "2026-12-07T14:50:20Z",
       "sourceUrl": "https://github.com/shanytc/snes9x/releases/tag/nightly",
-      "releaseNotes": "Automated build of `master` at c4cd0033b61d078729b90d8707c17b68791a899d.\n\nThese are untested snapshots and may be broken. For stable builds use the [latest release](https://github.com/shanytc/snes9x/releases/latest).\n\n**GUIs** (`super-snes9x-nightly-*`): Windows: unzip and run. Linux: `chmod +x` the AppImage. macOS: the app is universal (Intel + Apple Silicon) and self-signed, so after copying it run `xattr -dr com.apple.quarantine super-snes9x-qt.app`.\n\n**libretro cores** (`supersnes9x_libretro-nightly-*`): unzip the core and its `.info` file into RetroArch's cores directory. The macOS core is a universal x86_64 + arm64 binary.",
-      "devReleaseNotes": "Automated build of `master` at c4cd0033b61d078729b90d8707c17b68791a899d.\n\nThese are untested snapshots and may be broken. For stable builds use the [latest release](https://github.com/shanytc/snes9x/releases/latest).\n\n**GUIs** (`super-snes9x-nightly-*`): Windows: unzip and run. Linux: `chmod +x` the AppImage. macOS: the app is universal (Intel + Apple Silicon) and self-signed, so after copying it run `xattr -dr com.apple.quarantine super-snes9x-qt.app`.\n\n**libretro cores** (`supersnes9x_libretro-nightly-*`): unzip the core and its `.info` file into RetroArch's cores directory. The macOS core is a universal x86_64 + arm64 binary."
+      "releaseNotes": "Automated build of `master` at 42f0f4f8cb7ae8348376a46ba3bb07428096dafb.\n\nThese are untested snapshots and may be broken. For stable builds use the [latest release](https://github.com/shanytc/snes9x/releases/latest).\n\n**GUIs** (`super-snes9x-nightly-*`): Windows: unzip and run. Linux: `chmod +x` the AppImage. macOS: the app is universal (Intel + Apple Silicon) and self-signed, so after copying it run `xattr -dr com.apple.quarantine super-snes9x-qt.app`.\n\n**libretro cores** (`supersnes9x_libretro-nightly-*`): unzip the core and its `.info` file into RetroArch's cores directory. The macOS core is a universal x86_64 + arm64 binary.",
+      "devReleaseNotes": "Automated build of `master` at 42f0f4f8cb7ae8348376a46ba3bb07428096dafb.\n\nThese are untested snapshots and may be broken. For stable builds use the [latest release](https://github.com/shanytc/snes9x/releases/latest).\n\n**GUIs** (`super-snes9x-nightly-*`): Windows: unzip and run. Linux: `chmod +x` the AppImage. macOS: the app is universal (Intel + Apple Silicon) and self-signed, so after copying it run `xattr -dr com.apple.quarantine super-snes9x-qt.app`.\n\n**libretro cores** (`supersnes9x_libretro-nightly-*`): unzip the core and its `.info` file into RetroArch's cores directory. The macOS core is a universal x86_64 + arm64 binary."
     },
     "swiff": {
       "version": "1.5.0",
@@ -1645,11 +1643,11 @@
       "releaseNotes": "Qualcomm Driver v886.6 for Adreno A7xx (android 13 or newer)\r\nCredits to OnickerMeow and Hugo"
     },
     "vamiga_mac": {
-      "version": "6.0b1",
-      "releaseDate": "2026-12-02T13:33:35Z",
-      "sourceUrl": "https://github.com/dirkwhoffmann/vAmiga/releases/tag/v6.0b1",
-      "releaseNotes": "This release incorporates the reworked Moira CPU core, significantly expanding the range of emulated processors and supported Amiga models. In addition to the A500, A1000, A2000, A500+, and A1200, vAmiga can now emulate the A600, A3000, and A4000.\r\n\r\nA new **Summary** panel in Settings provides an overview of the current configuration and makes it easy to switch between predefined Amiga models.",
-      "devReleaseNotes": "This release incorporates the reworked Moira CPU core, significantly expanding the range of emulated processors and supported Amiga models. In addition to the A500, A1000, A2000, A500+, and A1200, vAmiga can now emulate the A600, A3000, and A4000.\r\n\r\nA new **Summary** panel in Settings provides an overview of the current configuration and makes it easy to switch between predefined Amiga models."
+      "version": "6.0b2",
+      "releaseDate": "2026-12-07T16:13:17Z",
+      "sourceUrl": "https://github.com/dirkwhoffmann/vAmiga/releases/tag/v6.0b2",
+      "releaseNotes": "**Enhancements:**\r\n- Added native hard drive controller support for models equipped with one (A600, A1200, A3000, A4000).\r\n \r\n**Bug fixes:**\r\n- Fixed several minor GUI glitches in the settings panels.\r\n- Fixed an issue preventing the `GAMMA_IN` and `GAMMA_OUT` monitor settings from taking effect.\r\n- Fixed an issue that caused the hard drive controller on the A3000 and A4000 to fail when no motherboard RAM was installed.",
+      "devReleaseNotes": "**Enhancements:**\r\n- Added native hard drive controller support for models equipped with one (A600, A1200, A3000, A4000).\r\n \r\n**Bug fixes:**\r\n- Fixed several minor GUI glitches in the settings panels.\r\n- Fixed an issue preventing the `GAMMA_IN` and `GAMMA_OUT` monitor settings from taking effect.\r\n- Fixed an issue that caused the hard drive controller on the A3000 and A4000 to fail when no motherboard RAM was installed."
     },
     "vavi_appleii": {
       "version": "1.1.1",
@@ -1670,9 +1668,9 @@
       "releaseNotes": "VCC release version vcc-2.1.9.3"
     },
     "vice_pc": {
-      "version": "r46514",
-      "releaseDate": "2026-12-06T19:02:17Z",
-      "sourceUrl": "https://github.com/VICE-Team/svn-mirror/releases/tag/r46514"
+      "version": "r46519",
+      "releaseDate": "2026-12-07T19:34:21Z",
+      "sourceUrl": "https://github.com/VICE-Team/svn-mirror/releases/tag/r46519"
     },
     "vircon32": {
       "version": "emulator-v26.11.05",
@@ -1708,9 +1706,9 @@
     },
     "vita3k_pc": {
       "version": "continuous",
-      "releaseDate": "2026-12-06T23:39:13Z",
+      "releaseDate": "2026-12-07T15:09:33Z",
       "sourceUrl": "https://github.com/Vita3K/Vita3K/releases/tag/continuous",
-      "releaseNotes": "Corresponding commit: 825a2ff275e968c81906624f8ab559b622dfafcd\nVita3K Build: 4541",
+      "releaseNotes": "Corresponding commit: 418c5bb0622f4e86fa7187699df42fa2bdd7517f\nVita3K Build: 4545",
       "downloadUrl": "https://github.com/Vita3K/Vita3K/releases/download/continuous/android-latest.apk"
     },
     "vita3k_plus": {
@@ -1795,10 +1793,10 @@
       "downloadUrl": "https://github.com/Ashnar2602/X360-Mobile---OFFICIAL/releases/download/v0.6.6%2B1c45825e5.11658/x360-companion-0.1.0.apk"
     },
     "xbased_pc": {
-      "version": "1.2.35",
-      "releaseDate": "2026-12-07T01:23:29Z",
-      "sourceUrl": "https://github.com/crazyriddler/xbased/releases/tag/v1.2.35",
-      "releaseNotes": "## 1.2.35 (2026-12)\n\n### Fixes\n- The hybrid shader mode now works on every GPU. On AMD drivers without\n  graphics pipeline libraries, and on the Xbox, it had no interpreters to\n  draw with while a new shader was built, so objects went missing for a\n  moment and some games stuttered the first time through an area. Its\n  interpreters are now built there as whole pipelines, the way Dolphin's\n  ubershaders work, ready before the games need them. Every install\n  switches to hybrid once more, and a mode chosen after that stays.\n- Shaders built just before loading a savestate, restarting a game or\n  quitting xbased were lost, since the cache was written at most once a\n  minute. They're now kept for next time.\n\n### Xbox Series X|S\n- A horizontal line tore across the picture in I-Ninja, Jet Set Radio\n  Future, Project Gotham Racing 2 and other games on TVs without variable\n  refresh (#610). V-Sync is now always on, showing the newest whole frame\n  at each refresh without making the emulator wait for it, so it adds no\n  input lag.\n- The console's display runs at a slightly different rate on each\n  launch, down to 58.4 Hz, and on the slower ones the emulated display\n  drifted off it and dropped a frame every half second or so. With\n  variable refresh allowed, the console's occasional half-refresh shifts\n  could also throw it off. It now stays on the console's refresh every\n  time.\n- Hybrid is the only shader mode, so Settings has no choice for it.\n- No screenshot shortcut (the console's Share button takes its own\n  captures), no mute in background (the console handles an app's sound\n  when it's behind) and no import from xemu's disk.\n- A save copied from Memory goes to a folder you pick in the dashboard's\n  browser, a USB drive's for example, instead of the app's own exports\n  folder that nothing else could open."
+      "version": "1.2.36",
+      "releaseDate": "2026-12-07T13:01:55Z",
+      "sourceUrl": "https://github.com/crazyriddler/xbased/releases/tag/v1.2.36",
+      "releaseNotes": "## 1.2.36 (2026-12)\n\n### New\n- Quit from a game, in Settings > Interface, has a third choice, Both\n  (#587). The game menu then ends with Quit to dashboard and Quit xbased.\n- Closing xbased asks first, with No picked, from the dashboard's Exit\n  and from the game menu's Quit xbased alike (#587). Ask before closing\n  xbased, in the same place, turns the question off.\n- Time played, last played, favorites, hidden games and the names you\n  gave your games are now kept in playtime.txt beside xbased.ini, where\n  they're easy to find and back up (#587). They used to be in the covers\n  folder, and the old file moves over by itself.\n- A test mode in the controller settings (#475). Hold L3 and R3 for two\n  seconds and whatever you press lights up on the controller, without\n  moving anything or changing a binding. Hold them again to leave it.\n\n### Fixes\n- The light that comes in with the passing train in Splinter Cell:\n  Pandora Tomorrow's Paris tunnel shone through the walls instead of the\n  windows (#540). The game copies the train light's shadow map into small\n  images and reads them back as depth, and xbased found no depth there,\n  so nothing blocked the light. Those copies now block it as on a\n  console.\n- With Aspect ratio on Auto, a game with a widescreen patch on, such as\n  Bloody Roar Extreme or Rayman 3's PAL version, came out squeezed into a\n  4:3 box (#532). Those games still tell the console they're 4:3. Auto\n  now shows them at 16:9 while the patch is on.\n- On Linux, a game kept as a folder whose DEFAULT.XBE is in capitals\n  didn't show in Games, and adding it said it was already there (#594).\n\n### Xbox Series X|S\n- Project Zero's movies were black, with only the game's subtitles over\n  them (#613). The console's graphics driver blended them by the whole\n  constant colour where the game asked for its alpha alone."
     },
     "xemu": {
       "version": "0.8.132",
@@ -1820,10 +1818,10 @@
       "releaseNotes": "### Changes\n\n- [GPU] Copy full resolve readback when the CPU first touches it (`47c5fe5`)\n- [GPU] Copy full resolve readback at the guest's sync points (`6aba857`)\n- [GPU] Copy memexport readback at the guest's sync points (`57c6578`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/7247cf8...47c5fe5"
     },
     "xenia_edge_pc": {
-      "version": "20261206.2",
-      "releaseDate": "2026-12-06T15:26:58Z",
-      "sourceUrl": "https://github.com/has207/xenia-edge/releases/tag/20261206.2",
-      "releaseNotes": "### Changes\n\n- [GPU] Read back the center sample of scaled resolves by default (`9e0c1df`)\n- [GPU] Load textures over resolves of another pixel size at 1x (`ca881e5`)\n- [GPU] Load packed-block textures over scaled resolves at 1x (`b6ad8ca`)\n\n**Full changelog**: https://github.com/has207/xenia-edge/compare/20261206.1...20261206.2"
+      "version": "20261207.1",
+      "releaseDate": "2026-12-07T12:36:07Z",
+      "sourceUrl": "https://github.com/has207/xenia-edge/releases/tag/20261207.1",
+      "releaseNotes": "### Changes\n\n- [Tools] Add gpugen suites for control flow and fetch gradients (`4270936`)\n- [GPU] Take Xenos control flow decisions per vector with subgroup votes (`eb6c4d4`)\n- [Vulkan] Fix the PWL gamma ramp's image format under Slang (`36690d4`)\n\n**Full changelog**: https://github.com/has207/xenia-edge/compare/20261207.0...20261207.1"
     },
     "xenia_manager": {
       "version": "5.0.1",
