@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T04:30:29Z",
+  "generatedAt": "2026-12-14T03:47:22Z",
   "selection": "greatest published_at across configured GitHub release channels",
   "entries": {
     "86box_pc": {
@@ -87,11 +87,11 @@
       "downloadUrl": "https://github.com/ARMSX2/ARMSX3/releases/download/1.8.2/ARMSX3-1.8.2-a11-armv8.2-sdk30.apk"
     },
     "azahar": {
-      "version": "2127.1",
-      "releaseDate": "2026-11-29T21:38:39Z",
-      "sourceUrl": "https://github.com/azahar-emu/azahar/releases/tag/2127.1",
-      "releaseNotes": "Azahar 2127.1 is a minor release for the 2127 branch which primarily focuses on addressing performance and stability regressions.\r\nSee the changelog below for details.\r\n\r\n---\r\n\r\n> [!NOTE] \r\n> Azahar 2127.0 invalidates any existing generated shader cache.\r\n> Because of this, performance may temporarily be impared after updating from 2126.2 or earlier.\r\n> Performance will improve again after playing for a while.\r\n\r\n---\r\n\r\n# Azahar 2127.1 Changelog\r\n\r\n# All\r\n\r\n- Previous issues present when using the Anime4K texture filter with the Vulkan renderer have now been fixed, and because of this, Anime4K is now selectable again when using the Vulkan renderer. | @PabloMK7 #2893\r\n- Addressed a performance regression caused by broken surface recycling first introduced in 2126.1, which primarily resulted in reduced performance when using the OpenGL renderer. | @PabloMK7 #2889\r\n- Addressed a performance issue in the Vulkan renderer when Skip Duplicate Frames is enabled. | @PabloMK7 #2850\r\n- Fixed an issue where a couple of debug settings weren't being properly loaded from the settings file. | @Davey-Hughes #2846\r\n- Fixed an issue where DLC wouldn't work correctly if used with a ROM bundle which had been \"inserted\" into the emulated 3DS's game cartridge slot. | @PabloMK7 #2882\r\n\r\n# Desktop\r\n\r\n- Fixed an issue first seen in 2126.0 where several command line options wouldn't work correctly when provided in their long forms. | @Davey-Hughes #2798, @PabloMK7 #2887\r\n- Fixed an issue which could cause phantom inputs on the emulated touchscreen when certain hotkeys were used. | @DavidRGriswold #2909\r\n\r\n# Android\r\n\r\n- Fixed an issue where the initially generated touch overlay layout after a fresh install could be built with an incorrect screen area measurement, resulting in buttons sometimes being placed partially off-screen. | @OpenSauce04 #2878 \r\n- Fixed an app crash which could sometimes occur after putting Azahar in the background and then re-opening it. | @OpenSauce04 #2880\r\n- Fixed the intended default value for a setting not being correctly reflected in Azahar's C++ code. | @OpenSauce04 #2895\r\n  - Because of recent changes to how Azahar's settings are handled on Android, this likely doesn't change anything on the user's end, and is mostly a correctness fix.\r\n\r\n# libretro\r\n\r\n- Fixed an issue which could prevent certain libretro frontends from correctly unloading Azahar's core. | @sunlollyking #2805\r\n- Fixed an issue which could prevent shader cache from working correctly when using the OpenGL renderer. | @PabloMK7 #2914\r\n- Fixed an issue where the libretro core could use Vulkan features which weren't enabled, triggering undefined behaviour. | @Davey-Hughes #2849",
-      "downloadUrl": "https://github.com/azahar-emu/azahar/releases/download/2127.1/azahar-android-vanilla-2127.1.apk"
+      "version": "2127.1.1",
+      "releaseDate": "2026-12-14T00:16:18Z",
+      "sourceUrl": "https://github.com/azahar-emu/azahar/releases/tag/2127.1.1",
+      "releaseNotes": "Azahar 2127.1.1 is an unscheduled fix release for the 2127 branch. It addresses an issue with the Disable Right Eye Rendering feature which prevented it from working correctly, and makes further adjustments to the same feature to improve compatibility with games which would previously experience issues when it was enabled.\r\n\r\nUsers are advised to update as soon as is convenient. See the changelog below for details.\r\n\r\n---\r\n\r\n# Azahar 2127.1.1 Changelog\r\n\r\n# All\r\n\r\n- Fixed a regression first seen in version 2127.0 which prevented the Disable Right Eye Rendering option from functioning correctly. | @PabloMK7 #2994 \r\n  - Users who previously had this feature enabled may have noticed a loss of performance after updating to a version with the regression present. This fix should now improve performance levels to those seen in previous versions.\r\n- The Disable Right Eye Rendering feature has been completely rewritten, now featuring broader game compatibility due to improved stability. | @PabloMK7 #2994",
+      "downloadUrl": "https://github.com/azahar-emu/azahar/releases/download/2127.1.1/azahar-android-vanilla-2127.1.1.apk"
     },
     "azahar_plus": {
       "version": "AZAHAR_PLUS_2127_1_A",
@@ -268,17 +268,17 @@
       "downloadUrl": "https://github.com/R-YaTian/DraStic_rev_i18n/releases/download/rev260701/DraStic_r2.6.0.4a_build109_universal_rev260701.apk"
     },
     "dsperate": {
-      "version": "4.5.0",
-      "releaseDate": "2026-12-10T04:15:09Z",
-      "sourceUrl": "https://github.com/beebono/DSperate/releases/tag/v4.5.0",
-      "releaseNotes": "# DSperate v4.5.0\n\nThis release adds the Lite profile: DSperate as the console and little else, for the longest battery and the shortest menus. It is what the new OSperate Lite image runs, and any build can turn it on. Alongside it, the GPU 3D raster gains the DS's own edge anti-aliasing at 1x, and RESET and POWER CYCLE in the pause menu now always mean the same two things.\n\n## New\n\n- **The Lite profile** (`profile = lite` under `[ui]`, or `--lite`): no save states, cheats, screenshots, fast forward, frameskip, speed or limiter choices, autosave, fast boot, panel effects, picture-in-picture or dominant layouts, hardware audio filter, analog-stick codes, RetroAchievements or choice of save-file type, and no hotkeys except the pause menu's. Wi-Fi and local wireless stay. The settings a profile takes away are held at their plain values whatever the ini says, and the menus show only the rows that are left. `pause_menu = false` under `[ui]` removes the pause menu as well.\n  - Lite defaults to the GPU 3D raster at 1x with `aa = ds`. On the RG DS+, that used 10% to 40% less CPU time than the software raster in New Super Mario Bros., Golden Sun: Dark Dawn and Spirit Tracks, and was the only one of the two to hold full speed in all three.\n- **`video.aa = ds`** (`--aa-ds`): on the Vulkan raster at 1x, polygon edges are blended the way the DS does it, from each edge pixel's coverage, in place of 4x MSAA. Above 1x and on the OpenGL ES raster it behaves as `aa = true`. The settings menu's anti-aliasing row now has three positions.\n- **Build options**: `-DDSPERATE_LITE=ON` builds the SDL frontend as the Lite profile alone, leaving out the code for what it turns off. `-DDSPERATE_DSI_FONTS=OFF` (the default with `DSPERATE_LITE`) leaves out DSperate's own DSi system fonts, 2 MB: the menus are then ASCII and English only, and DSiWare started without a NAND has no system font unless `paths.dsi_font` names one. Both together take an x86-64 build from 8.1 MB to 5.4 MB. Neither changes the PGO fingerprint.\n\n## Changes\n\n- **RESET always restarts the running game**, including one picked from the game list; it used to go back to the list. **POWER CYCLE always goes back to the console's menu.** Where the console rows are off (`loader.console = off`), a POWER CYCLE row appears once a game has been picked from the list and restarts DSperate as it was started, so the way back to the list is kept.\n\n## Performance\n\n- **PGO profiles** are those of v4.4.2. The frontend is never part of the training, and the options above change only the frontend and one cold core file. Four functions of the GPU raster's per-frame path changed with the edge blend and are built without a profile until the next refresh.\n\n## Known issues\n\n- `video.aa = ds` has been compared with the software raster and 4x MSAA by eye and by blended-pixel counts on two games; it has not been through the DeSmuME reference comparison.\n- In the DSi Sound app, frames drawn by the recompiler and by the interpreter differ once the app itself is on screen (carried over from v4.0.2).\n- Kodawari Saihai Simulation: Ochanoma Pro Yakyuu DS (Japan, the 2009 release) stops at its \"initialise the card?\" dialog, which ignores input. melonDS does the same. The 2010 edition is not affected.\n- Two handhelds linked through a home router's Wi-Fi may hold only about 52 fps in local wireless; a direct hotspot or a USB-C link between them holds full speed.\n- The Wi-Fi page does not list hidden networks or join sign-in (802.1X) networks, and WPA3-only networks are untested.\n\n## Downloads\n\nAs in v4.0.0: builds for `linux-aarch64`, `linux-armv7` and `linux-x86_64`. Each comes as a plain tarball (dynamically linked and stripped: the one to package) and a `-static` one (libstdc++ and libgcc inside, debug symbols kept). These are the full build; the Lite profile is a setting in them.\n\nGames run without BIOS or firmware dumps: DSperate has a built-in FreeBIOS and generates a firmware. A set dumped from your own DS unlocks the…"
+      "version": "4.6.0",
+      "releaseDate": "2026-12-13T20:41:33Z",
+      "sourceUrl": "https://github.com/beebono/DSperate/releases/tag/v4.6.0",
+      "releaseNotes": "# DSperate v4.6.0\n\nThis release makes layouts stay where you put them, lets a game's own settings be cleared from the menu, and gives games that stay awake with the lid closed two minutes to play on in the dark. Most of the rest is CPU time taken off each frame: audio now goes straight to ALSA, and the GPU raster, the present and the recompiler each do less work per frame.\n\n## New\n\n- **LAYOUT FROM STATES** (`video.state_layout`, on the Layout page; on by default, as before): turned off, loading a save state keeps the layout in use instead of bringing back the one the state was saved with. This covers autoload as well as loading from the menu or a hotkey. (#53)\n- **CLEAR THIS GAME'S SETTINGS**, under SAVE TO on the Options page: press A, then A again to confirm. It deletes the game's own settings files (`games/<game code>.ini` and `games/<rom name>.ini`), and everything they set goes back to the global settings straight away, or at the next launch for settings that need a restart. A game's own settings still take priority over the global ones; this is the way back to the global ones.\n- **Closing the lid on a game that stays awake** no longer suspends the handheld after 3 seconds. Both backlights turn off, the controls still reach the game, and the handheld suspends 2 minutes after the game last responded to a button with a sound. A game that goes to sleep when the lid closes still suspends at once, and the power key still suspends after 3 seconds.\n\n## Changes\n\n- **The layout hotkeys** (cycle layout, swap screens, PiP corner) now save to the file the menu's SAVE TO row names, like any menu change. They always used to write the game's own file, so a layout changed by hotkey could not be overridden from the global settings. With SAVE TO on GLOBAL, its default, the hotkeys now change the global layout. (#53)\n\n## Fixes\n\n- **The 3D upscale (`gpu3d_scale`) now applies to games that fog the empty background.** Such frames were shown at 1x whatever the setting. Assassin's Creed II: Discovery does this on every gameplay frame.\n\n## Performance\n\nMeasured on the RG DS Plus, in CPU time per frame:\n\n- **Audio is written straight to ALSA** from the emulation thread, when the audio driver is ALSA. SDL's ALSA driver woke up about 875 times a second to check the device. 0.9 to 1.6 ms less across all threads. `DS_AUDIO_SDL=1` goes back to SDL's audio device.\n- **The 2D line workers** wait for less time before they sleep: 0.4 to 0.6 ms less in most scenes, 1.7 ms in Golden Sun: Dark Dawn.\n- **The Vulkan 3D raster** no longer reads back from its own upload buffer. Its submit step went from 0.43 to 0.16 ms.\n- **The recompiler** works out the cost of a jump's refill when it translates a block, not on every jump: about 0.2 ms on the emulation thread, 0.6 ms in Spirit Tracks.\n- **The 3D geometry stage** transforms each vertex of a recorded frame once instead of once per polygon.\n- **With two windows** (`--dual-window`), each window's Vulkan present uploads only the screen it shows, not both.\n- **PGO profiles** are refreshed for this release: all five, for GCC 13.3 (the default), 12.4, 10.5 and 15.1 on aarch64, and the A30 toolchain on armv7.\n\n## For packagers\n\n- Builds that use a committed PGO profile must not pass `-DDSPERATE_TUNE`. The tuning flags are part of the profile's fingerprint, and the profiles are trained without them. In our tests `-mcpu=cortex-a55` brought no gain, or a small loss in some games. (#54)\n\n## Known issues\n\n- `video.aa = ds` has been compared with the software raster and 4x MSAA by eye and by blended-pixel counts on two games; it has not been through the DeSmuME reference comparison.\n- In the DSi Sound app, frames drawn by the recompiler and by the interpreter differ once the app itself is on screen (carried over from v4.0.2).\n- Kodawari Saihai Simulation: Ochanoma Pro Yakyuu DS (Japan, the 2009 release) stops at its \"initialise the card?\" dialog, which ignores input. melonDS does the same. The 2010 edition is not affected.\n-…"
     },
     "duckstation": {
       "version": "preview",
-      "releaseDate": "2026-12-13T02:46:29Z",
+      "releaseDate": "2026-12-13T09:48:34Z",
       "sourceUrl": "https://github.com/stenzek/duckstation/releases/tag/preview",
-      "releaseNotes": "## Commits\n- ff5e51b: Atualização Português do Brasil (#3843) (Anderson Cardoso) [#3843](https://github.com/stenzek/duckstation/pull/3843)",
-      "devReleaseNotes": "## Commits\n- ff5e51b: Atualização Português do Brasil (#3843) (Anderson Cardoso) [#3843](https://github.com/stenzek/duckstation/pull/3843)"
+      "releaseNotes": "## Commits\n- Fix per-game hardcore mode enabled ([Stenzek](https://github.com/stenzek/duckstation/commit/5015088522d56f1c280b80bfc43890fac0f34a3f))\n- Add more overclock preset values ([Stenzek](https://github.com/stenzek/duckstation/commit/ff25cd12b5ac4ba22874d2b6d9fc0b904bedda50))",
+      "devReleaseNotes": "## Commits\n- Fix per-game hardcore mode enabled ([Stenzek](https://github.com/stenzek/duckstation/commit/5015088522d56f1c280b80bfc43890fac0f34a3f))\n- Add more overclock preset values ([Stenzek](https://github.com/stenzek/duckstation/commit/ff25cd12b5ac4ba22874d2b6d9fc0b904bedda50))"
     },
     "duckstation_gpl": {
       "version": "preview",
@@ -349,15 +349,15 @@
     },
     "fbneo_core": {
       "version": "latest",
-      "releaseDate": "2026-12-13T02:13:24Z",
+      "releaseDate": "2026-12-13T21:34:48Z",
       "sourceUrl": "https://github.com/finalburnneo/FBNeo/releases/tag/latest",
-      "releaseNotes": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• model2, set refresh rate before initting things - fixes wrong pitch in Daytona & etc (dinkc64)\n• add Fearless Pinocchio, Super Kids, Majiang Zhengba (dinkc64)"
+      "releaseNotes": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• cd_img: move those functions (barbudreadmon)"
     },
     "fbneo_neogeo": {
       "version": "latest",
-      "releaseDate": "2026-12-13T02:13:24Z",
+      "releaseDate": "2026-12-13T21:34:48Z",
       "sourceUrl": "https://github.com/finalburnneo/FBNeo/releases/tag/latest",
-      "releaseNotes": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• model2, set refresh rate before initting things - fixes wrong pitch in Daytona & etc (dinkc64)\n• add Fearless Pinocchio, Super Kids, Majiang Zhengba (dinkc64)"
+      "releaseNotes": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• cd_img: move those functions (barbudreadmon)"
     },
     "fceux_pc": {
       "version": "2.8.1",
@@ -548,10 +548,13 @@
       "devReleaseNotes": "## Iron Lemon v0.3.1\n\nA small update: the **Lemon-Ade 0.0.10** driver, and fixes from your reports. This is a preview release; Lemon stays the main app.\n\n### Driver\n**Lemon-Ade v0.0.10** is now bundled, with seven Mesa fixes for Adreno 8xx in shader compilation and rendering. On Adreno 8xx, if you had the bundled v0.0.9 selected, Iron Lemon moves you to v0.0.10.\n\n### Fixed\n- **Sound stopped after starting a few games in a row**, and some games then crashed. Iron Lemon never closed its audio streams, so after a handful of launches without closing the app Android refused to open new ones. Audio also gets its low-latency path back after the first game.\n- Dialogs in landscape: long content no longer pushes the buttons off the screen.\n- Editing the on-screen controls in game shows them even while a controller is connected.\n- A controller you connect or disconnect now reaches every part of the game that listens for it.\n\n### Install\nAndroid 11 or newer, arm64. Signed with Lemon's key: it updates in place and keeps your data.\n`IronLemon-v0.3.1-standard.apk` (Iron Lemon) · `IronLemon-Spoofed-v0.3.1-spoofed.apk` (Iron Lemon Spoofed)\n\nCommunity: [Discord](https://discord.com/invite/PEE7Q5TVM5) · Made by **Team Lemon**: Ghael, Seak, Sidgey, BitRanger and rcssf."
     },
     "j2me_loader": {
-      "version": "1.9.1",
-      "releaseDate": "2026-11-29T16:27:02Z",
-      "sourceUrl": "https://github.com/nikita36078/J2ME-Loader/releases/tag/1.9.1",
-      "downloadUrl": "https://github.com/nikita36078/J2ME-Loader/releases/download/1.9.1/J2ME_Loader-1.9.1-open-release.apk"
+      "version": "continuous",
+      "releaseDate": "2026-12-13T20:38:09Z",
+      "sourceUrl": "https://github.com/nikita36078/J2ME-Loader/releases/tag/continuous",
+      "releaseNotes": "Automated builds from the latest commits on master.",
+      "downloadUrl": "https://github.com/nikita36078/J2ME-Loader/releases/download/continuous/J2ME_Loader-1.9.1-dev-2058-release.apk",
+      "devDownloadUrl": "https://github.com/nikita36078/J2ME-Loader/releases/download/continuous/J2ME_Loader-1.9.1-dev-2058-release.apk",
+      "devReleaseNotes": "Automated builds from the latest commits on master."
     },
     "jgenesis_pc": {
       "version": "0.15.1",
@@ -1123,12 +1126,12 @@
     },
     "nesd": {
       "version": "nightly",
-      "releaseDate": "2026-12-11T16:55:54Z",
+      "releaseDate": "2026-12-13T19:52:10Z",
       "sourceUrl": "https://github.com/jpjonte/NESd/releases/tag/nightly",
-      "releaseNotes": "### Added\n- Bindable Next Frame action\n- Android: Touch controls vibrate on press, enabled by default\n- Games can be marked as favorite, showing up first in the main menu\n- Added setting to remove the sprite limit\n- Desktop and web: Drop a ROM onto the window to open it\n- Added support for Waixing MMC3 (Mappers 74 and 192) and TQROM (Mapper 119)\n- Added support for BNROM / NINA-001 (Mapper 34) and BxROM with WRAM (Mapper 241)\n- The file picker can be sorted by name, last played or last modified\n- Added support for Bandai discrete boards (Mappers 70 and 152)\n- Added support for Nanjing FC-001 (Mapper 163)\n- Added support for Jaleco J87 (Mapper 87)\n- Settings export and import\n- Added support for CNROM with CHR-ROM copy protection (Mapper 185)\n\n### Changed\n- The website moved to https://nesd.app, and the web app to https://nesd.app/play/\n\n### Fixed\n- Opening an invalid ROM while a game is running no longer ends that game without saving\n- Fixed battery save RAM for Namco 163\n- Fixed colors in vertically flipped 8x16 sprites\n- DMA reads now handle bus conflicts like real hardware\n- Improved DMC DMA accuracy\n- DMC sample rate changes take effect at the same moment as on real hardware\n- Improved PPU read/write timing\n- Improved sprite rendering accuracy",
+      "releaseNotes": "### Added\n- Bindable Next Frame action\n- Android: Touch controls vibrate on press, enabled by default\n- Games can be marked as favorite, showing up first in the main menu\n- Added setting to remove the sprite limit\n- Desktop and web: Drop a ROM onto the window to open it\n- Added support for Waixing MMC3 (Mappers 74 and 192) and TQROM (Mapper 119)\n- Added support for BNROM / NINA-001 (Mapper 34) and BxROM with WRAM (Mapper 241)\n- The file picker can be sorted by name, last played or last modified\n- Added support for Bandai discrete boards (Mappers 70 and 152)\n- Added support for Nanjing FC-001 (Mapper 163)\n- Added support for Jaleco J87 (Mapper 87)\n- Settings export and import\n- Added support for CNROM with CHR-ROM copy protection (Mapper 185)\n- Added a performance graph page to the website\n\n### Changed\n- The website moved to https://nesd.app, and the web app to https://nesd.app/play/\n\n### Fixed\n- Opening an invalid ROM while a game is running no longer ends that game without saving\n- Fixed battery save RAM for Namco 163\n- Fixed colors in vertically flipped 8x16 sprites\n- DMA reads now handle bus conflicts like real hardware\n- Improved DMC DMA accuracy\n- DMC sample rate changes take effect at the same moment as on real hardware\n- Improved PPU read/write timing\n- Improved sprite rendering accuracy",
       "downloadUrl": "https://github.com/jpjonte/NESd/releases/download/nightly/nesd-dev.nightly.android.apk",
       "devDownloadUrl": "https://github.com/jpjonte/NESd/releases/download/nightly/nesd-dev.nightly.android.apk",
-      "devReleaseNotes": "### Added\n- Bindable Next Frame action\n- Android: Touch controls vibrate on press, enabled by default\n- Games can be marked as favorite, showing up first in the main menu\n- Added setting to remove the sprite limit\n- Desktop and web: Drop a ROM onto the window to open it\n- Added support for Waixing MMC3 (Mappers 74 and 192) and TQROM (Mapper 119)\n- Added support for BNROM / NINA-001 (Mapper 34) and BxROM with WRAM (Mapper 241)\n- The file picker can be sorted by name, last played or last modified\n- Added support for Bandai discrete boards (Mappers 70 and 152)\n- Added support for Nanjing FC-001 (Mapper 163)\n- Added support for Jaleco J87 (Mapper 87)\n- Settings export and import\n- Added support for CNROM with CHR-ROM copy protection (Mapper 185)\n\n### Changed\n- The website moved to https://nesd.app, and the web app to https://nesd.app/play/\n\n### Fixed\n- Opening an invalid ROM while a game is running no longer ends that game without saving\n- Fixed battery save RAM for Namco 163\n- Fixed colors in vertically flipped 8x16 sprites\n- DMA reads now handle bus conflicts like real hardware\n- Improved DMC DMA accuracy\n- DMC sample rate changes take effect at the same moment as on real hardware\n- Improved PPU read/write timing\n- Improved sprite rendering accuracy"
+      "devReleaseNotes": "### Added\n- Bindable Next Frame action\n- Android: Touch controls vibrate on press, enabled by default\n- Games can be marked as favorite, showing up first in the main menu\n- Added setting to remove the sprite limit\n- Desktop and web: Drop a ROM onto the window to open it\n- Added support for Waixing MMC3 (Mappers 74 and 192) and TQROM (Mapper 119)\n- Added support for BNROM / NINA-001 (Mapper 34) and BxROM with WRAM (Mapper 241)\n- The file picker can be sorted by name, last played or last modified\n- Added support for Bandai discrete boards (Mappers 70 and 152)\n- Added support for Nanjing FC-001 (Mapper 163)\n- Added support for Jaleco J87 (Mapper 87)\n- Settings export and import\n- Added support for CNROM with CHR-ROM copy protection (Mapper 185)\n- Added a performance graph page to the website\n\n### Changed\n- The website moved to https://nesd.app, and the web app to https://nesd.app/play/\n\n### Fixed\n- Opening an invalid ROM while a game is running no longer ends that game without saving\n- Fixed battery save RAM for Namco 163\n- Fixed colors in vertically flipped 8x16 sprites\n- DMA reads now handle bus conflicts like real hardware\n- Improved DMC DMA accuracy\n- DMC sample rate changes take effect at the same moment as on real hardware\n- Improved PPU read/write timing\n- Improved sprite rendering accuracy"
     },
     "nesoid": {
       "version": "2.5-4",
@@ -1279,17 +1282,17 @@
       "sourceUrl": "https://github.com/Rakashazi/emu-ex-plus-alpha/releases/tag/Pre-release"
     },
     "pcfxemu_pc": {
-      "version": "3.0d",
-      "releaseDate": "2026-12-12T12:48:55Z",
-      "sourceUrl": "https://github.com/gameblabla/pcfxemu/releases/tag/3.0d",
-      "releaseNotes": "Fixing many regressions with retail games :\r\n\r\n**Team Innocent**\r\n- HuC6271: honor Control bit 0 in async/RLE RAINBOW path (Team Innocent blanking)\r\n- core: fix empty KT_SIDE macro swallowing RAM_LPA update in non-PROFILE builds (this was causing those \"blank\" intervals in between dialogue)\r\n\r\n**Battle Heat**\r\nPretty nasty one that caused random drop outs in Battle Heat.\r\n\r\n- Ignore upper-halfword writes to 16-bit regs 0x07/0x08/0x61;\r\n\r\nDuring boot, Battle Heat sets KING register 0x61 (KRAM_Mode, D0 = MOD, 1 = 4 Mbit DRAM mode) with a 32-bit out.w of 0x00000001.\r\nIn mednafen (and this also affected PCFXEMU), case 0x61 did not check if(!msh).\r\nThe upper halfword (A=0x606, msh=2, V=0x0000) immediately clobbered king->KRAM_Mode back to 0 (1M DRAM mode). \r\nThat bug was latent in upstream Mednafen because they never used KRAM_Mode for page masking, but once pcfxemu enforced KING_KRAMPage() (commit 6a49317), Battle Heat was forced into 1M mode—collapsing all Page 1 KRAM accesses onto Page 0 and overwriting live RAINBOW/ADPCM double-buffers every ~1 second.\r\n\r\n**Makurena Z**\r\n-  report DRIVE NOT READY during post-reset init\r\nOtherwise it would cause the game to fail to boot.\r\n\r\nAlso fixed Anime freak Vol 6 (and possibly the other ones)\r\n\r\n\r\n**Known issues**\r\n- The UI is not (properly) HiDPI and will need a switch to Qt6 or similar.\r\n- It still successfully passes the hardware tests but there are still some that fails\r\n- It appears some official games (accidentally or intentionally) use 480i like Zeroigar. Need to add patches for those as well (currently only N-nyuu)\r\n- The SCSI drive emulation is closer to the real thing but there are many scenarios and hang ups that are not accurately reproduced yet\r\n- The speed for SCSI drive was measured against a CD-R, the retail disc tests were based on results by Paul Daniel. Need to reuse my tests against a retail disc\r\n- Interlaced Dot Shift display mode is not emulated (yet). As far as i know, this was not used by a single official game\r\n- BG0SUB emulation may not be fully accurate\r\n- PC-FXGA/Aurora emulation was not speed tested against the real thing, nor was it fuzzed to try to discover new things.\r\n- The CPU emulation is still failing some tests, including in relation to timings, which are the biggest issue with it.\r\n- DRAM clock timings are closer but are still not perfect\r\n- RAINBOW emulation fails to emulate many quirks of the real thing though it should generally catch most common issues"
+      "version": "3.0e",
+      "releaseDate": "2026-12-13T11:57:57Z",
+      "sourceUrl": "https://github.com/gameblabla/pcfxemu/releases/tag/3.0e",
+      "releaseNotes": "Fixing some more regressions and improving the SCSI drive emulation to be closer to the real thing, as well as RAINBOW related fixes.\r\n\r\n- RAINBOW fixes for Return to Zork (random black bars, https://github.com/gameblabla/pcfxemu/commit/04fec1795f26859347402799d2d11da5884e9221), Queen of Queens (faintly visible but still there), Miraculum's logo (required revamp of the RAINBOW model) etc...\r\n\r\n- Improving palette dots emulation to avoid regression with Angelique Special with \"random\" dot lines (https://github.com/gameblabla/pcfxemu/commit/3a73f86224edffa9821e001d4d3e81a20af4509b). Note that this is a bit more of a workaround right now but it should no longer affect actual games.\r\n\r\n- Chip Chan had blank black frames during its initial intro. It also had issues with \"dots\" at the top of the screen (Mednafen suffers from this specific issue also) on character select screen.\r\n\r\n- Removed hack that Mednafen relied upon for Anime Freaks Vol 4 (https://github.com/gameblabla/pcfxemu/commit/9799d632879001218f5f61c448bf720ba50be052, https://github.com/gameblabla/pcfxemu/commit/c2a65667ec1ac17a8d19409dc067d796dcd2c115 required to remove the hack) and subsequently improving the model further (https://github.com/gameblabla/pcfxemu/commit/e942c9a111d290c94a2dbe3eeea4d922533ca980)\r\n\r\n- General accuracy improvements to the V810 CPU, and of the bus contention model when RAINBOW is active and we write to bank A with CPU. Some hardware tests are still a bit off however but i'm more happy with the results now than before.\r\n\r\n- Correctly reproducing faults and errors in an internal 3D demo i made for RAINBOW and (incorrect) microprogram.\r\n\r\n\r\n\r\nBtw, I did not realize people were seriously using this emulator, i only did so for pcfx-ga and my own homebrew experiments.\r\nBut it was useful to fix (actual) retail games regressions regardless."
     },
     "pcsx2_pc": {
-      "version": "2.9.226",
-      "releaseDate": "2026-12-11T04:39:43Z",
-      "sourceUrl": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.226",
-      "releaseNotes": "- [SPU: Fix KON/KOFF reg behaviour](https://github.com/PCSX2/pcsx2/pull/15311)",
-      "devReleaseNotes": "- [SPU: Fix KON/KOFF reg behaviour](https://github.com/PCSX2/pcsx2/pull/15311)"
+      "version": "2.9.228",
+      "releaseDate": "2026-12-14T00:55:05Z",
+      "sourceUrl": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.228",
+      "releaseNotes": "- [Core: Various EE/IOP/VU fixes](https://github.com/PCSX2/pcsx2/pull/15256)",
+      "devReleaseNotes": "- [Core: Various EE/IOP/VU fixes](https://github.com/PCSX2/pcsx2/pull/15256)"
     },
     "pcsx2x6_arcade": {
       "version": "0.3.0",
@@ -1369,10 +1372,10 @@
       "releaseNotes": "• Turnip Driver Unified MrPurple\n• Unified: A6XX, A7XX, A8XX\n• READ IT before all, please.\n━━━━━━ ×✕× ━━━━━━\n- Driver Version: 27.0.0-devel\n- Version: T-31v2\n- Vulkan Version: 1.4.368\n- By: Mr_Purple_666\n━━━━━━ ×✕× ━━━━━━\n- Changelog:\n•Same as T31\n•Fix most of graphical bugs/issues\n•Improvements in stability\n\n• Eden, Vita3K, YUZU (and forks)(12+)  compatible\n• Check Note :)\n• Android 11+\n\nNOTE:\n•Test and tell me feedback\n•Big thanks to DiskDVD\n•Thank you for still being here after so long ❤️\n• You can support me through Kofi:\n- https://ko-fi.com/mrpurple666\n\nACKNOWLEDGMENTS:\n- DiskDVD\n- Whitebelyash\n- Jose Elisio Neves\n- hatealcohol\n- ItsWiddow\n- Gaming_mobile_test\n- All testers"
     },
     "qualcomm_driver": {
-      "version": "886.6",
-      "releaseDate": "2026-11-24T18:06:42Z",
-      "sourceUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v886.6",
-      "releaseNotes": "Qualcomm Driver v886.6 for Adreno A7xx (android 13 or newer)\r\nCredits to OnickerMeow and Hugo"
+      "version": "27.0.0-R4-patch",
+      "releaseDate": "2026-12-13T20:12:02Z",
+      "sourceUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v27.0.0-R4-patch",
+      "releaseNotes": "### A7xx — RE Engine & A7xx gen1\r\n\r\n **RE Engine workarounds (A7xx gen1)** by (Hugo and Nandinho): \r\n\r\n\\- experimental `AtomicInt64` emulation and compute fixes for *Resident Evil Requiem*, *PRAGMATA*, and *Monster Hunter Stories 3*.\r\n\r\n\\- **Mesa MR !45752 (A7xx gen1 / A725)** by Danylo Piliaiev: fixes hangs/rendering issues in *God of War*, *The Witcher 3*, and *Dirt Rally 2*.\r\n\r\n**Note:** Experimental (tested mainly on Adreno 725 with *RE9*; minor shadow flickering may still happen)."
     },
     "retroarch": {
       "version": "1.22.2",
@@ -1393,7 +1396,7 @@
     },
     "rmg_k_pc": {
       "version": "test-latest",
-      "releaseDate": "2026-12-07T21:00:49Z",
+      "releaseDate": "2026-12-13T06:07:41Z",
       "sourceUrl": "https://github.com/Jay-Day/RMG-K/releases/tag/test-latest",
       "releaseNotes": "Latest build of master. Connects to the test lobby server.",
       "devReleaseNotes": "Latest build of master. Connects to the test lobby server."
@@ -1453,11 +1456,11 @@
       "devReleaseNotes": "## What's Changed\n* chore: Bump the gradle-minor group with 3 updates by @dependabot[bot] in https://github.com/ruffle-rs/ruffle-android/pull/926\n* chore: Bump the rust-minor group with 19 updates by @dependabot[bot] in https://github.com/ruffle-rs/ruffle-android/pull/927\n* chore: Bump the ruffle group across 1 directory with 9 updates by @dependabot[bot] in https://github.com/ruffle-rs/ruffle-android/pull/928\n* Bump version number by @RuffleBuild in https://github.com/ruffle-rs/ruffle-android/pull/929\n\n\n**Full Changelog**: https://github.com/ruffle-rs/ruffle-android/compare/0.261130...0.261207"
     },
     "ruffle_pc": {
-      "version": "nightly-2026-12-13",
-      "releaseDate": "2026-12-13T00:10:53Z",
-      "sourceUrl": "https://github.com/ruffle-rs/ruffle/releases/tag/nightly-2026-12-13",
-      "releaseNotes": "## What's Changed\n* avm2: Read paletteMap arrays up to their length at the start by @SuchAFuriousDeath in https://github.com/ruffle-rs/ruffle/pull/25601\n\n\n**Full Changelog**: https://github.com/ruffle-rs/ruffle/compare/nightly-2026-12-12...nightly-2026-12-13",
-      "devReleaseNotes": "## What's Changed\n* avm2: Read paletteMap arrays up to their length at the start by @SuchAFuriousDeath in https://github.com/ruffle-rs/ruffle/pull/25601\n\n\n**Full Changelog**: https://github.com/ruffle-rs/ruffle/compare/nightly-2026-12-12...nightly-2026-12-13"
+      "version": "nightly-2026-12-14",
+      "releaseDate": "2026-12-14T00:10:50Z",
+      "sourceUrl": "https://github.com/ruffle-rs/ruffle/releases/tag/nightly-2026-12-14",
+      "releaseNotes": "## What's Changed\n* flv: Avoid panic on overly long array length hint by @n-raine in https://github.com/ruffle-rs/ruffle/pull/25538\n* render: Prepare shapes for 9-slicing by @1bugproof in https://github.com/ruffle-rs/ruffle/pull/25615\n* render: Invert matrices with tiny scales by @1bugproof in https://github.com/ruffle-rs/ruffle/pull/25614\n\n\n**Full Changelog**: https://github.com/ruffle-rs/ruffle/compare/nightly-2026-12-13...nightly-2026-12-14",
+      "devReleaseNotes": "## What's Changed\n* flv: Avoid panic on overly long array length hint by @n-raine in https://github.com/ruffle-rs/ruffle/pull/25538\n* render: Prepare shapes for 9-slicing by @1bugproof in https://github.com/ruffle-rs/ruffle/pull/25615\n* render: Invert matrices with tiny scales by @1bugproof in https://github.com/ruffle-rs/ruffle/pull/25614\n\n\n**Full Changelog**: https://github.com/ruffle-rs/ruffle/compare/nightly-2026-12-13...nightly-2026-12-14"
     },
     "sameboy_core": {
       "version": "1.0.5",
@@ -1558,10 +1561,10 @@
       "releaseNotes": "A new major release of Stella is now available; first time in over two years!  Here are some of the changes:\r\n\r\n  * Enhanced ROM launcher to allow multiple images per ROM.\r\n\r\n  * Made heaps of additional images available for the ROM launcher.\r\n\r\n  * Added searching by filename for ROM launcher images.\r\n\r\n  * Added option to start random ROM.\r\n\r\n  * Added automatically enabled phosphor modes.\r\n\r\n  * Enhanced Game Properties dialog for multigame ROMs.\r\n\r\n  * Added 2nd UI theme and hotkey for toggling UI theme.\r\n\r\n  * Added bezel support (incl. Sinden Lightgun).\r\n\r\n  * Added optional type format detection based on colors used.\r\n\r\n  * Added Joy2B+ controller support.\r\n\r\n  * Added auto detection for QuadTari attached controllers.\r\n\r\n  * Enhanced Kid Vid support to play tape audio.\r\n\r\n  * Added port selection, used for controller default mapping.\r\n\r\n  * Added missing PlusROM support for E7 bankswitching.\r\n\r\n  * Enhanced movie cart (MVC) support.\r\n\r\n  * Accelerated emulation up to ~15% (ARM).\r\n\r\n  * Added limited GameLine Master Module bankswitching support.\r\n\r\n  * Added 03E0 bankswitching for Brazilian Parker Bros ROMs.\r\n\r\n  * Added WF8 bankswitching used by some certain Coleco white carts.\r\n\r\n  * Added JANE bankswitching used by Coleco's Tarzan prototype.\r\n\r\n  * Added ELF mapper for Mattress Monkeys.\r\n\r\n  * Added BUS bankswitching support for some older demos.\r\n\r\n  * Fixed broken 7800 pause key support.\r\n\r\n  * Added developer option for random hotspot peek values.\r\n\r\n  * Added user defined CPU cycle timers to debugger.\r\n\r\n  * Removed 'launcherroms' option, since it was causing some issues.\r\n\r\n  * Codebase now uses C++20 features, which means a minimum of gcc-11\r\n    or clang-10 for Linux/Mac, and Visual Studio 2022 for Windows.\r\n\r\n-Have fun!"
     },
     "supermodel_pc": {
-      "version": "0.4-20261212-git-0e1bb67",
-      "releaseDate": "2026-12-12T23:12:54Z",
-      "sourceUrl": "https://github.com/trzy/Supermodel/releases/tag/v0.4-20261212-git-0e1bb67",
-      "releaseNotes": "Automated release with builds for Windows, Linux, and macOS.\n\n## What's Changed\n* Add ROM patch sets, Games.xml overlays, and native file system paths by @trzy in https://github.com/trzy/Supermodel/pull/417\n\n\n**Full Changelog**: https://github.com/trzy/Supermodel/compare/v0.4-20261211-git-a1e8fba...v0.4-20261212-git-0e1bb67"
+      "version": "0.4-20261213-git-4eb6418",
+      "releaseDate": "2026-12-13T22:07:00Z",
+      "sourceUrl": "https://github.com/trzy/Supermodel/releases/tag/v0.4-20261213-git-4eb6418",
+      "releaseNotes": "Automated release with builds for Windows, Linux, and macOS.\n\n## What's Changed\n* RefreshRate: 0 selects the system's own rate, other values 50 to 120 Hz by @trzy in https://github.com/trzy/Supermodel/pull/416\n\n\n**Full Changelog**: https://github.com/trzy/Supermodel/compare/v0.4-20261213-git-7778ba3...v0.4-20261213-git-4eb6418"
     },
     "supermodel_ponmi": {
       "version": "20261215",
@@ -1570,11 +1573,11 @@
       "releaseNotes": "## Supermodel3-PonMi 20261215 — NETLINK timer fix\n\n### Download\n- **Supermodel3-PonMi-20261215.zip**: the program. Unzip it, put your own `spikeofe.zip` in `PonMi/Roms/`, then start `PonMi/PonLuncher.exe`.\n- **No game ROM is included.** Use ROMs you own.\n- Folder layout as before: `PonMi/01` … `PonMi/08`, `PonMi/09` = satellite, `PonMi/00` = single player / client.\n- Changed since 20261214: `supermodel.exe` (all nodes) and README.md. `PonLuncher.exe` is still 3.0.6.\n- Updating from 20261213 or older: also replace `Config/Games.xml` (see the notes of 20261214).\n- **Hosts and NETLINK players must use this same release.** A NETLINK client with another exe is refused.\n- Build number: **20261215** (`supermodel.exe -build-version`).\n\n### Fixed\n- **NETLINK: the client's timer stayed at 99.** With FISH POSE (TIMER STOP) off and 4 or fewer players, the host counted the timers down but a NETLINK player's client showed 99 for ever. When a timer ran out on the host, the client's game and the host's went out of step. The client now counts down with the host. Spectators are unchanged.\n\n### New\n- **Out-of-step record.** A NETLINK client compares its own game with the host's every frame. If they stay different, it writes `desync_<date>_<time>.txt` in its folder (nothing is written while they agree). If you see players in the wrong place, please attach that file to an issue.\n\n### Sources\nThe GPL sources of the bundled FFmpeg, x264, x265 and libiconv builds are attached as before."
     },
     "supersnes9x_pc": {
-      "version": "nightly-2026-12-12",
-      "releaseDate": "2026-12-12T18:23:20Z",
+      "version": "nightly-2026-12-13",
+      "releaseDate": "2026-12-13T17:50:18Z",
       "sourceUrl": "https://github.com/shanytc/snes9x/releases/tag/nightly",
-      "releaseNotes": "Automated build of `master` at 3717cf333704b0981d45cad78a2d01c957546a16.\n\nThese are untested snapshots and may be broken. For stable builds use the [latest release](https://github.com/shanytc/snes9x/releases/latest).\n\n**GUIs** (`super-snes9x-nightly-*`): Windows: unzip and run. Linux: `chmod +x` the AppImage. macOS: the app is universal (Intel + Apple Silicon) and self-signed, so after copying it run `xattr -dr com.apple.quarantine super-snes9x-qt.app`.\n\n**libretro cores** (`supersnes9x_libretro-nightly-*`): unzip the core and its `.info` file into RetroArch's cores directory. The macOS core is a universal x86_64 + arm64 binary.",
-      "devReleaseNotes": "Automated build of `master` at 3717cf333704b0981d45cad78a2d01c957546a16.\n\nThese are untested snapshots and may be broken. For stable builds use the [latest release](https://github.com/shanytc/snes9x/releases/latest).\n\n**GUIs** (`super-snes9x-nightly-*`): Windows: unzip and run. Linux: `chmod +x` the AppImage. macOS: the app is universal (Intel + Apple Silicon) and self-signed, so after copying it run `xattr -dr com.apple.quarantine super-snes9x-qt.app`.\n\n**libretro cores** (`supersnes9x_libretro-nightly-*`): unzip the core and its `.info` file into RetroArch's cores directory. The macOS core is a universal x86_64 + arm64 binary."
+      "releaseNotes": "Automated build of `master` at 841e97f26bf765a49c3754e4cafb059af5ea5d39.\n\nThese are untested snapshots and may be broken. For stable builds use the [latest release](https://github.com/shanytc/snes9x/releases/latest).\n\n**GUIs** (`super-snes9x-nightly-*`): Windows: unzip and run. Linux: `chmod +x` the AppImage. macOS: the app is universal (Intel + Apple Silicon) and self-signed, so after copying it run `xattr -dr com.apple.quarantine super-snes9x-qt.app`.\n\n**libretro cores** (`supersnes9x_libretro-nightly-*`): unzip the core and its `.info` file into RetroArch's cores directory. The macOS core is a universal x86_64 + arm64 binary.",
+      "devReleaseNotes": "Automated build of `master` at 841e97f26bf765a49c3754e4cafb059af5ea5d39.\n\nThese are untested snapshots and may be broken. For stable builds use the [latest release](https://github.com/shanytc/snes9x/releases/latest).\n\n**GUIs** (`super-snes9x-nightly-*`): Windows: unzip and run. Linux: `chmod +x` the AppImage. macOS: the app is universal (Intel + Apple Silicon) and self-signed, so after copying it run `xattr -dr com.apple.quarantine super-snes9x-qt.app`.\n\n**libretro cores** (`supersnes9x_libretro-nightly-*`): unzip the core and its `.info` file into RetroArch's cores directory. The macOS core is a universal x86_64 + arm64 binary."
     },
     "swiff": {
       "version": "1.5.0",
@@ -1607,7 +1610,7 @@
     },
     "threebeans_pc": {
       "version": "release",
-      "releaseDate": "2026-12-09T07:59:37Z",
+      "releaseDate": "2026-12-13T23:24:27Z",
       "sourceUrl": "https://github.com/Hydr8gon/3Beans/releases/tag/release",
       "releaseNotes": "These are automatically updated builds of the latest commit."
     },
@@ -1630,16 +1633,16 @@
       "sourceUrl": "https://github.com/captainys/TOWNSEMU/releases/tag/v20260522"
     },
     "turnip_adreno": {
-      "version": "886.6",
-      "releaseDate": "2026-11-24T18:06:42Z",
-      "sourceUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v886.6",
-      "releaseNotes": "Qualcomm Driver v886.6 for Adreno A7xx (android 13 or newer)\r\nCredits to OnickerMeow and Hugo"
+      "version": "27.0.0-R4-patch",
+      "releaseDate": "2026-12-13T20:12:02Z",
+      "sourceUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v27.0.0-R4-patch",
+      "releaseNotes": "### A7xx — RE Engine & A7xx gen1\r\n\r\n **RE Engine workarounds (A7xx gen1)** by (Hugo and Nandinho): \r\n\r\n\\- experimental `AtomicInt64` emulation and compute fixes for *Resident Evil Requiem*, *PRAGMATA*, and *Monster Hunter Stories 3*.\r\n\r\n\\- **Mesa MR !45752 (A7xx gen1 / A725)** by Danylo Piliaiev: fixes hangs/rendering issues in *God of War*, *The Witcher 3*, and *Dirt Rally 2*.\r\n\r\n**Note:** Experimental (tested mainly on Adreno 725 with *RE9*; minor shadow flickering may still happen)."
     },
     "turnip_gen8": {
-      "version": "886.6",
-      "releaseDate": "2026-11-24T18:06:42Z",
-      "sourceUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v886.6",
-      "releaseNotes": "Qualcomm Driver v886.6 for Adreno A7xx (android 13 or newer)\r\nCredits to OnickerMeow and Hugo"
+      "version": "27.0.0-R4-patch",
+      "releaseDate": "2026-12-13T20:12:02Z",
+      "sourceUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v27.0.0-R4-patch",
+      "releaseNotes": "### A7xx — RE Engine & A7xx gen1\r\n\r\n **RE Engine workarounds (A7xx gen1)** by (Hugo and Nandinho): \r\n\r\n\\- experimental `AtomicInt64` emulation and compute fixes for *Resident Evil Requiem*, *PRAGMATA*, and *Monster Hunter Stories 3*.\r\n\r\n\\- **Mesa MR !45752 (A7xx gen1 / A725)** by Danylo Piliaiev: fixes hangs/rendering issues in *God of War*, *The Witcher 3*, and *Dirt Rally 2*.\r\n\r\n**Note:** Experimental (tested mainly on Adreno 725 with *RE9*; minor shadow flickering may still happen)."
     },
     "vamiga_mac": {
       "version": "6.0b2",
@@ -1667,9 +1670,9 @@
       "releaseNotes": "VCC release version vcc-2.1.9.3"
     },
     "vice_pc": {
-      "version": "r46524",
-      "releaseDate": "2026-12-13T02:11:52Z",
-      "sourceUrl": "https://github.com/VICE-Team/svn-mirror/releases/tag/r46524"
+      "version": "r46548",
+      "releaseDate": "2026-12-13T23:19:37Z",
+      "sourceUrl": "https://github.com/VICE-Team/svn-mirror/releases/tag/r46548"
     },
     "vircon32": {
       "version": "emulator-v26.11.05",
@@ -1706,9 +1709,9 @@
     },
     "vita3k_pc": {
       "version": "continuous",
-      "releaseDate": "2026-12-13T01:00:32Z",
+      "releaseDate": "2026-12-14T02:36:16Z",
       "sourceUrl": "https://github.com/Vita3K/Vita3K/releases/tag/continuous",
-      "releaseNotes": "Corresponding commit: 8ce5acaa34cbe48cf8cb37795249fc17cd454f68\nVita3K Build: 4583",
+      "releaseNotes": "Corresponding commit: b2f4dc2828542a66f880d6aeb4e9030693ba4a41\nVita3K Build: 4609",
       "downloadUrl": "https://github.com/Vita3K/Vita3K/releases/download/continuous/android-latest.apk"
     },
     "vita3k_plus": {
@@ -1793,10 +1796,10 @@
       "downloadUrl": "https://github.com/Ashnar2602/X360-Mobile---OFFICIAL/releases/download/v0.6.7%2Bf394f5d94.11916/x360-companion-0.1.0.apk"
     },
     "xbased_pc": {
-      "version": "1.3.5",
-      "releaseDate": "2026-12-13T01:28:13Z",
-      "sourceUrl": "https://github.com/crazyriddler/xbased/releases/tag/v1.3.5",
-      "releaseNotes": "## 1.3.5 (2026-12)\n\n### New\n- Calibration takes the place of each game's brightness (#692). RGB range\n  (full or limited), brightness, contrast, color saturation and gamma, each\n  with its own test pattern, for every game or just one. Original leaves the\n  picture as the game makes it, and a brightness set in 1.3.4 carries over\n  as its gamma.\n- The frame rate counter has levels (#690, #699). The number alone, with\n  the frame times, with their graph, and Full, which adds the 1% and 0.1%\n  lows, CPU and GPU use of the PC and of the emulated Xbox, memory and the\n  system. The number takes only the room its digits need and updates every\n  half second.\n- Black frame insertion, in Video right after the CRT filter and per game\n  (#697). 1 to 7 black frames after each frame, as many as the refresh\n  fits, and the help under it says which. It needs a fixed refresh and\n  can't be on with CRT Beam. Not on the Xbox.\n- Games can be loaded into RAM before they start, in System and per game\n  (#696). Only the parts the game's files use are read, CHDs on several\n  threads, with a progress bar. PC only.\n- Covers have one section in a game's menu. Download with the likeliest\n  names first and their pictures, the game's own covers, from a file, its\n  folder, or no cover at all.\n\n### Fixes\n- At high render scales on smaller GPUs, games with 2D could stutter while\n  the counter showed 60, as Dead or Alive 2 Ultimate at 6x (#715). The 2D\n  smoothing costs about half as much now, with the same picture.\n- Madden NFL 2002 had darker triangles flickering inside the players'\n  shadows (#716).\n- ESPN NFL 2K5 froze right after the intro of a Quick Game (#708).\n- Group S Challenge's rear view box was empty in the bumper view (#702).\n- World Racing ran far below 60 in races (#703).\n- Gundam Battle Operating Simulator stopped at Error 5, and its netboot\n  image wasn't recognized (#667).\n- The CRT beam simulator dropped many of its refreshes on Windows."
+      "version": "1.3.6",
+      "releaseDate": "2026-12-13T21:00:08Z",
+      "sourceUrl": "https://github.com/crazyriddler/xbased/releases/tag/v1.3.6",
+      "releaseNotes": "## 1.3.6 (2026-12)\n\n### Fixes\n- Serious Sam's camera stood still for a frame and then jumped twice as\n  far as it turned, and the game stalled for a moment after a state was\n  loaded (#38).\n- Battlestar Galactica went back to the dashboard after many hours of\n  play (#717).\n- Group S Challenge had dark blocks beside and ahead of the cars (#720).\n- TOCA Race Driver and Pro Race Driver's car shadows had a straight piece\n  cut out (#719).\n- Dead or Alive 1 Ultimate started from Dead or Alive 2 Ultimate's disc\n  went on to DOA2 after the arcade, and DOA2 started from DOA1's disc the\n  other way round (#661).\n- A cover picked for one of several entries of the same game, as both\n  discs of Dead or Alive Ultimate, a modified copy beside the original or\n  homebrews without an ID, changed the others too (#671).\n- Importing saves from an Xbox said the BIOS or boot ROM wasn't found when\n  both were there (#721). It now says which file failed and why, in the\n  message and in save_import.log. A UDATA with more than 512 games had the\n  rest copied but not re-signed, and now up to 4096 are.\n- Mip levels and cube faces that a game draws itself were read before the\n  GPU had set them up."
     },
     "xemu": {
       "version": "0.8.132",
@@ -1812,16 +1815,16 @@
       "downloadUrl": "https://github.com/rfandango/XenDroid/releases/download/XenDroid-0b11201/XenDroid_Release_0b11201.apk"
     },
     "xenia_canary_pc": {
-      "version": "47c5fe5",
-      "releaseDate": "2026-12-06T23:01:44Z",
-      "sourceUrl": "https://github.com/xenia-canary/xenia-canary/releases/tag/47c5fe5",
-      "releaseNotes": "### Changes\n\n- [GPU] Copy full resolve readback when the CPU first touches it (`47c5fe5`)\n- [GPU] Copy full resolve readback at the guest's sync points (`6aba857`)\n- [GPU] Copy memexport readback at the guest's sync points (`57c6578`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/7247cf8...47c5fe5"
+      "version": "ff7fc3b",
+      "releaseDate": "2026-12-13T18:56:08Z",
+      "sourceUrl": "https://github.com/xenia-canary/xenia-canary/releases/tag/ff7fc3b",
+      "releaseNotes": "### Changes\n\n- [APU] Pace audio pumps at the exact 16000/3 us frame interval (`ff7fc3b`)\n- [UI] Implement cursor auto-hide for GTK (`404247f`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/6907ad5...ff7fc3b"
     },
     "xenia_edge_pc": {
-      "version": "20261212.0",
-      "releaseDate": "2026-12-12T07:07:48Z",
-      "sourceUrl": "https://github.com/has207/xenia-edge/releases/tag/20261212.0",
-      "releaseNotes": "### Changes\n\n- [Kernel] Set NtReadFile and NtWriteFile volatile registers (`c6918a2`)\n- [GPU] Close the trace after the command processor worker stops (`2e60ed3`)\n- [App/UI] Update app icon with the new Edge one (`7ca9583`)\n\n**Full changelog**: https://github.com/has207/xenia-edge/compare/20261211.2...20261212.0"
+      "version": "20261213.2",
+      "releaseDate": "2026-12-13T12:26:17Z",
+      "sourceUrl": "https://github.com/has207/xenia-edge/releases/tag/20261213.2",
+      "releaseNotes": "### Changes\n\n- [Kernel] Return a placeholder token from XamGetToken (`033d896`)\n- [Kernel] Start XAuth while a profile is signed in to Live (`fd5c83c`)\n- [Kernel] Implement XCustom dynamic action exports (`5eede7b`)\n\n**Full changelog**: https://github.com/has207/xenia-edge/compare/20261213.1...20261213.2"
     },
     "xenia_manager": {
       "version": "5.0.1",
@@ -1850,11 +1853,11 @@
       "downloadUrl": "https://github.com/Yebot32/xenra/releases/download/v0.5.0/Xenra-Android-0.5.0.apk"
     },
     "xm8": {
-      "version": "2.0.0",
-      "releaseDate": "2026-08-03T01:50:03Z",
-      "sourceUrl": "https://github.com/bubio/xm8m/releases/tag/2.0.0",
-      "releaseNotes": "## 動作環境\r\n| Platform | CPU | 最小OSバージョン |\r\n| ------------- | ------------------- | ------------- |\r\n| Mac | x86_64 | macOS 10.13 High Sierra |\r\n| Mac | Apple Silicon | macOS 11 Big Sur |\r\n| Windows | x86_64 | Windows 10 |\r\n| Windows | x86_32 | Windows 10 |\r\n| Linux | x86_64 | Ubuntu 22.04以降（.deb） / Fedora 36以降（.rpm） |\r\n| Raspberry Pi OS | armhf | Bookworm以降 |\r\n| Android | Arm | Android 4.4 |\r\n\r\n<br />　\r\n\r\n## 変更点\r\n- アプリ名称変更(XM8 for Mac -> XM8M)。\r\n- アプリアイコンを変更しました。\r\n- Androidのビルド環境を更新しました。\r\n- Androidの縦画面に対応しました。\r\n- m3u/m3u8ファイルの対応を拡充し、メニューなどからも開けるようにしました。\r\n- Linuxはflatpakでの配布を追加しました。\r\n- *🎖️[RetroAchievements](https://retroachievements.org)　に対応しました。*\r\n\r\n<br />　\r\n\r\n## 既知の問題\r\n- 特にありません。",
-      "downloadUrl": "https://github.com/bubio/xm8m/releases/download/2.0.0/XM8_Android.apk"
+      "version": "2.1.0",
+      "releaseDate": "2026-12-13T08:09:52Z",
+      "sourceUrl": "https://github.com/bubio/xm8m/releases/tag/v2.1.0",
+      "releaseNotes": "# RetroAchievementsは検証しきれていません。不具合がありましたら issue にあげてください🙇\r\n# RetroAchievements has not been fully tested. If you encounter any issues, please raise an issue 🙇\r\n\r\n## 動作環境\r\n\r\n| Platform | CPU | 最小OSバージョン |\r\n| --- | --- | --- |\r\n| macOS | x86_64 | macOS 10.13 High Sierra |\r\n| macOS | Apple Silicon | macOS 11 Big Sur |\r\n| Windows | x86_32 | Windows 10 |\r\n| Windows | x86_64 /  ARM64 | Windows 11 |\r\n| Linux | x86_64 / arm64 | Ubuntu 22.04以降（.deb） / Fedora 36以降（.rpm） |\r\n| Raspberry Pi OS | armhf | Bookworm以降 |\r\n| Android | Arm / x86 | Android 4.4（API 19） |\r\n\r\nAndroidでRetroAchievementsを利用するにはAndroid 6.0（API 23）以降が必要です。\r\n\r\n<br />\r\n\r\n## 変更点\r\n\r\n- 🎖️ [RetroAchievements](https://retroachievements.org) の処理を全面的に見直しました。最大の変化はドライブ2のディスクを検証しなくしたことです。これはQUASI88RAと同じ共同になります。\r\n- F12でスクリーンショットを保存できるようにしました。\r\n- PC-8801の画面描画と、旧バージョンのフロッピーコントローラーを含むステートの読み込みを修正しました。\r\n- アプリの2重起動を防止するようにしました。\r\n- CRTCの不具合を修正しました。\r\n\r\n<br />\r\n\r\n## 既知の問題\r\n\r\n-  ありません。",
+      "downloadUrl": "https://github.com/bubio/xm8m/releases/download/v2.1.0/XM8_Android.apk"
     },
     "xpeccy_pc": {
       "version": "0.6.20260820",
@@ -1864,10 +1867,10 @@
     },
     "ymir_pc": {
       "version": "latest-nightly",
-      "releaseDate": "2026-12-10T18:13:54Z",
+      "releaseDate": "2026-12-13T17:44:54Z",
       "sourceUrl": "https://github.com/ymir-emu/Ymir/releases/tag/latest-nightly",
-      "releaseNotes": "This is a nightly release built from the latest commit. Before you use these builds, **make sure to backup your data, especially the save states!**\n\nSave states are constantly evolving and are only guaranteed to be compatible on stable (numbered) releases.\nThe file format may be changed without notice, so be careful when using save states from nightly releases.\n\nYou can find the changelog for this build [here](https://github.com/ymir-emu/Ymir/blob/latest-nightly/CHANGELOG.md).\n\n> [!NOTE]\n> Nightly builds include experimental and in-development features that may not work properly.\n> When reporting issues, make sure to include the version number (Help > About > Copy version).\n\n> [!IMPORTANT]\n> It is recommended to install the latest GPU drivers in order to use Direct3D or Vulkan:\n> - Nvidia: [Find your GPU here](https://www.nvidia.com/Download/index.aspx?lang=en-us) or [use the Nvidia App to update drivers automatically](https://www.nvidia.com/en-us/software/nvidia-app/)\n> - AMD: [Find your GPU or CPU here](https://www.amd.com/en/support) or use the download buttons at the top to update drivers automatically\n> - Intel: [Find your GPU or CPU here](https://www.intel.com/content/www/us/en/download-center/home.html)\n>\n> Windows users: install the latest [Microsoft Visual C++ Redistributable package](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist) ([x86_64 installer](https://aka.ms/vc14/vc_redist.x64.exe), [AArch64/ARM64 installer](https://aka.ms/vc14/vc_redist.arm64.exe)) before running the emulator. This is **mandatory** to avoid crashes on startup.\n>\n> macOS users: follow [these instructions](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unknown-developer-mh40616/mac) to allow Ymir to run on your system. Ymir is signed with an ad-hoc certificate, flagging it as unverified.\n>\n> Linux users: if you choose to install the Flatpak version, make sure to [grant Ymir permission to access the filesystem](https://github.com/ymir-emu/Ymir/blob/main/TROUBLESHOOTING.md#game-discs-dont-load-with-the-flatpak-release) or your disc images won't load properly.\n<!-- Auto-generated section. Do not delete this! -->\n<!-- @@ Version-String [v0.4.2-dev+9ac4e6a1] @@ -->\n<!-- @@ Build-Timestamp [2026-12-10T17:58:26Z] @@ -->",
-      "devReleaseNotes": "This is a nightly release built from the latest commit. Before you use these builds, **make sure to backup your data, especially the save states!**\n\nSave states are constantly evolving and are only guaranteed to be compatible on stable (numbered) releases.\nThe file format may be changed without notice, so be careful when using save states from nightly releases.\n\nYou can find the changelog for this build [here](https://github.com/ymir-emu/Ymir/blob/latest-nightly/CHANGELOG.md).\n\n> [!NOTE]\n> Nightly builds include experimental and in-development features that may not work properly.\n> When reporting issues, make sure to include the version number (Help > About > Copy version).\n\n> [!IMPORTANT]\n> It is recommended to install the latest GPU drivers in order to use Direct3D or Vulkan:\n> - Nvidia: [Find your GPU here](https://www.nvidia.com/Download/index.aspx?lang=en-us) or [use the Nvidia App to update drivers automatically](https://www.nvidia.com/en-us/software/nvidia-app/)\n> - AMD: [Find your GPU or CPU here](https://www.amd.com/en/support) or use the download buttons at the top to update drivers automatically\n> - Intel: [Find your GPU or CPU here](https://www.intel.com/content/www/us/en/download-center/home.html)\n>\n> Windows users: install the latest [Microsoft Visual C++ Redistributable package](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist) ([x86_64 installer](https://aka.ms/vc14/vc_redist.x64.exe), [AArch64/ARM64 installer](https://aka.ms/vc14/vc_redist.arm64.exe)) before running the emulator. This is **mandatory** to avoid crashes on startup.\n>\n> macOS users: follow [these instructions](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unknown-developer-mh40616/mac) to allow Ymir to run on your system. Ymir is signed with an ad-hoc certificate, flagging it as unverified.\n>\n> Linux users: if you choose to install the Flatpak version, make sure to [grant Ymir permission to access the filesystem](https://github.com/ymir-emu/Ymir/blob/main/TROUBLESHOOTING.md#game-discs-dont-load-with-the-flatpak-release) or your disc images won't load properly.\n<!-- Auto-generated section. Do not delete this! -->\n<!-- @@ Version-String [v0.4.2-dev+9ac4e6a1] @@ -->\n<!-- @@ Build-Timestamp [2026-12-10T17:58:26Z] @@ -->"
+      "releaseNotes": "This is a nightly release built from the latest commit. Before you use these builds, **make sure to backup your data, especially the save states!**\n\nSave states are constantly evolving and are only guaranteed to be compatible on stable (numbered) releases.\nThe file format may be changed without notice, so be careful when using save states from nightly releases.\n\nYou can find the changelog for this build [here](https://github.com/ymir-emu/Ymir/blob/latest-nightly/CHANGELOG.md).\n\n> [!NOTE]\n> Nightly builds include experimental and in-development features that may not work properly.\n> When reporting issues, make sure to include the version number (Help > About > Copy version).\n\n> [!IMPORTANT]\n> It is recommended to install the latest GPU drivers in order to use Direct3D or Vulkan:\n> - Nvidia: [Find your GPU here](https://www.nvidia.com/Download/index.aspx?lang=en-us) or [use the Nvidia App to update drivers automatically](https://www.nvidia.com/en-us/software/nvidia-app/)\n> - AMD: [Find your GPU or CPU here](https://www.amd.com/en/support) or use the download buttons at the top to update drivers automatically\n> - Intel: [Find your GPU or CPU here](https://www.intel.com/content/www/us/en/download-center/home.html)\n>\n> Windows users: install the latest [Microsoft Visual C++ Redistributable package](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist) ([x86_64 installer](https://aka.ms/vc14/vc_redist.x64.exe), [AArch64/ARM64 installer](https://aka.ms/vc14/vc_redist.arm64.exe)) before running the emulator. This is **mandatory** to avoid crashes on startup.\n>\n> macOS users: follow [these instructions](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unknown-developer-mh40616/mac) to allow Ymir to run on your system. Ymir is signed with an ad-hoc certificate, flagging it as unverified.\n>\n> Linux users: if you choose to install the Flatpak version, make sure to [grant Ymir permission to access the filesystem](https://github.com/ymir-emu/Ymir/blob/main/TROUBLESHOOTING.md#game-discs-dont-load-with-the-flatpak-release) or your disc images won't load properly.\n<!-- Auto-generated section. Do not delete this! -->\n<!-- @@ Version-String [v0.4.3-dev+b5a67329] @@ -->\n<!-- @@ Build-Timestamp [2026-12-13T17:27:15Z] @@ -->",
+      "devReleaseNotes": "This is a nightly release built from the latest commit. Before you use these builds, **make sure to backup your data, especially the save states!**\n\nSave states are constantly evolving and are only guaranteed to be compatible on stable (numbered) releases.\nThe file format may be changed without notice, so be careful when using save states from nightly releases.\n\nYou can find the changelog for this build [here](https://github.com/ymir-emu/Ymir/blob/latest-nightly/CHANGELOG.md).\n\n> [!NOTE]\n> Nightly builds include experimental and in-development features that may not work properly.\n> When reporting issues, make sure to include the version number (Help > About > Copy version).\n\n> [!IMPORTANT]\n> It is recommended to install the latest GPU drivers in order to use Direct3D or Vulkan:\n> - Nvidia: [Find your GPU here](https://www.nvidia.com/Download/index.aspx?lang=en-us) or [use the Nvidia App to update drivers automatically](https://www.nvidia.com/en-us/software/nvidia-app/)\n> - AMD: [Find your GPU or CPU here](https://www.amd.com/en/support) or use the download buttons at the top to update drivers automatically\n> - Intel: [Find your GPU or CPU here](https://www.intel.com/content/www/us/en/download-center/home.html)\n>\n> Windows users: install the latest [Microsoft Visual C++ Redistributable package](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist) ([x86_64 installer](https://aka.ms/vc14/vc_redist.x64.exe), [AArch64/ARM64 installer](https://aka.ms/vc14/vc_redist.arm64.exe)) before running the emulator. This is **mandatory** to avoid crashes on startup.\n>\n> macOS users: follow [these instructions](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unknown-developer-mh40616/mac) to allow Ymir to run on your system. Ymir is signed with an ad-hoc certificate, flagging it as unverified.\n>\n> Linux users: if you choose to install the Flatpak version, make sure to [grant Ymir permission to access the filesystem](https://github.com/ymir-emu/Ymir/blob/main/TROUBLESHOOTING.md#game-discs-dont-load-with-the-flatpak-release) or your disc images won't load properly.\n<!-- Auto-generated section. Do not delete this! -->\n<!-- @@ Version-String [v0.4.3-dev+b5a67329] @@ -->\n<!-- @@ Build-Timestamp [2026-12-13T17:27:15Z] @@ -->"
     },
     "zeebx": {
       "version": "nightly",
