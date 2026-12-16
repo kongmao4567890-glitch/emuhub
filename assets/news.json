@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T06:07:52.325447Z",
+  "generatedAt": "2026-12-16T21:23:40.891635Z",
   "retentionDays": 90,
   "source": {
     "name": "Emu-France",
@@ -9,27 +9,318 @@
   },
   "articles": [
     {
+      "id": "android-release-ppsspp-2-0-1",
+      "title": "【Android更新】PPSSPP 2.0.1",
+      "originalTitle": "PPSSPP 2.0.1 Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-16T20:55:29Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/hrydgard/ppsspp/releases/tag/v2.0.1",
+      "imageUrl": "asset://assets/emulators/ppsspp.png",
+      "officialUrl": "https://github.com/hrydgard/ppsspp",
+      "summary": "PPSSPP 发布 Android 新版本 2.0.1，发布日期为2026年12月16日。点击查看官方版本信息与更新说明。",
+      "content": "PPSSPP 已发布 Android 最新版本 2.0.1。\n\n发布日期：2026年12月16日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nPPSSPP是一款跨平台PSP模拟器。请参阅发布公告（https://www.ppsspp.org/news/release-2.0/）了解新功能，并参阅下载页面（https://www.ppsspp.org/download/）了解所有平台。",
+      "originalContent": "PPSSPP is a cross-platform PSP emulator. See the [release announcement](https://www.ppsspp.org/news/release-2.0/) for what's new, and the [downloads page](https://www.ppsspp.org/download/) for all platforms.",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "ppsspp"
+      ],
+      "contentHash": "264e8f19b97832e0894fa371f34f58354b9797b29cd31f1d5094e2c4a399ce93",
+      "translationPending": false
+    },
+    {
       "id": "android-release-duckstation-preview",
       "title": "【Android更新】DuckStation preview",
       "originalTitle": "DuckStation preview Android release",
       "category": "android_update",
       "categoryLabel": "Android更新",
       "kind": "emulator",
-      "publishedAt": "2026-12-16T05:29:25Z",
+      "publishedAt": "2026-12-16T15:52:45Z",
       "sourceName": "EmuHub 版本追踪",
       "sourceUrl": "https://github.com/stenzek/duckstation/releases/tag/preview",
       "imageUrl": "asset://assets/emulators/duckstation.png",
       "officialUrl": "https://github.com/stenzek/duckstation",
       "summary": "DuckStation 发布 Android 新版本 preview，发布日期为2026年12月16日。点击查看官方版本信息与更新说明。",
-      "content": "DuckStation 已发布 Android 最新版本 preview。\n\n发布日期：2026年12月16日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n提交\n• 修复几个样式表问题 (Stenzek（https://github.com/stenzek/duckstation/commit/74465b633b72613c4326d7822a2c75090c87979b）)\n• 移除用于Extreme Snow Break的DMA黑客（Stenzek（https://github.com/stenzek/duckstation/commit/43389254b8e486c9ccb861ed6d902a37ae286785））",
-      "originalContent": "## Commits\n- Fix a couple of stylesheet issues ([Stenzek](https://github.com/stenzek/duckstation/commit/74465b633b72613c4326d7822a2c75090c87979b))\n- Remove DMA hack for Extreme Snow Break ([Stenzek](https://github.com/stenzek/duckstation/commit/43389254b8e486c9ccb861ed6d902a37ae286785))",
+      "content": "DuckStation 已发布 Android 最新版本 preview。\n\n发布日期：2026年12月16日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n提交\n• 使用请求的 LBA，无需等待扇区（Stenzek（https://github.com/stenzek/duckstation/commit/f3c5dd54f6c612e09e6e10c7025fcc63413ef068））\n• 重复使用前向和正在进行的预读扇区 (Stenzek（https://github.com/stenzek/duckstation/commit/05319bf8d83a7b6e0b2b5c4a4c41a6b98a4a930c）)\n• 跟踪映像是否从物理设备读取（Stenzek（https://github.com/stenzek/duckstation/commit/ed09898563cf9bb72acfaa7fa98219cdeb34aec5））\n• 在物理磁盘寻道过程中生成 GetlocP 响应 (Stenzek（https://github.com/stenzek/duckstation/commit/7091e9c4c010f041448a78af66b47e0bda4d54f3）)\n• 直接在 Linux 上使用 CDROM_SELECT_SPEED (Stenzek（https://github.com/stenzek/duckstation/commit/4321cd74b6b38465e01a5fb78084997c3c2bf9fe）)\n• 移除未使用的 SCSI 速度命令助手 (Stenzek（https://github.com/stenzek/duckstation/commit/abaa0307511d1de9fbb51d14f68612da21e41146）)\n• 将 Windows 和 macOS 的驱动器速度请求与 Linux 匹配（Stenzek（https://github.com/stenzek/duckstation/commit/6a15c42e3894cd1ec1f6a2f02ef8829ad7837f7c））\n• 为物理光盘添加单独的预读设置 (Stenzek（https://github.com/stenzek/duckstation/commit/8902e3cf318139e7a4a70ceeb8655d3e258c86f1）)\n• 在重试失败的物理寻道时重新读取光盘（Stenzek（https://github.com/stenzek/duckstation/commit/2aef42e89418e577b24d9831e6441beaa1ff27c6））\n• 默认物理驱动器速度为 4 倍速（Stenzek（https://github.com/stenzek/duckstation/commit/dd9e03ff83271ac41905422772cc7f3e9aeb283e））\n• 修复工作线程在重启后立即退出的问题（Stenzek（https://github.com/stenzek/duckstation/commit/1db0bcbd05b404f8a2b8519f00c85eec7adba3cd））\n• 仅在没有互斥锁的情况下使用原子操作进行状态读取（Stenzek（https://github.com/stenzek/duckstation/commit/b50b7f72c821ef176b176dc41e476694906398a7））\n• 避免不必要的条件变量唤醒（Stenzek（https://github.com/stenzek/duckstation/commit/38a00e74b4596d19f9e822e12684afdfe3ce8758））\n• 对于取消和未缓存的读取，停止扇区之间的预读（Stenzek（https://github.com/stenzek/duckstation/commit/f1891773b43058f23f70151195420f18ece7add0））\n• 取消预读时，丢弃尚未开始的寻道（Stenzek（https://github.com/stenzek/duckstation/commit/eabcf314b2d223617ee34c04c91f8b5c5f92365c））\n• 不要将已重启的预读视为空闲（Stenzek（https://github.com/stenzek/duckstation/commit/1524396d42d5b3b8c536d95f87de1e3842ba2f2a））\n• 在排队的寻道过程中，保持未缓存的读取暂停（Stenzek（https://github.com/stenzek/duckstation/commit/6d8624bcdf134f578263d628459834942a2a61a3））\n• 将共享变量放在其各自的缓存行上（Stenzek（https://github.com/stenzek/duckstation/commit/0c1abda5719d0915c78a66e40fc6dd4395a74ee4））\n• 2adf2e8：GPU/HW：修复 MSVC 截断警告（Stenzek）",
+      "originalContent": "## Commits\n- Use the requested LBA without waiting for the sector ([Stenzek](https://github.com/stenzek/duckstation/commit/f3c5dd54f6c612e09e6e10c7025fcc63413ef068))\n- Reuse forward and in-flight readahead sectors ([Stenzek](https://github.com/stenzek/duckstation/commit/05319bf8d83a7b6e0b2b5c4a4c41a6b98a4a930c))\n- Track whether the image reads from a physical device ([Stenzek](https://github.com/stenzek/duckstation/commit/ed09898563cf9bb72acfaa7fa98219cdeb34aec5))\n- Generate GetlocP responses during physical disc seeks ([Stenzek](https://github.com/stenzek/duckstation/commit/7091e9c4c010f041448a78af66b47e0bda4d54f3))\n- Use CDROM_SELECT_SPEED directly on Linux ([Stenzek](https://github.com/stenzek/duckstation/commit/4321cd74b6b38465e01a5fb78084997c3c2bf9fe))\n- Remove unused SCSI speed command helpers ([Stenzek](https://github.com/stenzek/duckstation/commit/abaa0307511d1de9fbb51d14f68612da21e41146))\n- Match Windows and macOS drive speed requests to Linux ([Stenzek](https://github.com/stenzek/duckstation/commit/6a15c42e3894cd1ec1f6a2f02ef8829ad7837f7c))\n- Add separate readahead setting for physical discs ([Stenzek](https://github.com/stenzek/duckstation/commit/8902e3cf318139e7a4a70ceeb8655d3e258c86f1))\n- Re-read the disc when retrying a failed physical seek ([Stenzek](https://github.com/stenzek/duckstation/commit/2aef42e89418e577b24d9831e6441beaa1ff27c6))\n- Default physical drive speed to 4x ([Stenzek](https://github.com/stenzek/duckstation/commit/dd9e03ff83271ac41905422772cc7f3e9aeb283e))\n- Fix worker exiting immediately after restart ([Stenzek](https://github.com/stenzek/duckstation/commit/1db0bcbd05b404f8a2b8519f00c85eec7adba3cd))\n- Only use atomics for state read without the mutex ([Stenzek](https://github.com/stenzek/duckstation/commit/b50b7f72c821ef176b176dc41e476694906398a7))\n- Avoid unnecessary condition variable wakeups ([Stenzek](https://github.com/stenzek/duckstation/commit/38a00e74b4596d19f9e822e12684afdfe3ce8758))\n- Stop readahead between sectors for cancels and uncached reads ([Stenzek](https://github.com/stenzek/duckstation/commit/f1891773b43058f23f70151195420f18ece7add0))\n- Drop a seek that hasn't started when cancelling readahead ([Stenzek](https://github.com/stenzek/duckstation/commit/eabcf314b2d223617ee34c04c91f8b5c5f92365c))\n- Don't treat restarted readahead as idle ([Stenzek](https://github.com/stenzek/duckstation/commit/1524396d42d5b3b8c536d95f87de1e3842ba2f2a))\n- Keep uncached reads paused across a queued seek ([Stenzek](https://github.com/stenzek/duckstation/commit/6d8624bcdf134f578263d628459834942a2a61a3))\n- Put shared variables on their own cache line ([Stenzek](https://github.com/stenzek/duckstation/commit/0c1abda5719d0915c78a66e40fc6dd4395a74ee4))\n- 2adf2e8: GPU/HW: Fix MSVC truncation warning (Stenzek)",
       "platforms": [
         "android"
       ],
       "relatedEmulatorIds": [
         "duckstation"
       ],
-      "contentHash": "a3f297e70b4e2072eb742ada07fa3b8c3418a744dd4593c0f05ed09d5306057f",
+      "contentHash": "5d992d041198fd5e9b78688dcec46c1df3d048066a0b9cb819d12da6da7dcfa2",
+      "translationPending": false
+    },
+    {
+      "id": "146281",
+      "title": "【其他】Mini sac de GIT (2026/12/16)",
+      "originalTitle": "[www] Mini sac de GIT (2026/12/16)",
+      "category": "other",
+      "categoryLabel": "其他",
+      "kind": "emulator",
+      "publishedAt": "2026-12-16T13:52:25Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146281-www-mini-sac-de-git-2026-12-16/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2017/07/git.png",
+      "officialUrl": "",
+      "summary": "以下是正在开发的最新模拟器，以及更新频率最高的模拟器。",
+      "content": "以下是正在开发的最新模拟器，以及更新频率最高的模拟器。",
+      "originalContent": "Voici les derniers émulateurs en développement, ainsi que ceux bénéficiant des mises à jour les plus fréquentes.",
+      "platforms": [],
+      "relatedEmulatorIds": [],
+      "contentHash": "1bf9edfa6e9ae3c7464b1958904fbd47b10e41fafdaba276c3a2c1e4d09768cb",
+      "translationPending": false
+    },
+    {
+      "id": "146279",
+      "title": "【其他】3Beans (2026/12/16)",
+      "originalTitle": "[Consoles portables] 3Beans (2026/12/16)",
+      "category": "other",
+      "categoryLabel": "其他",
+      "kind": "emulator",
+      "publishedAt": "2026-12-16T13:48:46Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146279-consoles-portables-3beans-2026-12-16/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2025/11/3beans.png",
+      "officialUrl": "https://github.com/Hydr8gon/3Beans",
+      "summary": "3Beans 是一款任天堂 3DS 的实验性模拟器。它通过直接运行游戏机系统，就像在真机上运行一样，以低级模式运行。所有内容均由软件进行解释和渲染，因此具有可移植性，但运行速度较慢。 。作者计划稍后添加硬件加速以提高速度。 该项目仍在开发中：部分商业游戏已开始可玩，但数字游戏尚未可玩，主菜单也尚未完全具备功能。3Beans 适用于 Windows、macOS 和 Linux，版本会自动发布到 GitHub 上。",
+      "content": "3Beans 是一款任天堂 3DS 的实验性模拟器。它通过直接运行游戏机系统，就像在真机上运行一样，以低级模式运行。所有内容均由软件进行解释和渲染，因此具有可移植性，但运行速度较慢。\n。作者计划稍后添加硬件加速以提高速度。\n该项目仍在开发中：部分商业游戏已开始可玩，但数字游戏尚未可玩，主菜单也尚未完全具备功能。3Beans 适用于 Windows、macOS 和 Linux，版本会自动发布到 GitHub 上。\n要使用它，需要从真正的 3DS 中提取 boot9.bin、boot11.bin 和 nand.bin. 文件。可以创建一个 sd.img 文件来模拟 SD 卡，并且 ROM 必须以加密版本转储。\n。这些文件就位后，模拟器将像原版游戏机一样运行，具备可配置的控制功能和自动启动游戏卡带的选项。",
+      "originalContent": "3Beans est un émulateur expérimental de la Nintendo 3DS. Il fonctionne à bas niveau en exécutant directement le système de la console comme s’il tournait sur le vrai matériel. Tout est interprété et rendu par logiciel, ce qui le rend portable mais assez lent. L’auteur prévoit d’ajouter plus tard l’accélération matérielle pour améliorer la vitesse.\n\nLe projet est encore en développement : certains jeux commerciaux commencent à être jouables, mais les titres numériques ne le sont pas encore, et le menu principal n’est pas totalement fonctionnel. 3Beans est disponible sur Windows, macOS et Linux, avec des versions publiées automatiquement sur GitHub.\n\nPour l’utiliser, il faut extraire depuis une vraie 3DS les fichiers boot9.bin, boot11.bin et nand.bin. Un fichier sd.img peut être créé pour simuler une carte SD, et les ROMs doivent être dumpées en version chiffrée. Une fois ces fichiers présents, l’émulateur se comporte comme la console d’origine, avec des contrôles configurables et une option de démarrage automatique des cartouches.",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [
+        "threebeans_pc"
+      ],
+      "contentHash": "19544df5b3e2221916a35efb16c305728c9280b9b7262d43a9d4ce79eca1c5bd",
+      "translationPending": false
+    },
+    {
+      "id": "146277",
+      "title": "【家用机】VirtuaNES-K v0.97.2",
+      "originalTitle": "[Consoles de salon] VirtuaNES-K v0.97.2",
+      "category": "home_console",
+      "categoryLabel": "家用机",
+      "kind": "emulator",
+      "publishedAt": "2026-12-16T13:45:06Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146277-consoles-de-salon-virtuanes-k-v0-97-2/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/12/virtuanesk.png",
+      "officialUrl": "https://github.com/horsepijjd/virtuanes-k/",
+      "summary": "VirtuaNES-K 是 NES 模拟器 VirtuaNES 0.97 的修改版本，增加了最多四名玩家的网络游戏功能，并支持回滚网络对战和 Kaillera。它还集成了聊天系统、游戏自动录制以及存档和游戏状态同步功能。 . 兼容 Windows，提供 32 位和 64 位版本。",
+      "content": "VirtuaNES-K 是 NES 模拟器 VirtuaNES 0.97 的修改版本，增加了最多四名玩家的网络游戏功能，并支持回滚网络对战和 Kaillera。它还集成了聊天系统、游戏自动录制以及存档和游戏状态同步功能。\n. 兼容 Windows，提供 32 位和 64 位版本。",
+      "originalContent": "VirtuaNES-K est une version modifiée de l'émulateur NES VirtuaNES 0.97, qui ajoute des fonctions de jeu en réseau jusqu'à quatre joueurs avec prise en charge du rollback netplay et de Kaillera. Il intègre également un système de chat, l'enregistrement automatique des parties et la synchronisation des sauvegardes et des états de jeu. Compatible Windows, il propose des versions 32 et 64 bits.",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [],
+      "contentHash": "61d0256f78847134e61b5fb40e27d4a8ad5e376721e293feb28c0e8b767fcbc5",
+      "translationPending": false
+    },
+    {
+      "id": "146275",
+      "title": "【家用机】Emusyne v0.1.11.x",
+      "originalTitle": "[Multi-systemes] Emusyne v0.1.11.x",
+      "category": "home_console",
+      "categoryLabel": "家用机",
+      "kind": "emulator",
+      "publishedAt": "2026-12-16T13:42:22Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146275-multi-systemes-emusyne-v0-1-11-x/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/12/emusyne.png",
+      "officialUrl": "https://github.com/raddad772/emusyne/",
+      "summary": "Emusyne 是一款使用 C/C++ 开发的开源多系统模拟器，前身为 JSMooCh。它集成了众多模拟核心，涵盖了各种家用和便携式游戏机、微型计算机和个人电脑。 . 该项目重视仿真的精确性，并提供多个界面，其中包括一个专门用于调试的环境。",
+      "content": "Emusyne 是一款使用 C/C++ 开发的开源多系统模拟器，前身为 JSMooCh。它集成了众多模拟核心，涵盖了各种家用和便携式游戏机、微型计算机和个人电脑。\n. 该项目重视仿真的精确性，并提供多个界面，其中包括一个专门用于调试的环境。\n\n部分模拟系统的列表：\n\n• Apple IIe\n• Atari 2600\n• 卡西欧 PV-1000\n• 康莫多 64\n• COSMAC VIP（CHIP-8）\n• 世嘉 Dreamcast\n• Galaksija\n• Game Boy\n• Game Boy Color\n• Game Boy Advance\n• IBM PC（8086 至 486）\n• IBM PC（奔腾 I 至 III）\n• 经典款苹果机\n• 苹果麦金塔 Quadra 700\n• 微软 Xbox\n• 任天堂紅白機（NES）\n• 任天堂 DS\n• Neo Geo AES\n• Neo Geo Pocket\n• 新纪元掌机彩色版\n• 世嘉 32X\n• 世嘉 Genesis/Mega Drive\n• 世嘉 Game Gear\n• 世嘉 Master System\n• 世嘉 SG-1000\n• 索尼 PlayStation\n• 超级任天堂\n• TurboGrafx-16/PC Engine\n• PC引擎 CD / TurboGrafx-CD\n• SuperGrafx\n• ZX Spectrum",
+      "originalContent": "Emusyne est un émulateur multi-systèmes open source développé en C/C++, anciennement connu sous le nom de JSMooCh. Il regroupe de nombreux cœurs d'émulation couvrant un large éventail de consoles de salon et portables, de micro-ordinateurs et de PC. Le projet privilégie la précision de l'émulation et propose plusieurs interfaces, dont un environnement dédié au débogage.\n\nListe de quelques systèmes émulés:\n\n- Apple IIe\n- Atari 2600\n- Casio PV-1000\n- Commodore 64\n- COSMAC VIP (CHIP-8)\n- Dreamcast\n- Galaksija\n- Game Boy\n- Game Boy Color\n- Game Boy Advance\n- IBM PC (8086 à 486)\n- IBM PC (Pentium I à III)\n- Macintosh Classic\n- Macintosh Quadra 700\n- Microsoft Xbox\n- NES\n- Nintendo DS\n- Neo Geo AES\n- Neo Geo Pocket\n- Neo Geo Pocket Color\n- Sega 32X\n- Sega Genesis / Mega Drive\n- Sega Game Gear\n- Sega Master System\n- Sega SG-1000\n- Sony PlayStation\n- Super Nintendo\n- TurboGrafx-16 / PC Engine\n- TurboGrafx-CD / PC Engine CD\n- SuperGrafx\n- ZX Spectrum",
+      "platforms": [],
+      "relatedEmulatorIds": [],
+      "contentHash": "f71e8c2453ec52fab1dd978f8ecf57713a568497f9c264c2a8c4046b5f088993",
+      "translationPending": false
+    },
+    {
+      "id": "146270",
+      "title": "【家用机】5DO v1.25.1",
+      "originalTitle": "[Consoles de salon] 5DO v1.25.1",
+      "category": "home_console",
+      "categoryLabel": "家用机",
+      "kind": "emulator",
+      "publishedAt": "2026-12-16T13:38:15Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146270-consoles-de-salon-5do-v1-25-1/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/12/5do.png",
+      "officialUrl": "https://github.com/purelogiccode/5DO",
+      "summary": "5DO 是使用 C#/.NET 开发的 3DO Interactive Multiplayer 游戏机的开源模拟器。它基于 FreeDO 模拟核心，提供跨平台图形界面以及命令行操作。该项目注重模拟的准确性、兼容性和结果的可重复性。 。它还集成了许多功能，包括存档管理、作弊码、回放、图形滤镜、RetroAchievements成就和联网游戏。 [wpfilebase tag=file id=8559 tpl=simple3 /]",
+      "content": "5DO 是使用 C#/.NET 开发的 3DO Interactive Multiplayer 游戏机的开源模拟器。它基于 FreeDO 模拟核心，提供跨平台图形界面以及命令行操作。该项目注重模拟的准确性、兼容性和结果的可重复性。\n。它还集成了许多功能，包括存档管理、作弊码、回放、图形滤镜、RetroAchievements成就和联网游戏。\n\n[wpfilebase tag=file id=8559 tpl=simple3 /]",
+      "originalContent": "5DO est un émulateur open source de la console 3DO Interactive Multiplayer, développé en C#/.NET. Basé sur le cœur d'émulation FreeDO, il propose une interface graphique multiplateforme ainsi qu'un fonctionnement en ligne de commande. Le projet met l'accent sur la précision de l'émulation, la compatibilité et la reproductibilité des résultats. Il intègre également de nombreuses fonctionnalités, notamment la gestion des sauvegardes, des cheats, du rembobinage, des filtres graphiques, des succès RetroAchievements et du jeu en réseau.\n\n[wpfilebase tag=file id=8559 tpl=simple3 /]",
+      "platforms": [],
+      "relatedEmulatorIds": [],
+      "contentHash": "df90eb823fca101cdb404e05ed525a0caf0ef16a69bc898ae48d3f644fe1dc5d",
+      "translationPending": false
+    },
+    {
+      "id": "146268",
+      "title": "【家用机】NXEmuPlus v0.9.0 dev",
+      "originalTitle": "[Consoles de salon] NXEmuPlus v0.9.0 dev",
+      "category": "home_console",
+      "categoryLabel": "家用机",
+      "kind": "emulator",
+      "publishedAt": "2026-12-16T13:25:18Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146268-consoles-de-salon-nxemuplus-v0-9-0-dev/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/12/nxemuplus.png",
+      "officialUrl": "https://nxemuplus.tuqo.app/",
+      "summary": "NXEmuPlus 是 Nintendo Switch 模拟器 NXEmu 的非官方发行版，提供针对多种操作系统的自动编译版本。它增加了对传统 NSP 和 XCI 格式的支持，并移除了渲染引擎的水印。 . 其余的开发和功能均源自最初的 NXEmu 项目。 提供适用于 Windows、macOS、Linux 和 Android 的版本。模拟器需要 prod.keys 个人密钥，以及可能还需要 title.keys 个人密钥才能运行。",
+      "content": "NXEmuPlus 是 Nintendo Switch 模拟器 NXEmu 的非官方发行版，提供针对多种操作系统的自动编译版本。它增加了对传统 NSP 和 XCI 格式的支持，并移除了渲染引擎的水印。\n. 其余的开发和功能均源自最初的 NXEmu 项目。\n\n提供适用于 Windows、macOS、Linux 和 Android 的版本。模拟器需要 prod.keys 个人密钥，以及可能还需要 title.keys 个人密钥才能运行。\n\n[wpfilebase tag=file id=8586tpl=simple /]",
+      "originalContent": "NXEmuPlus est une distribution non officielle de l'émulateur Nintendo Switch NXEmu, proposant des versions compilées automatiquement pour plusieurs systèmes d'exploitation. Elle ajoute la prise en charge des formats classiques NSP et XCI ainsi que la suppression du filigrane du moteur de rendu. Le reste du développement et des fonctionnalités provient du projet original NXEmu.\n\nLes versions sont disponibles pour Windows, macOS, Linux et Android. L'émulateur nécessite les clés personnelles prod.keys et éventuellement title.keys pour fonctionner.\n\n[wpfilebase tag=file id=8586tpl=simple /]",
+      "platforms": [
+        "android",
+        "pc"
+      ],
+      "relatedEmulatorIds": [
+        "nxemu",
+        "xemu"
+      ],
+      "contentHash": "59295915bd045a0c98c7f30fc68674ee7828a25bad530d3370e3b9818160b4aa",
+      "translationPending": false
+    },
+    {
+      "id": "146265",
+      "title": "【电脑】SDLTRS v1.2.36",
+      "originalTitle": "[Ordi.] SDLTRS v1.2.36",
+      "category": "computer",
+      "categoryLabel": "电脑",
+      "kind": "emulator",
+      "publishedAt": "2026-12-16T13:18:08Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146265-ordi-sdltrs-v1-2-36/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2022/07/sdltrs.png",
+      "officialUrl": "http://sdltrs.sourceforge.net/",
+      "summary": "SDL(2)TRS 由延斯·根特（Jens Guenther）开发，是一款 Tandy TRS-80 型号 I/III/4/4P 模拟器，主要针对 EACA Video Genie、EG 3200 Genie III、TCS Genie I/II、Genie IIs（SpeedMaster）和 Genie IIIs，基于蒂姆·曼（Tim Mann）出色的 TRS-80 xtrs 模拟器。",
+      "content": "SDL(2)TRS 由延斯·根特（Jens Guenther）开发，是一款 Tandy TRS-80 型号 I/III/4/4P 模拟器，主要针对 EACA Video Genie、EG 3200 Genie III、TCS Genie I/II、Genie IIs（SpeedMaster）和 Genie IIIs，基于蒂姆·曼（Tim Mann）出色的 TRS-80 xtrs 模拟器。\n它可以在 SDL 库支持的所有平台上运行，即使是处理器速度仅有几百 MHz 的机器上也能运行。\n这是对 Mark Grebe 制作的原始模拟器的更新，现在已完全取代原始模拟器。\n\n您需要 SDL 库才能运行它。\n• sdltrs.exe（32 位，与适用于 Windows 9x 的 SDL SDL-1.2.14 相关；不保证可以使用 SDL 1.2.15）\n• sdl2trs.exe（32 位，需要 SDL2.DLL）\n• sdl2trs64.exe（64 位，需要 SDL2.DLL）\n\n主要变化如下：\n\n• 为 Aster CT-80 和 TCS Genie III 添加了 OMTI 支持。\n• 为 TCS Speedmaster 和 Genie IIs/IIIs 添加了 SASI 支持。\n• 添加了 Bill Brewer 为 TRS-80 Model III 开发的 CP/M 银行功能。\n• 在调试器中添加了硬盘扇区转储功能。\n• 修复了对 NEWDOS/80 2.5. 的硬盘支持\n• 修复了漏洞并进行了内部改进。\n\n开发网站。",
+      "originalContent": "Développé par Jens Guenther, SDL(2)TRS est un émulateur de Tandy TRS-80 modèle I/III/4/4P axé sur EACA Video Genie, EG 3200 Genie III, TCS Genie I/II, Genie IIs (SpeedMaster) et Genie IIIs, basé sur l'excellent émulateur TRS-80 xtrs de Tim Mann.\nIl fonctionne sur toutes les plates-formes prises en charge par la bibliothèque SDL, même sur des machines avec seulement quelques centaines de MHz de vitesse de processeur.\nIl s'agit d'une mise à jour de l'émulateur original créé par Mark Grebe, qu'il remplace totalement à présent.\n\nIl vous faudra les bibliothèques SDL pour pouvoir l'exécuter.\n\n- sdltrs.exe (32 bits, lié à SDL SDL-1.2.14 pour Windows 9x ; l’utilisation de SDL 1.2.15 n’est pas garantie)\n- sdl2trs.exe (32-bit, demande SDL2.DLL)\n- sdl2trs64.exe (64-bit, demande SDL2.DLL)\n\nLes changements principaux sont les suivants:\n\n- Added OMTI support for Aster CT-80 and TCS Genie IIIs.\n- Added SASI support for TCS Speedmaster and Genie IIs/IIIs.\n- Added CP/M banking by Bill Brewer for TRS-80 Model III.\n- Added hard disk sector dump in debugger.\n- Fixed hard disk support for NEWDOS/80 2.5.\n- Fixed bugs and internal improvements.\n\nSite de développement.",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [],
+      "contentHash": "1a4b9de782fee526dda04af0918d9009e0442efcb243a878b336957ad1aadfb0",
+      "translationPending": false
+    },
+    {
+      "id": "146263",
+      "title": "【电脑】TRS80gp v2.5.9",
+      "originalTitle": "[Ordi.] TRS80gp v2.5.9",
+      "category": "computer",
+      "categoryLabel": "电脑",
+      "kind": "emulator",
+      "publishedAt": "2026-12-16T13:17:08Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146263-ordi-trs80gp-v2-5-9/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2022/10/trs80gp.png",
+      "officialUrl": "http://48k.ca/trs80gp.html",
+      "summary": "这是一款 Tandy TRS80 Model 1、2、3、4、12、16、6000、MC-10、DT-1 和 Videotex 的模拟器。 旧网站，用于存档。",
+      "content": "这是一款 Tandy TRS80 Model 1、2、3、4、12、16、6000、MC-10、DT-1 和 Videotex 的模拟器。\n\n旧网站，用于存档。",
+      "originalContent": "Il s'agit d'un émulateur de Tandy TRS80 Model 1,2,3,4,12,16,6000,MC-10,DT-1 et Videotex.\n\nAncien site pour archive.",
+      "platforms": [],
+      "relatedEmulatorIds": [],
+      "contentHash": "7c53f5e437ef52c64f0825c1bce100d03fc948b86e2ec7d5a5d66c3d93bf14a9",
+      "translationPending": false
+    },
+    {
+      "id": "146261",
+      "title": "【其他】IV/Play v2.22",
+      "originalTitle": "[MAME Support Files] IV/Play v2.22",
+      "category": "other",
+      "categoryLabel": "其他",
+      "kind": "tool",
+      "publishedAt": "2026-12-16T13:13:15Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146261-mame-support-files-iv-play-v2-22/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2025/11/4play.png",
+      "officialUrl": "https://john-iv.github.io/iv-play/",
+      "summary": "IV/Play（读作“Four Play”）是 MAME 的图形界面。它由一名受雇于 John IV 的程序员设计，旨在作为 MAMEUI（由 Robbbert 维护）的替代方案。IV/Play 强调前端与 MAME 代码之间的真正分离，以便 MAME 上的更改不再影响前端。 . 您需要 .NET 10.0 才能启动它。",
+      "content": "IV/Play（读作“Four Play”）是 MAME 的图形界面。它由一名受雇于 John IV 的程序员设计，旨在作为 MAMEUI（由 Robbbert 维护）的替代方案。IV/Play 强调前端与 MAME 代码之间的真正分离，以便 MAME 上的更改不再影响前端。\n. 您需要 .NET 10.0 才能启动它。\n\n• F1 会话中壁纸轮播，带 GPU 淡入淡出效果\n• F1 壁纸选择器直接在当前壁纸文件夹中打开\n• 对齐的 F1 布局和更大的字体下拉菜单适配\n• 持续的 MAME 错误和崩溃捕获，退出时立即返回窗口\n• 为系统媒体字段、带连字符的数字和 mameversion 修复了 Ctrl-F 筛选功能：\n• 减少冗余重绘，并在调整大小时重复使用相同 DPI 的壁纸\n• 请参阅用户指南，了解完整的更新日志",
+      "originalContent": "IV/Play (prononcé «Four Play») est une interface graphique pour MAME. Il a été conçu par un codeur rémunéré par John IV comme une alternative à MAMEUI (que Robbbert maintient). IV/Play mise sur une séparation réelle entre frontend et code MAME afin que les changements sur MAME n'affectent plus le frontend. Il vous faudra .NET 10.0 pour le lancer.\n\n- F1 In-Session Wallpaper Rotation with GPU Crossfades\n- F1 Wallpaper Pickers Open Directly in the Active Wallpaper Folder\n- Aligned F1 Layout & Larger-Font Dropdown Fit\n- Continuous MAME Error & Crash Capture with Immediate Window Return on Exit\n- Ctrl-F Filter Fixes for System Media Fields, Hyphenated Numbers & mameversion:\n- Reduced Redundant Redraws & Same-DPI Wallpaper Reuse on Resize\n- See User Guide for Full ChangeLog",
+      "platforms": [],
+      "relatedEmulatorIds": [
+        "play_ps2"
+      ],
+      "contentHash": "bbe13d9fc745bf4b875cc45ff83bc663d09b137a8e2e4f0f6fce4f12554d461b",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-fbneo_core-latest",
+      "title": "【Android更新】FinalBurn Neo (RetroArch 核心) latest",
+      "originalTitle": "FinalBurn Neo (RetroArch 核心) latest Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-16T06:51:22Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/finalburnneo/FBNeo/releases/tag/latest",
+      "imageUrl": "asset://assets/emulators/fbneo_core.png",
+      "officialUrl": "https://github.com/finalburnneo/FBNeo",
+      "summary": "FinalBurn Neo (RetroArch 核心) 发布 Android 新版本 latest，发布日期为2026年12月16日。点击查看官方版本信息与更新说明。",
+      "content": "FinalBurn Neo (RetroArch 核心) 已发布 Android 最新版本 latest。\n\n发布日期：2026年12月16日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n说明\n• macos和linux独立端口没有积极维护,可能缺少重要特征,使用我们的libretro端口或通过葡萄酒/十字路口建造的运行窗口 r被认为是这些平台的安全选择\n• 可能首先需要运行的马可建筑 `xattr -dr com.apple.quarantine FinalBurn Neo.app` 从终点站出发,以避免出现 \"FinalBurn Neo 已损坏“ 错误\n\n自前一晚以来\n• 增加X-Men:原子复原的儿童;更新6个Marvel、X-Men和Alpha 3版本(# 2956)(史蒂夫·戈登)\n• 增加Mortal Kombat三部曲;Wolf单元程序窗口和成套音库大小(# 2957)(史蒂夫·戈登)\n• run.cpp 更明显的崩溃测试( dinkc64)\n• gami.cpp,对角宏名称正确(dinkc64)",
+      "originalContent": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• Add X-Men: Children of the Atom Restoration; update six Marvel, X-Men and Alpha 3 releases (#2956) (Steve Gordon)\n• Add Mortal Kombat Trilogy; size the Wolf unit program window and sound banks from the set (#2957) (Steve Gordon)\n• run.cpp crash test a little more apparent (dinkc64)\n• gami.cpp, diagonal macros named properly (dinkc64)",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "fbneo_core",
+        "fbneo_neogeo"
+      ],
+      "contentHash": "e5e959f0eb996a97f85342e16f73ed5debe994ab82e1a8c46537d5913aab0285",
+      "translationPending": false
+    },
+    {
+      "id": "146244",
+      "title": "【电脑】VirtualBox (32/64 Bits) v7.2.24",
+      "originalTitle": "[Ordi.] VirtualBox (32/64 Bits) v7.2.24",
+      "category": "computer",
+      "categoryLabel": "电脑",
+      "kind": "emulator",
+      "publishedAt": "2026-12-16T06:45:57Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146244-ordi-virtualbox-32-64-bits-v7-2-24/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2016/12/VirtualBox.png",
+      "officialUrl": "http://www.virtualbox.org/",
+      "summary": "该程序可用于在多种操作系统下模拟一台个人电脑。它可以在 Windows、Linux 或 Mac 上运行。它可以在不同的操作系统（各种类型的Windows、Linux、FreeBSD OS/2等）上运行虚拟机。 VirtualBox 也是开源且免费的（面向个人用户）。",
+      "content": "该程序可用于在多种操作系统下模拟一台个人电脑。它可以在 Windows、Linux 或 Mac 上运行。它可以在不同的操作系统（各种类型的Windows、Linux、FreeBSD OS/2等）上运行虚拟机。\nVirtualBox 也是开源且免费的（面向个人用户）。现有的虚拟化解决方案对于个人用户来说要么价格昂贵，要么在系统支持方面存在缺陷，因此 VirtualBox 为 Vmware 和 VirtualPC 提供了一种有吸引力的替代方案。\n\n您可以在此处查看改进内容。",
+      "originalContent": "Ce programme permet d’émuler un PC sous plusieurs OS. Il tourne sous Windows, Linux ou Mac. Il permet de faire tourner des machines virtuelles sous différents OS (Windows de tout type, Linux, FreeBSD OS/2 etc.).\n\nVitualbox est également open-source et gratuit (pour les particuliers). Les solutions existantes de virtualisation étant soit très chères pour le particulier, soit incomplètes au niveau du support des systèmes, VirtualBox propose donc une alternative intéressante à Vmware et VirtualPC.\n\nLes améliorations sont lisibles ici.",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [],
+      "contentHash": "f127493d9fab22282f9624efd14561bfd6afe4f4c9af369d6a2fed4175732072",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-melondualds-0-8-1",
+      "title": "【Android更新】WatermelonDS 0.8.1",
+      "originalTitle": "WatermelonDS 0.8.1 Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-16T05:58:49Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/SapphireRhodonite/WatermelonDS/releases/tag/0.8.1",
+      "imageUrl": "asset://assets/emulators/watermelonds.png",
+      "officialUrl": "https://github.com/SapphireRhodonite/WatermelonDS",
+      "summary": "WatermelonDS 发布 Android 新版本 0.8.1，发布日期为2026年12月16日。点击查看官方版本信息与更新说明。",
+      "content": "WatermelonDS 已发布 Android 最新版本 0.8.1。\n\n发布日期：2026年12月16日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n图片：WatermelonDS 0.8.1 与金太阳一起发布封面 搭载一个Pocket Duo（https://github.com/user-attachments/assets/db7790e9-025e-47a3-a731-0f7773c8c1c0）\n\n暂停游戏并打开屏幕预设和布局。 尝试预设,更改对齐,或互换两个DS屏幕。 您可以在恢复前看到菜单后面的每个变化。\n\n屏幕\n\n• 转到设置 – 屏幕来管理、导入或导出布局。 您也可以在这里找到屏幕预设, 第二次显示和图像过滤器。\n· 可折叠的封面和内部显示有单独的布局清单。 带有两个独立显示器的手持设备也有单独的列表。\n· 打开可折叠或切换到两个独立显示器时,保持DS侧面比开始。 您可以以这种方式关闭当前会话。\n• 有了新的控制措施,可以重新测试207号案的尺寸。（https://github.com/SapphireRhodonite/WatermelonDS/issues/207）。。。。 报告的不同控制器输入症状没有固定。\n\n\n\n在镜像模式下对接的 AYN Thor 上, 全部设置菜单都保留在显示器上可见, 而不是只显示突出显示的项目描述( # 324)（https://github.com/SapphireRhodonite/WatermelonDS/issues/324）).\n\n在此之前:\n: Mirror 只显示将军 description.（https://github.com/user-attachments/assets/2399550a-db11-4414-bed8-8e020db7a350）: 163: Mirror 显示完整的设置 menu.（https://github.com/user-attachments/assets/7a5ef179-6a0f-43d5-8882-4b12e3037e36）\n\n在AYN Thor Base上,任务按钮在双屏幕游戏游戏中三次尝试打开了近期游戏 0.8.1 测试构建 (# 338)（https://github.com/SapphireRhodonite/WatermelonDS/issues/338）) (中文(简体) ). Thor Pro报告还需要确认\n\n多人游戏\n\n你可以从大厅中选择一个兼容的Pokémon游戏。 如果朋友主机SoulSilver和你有白金,请选择一个相容的标题,选择白金,现在按下设备打开。 你们可以一起做什么取决于两种游戏。\n\n我固定了一个Wi-Fi Direct 发行, 我们完成了*马里奥·卡特DS* 与旋转主机的比赛,并加入了股票公司软件(# 337)（https://github.com/SapphireRhodonite/WatermelonDS/issues/337）) (中文(简体) ). 在两位玩家选择准备( # 339) 后分开的间歇档位（https://github.com/SapphireRhodonite/WatermelonDS/issues/339）照片来自Flickr用户,\n\nVulkan 图形\n\n金太阳:深色黎明将标题屏幕的额外细节保存在更高的内部分辨率(# 311)（https://github.com/SapphireRhodonite/WatermelonDS/issues/311）) (中文(简体) ). 两次抓获都使用5×. 看下屏幕上的草坪和山丘\n\n在此之前:\n163:金太阳下面的密檐和遥远的山丘 logo.（https://github.com/user-attachments/assets/2f11c855-7817-441a-9492-886faadf1711）:163: 同一处的屋顶边缘和较清晰的丘陵 frame.（https://github.com/user-attachments/assets/f74df94e-f387-4a62-b9ae-34c8e0f81f53）\n\n动物跨越:狂野世界再次显示天空梯度(# 271)（https://github.com/SapphireRhodonite/WatermelonDS/issues/271）) (中文(简体) ). 两个捕捉器都使用1×. 云在同一个地方, 但天空变得更轻 向地平线。 该报告中的海岸线线和OpenGL短片是分开的。\n\n在此之前:\n163: 三云对扁蓝 sky.（https://github.com/user-attachments/assets/85be6159-9efd-4919-8dfb-6b8d4d3a29d2）: 163:同一个云在蓝色上空 gradient.（https://github.com/user-attachments/assets/c2493f08-0171-447a-9bcf-3d6e7c0ba3c3）\n\n这些比较来自发展结构 WatermelonDS 0.8.1.\n\n- 固定断了...",
+      "originalContent": "![WatermelonDS 0.8.1 release cover with Golden Sun on a Retroid Pocket Duo](https://github.com/user-attachments/assets/db7790e9-025e-47a3-a731-0f7773c8c1c0)\r\n\r\nPause your game and open **Screen Presets & Layout**. Try a preset, change the alignment, or swap the two DS screens. You can see each change behind the menu before you resume.\r\n\r\n## Screens\r\n\r\n- Go to **Settings → Screens** to manage, import, or export layouts. You'll also find **Screen Presets**, **Second display**, and **Image filter** here.\r\n- A foldable’s cover and inner displays have separate layout lists. Handhelds with two independent displays have a separate list, too.\r\n- **Keep DS aspect ratio** starts on when you open a foldable or switch to two independent displays. You can turn it off for the current session in that mode.\r\n- The new controls are available to retest the sizing case in [#207](https://github.com/SapphireRhodonite/WatermelonDS/issues/207). The separate controller-input symptom in that report isn’t confirmed fixed.\r\n\r\n<p align=\"center\"><img src=\"https://github.com/user-attachments/assets/d93e5940-5823-4e5a-9916-6073001a70b9\" width=\"300\" alt=\"Single-screen presets with manual layout selected, above scaling, gap and alignment controls.\"></p>\r\n\r\nOn a docked **AYN Thor** in Mirror mode, the full Settings menu stays visible on the monitor instead of showing only the highlighted item’s description ([#324](https://github.com/SapphireRhodonite/WatermelonDS/issues/324)).\r\n\r\n| Before | After |\r\n| --- | --- |\r\n| ![Mirror shows only the General description.](https://github.com/user-attachments/assets/2399550a-db11-4414-bed8-8e020db7a350) | ![Mirror shows the full Settings menu.](https://github.com/user-attachments/assets/7a5ef179-6a0f-43d5-8882-4b12e3037e36) |\r\n\r\nOn an **AYN Thor Base**, the Task button opened Recents in three attempts during dual-screen gameplay in a 0.8.1 test build ([#338](https://github.com/SapphireRhodonite/WatermelonDS/issues/338)). The Thor Pro report still needs confirmation.\r\n\r\n## Multiplayer\r\n\r\nYou can pick a compatible Pokémon game from the lobby. If a friend hosts **SoulSilver** and you have **Platinum**, choose **Choose a compatible title**, select Platinum, and press **Open now** on your device. What you can do together depends on both games.\r\n\r\nI fixed a Wi-Fi Direct issue that could leave an **RG Rotate** guest waiting for the host’s game selection. We finished *Mario Kart DS* races with the Rotate hosting and joining on stock firmware ([#337](https://github.com/SapphireRhodonite/WatermelonDS/issues/337)). The separate intermittent stall after both players select Ready ([#339](https://github.com/SapphireRhodonite/WatermelonDS/issues/339)) isn’t confirmed fixed.\r\n\r\n## Vulkan graphics\r\n\r\n**Golden Sun: Dark Dawn** keeps the extra detail on the title screen at higher internal resolutions ([#311](https://github.com/SapphireRhodonite/WatermelonDS/issues/311)). Both captures use 5×. Look at the thatched roof and hills on the lower screen.\r\n\r\n| Before | After |\r\n| --- | --- |\r\n| ![Blocky roof and distant hills beneath the Golden Sun logo.](https://github.com/user-attachments/assets/2f11c855-7817-441a-9492-886faadf1711) | ![Finer roof edges and clearer hills in the same frame.](https://github.com/user-attachments/assets/f74df94e-f387-4a62-b9ae-34c8e0f81f53) |\r\n\r\n**Animal Crossing: Wild World** shows the sky gradient again ([#271](https://github.com/SapphireRhodonite/WatermelonDS/issues/271)). Both captures use 1×. The clouds are in the same place, but the sky gets lighter toward the horizon. The shoreline lines and OpenGL glitches in that report are separate.\r\n\r\n| Before | After |\r\n| --- | --- |\r\n| ![Three clouds against a flat blue sky.](https://github.com/user-attachments/assets/85be6159-9efd-4919-8dfb-6b8d4d3a29d2) | ![The same clouds over a blue gradient.](https://github.com/user-attachments/assets/c2493f08-0171-447a-9bcf-3d6e7c0ba3c3) |\r\n\r\nThese comparisons come from development builds of WatermelonDS 0.8.1.\r\n\r\n- Fixed broken l…",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "melondualds"
+      ],
+      "contentHash": "e4a229d4efbf4d9fca0117e0fddcd5de0abea98efb420ecf954e23e0179c00cd",
       "translationPending": false
     },
     {
@@ -57,19 +348,19 @@
       "translationPending": false
     },
     {
-      "id": "android-release-armsx3-1-9-1",
-      "title": "【Android更新】ARMSX3 1.9.1",
-      "originalTitle": "ARMSX3 1.9.1 Android release",
+      "id": "android-release-armsx3-1-9-2",
+      "title": "【Android更新】ARMSX3 1.9.2",
+      "originalTitle": "ARMSX3 1.9.2 Android release",
       "category": "android_update",
       "categoryLabel": "Android更新",
       "kind": "emulator",
       "publishedAt": "2026-12-16T03:14:12Z",
       "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/ARMSX2/ARMSX3/releases/tag/1.9.1",
+      "sourceUrl": "https://github.com/ARMSX2/ARMSX3/releases/tag/1.9.2",
       "imageUrl": "asset://assets/emulators/armsx3.png",
       "officialUrl": "https://github.com/ARMSX2/ARMSX3",
-      "summary": "ARMSX3 发布 Android 新版本 1.9.1，发布日期为2026年12月16日。点击查看官方版本信息与更新说明。",
-      "content": "ARMSX3 已发布 Android 最新版本 1.9.1。\n\n发布日期：2026年12月16日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nARMSX3 1.9\n\n\n\n有什么新情况:\n\nEA 体育比赛\n\n\n\nARMSX3 了解EA的工作系统。 EA的PS3时代的体育游戏共享一个SPU的工作系统。 它的工作线几乎花所有时间 询问一个共享的工作列表 是否还有工作, 在一个电话上, ARMSX3 现在通过它运行的内核代码来识别工作系统, 不仅通过它的线程名称, 因此重新命名他们的工作线程的游戏, 如Madden NFL 12和FIFA 13, 也被发现了。 它是自动的,只有这些线程受到影响。 EA体育赛事在先前的CPU上会运行高达90%的结巴,现在运行顺利,CPU用量较少。\n\nFIFA 13:\n\n\n\n\n\nNHL 12:\n\n\n\nFIFA 18:\n\n\n\nNHL 14:\n\n\n\nNBA Jam:\n\n\n\nNBA Live 08: (英语).\n\n\n\nNBA Live 09: (英语).\n\n\n\n马登12:\n\n\n\n马登13:\n\n\n\n战斗之夜:\n\n\n\n\n\nFIFA 09:\n\n\n\n\n\n\n\n二一时。 随着Auto上首选的SPU线索,最多有两条工作线索同时询问工作列表,其余部分则等待轮到。 真实的工作分布在许多指令上,很少等待,因此游戏保持了速度。 NHL 12从几乎7个繁忙的核心到大约2个(690%到230%的CPU),演奏同样顺利。 首选 SPU 线索中的数字仍然设定了自己的限制。\n\n滑冰3号\n\n一半的CPU, 同样的60英尺的。 Skate 3曾让整个模拟器的一半以上忙碌, 这样它的工作线可以反复地问, 有没有工作。 现在,这些线 休息大约一半的时间, ARMSX3在Odin 3上,CPU的使用率从80-90%下降到40-60%,而游戏持有相同的60 fps. 更少的CPU意味着一个更凉爽的手机,电池上更长的会话,在游戏忙碌时为游戏的其余部分留出更多的空间。\n\n<img宽=\"1920\"高度=\"108...",
+      "summary": "ARMSX3 发布 Android 新版本 1.9.2，发布日期为2026年12月16日。点击查看官方版本信息与更新说明。",
+      "content": "ARMSX3 已发布 Android 最新版本 1.9.2。\n\n发布日期：2026年12月16日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nARMSX3 1.9\n\n\n\n有什么新情况:\n\nEA 体育比赛\n\n\n\nARMSX3 了解EA的工作系统。 EA的PS3时代的体育游戏共享一个SPU的工作系统。 它的工作线几乎花所有时间 询问一个共享的工作列表 是否还有工作, 在一个电话上, ARMSX3 现在通过它运行的内核代码来识别工作系统, 不仅通过它的线程名称, 因此重新命名他们的工作线程的游戏, 如Madden NFL 12和FIFA 13, 也被发现了。 它是自动的,只有这些线程受到影响。 EA体育赛事在先前的CPU上会运行高达90%的结巴,现在运行顺利,CPU用量较少。\n\nFIFA 13:\n\n\n\n\n\nNHL 12:\n\n\n\nFIFA 18:\n\n\n\nNHL 14:\n\n\n\nNBA Jam:\n\n\n\nNBA Live 08: (英语).\n\n\n\nNBA Live 09: (英语).\n\n\n\n马登12:\n\n\n\n马登13:\n\n\n\n战斗之夜:\n\n\n\n\n\nFIFA 09:\n\n\n\n\n\n\n\n二一时。 随着Auto上首选的SPU线索,最多有两条工作线索同时询问工作列表,其余部分则等待轮到。 真实的工作分布在许多指令上,很少等待,因此游戏保持了速度。 NHL 12从几乎7个繁忙的核心到大约2个(690%到230%的CPU),演奏同样顺利。 首选 SPU 线索中的数字仍然设定了自己的限制。\n\n滑冰3号\n\n一半的CPU, 同样的60英尺的。 Skate 3曾让整个模拟器的一半以上忙碌, 这样它的工作线可以反复地问, 有没有工作。 现在,这些线 休息大约一半的时间, ARMSX3在Odin 3上,CPU的使用率从80-90%下降到40-60%,而游戏持有相同的60 fps. 更少的CPU意味着一个更凉爽的手机,电池上更长的会话,在游戏忙碌时为游戏的其余部分留出更多的空间。\n\n<img宽=\"1920\"高度=\"108...",
       "originalContent": "# ARMSX3 1.9\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/548e7f69-5fda-4181-b9ae-0781f857952d\" />\r\n\r\nWhat's new:\r\n\r\n## EA sports games\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0c8f6856-a862-4611-92df-316d70ceb2b2\" />\r\n\r\n**ARMSX3 knows EA's job system.** EA's sports games of the PS3 era share one SPU job system. Its job threads spend nearly all their time asking a shared job list whether there is work yet, and on a phone each of those questions kept a whole CPU core busy. ARMSX3 now recognises the job system by the kernel code it runs, not only by its thread names, so games that rename their job threads, like Madden NFL 12 and FIFA 13, are found too. It is automatic, and only these threads are affected. EA sports games that would previously run up to 90% on the CPU with stutters now run smoothly and with less CPU usage. \r\n\r\nFIFA 13: \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/80d21a33-a914-424e-a992-28dc3a15c8a9\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/01585926-1356-4f53-8ee4-be91ba15ad5f\" />\r\n\r\nNHL 12: \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1ddcc9d0-ee97-4a2a-9119-da2ef423f0e8\" />\r\n\r\nFIFA 18: \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/4602aa5f-15ae-43a8-9176-768f510841ad\" />\r\n\r\nNHL 14: \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/eab5fb4a-3f21-42b2-a152-e611fec4420f\" />\r\n\r\nNBA Jam: \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0c2be20d-eea1-4939-a48c-c3f540b57598\" />\r\n\r\nNBA Live 08: \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/459c01b5-d3d5-4629-992d-5e99b3f2a203\" />\r\n\r\nNBA Live 09: \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/36ae9ad2-b145-439d-b57e-d8b26b01f47d\" />\r\n\r\nMadden 12: \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/33d3e254-f0e3-44ad-9f92-de04705dafbe\" />\r\n\r\nMadden 13: \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/91348ebf-d80c-486a-8efb-8da9052692fb\" />\r\n\r\nFight Night: \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/38090db0-6a2c-4576-9158-7434a0d4ba1d\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1247997c-6e9c-4757-8197-b0ce85e1ee0e\" />\r\n\r\nFIFA 09: \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/6bf14d1d-2b87-4203-89c9-d6ef04e66782\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/5f353c90-9818-4661-8a53-934512544a9e\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/46d166fd-9058-457a-b676-20255257997f\" />\r\n\r\n**Two at a time.** With Preferred SPU Threads on Auto, at most two job threads ask the job list at once, and the rest wait their turn. Real jobs are spread over many instructions and rarely wait, so the game keeps its pace. NHL 12 went from almost 7 busy cores to about 2 (690% to 230% CPU) and plays just as smoothly. A number in Preferred SPU Threads still sets your own limit.\r\n\r\n## Skate 3\r\n\r\n**Half the CPU, same 60 fps.** Skate 3 used to keep more than half of the whole emulator busy just so its job threads could ask, over and over, whether there was any work. Now those threads rest about half the time, and ARMSX3's CPU use dropped from 80-90% to 40-60% on Odin 3, while the game holds the same 60 fps. Less CPU means a cooler phone, longer sessions on battery, and more room for the rest of the game when it gets busy.\r\n\r\n<img width=\"1920\" height=\"108…",
       "platforms": [
         "android"
@@ -77,32 +368,7 @@
       "relatedEmulatorIds": [
         "armsx3"
       ],
-      "contentHash": "6b2d1bb13cbdb0cc6fbf45fb921de0e7fa1bd3ea31099e491a0d4de82dfc001a",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-fbneo_core-latest",
-      "title": "【Android更新】FinalBurn Neo (RetroArch 核心) latest",
-      "originalTitle": "FinalBurn Neo (RetroArch 核心) latest Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-16T02:32:05Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/finalburnneo/FBNeo/releases/tag/latest",
-      "imageUrl": "asset://assets/emulators/fbneo_core.png",
-      "officialUrl": "https://github.com/finalburnneo/FBNeo",
-      "summary": "FinalBurn Neo (RetroArch 核心) 发布 Android 新版本 latest，发布日期为2026年12月16日。点击查看官方版本信息与更新说明。",
-      "content": "FinalBurn Neo (RetroArch 核心) 已发布 Android 最新版本 latest。\n\n发布日期：2026年12月16日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n说明\n• macos和linux独立端口没有积极维护,可能缺少重要特征,使用我们的libretro端口或通过葡萄酒/十字路口建造的运行窗口 r被认为是这些平台的安全选择\n• 可能首先需要运行的马可建筑 `xattr -dr com.apple.quarantine FinalBurn Neo.app` 从终点站出发,以避免出现 \"FinalBurn Neo 已损坏“ 错误\n\n自前一晚以来\n• 标题屏幕(dinkc64)",
-      "originalContent": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• aerofgts titlescreen derp (dinkc64)",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "fbneo_core",
-        "fbneo_neogeo"
-      ],
-      "contentHash": "491f538a93b91b6a41a424e630faa33886f508e1af52d24481805000e4cff866",
+      "contentHash": "73747e0e19967fb9bfbec2847f7491dc290b8aec079c304505075d267cb978dd",
       "translationPending": false
     },
     {
@@ -5552,30 +5818,6 @@
       "translationPending": false
     },
     {
-      "id": "android-release-melondualds-0-8-0",
-      "title": "【Android更新】WatermelonDS 0.8.0",
-      "originalTitle": "WatermelonDS 0.8.0 Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-11-27T07:57:22Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/SapphireRhodonite/WatermelonDS/releases/tag/0.8.0",
-      "imageUrl": "asset://assets/emulators/watermelonds.png",
-      "officialUrl": "https://github.com/SapphireRhodonite/WatermelonDS",
-      "summary": "WatermelonDS 发布 Android 新版本 0.8.0，发布日期为2026年11月27日。点击查看官方版本信息与更新说明。",
-      "content": "WatermelonDS 已发布 Android 最新版本 0.8.0。\n\n发布日期：2026年11月27日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nWatermelonDS 0.8.0 是新的稳定版本。它结束了 0.8.0 候选发布版周期，并取代 0.7.0 成为稳定版本。本地多人游戏是最大的新增内容：在本地房间中进行比赛、战斗和游戏，包括与SeedlessDS的跨平台游戏\n。此稳定版本还沿用了在 RC 周期中经过测试的图形修复。还有更多需要改进的地方，尤其是房间的发现和加入。\n将手机折叠到一半，将游戏放在转轴上方，将触摸屏放在转轴下方。在双屏掌机上，即使一块屏幕比另一块大，您现在也可以使两块 DS 屏幕的物理尺寸相匹配。\n\n\n\n选择两个 DS 屏幕的适配方式\n从暂停菜单中打开双屏预设。选择哪个屏幕排在前面，或者如果您希望触摸屏位于上方，则可以交换它们。在折叠屏手机上，当您旋转手机或在外屏和内屏之间切换时，触摸控件会跟随您选择的屏幕。\n• 在双屏掌机上，启用“相同屏幕尺寸”以匹配 DS 图像的物理尺寸。例如，在 AYN Thor 和 Thor Lite 上，顶部图像会缩小以匹配下部面板。\n• 当两个 DS 屏幕共用一个面板时，请从暂停菜单中打开“屏幕间隙”，然后选择“关闭”、“小”、“中”或“大”。在间隙处点击不会影响游戏。\n• 从 AYANEO Pocket DS 和 Retroid Pocket Duo 的任一面板启动游戏，两个 DS 屏幕都将保持可见。导航栏不会出现在辅助游戏视图中。\n\n为您的 DS 配置文件留出更多空间\n在纵向模式下，您的库标题和“多人游戏”按钮现在有了自己的空间。DS 模式将控件堆叠在一起，以便您可以看到调色板并找到“保存”按钮。房间控件在使用较大字体或打开键盘时也能更好地运作。\n\n\n\n您的库和保存内容\n• 当目录识别出匹配的版本时，DS和DSiWare游戏使用Libretro盒面图。没有匹配项的游戏将保留其标题和内置图标。\n• 从前端启动游戏时，将使用您配置的文件夹中已有的存档。如果两个已注册的游戏具有相同的文件名，请从前端传递完整路径。\n• 保存每款游戏的设置不再导致库等待整个更新过程。\n\n本地多人游戏和麦克风\nWatermelonDS 和 SeedlessDS 可以在本地房间中一起游玩。我们在多款安卓掌机上测试了跨平台游玩功能，包括在每个模拟器上使用两台设备进行四人《马里奥赛车DS》对战。我们将继续改进跨设备的房间发现、加入和稳定性。\n• Retroid Pocket 4 Pro 可以在限制应用如何将连接附加到网络接口的 Android 系统上打开 Wi-Fi Direct 房间。\n• 如果 Android 在游戏再次打开输入流时断开该流，则设备麦克风可以恢复。\nGitHub APK 保持对自定义 Vulkan 驱动程序的支持。Google Play 版本使用系统 Vulkan 驱动程序，并有自己的应用 ID 和设置。\n\n感谢所有分享存档、截图或重现问题步骤的人。您可以在此处报告问题（https://github.com/SapphireRhodonite/WatermelonDS/issues）。\n\nGoogle Play封闭测试版\n[在 Sapphire Lair Play Beta 群组中申请访问权限](https://groups.google.…",
-      "originalContent": "WatermelonDS 0.8.0 is the new stable release. It closes the 0.8.0 Release Candidate cycle and replaces 0.7.0 as the stable version. Local multiplayer is the biggest addition: race, battle, and play in local rooms, including cross-play with SeedlessDS. This stable build also carries forward the graphics fixes tested during the RC cycle. There’s more to improve, especially room discovery and joining.\r\n\r\nFold your phone halfway and put the game above the hinge and the touch screen below it. On a dual-screen handheld, you can now match the physical size of the two DS screens, even when one panel is larger than the other.\r\n\r\n<p align=\"center\"><img src=\"https://github.com/user-attachments/assets/7f4606a8-af52-4bd4-a264-e11c63cd4c73\" width=\"640\" alt=\"Mario races on Tick Tock Clock above the hinge, with the course map below.\" /></p>\r\n\r\n## Choose how the two DS screens fit\r\n\r\nOpen **Dual screen presets** from the pause menu. Choose which screen comes first, or swap them if you prefer the touch screen on top. On a foldable, the touch controls follow the screen you chose when you rotate the phone or move between the cover and the inner display.\r\n\r\n<p align=\"center\"><img src=\"https://github.com/user-attachments/assets/888c79f3-1efc-4948-831a-21311da79116\" width=\"640\" alt=\"WatermelonDS paused over Mario Kart DS with Dual screen presets open.\" /></p>\r\n\r\n- On a dual-screen handheld, enable **Same screen size** to match the physical size of the DS images. On the AYN Thor and Thor Lite, for example, the top image scales down to match the lower panel.\r\n- When both DS screens share one panel, open **Screen gap** from the pause menu and choose Off, Small, Medium or Large. Taps in the gap leave the game alone.\r\n- Starting a game from either panel on the AYANEO Pocket DS and Retroid Pocket Duo keeps both DS screens visible. The navigation bar stays out of the secondary game view.\r\n\r\n## More room for your DS profile\r\n\r\nIn portrait, your library title and Multiplayer button now have room of their own. The DS profile stacks its controls so you can see the palette and reach **Save**. Room controls also work better with larger text or the keyboard open.\r\n\r\n<p align=\"center\"><img src=\"https://github.com/user-attachments/assets/c04732e9-3ac5-41ec-a75a-1509b9d42b33\" width=\"270\" alt=\"Previous portrait DS profile with the palette squeezed along the edge.\" /> <img src=\"https://github.com/user-attachments/assets/0e0d187b-9d49-4a89-952a-71d95d3f1649\" width=\"270\" alt=\"Updated portrait DS profile with the full palette and Save button.\" /></p>\r\n\r\n## Your library and saves\r\n\r\n- DS and DSiWare games use Libretro box art when the catalog identifies the matching edition. Games without a match keep their title and built-in icon.\r\n- Launching a game from a frontend uses its existing save in the folder you configured. If two registered games have the same filename, pass the full path from your frontend.\r\n- Saving per-game settings no longer makes the library wait for the entire update.\r\n\r\n## Local multiplayer and microphone\r\n\r\nWatermelonDS and SeedlessDS can play together in local rooms. We tested cross-play on several Android handhelds, including four-player Mario Kart DS sessions with two devices on each emulator. We’ll keep improving room discovery, joining, and stability across devices.\r\n\r\n- The Retroid Pocket 4 Pro can open a Wi-Fi Direct room on Android systems that restrict how the app attaches its connection to the network interface.\r\n- The device microphone can recover if Android disconnects the input stream when a game opens it again.\r\n\r\nThe GitHub APK keeps custom Vulkan driver support. The Google Play build uses the system Vulkan driver and has its own app ID and settings.\r\n\r\nThanks to everyone who shared a save, a screenshot, or the steps to reproduce an issue. You can [report an issue here](https://github.com/SapphireRhodonite/WatermelonDS/issues).\r\n\r\n## Google Play closed beta\r\n\r\n[Request access in the Sapphire Lair Play Beta group](https://groups.google.…",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "melondualds"
-      ],
-      "contentHash": "13a2dd5e6bc9d5738baff67853b14cf4a13451e658ed565c25c0255bf4e25bd5",
-      "translationPending": false
-    },
-    {
       "id": "145157",
       "title": "【家用机】DuckStation v0.1 r261126",
       "originalTitle": "[Consoles de salon] DuckStation v0.1 r261126",
@@ -6853,30 +7095,6 @@
       "platforms": [],
       "relatedEmulatorIds": [],
       "contentHash": "0239b544a12803b0bee7ef5f9fee045cb31f175b7326ca566ef22f1c2e4a5568",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-tamadroid-0-3-0",
-      "title": "【Android更新】TamaDroid 0.3.0",
-      "originalTitle": "TamaDroid 0.3.0 Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-11-22T01:58:12Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/twelvehouse/TamaDroid/releases/tag/v0.3.0",
-      "imageUrl": "asset://assets/emulators/tamadroid.png",
-      "officialUrl": "https://github.com/twelvehouse/TamaDroid",
-      "summary": "TamaDroid 发布 Android 新版本 0.3.0，发布日期为2026年11月22日。点击查看官方版本信息与更新说明。",
-      "content": "TamaDroid 已发布 Android 最新版本 0.3.0。\n\n发布日期：2026年11月22日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n完整更改日志 : https://github.com/twelvehouse/TamaDroid/compare/v0.2.1...v0.3.0\n\n完整更改日志 : https://github.com/twelvehouse/TamaDroid/compare/v0.1.1...v0.3.0",
-      "originalContent": "**Full Changelog**: https://github.com/twelvehouse/TamaDroid/compare/v0.2.1...v0.3.0\n\n**Full Changelog**: https://github.com/twelvehouse/TamaDroid/compare/v0.1.1...v0.3.0",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "tamadroid"
-      ],
-      "contentHash": "0b2403da17e11bfd01bd63789eb092be43929385ca90fe6cb7b02c0ec7e9dc7b",
       "translationPending": false
     },
     {
@@ -20512,35 +20730,6 @@
       "platforms": [],
       "relatedEmulatorIds": [],
       "contentHash": "4f3297639690a909b4c3f9af5072961f4e8bbec58971abaab45efc84778c213e",
-      "translationPending": false
-    },
-    {
-      "id": "137088",
-      "title": "【家用机】MAME-NES v1.8",
-      "originalTitle": "[Consoles de salon] MAME-NES v1.8",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "emulator",
-      "publishedAt": "2026-09-17T09:55:31Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137088-consoles-de-salon-mame-nes-v1-8/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/07/mamenes.png",
-      "officialUrl": "https://github.com/theklap/mame_nes",
-      "summary": "MAME_NES项目是一个MAME分支，专门用于运行具有简化设置的任天堂娱乐系统（ NES ）游戏。它提供了MAME系统的轻量级版本，专注于NES仿真，以降低框架的通常复杂性并提供更直接的体验 适用于希望在不操纵整个MAME生态系统的情况下启动NES ROM的用户。 此分叉突出了最小构建，剥离了MAME支持的其他系统，允许更轻的可执行文件，更快的编译和更容易集成到第三方项目中 。",
-      "content": "MAME_NES项目是一个MAME分支，专门用于运行具有简化设置的任天堂娱乐系统（ NES ）游戏。它提供了MAME系统的轻量级版本，专注于NES仿真，以降低框架的通常复杂性并提供更直接的体验\n适用于希望在不操纵整个MAME生态系统的情况下启动NES ROM的用户。\n此分叉突出了最小构建，剥离了MAME支持的其他系统，允许更轻的可执行文件，更快的编译和更容易集成到第三方项目中\n。它还包括特定的调整，以提高兼容性，稳定执行，并促进在只需要NES仿真的环境中使用。\n存储库提供源文件、构建指令和预配置的二进制文件，允许通过MAME快速测试NES仿真，而无需完成主项目的完整设置\n。目标是为开发人员或爱好者提供一个干净、紧凑和合适的基础，以寻找专门针对NES的MAME的目标版本。\n\n变更内容：\n\n•将我的NES精度代码应用于mame0289基础代码。 从mame0260代码库进行重大升级。\n•借助人工智能，您可以在合并垃圾时节省大量时间。",
-      "originalContent": "Le projet mame_nes est un fork de MAME spécialement ajusté pour exécuter des jeux Nintendo Entertainment System (NES) avec une configuration simplifiée. Il propose une version allégée du système MAME, centrée uniquement sur l’émulation NES, afin de réduire la complexité habituelle du framework et d’offrir une expérience plus directe pour les utilisateurs qui souhaitent lancer des ROMs NES sans manipuler l’ensemble de l’écosystème MAME.\n\nCe fork met en avant une compilation minimale, débarrassée des autres systèmes pris en charge par MAME, ce qui permet un exécutable plus léger, plus rapide à compiler et plus simple à intégrer dans des projets tiers. Il inclut également des ajustements spécifiques pour améliorer la compatibilité, stabiliser l’exécution et faciliter l’utilisation dans des environnements où seule l’émulation NES est nécessaire.\n\nLe dépôt fournit les fichiers sources, les instructions de compilation et un binaire préconfiguré, permettant de tester rapidement l’émulation NES via MAME sans passer par la configuration complète du projet principal. L’objectif est de proposer une base propre, compacte et adaptée aux développeurs ou passionnés cherchant une version ciblée de MAME dédiée exclusivement au NES.\n\nLes changements:\n\n- Applied my NES Accuracy code to mame0289 code base. Major upgrade from mame0260 code base.\n- With the help of AI on this one to save a shit load of time in merging crap.",
-      "platforms": [],
-      "relatedEmulatorIds": [
-        "mame_pc",
-        "mame_gw_core",
-        "mame_arcadia_pc",
-        "mame_chip8_pc",
-        "mame_tamagotchi_pc",
-        "mame_apple2",
-        "mame_pc88",
-        "mame_pc98"
-      ],
-      "contentHash": "bced591748358ad2b16b24c155f052d39d6dc7a2b79ca942bc66367768b5d947",
       "translationPending": false
     }
   ]
