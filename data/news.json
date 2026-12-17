@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T21:23:40.891635Z",
+  "generatedAt": "2026-12-17T06:33:20.928075Z",
   "retentionDays": 90,
   "source": {
     "name": "Emu-France",
@@ -8,6 +8,151 @@
     "feedUrl": "https://www.emu-france.com/flux/rss/"
   },
   "articles": [
+    {
+      "id": "android-release-armsx3-1-9-3",
+      "title": "【Android更新】ARMSX3 1.9.3",
+      "originalTitle": "ARMSX3 1.9.3 Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-17T05:23:06Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/ARMSX2/ARMSX3/releases/tag/1.9.3",
+      "imageUrl": "asset://assets/emulators/armsx3.png",
+      "officialUrl": "https://github.com/ARMSX2/ARMSX3",
+      "summary": "ARMSX3 发布 Android 新版本 1.9.3，发布日期为2026年12月17日。点击查看官方版本信息与更新说明。",
+      "content": "ARMSX3 已发布 Android 最新版本 1.9.3。\n\n发布日期：2026年12月17日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nARMSX3 1.9.3\n\n\n\n有什么新情况:\n\n图形\n\n蝙蝠侠:阿卡姆城在特鲁尼普上不再显示天空中的黑暗街区。 当一个导火线从清除它的深度开始, 这个清晰度现在总是在一切被划进同一个图像之后降落, 所以雾会读到所有地方的正确深度。\n\n* 在此之前:\n\n\n* 之后*:\n\n\n死岛不再在特鲁尼普身上 出现腐败 这是相同的定律:每个清除负载的传球,现在都等待早先写到其图像的传球。\n\n* 在此之前:\n\n\n* 之后*:\n\n\n这可能会帮助其他有类似问题的游戏。\n\n游戏\n\n鸣人希普登:终极忍者风暴3通过鸣人对大和战出场,每场风暴游戏(Storm 1,2,3,Full Burst,世代与革命)以3GB的vi运行。 deo 默认内存,以防止 VRAM 崩溃。\n\n\n\n业绩\n\n一个新的简介。 ARMSX3 被编译为模拟器真实运行的剖面图,所以代码游戏大多用于速度。 这个版本的简介记录在 1.9.3 自己,横跨\"我们的最后\",蝙蝠侠:阿卡姆城,Skyrim,NHL 12,蜘蛛侠:影视网,Minecraft,LEGO蝙蝠侠和城堡崩溃者。\n\n\n\n\n\n利纳打电话来 模拟器的调用 自己的代码直接到它, SPU原子写跳过计时器 读他们不需要。\n\n\n\nApp\n\n删除抓取。 RSX捕获可以从重播列表中删除:在XMB中按一个三角,或者在设置中按下旁边的“删除”。 二者先问。\n\n\n\nRSX捕捉再次正确重播,包括较老的。 现在的重播使用游戏被捕获时的相同设置,不再用完视频内存。\n\n电池百分比。 XMB的时钟栏为里面的一切留出了空间,所以电池总是显示其百分比,同样也显示你的Discord和RPCN图片。\n\n\n\n在GPU出错后,您开始的下一个游戏会正常打开。\n\n\n\n退出游戏总是返回到库中,即使是在关闭时卡住之前玩的游戏。\n\n\n\n也进入 1.9.1 和 1.9.2 (列入 1.9'changelog, 请读到这里（https://github.com/ARMSX2/ARMSX3/releases/tag/1.9.2）)\n\n如果你错过了他们:\n\n大型游戏与每个核心一起平稳编译( L)1.9.1) (中文(简体) ). 编译线程...",
+      "originalContent": "# ARMSX3 1.9.3\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/07350285-9c82-47ce-a188-22360224d03c\" />\r\n\r\nWhat's new:\r\n\r\n## Graphics\r\n\r\n**Batman: Arkham City** no longer shows a dark block in the sky on Turnip. When a render pass starts by clearing its depth, that clear now always lands after everything drawn earlier into the same image, so the fog reads the right depth everywhere.\r\n\r\n*before*: \r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/80b12eca-40bd-486a-a0f8-f8b6a7372509\" />\r\n\r\n*after*:\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/c0c61799-e0d7-426c-89bc-667139ef54c1\" />\r\n\r\n**Dead Island** no longer shows blocky corruption on Turnip. It is the same fix: each pass that clears on load now waits for the earlier writes to its images.\r\n\r\n*before*:\r\n<img width=\"1280\" height=\"720\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b5b73d8b-1f56-4977-902c-65fd0835b693\" />\r\n\r\n*after*:\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1ab7886f-8651-47d1-8ea9-b1ebe72591ef\" />\r\n\r\nThis likely helps other games with similar issues as well.\r\n\r\n## Games\r\n\r\n**Naruto Shippuden: Ultimate Ninja Storm 3** plays through the Naruto vs Yamato fight, and every Storm game (Storm 1, 2, 3, Full Burst, Generations and Revolution) runs with 3 GB of video memory by default to prevent out of VRAM crashes. \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/cddf5591-f24e-472e-954e-4fb3482ff3c7\" />\r\n\r\n## Performance\r\n\r\n**A fresh profile.** ARMSX3 is compiled with a profile of how the emulator really runs, so the code games use most is laid out for speed. This release's profile was recorded on 1.9.3 itself, across The Last of Us, Batman: Arkham City, Skyrim, NHL 12, Spider-Man: Web of Shadows, Minecraft, LEGO Batman and Castle Crashers.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/f60bee85-a977-42e8-aa02-d0c6a91f16bb\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/9bbb66bc-aa0f-43f7-bea5-1d4b98d83cbc\" />\r\n\r\n**Leaner calls.** The emulator's calls to its own code go straight to it, and SPU atomic writes skip a timer read they never needed.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1c3530d7-1b2b-4415-abec-5fd549ee44fd\" />\r\n\r\n## App\r\n\r\n**Delete captures.** RSX captures can be deleted from the replay list: press Triangle on one in the XMB, or tap Delete next to it in the settings. Both ask first.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ea819892-3601-44f5-9d1d-b002d16e8139\" />\r\n\r\nRSX captures replay correctly again, older ones included. A replay now uses the same settings the game had when it was captured, and no longer runs out of video memory.\r\n\r\n**Battery percentage.** The XMB's clock bar makes room for everything in it, so the battery always shows its percentage, also with your Discord and RPCN pictures shown.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b2ec4d1a-8e45-4760-bc79-7cfdfdb6d73f\" />\r\n\r\n**After a GPU error**, the next game you start opens normally.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/45bff1f9-3c1c-480f-89d7-7f62dd1bacaa\" />\r\n\r\nExiting a game always returns to the library, even when the game you played before it got stuck while closing.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/edc03589-6e51-49b4-b5fe-3cc7ea2d9deb\" />\r\n\r\n## Also in 1.9.1 and 1.9.2 (included in 1.9's changelog, read [here](https://github.com/ARMSX2/ARMSX3/releases/tag/1.9.2))\r\n\r\nIn case you missed them:\r\n\r\n**Large games compile smoothly with every core (1.9.1).** The compile threads…",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "armsx3"
+      ],
+      "contentHash": "dab9f1cfe1ba504f165630b803b22a4d0ee1b2f4369a6bb54310b65ae519bbaf",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-duckstation-preview",
+      "title": "【Android更新】DuckStation preview",
+      "originalTitle": "DuckStation preview Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-17T04:37:42Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/stenzek/duckstation/releases/tag/preview",
+      "imageUrl": "asset://assets/emulators/duckstation.png",
+      "officialUrl": "https://github.com/stenzek/duckstation",
+      "summary": "DuckStation 发布 Android 新版本 preview，发布日期为2026年12月17日。点击查看官方版本信息与更新说明。",
+      "content": "DuckStation 已发布 Android 最新版本 preview。\n\n发布日期：2026年12月17日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n提交\n• 为 GTA 启用 ResetSPUOnGameStart（Stenzek（https://github.com/stenzek/duckstation/commit/6ac279ed6c4c139f0bd0489611e26923479f5434））\n• 为《平成超人TIGA》和《平成超人戴拿》启用ResetSPUOnGameStart（Stenzek（https://github.com/stenzek/duckstation/commit/30b867eaa9855b270af64e9a08cff2b463a51b1e））",
+      "originalContent": "## Commits\n- Enable ResetSPUOnGameStart for GTA ([Stenzek](https://github.com/stenzek/duckstation/commit/6ac279ed6c4c139f0bd0489611e26923479f5434))\n- ResetSPUOnGameStart for Ultraman Tiga & Ultraman Dyna ([Stenzek](https://github.com/stenzek/duckstation/commit/30b867eaa9855b270af64e9a08cff2b463a51b1e))",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "duckstation"
+      ],
+      "contentHash": "bcda9fe45c5cae9e2ced5e91c104a1e10a6d4f7aeb5d38bf5685c354c8a1c337",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-fbneo_core-latest",
+      "title": "【Android更新】FinalBurn Neo (RetroArch 核心) latest",
+      "originalTitle": "FinalBurn Neo (RetroArch 核心) latest Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-17T02:30:39Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/finalburnneo/FBNeo/releases/tag/latest",
+      "imageUrl": "asset://assets/emulators/fbneo_core.png",
+      "officialUrl": "https://github.com/finalburnneo/FBNeo",
+      "summary": "FinalBurn Neo (RetroArch 核心) 发布 Android 新版本 latest，发布日期为2026年12月17日。点击查看官方版本信息与更新说明。",
+      "content": "FinalBurn Neo (RetroArch 核心) 已发布 Android 最新版本 latest。\n\n发布日期：2026年12月17日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n说明\n• macos和linux独立端口没有积极维护,可能缺少重要特征,使用我们的libretro端口或通过葡萄酒/十字路口建造的运行窗口 r被认为是这些平台的安全选择\n• 可能首先需要运行的马可建筑 `xattr -dr com.apple.quarantine FinalBurn Neo.app` 从终点站出发,以避免出现 \"FinalBurn Neo 已损坏“ 错误\n\n自前一晚以来\n· ymfm,修复Arm64. 希望(dinkc64)\n• 基于 psx 的游戏, 修正选择器( dinkc64)",
+      "originalContent": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• ymfm, fix on arm64.. hopefully (dinkc64)\n• psx-based games, fix the selector (dinkc64)",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "fbneo_core",
+        "fbneo_neogeo"
+      ],
+      "contentHash": "0f2cb88c3fde1d87016ae2b268c36bc3d52c56fbbb564d6cf3a649c9c2132b25",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-virtual_jaguar_core-release-candidate",
+      "title": "【Android更新】Virtual Jaguar (RetroArch 核心) release-candidate",
+      "originalTitle": "Virtual Jaguar (RetroArch 核心) release-candidate Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-17T00:45:58Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/libretro/virtualjaguar-libretro/releases/tag/release-candidate",
+      "imageUrl": "asset://assets/emulators/virtual_jaguar_core.png",
+      "officialUrl": "https://github.com/libretro/virtualjaguar-libretro",
+      "summary": "Virtual Jaguar (RetroArch 核心) 发布 Android 新版本 release-candidate，发布日期为2026年12月17日。点击查看官方版本信息与更新说明。",
+      "content": "Virtual Jaguar (RetroArch 核心) 已发布 Android 最新版本 release-candidate。\n\n发布日期：2026年12月17日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n候选发布版本 `adf7746` — `v3.16.0` (`release/v3.16.0`)\n\n提交：`adf7746`（https://github.com/libretro/virtualjaguar-libretro/commit/adf77464168463929920ca49b68f1065bc488c1c）\n构建时间：2026-12-17 00:45 UTC\nCI 任务：构建日志（https://github.com/libretro/virtualjaguar-libretro/actions/runs/49874981937）\n分支：`release/v3.16.0`\n提示：`release/v3.16.0` tip 的自动构建，每次推送时都会替换。它已在所有 24 个目标上编译；尚未经过测试套件或任何人工质量保证。如需稳定版本，请使用最新发布的 （https://github.com/libretro/virtualjaguar-libretro/releases/latest）\n。这是来自发布分支的发布候选版本，而非正式发布版本：其存在是为了让 24 个平台的矩阵在即将发布的代码上运行，而不是在标签处首次与之相遇。\n\n快速下载\n\n平台：独立应用程序：Libretro核心\nmacOS：通用应用（.zip）（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-macos-universal.zip）：Apple Silicon（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-macos-arm64.dylib） · Intel（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-macos-x86_64.dylib）\nWindows x64 / x86：x64 安装程序 (.exe)（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-windows-x64-setup.exe） · x64 便携版 (.zip)（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-windows-x64.zip）：64 位（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-windows-x86_64.dll） · 32 位（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-windows-i686.dll）\nWindows ARM64：安装程序 (.exe)（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-windows-arm64-setup.exe） · 便携版 (.zip)（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-windows-arm64.zip）：ARM64（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-windows-arm64.dll）\nLinux x86-64 / x86：AppImage（64 位）（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-linux-x86_64.AppImage） · .deb（64 位）（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_prerelease_amd64.deb） · Flatpak（64 位）（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-linux-x86_64.flatpak）：64 位（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-linux-x86_64.so） · 32 位（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-linux-i686.so）\nLinux ARM64：AppImage（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-linux-aarch64.AppImage） · .deb（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_prerelease_arm64.deb） · Flatpak（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-linux-aarch64.flatpak）：ARM64（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-linux-aarch64.so）\n| Android | — | ARM64（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-android-arm64-v8a.so） · [ARMv7](https://github.com/libretro/virtualjaguar-l…",
+      "originalContent": "### Release candidate `adf7746` — `v3.16.0` (`release/v3.16.0`)\n\n| | |\n|---|---|\n| **Commit** | [`adf7746`](https://github.com/libretro/virtualjaguar-libretro/commit/adf77464168463929920ca49b68f1065bc488c1c) |\n| **Built** | 2026-12-17 00:45 UTC |\n| **CI run** | [build log](https://github.com/libretro/virtualjaguar-libretro/actions/runs/49874981937) |\n| **Branch** | `release/v3.16.0` |\n\n> Automatic build of the `release/v3.16.0` tip, replaced on every push. It compiled on all 24 targets; it has **not** been through the test suite or any manual QA. For a stable build use the [latest release](https://github.com/libretro/virtualjaguar-libretro/releases/latest). This is a RELEASE CANDIDATE from a release branch, not a release: it exists so the 24-platform matrix runs on the code about to ship, instead of first meeting it at the tag.\n\n### Quick downloads\n\n| Platform | Standalone app | Libretro core |\n|---|---|---|\n| macOS | [Universal app (.zip)](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-macos-universal.zip) | [Apple Silicon](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-macos-arm64.dylib) · [Intel](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-macos-x86_64.dylib) |\n| Windows x64 / x86 | [x64 installer (.exe)](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-windows-x64-setup.exe) · [x64 portable (.zip)](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-windows-x64.zip) | [64-bit](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-windows-x86_64.dll) · [32-bit](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-windows-i686.dll) |\n| Windows ARM64 | [Installer (.exe)](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-windows-arm64-setup.exe) · [Portable (.zip)](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-windows-arm64.zip) | [ARM64](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-windows-arm64.dll) |\n| Linux x86-64 / x86 | [AppImage (64-bit)](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-linux-x86_64.AppImage) · [.deb (64-bit)](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_prerelease_amd64.deb) · [Flatpak (64-bit)](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-linux-x86_64.flatpak) | [64-bit](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-linux-x86_64.so) · [32-bit](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-linux-i686.so) |\n| Linux ARM64 | [AppImage](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-linux-aarch64.AppImage) · [.deb](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_prerelease_arm64.deb) · [Flatpak](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-linux-aarch64.flatpak) | [ARM64](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-linux-aarch64.so) |\n| Android | — | [ARM64](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-android-arm64-v8a.so) · [ARMv7](https://github.com/libretro/virtualjaguar-l…",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "virtual_jaguar_core"
+      ],
+      "contentHash": "cd87324eae9770f6061fcf87fe4887ae48ebc6aaa064a362ab5420e573062273",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-iron_lemon-ironlemon-v0-4-0",
+      "title": "【Android更新】Iron Lemon ironlemon-v0.4.0",
+      "originalTitle": "Iron Lemon ironlemon-v0.4.0 Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-16T22:25:47Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/Ghael-V/Lemon-Project/releases/tag/ironlemon-v0.4.0",
+      "imageUrl": "asset://assets/emulators/lemon_android.png",
+      "officialUrl": "https://github.com/Ghael-V/Lemon-Project",
+      "summary": "Iron Lemon 发布 Android 新版本 ironlemon-v0.4.0，发布日期为2026年12月16日。点击查看官方版本信息与更新说明。",
+      "content": "Iron Lemon 已发布 Android 最新版本 ironlemon-v0.4.0。\n\n发布日期：2026年12月16日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nIron Lemon v0.4.0\n\n马里奥·卡特8在线,在 Lemon自己的服务器 转身 Lemon 网易娱乐:没有设置。 这是预览版; Lemon 保留主应用程序。\n\n在线\n• Mario Kart 8 Deluxe在线:世界范围的种族和与你同在的房间 Lemon 游戏之友模式下的在线朋友。 玩家来自 Iron Lemon 和 Lemon 比赛一起。 种族交通通过我们的接力, 所以其他玩家从来没有得到你的IP地址。\n• 一份朋友名单 Lemon 在线房间和游戏, 以及一个名字:你的档案。\n^ 在线按钮显示有多少朋友在玩你拥有的游戏。\n• 公开 Mario Kart 8 豪华领跑板 lemon-emu.org（https://lemon-emu.org/online.html#leaderboard） 与每个玩家的VR, 游戏在寻找一个世界范围的比赛时报告它。 您可以在 Online 中隐藏自己或删除您的数据。 隐私政策的细节（https://lemon-emu.org/privacy.html）.\n• 下个任天堂不在:服务关闭。\n\n驱动程序\nLemon-Ade v0.0.11 现在被捆绑起来,22Mesa 修复阿德雷诺8xx。 在阿德雷诺8xx, 如果你有捆绑 v0.0.10 选定, Iron Lemon 移动到 v0.0.11.\n\n固定\n• Metal Gear Rising, Metroid Prime 4(从它的音频中坠落),assassin's Creed: The Ezio Collection, Luigi's Mansion 3,以及红鼻驯鹿鲁道夫的失地。\n^ 第一运行设置中的崩溃,并首先在未插入的SD卡上设置游戏文件夹。\n• 每当游戏重启时,记忆都会丢失,并有几处渲染故障。\n• 退出将游戏从家菜单开始,回到家菜单。\n\n安装\nAndroid 11或较新,arm64. 签署日期: Lemon关键: 它更新并保存您的数据。\n`IronLemon-v0.4.0-standard.apk` (Iron Lemon) · `IronLemon-Spoofed-v0.4.0-spoofed.apk` (Iron Lemon 擦伤)\n\n社区:迪斯科尔（https://discord.com/invite/PEE7Q5TVM5） · 团队制造 Lemon: Ghael, Seak, Sidgey, Bit Ranger 和 rcssf. 中国植物物种信息数据库。",
+      "originalContent": "## Iron Lemon v0.4.0\n\n**Mario Kart 8 Deluxe online, on Lemon's own servers.** Turn Lemon Online on and play: nothing to set up. This is a preview release; Lemon stays the main app.\n\n### Online\n- **Mario Kart 8 Deluxe online:** worldwide races, and rooms with your Lemon Online friends in the game's Friends mode. Players from Iron Lemon and Lemon race together. Race traffic goes through our relay, so other players never get your IP address.\n- **One list of friends** for Lemon Online rooms and for the games, and one name: your profile's.\n- The **Online button shows how many friends** are playing a game you have.\n- A **public Mario Kart 8 Deluxe leaderboard** on [lemon-emu.org](https://lemon-emu.org/online.html#leaderboard) with each player's VR, as the game reports it when it searches for a worldwide race. In Online you can hide yourself from it or delete your data. Details in the [privacy policy](https://lemon-emu.org/privacy.html).\n- **Nextendo is gone:** the service closed.\n\n### Driver\n**Lemon-Ade v0.0.11** is now bundled, with 22 Mesa fixes for Adreno 8xx. On Adreno 8xx, if you had the bundled v0.0.10 selected, Iron Lemon moves you to v0.0.11.\n\n### Fixed\n- Metal Gear Rising, Metroid Prime 4 (crash from its audio), Assassin's Creed: The Ezio Collection, Luigi's Mansion 3, and the missing ground in Rudolph the Red-Nosed Reindeer.\n- Crashes in the first-run setup, and on start with a game folder on an SD card that is not inserted.\n- Memory lost each time a game restarts, and several rendering glitches.\n- Exit takes a game started from the Home menu back to the Home menu.\n\n### Install\nAndroid 11 or newer, arm64. Signed with Lemon's key: it updates in place and keeps your data.\n`IronLemon-v0.4.0-standard.apk` (Iron Lemon) · `IronLemon-Spoofed-v0.4.0-spoofed.apk` (Iron Lemon Spoofed)\n\nCommunity: [Discord](https://discord.com/invite/PEE7Q5TVM5) · Made by **Team Lemon**: Ghael, Seak, Sidgey, BitRanger and rcssf.",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "iron_lemon"
+      ],
+      "contentHash": "d5f23845b135e6d03544eb111b6527b109870584b5971c0bf95c526835a2ff12",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-lemon_android-2-0-0",
+      "title": "【Android更新】Lemon 2.0.0",
+      "originalTitle": "Lemon 2.0.0 Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-16T22:25:40Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/Ghael-V/Lemon-Project/releases/tag/v2.0.0",
+      "imageUrl": "asset://assets/emulators/lemon_android.png",
+      "officialUrl": "https://github.com/Ghael-V/Lemon-Project",
+      "summary": "Lemon 发布 Android 新版本 2.0.0，发布日期为2026年12月16日。点击查看官方版本信息与更新说明。",
+      "content": "Lemon 已发布 Android 最新版本 2.0.0。\n\n发布日期：2026年12月16日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nLemon- 项目 v2.0.0\n\n马里奥·卡特8在线,在 Lemon自己的服务器 转身 Lemon 网易娱乐:没有设置。\n\n在线\n• Mario Kart 8 Deluxe在线:世界范围的种族和与你同在的房间 Lemon 游戏之友模式下的在线朋友。 玩家来自 Lemon 和 Iron Lemon 比赛一起。 种族交通通过我们的接力, 所以其他玩家从来没有得到你的IP地址。\n• 一份朋友名单 Lemon 在线房间和游戏, 以及一个名字:你的档案。\n^ 在线按钮显示有多少朋友在玩你拥有的游戏。\n• 公开 Mario Kart 8 豪华领跑板 lemon-emu.org（https://lemon-emu.org/online.html#leaderboard） 与每个玩家的VR, 游戏在寻找一个世界范围的比赛时报告它。 您可以在 Online 中隐藏自己或删除您的数据。 隐私政策的细节（https://lemon-emu.org/privacy.html）.\n• 下个任天堂不在:服务关闭。\n\n驱动程序\nLemon-Ade v0.0.11 现在捆绑, 22 Mesa 修正 Adreno 8xx : 一个 Adreno 830 硬件工作环, 用于可能丢失设备的绘图, 深度 culling 和 输入附件, 以及许多阴影 com 堆叠器修复。 如果你有捆绑 v0.0.10 选定, Lemon 移动到 v0.0.11.\n\n固定\n• 天空中的绊脚石 第1章(闪烁在阿德雷诺),金属齿轮崛起,Metroid,刺客的克里德:Ezio收藏,Luigi's Mansion 3和鲁道夫的失地 红点驯鹿。\n^ 第一局设置的崩溃,动作传感器提前报告时撞入一些游戏几秒钟,开一局又一局的崩溃。\n• 未插入的SD卡上的游戏文件夹不再删除。\n• 退出将游戏从家菜单开始,回到家菜单。\n\n已知问题\n在另一场比赛之后打开 Funko Fusion 不关闭 Lemon 可以撞断它。 关闭 Lemon 完全在你开始之前。 这已经发生在 1.7.\n\n安装\nAndroid 12 或 更新, arm64. 签署日期: Lemon关键: 它更新并保存您的数据。\n`Lemon-v2.0.0-standard.apk` (Lemon) · `Lemon-Spoofed-v2.0.0-spoofed.apk` (Lemon 擦伤)\n\n今天也出来: Iron Lemon v0.4.0 (审查)和 Lemon-Ade v0.0.11.\n\n社区:迪斯科尔（https://discord.com/invite/PEE7Q5TVM5） · 团队制造 Lemon: Ghael, Seak, Sidgey, Bit Ranger 和 rcssf. 中国植物物种信息数据库。",
+      "originalContent": "## Lemon-Project v2.0.0\n\n**Mario Kart 8 Deluxe online, on Lemon's own servers.** Turn Lemon Online on and play: nothing to set up.\n\n### Online\n- **Mario Kart 8 Deluxe online:** worldwide races, and rooms with your Lemon Online friends in the game's Friends mode. Players from Lemon and Iron Lemon race together. Race traffic goes through our relay, so other players never get your IP address.\n- **One list of friends** for Lemon Online rooms and for the games, and one name: your profile's.\n- The **Online button shows how many friends** are playing a game you have.\n- A **public Mario Kart 8 Deluxe leaderboard** on [lemon-emu.org](https://lemon-emu.org/online.html#leaderboard) with each player's VR, as the game reports it when it searches for a worldwide race. In Online you can hide yourself from it or delete your data. Details in the [privacy policy](https://lemon-emu.org/privacy.html).\n- **Nextendo is gone:** the service closed.\n\n### Driver\n**Lemon-Ade v0.0.11** is now bundled, with 22 Mesa fixes for Adreno 8xx: an Adreno 830 hardware workaround for draws that could lose the device, depth culling with input attachments, and many shader compiler fixes. If you had the bundled v0.0.10 selected, Lemon moves you to v0.0.11.\n\n### Fixed\n- Trails in the Sky 1st Chapter (flickering on Adreno), Metal Gear Rising, Metroid, Assassin's Creed: The Ezio Collection, Luigi's Mansion 3, and the missing ground in Rudolph the Red-Nosed Reindeer.\n- Crashes in the first-run setup, a crash a few seconds into some games when a motion sensor reported early, and a crash when opening one game after another.\n- Game folders on an SD card that is not inserted are no longer removed.\n- Exit takes a game started from the Home menu back to the Home menu.\n\n### Known issue\nOpening Funko Fusion after another game without closing Lemon can crash it. Close Lemon fully before you start it. This already happened in 1.7.\n\n### Install\nAndroid 12 or newer, arm64. Signed with Lemon's key: it updates in place and keeps your data.\n`Lemon-v2.0.0-standard.apk` (Lemon) · `Lemon-Spoofed-v2.0.0-spoofed.apk` (Lemon Spoofed)\n\nAlso out today: **Iron Lemon v0.4.0** (preview) and **Lemon-Ade v0.0.11**.\n\nCommunity: [Discord](https://discord.com/invite/PEE7Q5TVM5) · Made by **Team Lemon**: Ghael, Seak, Sidgey, BitRanger and rcssf.",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "lemon_android"
+      ],
+      "contentHash": "237a823b2b9a385a08db31534be0d884110222cab1ce590100c572d48579b7d9",
+      "translationPending": false
+    },
     {
       "id": "android-release-ppsspp-2-0-1",
       "title": "【Android更新】PPSSPP 2.0.1",
@@ -30,30 +175,6 @@
         "ppsspp"
       ],
       "contentHash": "264e8f19b97832e0894fa371f34f58354b9797b29cd31f1d5094e2c4a399ce93",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-duckstation-preview",
-      "title": "【Android更新】DuckStation preview",
-      "originalTitle": "DuckStation preview Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-16T15:52:45Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/stenzek/duckstation/releases/tag/preview",
-      "imageUrl": "asset://assets/emulators/duckstation.png",
-      "officialUrl": "https://github.com/stenzek/duckstation",
-      "summary": "DuckStation 发布 Android 新版本 preview，发布日期为2026年12月16日。点击查看官方版本信息与更新说明。",
-      "content": "DuckStation 已发布 Android 最新版本 preview。\n\n发布日期：2026年12月16日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n提交\n• 使用请求的 LBA，无需等待扇区（Stenzek（https://github.com/stenzek/duckstation/commit/f3c5dd54f6c612e09e6e10c7025fcc63413ef068））\n• 重复使用前向和正在进行的预读扇区 (Stenzek（https://github.com/stenzek/duckstation/commit/05319bf8d83a7b6e0b2b5c4a4c41a6b98a4a930c）)\n• 跟踪映像是否从物理设备读取（Stenzek（https://github.com/stenzek/duckstation/commit/ed09898563cf9bb72acfaa7fa98219cdeb34aec5））\n• 在物理磁盘寻道过程中生成 GetlocP 响应 (Stenzek（https://github.com/stenzek/duckstation/commit/7091e9c4c010f041448a78af66b47e0bda4d54f3）)\n• 直接在 Linux 上使用 CDROM_SELECT_SPEED (Stenzek（https://github.com/stenzek/duckstation/commit/4321cd74b6b38465e01a5fb78084997c3c2bf9fe）)\n• 移除未使用的 SCSI 速度命令助手 (Stenzek（https://github.com/stenzek/duckstation/commit/abaa0307511d1de9fbb51d14f68612da21e41146）)\n• 将 Windows 和 macOS 的驱动器速度请求与 Linux 匹配（Stenzek（https://github.com/stenzek/duckstation/commit/6a15c42e3894cd1ec1f6a2f02ef8829ad7837f7c））\n• 为物理光盘添加单独的预读设置 (Stenzek（https://github.com/stenzek/duckstation/commit/8902e3cf318139e7a4a70ceeb8655d3e258c86f1）)\n• 在重试失败的物理寻道时重新读取光盘（Stenzek（https://github.com/stenzek/duckstation/commit/2aef42e89418e577b24d9831e6441beaa1ff27c6））\n• 默认物理驱动器速度为 4 倍速（Stenzek（https://github.com/stenzek/duckstation/commit/dd9e03ff83271ac41905422772cc7f3e9aeb283e））\n• 修复工作线程在重启后立即退出的问题（Stenzek（https://github.com/stenzek/duckstation/commit/1db0bcbd05b404f8a2b8519f00c85eec7adba3cd））\n• 仅在没有互斥锁的情况下使用原子操作进行状态读取（Stenzek（https://github.com/stenzek/duckstation/commit/b50b7f72c821ef176b176dc41e476694906398a7））\n• 避免不必要的条件变量唤醒（Stenzek（https://github.com/stenzek/duckstation/commit/38a00e74b4596d19f9e822e12684afdfe3ce8758））\n• 对于取消和未缓存的读取，停止扇区之间的预读（Stenzek（https://github.com/stenzek/duckstation/commit/f1891773b43058f23f70151195420f18ece7add0））\n• 取消预读时，丢弃尚未开始的寻道（Stenzek（https://github.com/stenzek/duckstation/commit/eabcf314b2d223617ee34c04c91f8b5c5f92365c））\n• 不要将已重启的预读视为空闲（Stenzek（https://github.com/stenzek/duckstation/commit/1524396d42d5b3b8c536d95f87de1e3842ba2f2a））\n• 在排队的寻道过程中，保持未缓存的读取暂停（Stenzek（https://github.com/stenzek/duckstation/commit/6d8624bcdf134f578263d628459834942a2a61a3））\n• 将共享变量放在其各自的缓存行上（Stenzek（https://github.com/stenzek/duckstation/commit/0c1abda5719d0915c78a66e40fc6dd4395a74ee4））\n• 2adf2e8：GPU/HW：修复 MSVC 截断警告（Stenzek）",
-      "originalContent": "## Commits\n- Use the requested LBA without waiting for the sector ([Stenzek](https://github.com/stenzek/duckstation/commit/f3c5dd54f6c612e09e6e10c7025fcc63413ef068))\n- Reuse forward and in-flight readahead sectors ([Stenzek](https://github.com/stenzek/duckstation/commit/05319bf8d83a7b6e0b2b5c4a4c41a6b98a4a930c))\n- Track whether the image reads from a physical device ([Stenzek](https://github.com/stenzek/duckstation/commit/ed09898563cf9bb72acfaa7fa98219cdeb34aec5))\n- Generate GetlocP responses during physical disc seeks ([Stenzek](https://github.com/stenzek/duckstation/commit/7091e9c4c010f041448a78af66b47e0bda4d54f3))\n- Use CDROM_SELECT_SPEED directly on Linux ([Stenzek](https://github.com/stenzek/duckstation/commit/4321cd74b6b38465e01a5fb78084997c3c2bf9fe))\n- Remove unused SCSI speed command helpers ([Stenzek](https://github.com/stenzek/duckstation/commit/abaa0307511d1de9fbb51d14f68612da21e41146))\n- Match Windows and macOS drive speed requests to Linux ([Stenzek](https://github.com/stenzek/duckstation/commit/6a15c42e3894cd1ec1f6a2f02ef8829ad7837f7c))\n- Add separate readahead setting for physical discs ([Stenzek](https://github.com/stenzek/duckstation/commit/8902e3cf318139e7a4a70ceeb8655d3e258c86f1))\n- Re-read the disc when retrying a failed physical seek ([Stenzek](https://github.com/stenzek/duckstation/commit/2aef42e89418e577b24d9831e6441beaa1ff27c6))\n- Default physical drive speed to 4x ([Stenzek](https://github.com/stenzek/duckstation/commit/dd9e03ff83271ac41905422772cc7f3e9aeb283e))\n- Fix worker exiting immediately after restart ([Stenzek](https://github.com/stenzek/duckstation/commit/1db0bcbd05b404f8a2b8519f00c85eec7adba3cd))\n- Only use atomics for state read without the mutex ([Stenzek](https://github.com/stenzek/duckstation/commit/b50b7f72c821ef176b176dc41e476694906398a7))\n- Avoid unnecessary condition variable wakeups ([Stenzek](https://github.com/stenzek/duckstation/commit/38a00e74b4596d19f9e822e12684afdfe3ce8758))\n- Stop readahead between sectors for cancels and uncached reads ([Stenzek](https://github.com/stenzek/duckstation/commit/f1891773b43058f23f70151195420f18ece7add0))\n- Drop a seek that hasn't started when cancelling readahead ([Stenzek](https://github.com/stenzek/duckstation/commit/eabcf314b2d223617ee34c04c91f8b5c5f92365c))\n- Don't treat restarted readahead as idle ([Stenzek](https://github.com/stenzek/duckstation/commit/1524396d42d5b3b8c536d95f87de1e3842ba2f2a))\n- Keep uncached reads paused across a queued seek ([Stenzek](https://github.com/stenzek/duckstation/commit/6d8624bcdf134f578263d628459834942a2a61a3))\n- Put shared variables on their own cache line ([Stenzek](https://github.com/stenzek/duckstation/commit/0c1abda5719d0915c78a66e40fc6dd4395a74ee4))\n- 2adf2e8: GPU/HW: Fix MSVC truncation warning (Stenzek)",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "duckstation"
-      ],
-      "contentHash": "5d992d041198fd5e9b78688dcec46c1df3d048066a0b9cb819d12da6da7dcfa2",
       "translationPending": false
     },
     {
@@ -253,31 +374,6 @@
       "translationPending": false
     },
     {
-      "id": "android-release-fbneo_core-latest",
-      "title": "【Android更新】FinalBurn Neo (RetroArch 核心) latest",
-      "originalTitle": "FinalBurn Neo (RetroArch 核心) latest Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-16T06:51:22Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/finalburnneo/FBNeo/releases/tag/latest",
-      "imageUrl": "asset://assets/emulators/fbneo_core.png",
-      "officialUrl": "https://github.com/finalburnneo/FBNeo",
-      "summary": "FinalBurn Neo (RetroArch 核心) 发布 Android 新版本 latest，发布日期为2026年12月16日。点击查看官方版本信息与更新说明。",
-      "content": "FinalBurn Neo (RetroArch 核心) 已发布 Android 最新版本 latest。\n\n发布日期：2026年12月16日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n说明\n• macos和linux独立端口没有积极维护,可能缺少重要特征,使用我们的libretro端口或通过葡萄酒/十字路口建造的运行窗口 r被认为是这些平台的安全选择\n• 可能首先需要运行的马可建筑 `xattr -dr com.apple.quarantine FinalBurn Neo.app` 从终点站出发,以避免出现 \"FinalBurn Neo 已损坏“ 错误\n\n自前一晚以来\n• 增加X-Men:原子复原的儿童;更新6个Marvel、X-Men和Alpha 3版本(# 2956)(史蒂夫·戈登)\n• 增加Mortal Kombat三部曲;Wolf单元程序窗口和成套音库大小(# 2957)(史蒂夫·戈登)\n• run.cpp 更明显的崩溃测试( dinkc64)\n• gami.cpp,对角宏名称正确(dinkc64)",
-      "originalContent": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• Add X-Men: Children of the Atom Restoration; update six Marvel, X-Men and Alpha 3 releases (#2956) (Steve Gordon)\n• Add Mortal Kombat Trilogy; size the Wolf unit program window and sound banks from the set (#2957) (Steve Gordon)\n• run.cpp crash test a little more apparent (dinkc64)\n• gami.cpp, diagonal macros named properly (dinkc64)",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "fbneo_core",
-        "fbneo_neogeo"
-      ],
-      "contentHash": "e5e959f0eb996a97f85342e16f73ed5debe994ab82e1a8c46537d5913aab0285",
-      "translationPending": false
-    },
-    {
       "id": "146244",
       "title": "【电脑】VirtualBox (32/64 Bits) v7.2.24",
       "originalTitle": "[Ordi.] VirtualBox (32/64 Bits) v7.2.24",
@@ -321,54 +417,6 @@
         "melondualds"
       ],
       "contentHash": "e4a229d4efbf4d9fca0117e0fddcd5de0abea98efb420ecf954e23e0179c00cd",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-virtual_jaguar_core-nightly-build",
-      "title": "【Android更新】Virtual Jaguar (RetroArch 核心) nightly-build",
-      "originalTitle": "Virtual Jaguar (RetroArch 核心) nightly-build Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-16T03:42:56Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/libretro/virtualjaguar-libretro/releases/tag/nightly-build",
-      "imageUrl": "asset://assets/emulators/virtual_jaguar_core.png",
-      "officialUrl": "https://github.com/libretro/virtualjaguar-libretro",
-      "summary": "Virtual Jaguar (RetroArch 核心) 发布 Android 新版本 nightly-build，发布日期为2026年12月16日。点击查看官方版本信息与更新说明。",
-      "content": "Virtual Jaguar (RetroArch 核心) 已发布 Android 最新版本 nightly-build。\n\n发布日期：2026年12月16日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n夜间构建 `69c7949` — `v3.15.0` (`develop`)\n\n提交：`69c7949`（https://github.com/libretro/virtualjaguar-libretro/commit/69c7949e6c977696228d9c865fd9501bb2524c63）\n构建时间：2026-12-16 03:42 UTC\nCI 任务：构建日志（https://github.com/libretro/virtualjaguar-libretro/actions/runs/49702312775）\n分支：`develop`\n提示：`develop` tip 的自动构建，每次推送时都会替换。它已在所有 24 个目标上编译；尚未经过测试套件或任何人工质量保证。如需稳定版本，请使用最新发布的（https://github.com/libretro/virtualjaguar-libretro/releases/latest）。\n\n快速下载\n\n平台：独立应用程序：Libretro核心\nmacOS：通用应用（.zip）（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-macos-universal.zip）：Apple Silicon（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-macos-arm64.dylib） · Intel（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-macos-x86_64.dylib）\nWindows x64/x86：x64 安装程序 (.exe)（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-x64-setup.exe） · x64 便携版 (.zip)（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-x64.zip）：64 位（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-windows-x86_64.dll） · 32 位（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-windows-i686.dll）\nWindows ARM64：安装程序 (.exe)（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-arm64-setup.exe） · 便携版 (.zip)（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-arm64.zip）：ARM64（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-windows-arm64.dll）\nLinux x86-64 / x86：AppImage（64 位）（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-x86_64.AppImage） · .deb（64 位）（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_nightly_amd64.deb） · Flatpak（64 位）（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-x86_64.flatpak）：64 位（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-linux-x86_64.so） · 32 位（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-linux-i686.so）\nLinux ARM64：AppImage（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-aarch64.AppImage） · .deb（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_nightly_arm64.deb） · Flatpak（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-aarch64.flatpak）：ARM64（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-linux-aarch64.so）\n| Android | — | ARM64（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-android-arm64-v8a.so） · ARMv7（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-android-armeabi-v7a.so） · x86-64（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-android-x86_64.so） · [x86](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtual…",
-      "originalContent": "### Nightly `69c7949` — `v3.15.0` (`develop`)\n\n| | |\n|---|---|\n| **Commit** | [`69c7949`](https://github.com/libretro/virtualjaguar-libretro/commit/69c7949e6c977696228d9c865fd9501bb2524c63) |\n| **Built** | 2026-12-16 03:42 UTC |\n| **CI run** | [build log](https://github.com/libretro/virtualjaguar-libretro/actions/runs/49702312775) |\n| **Branch** | `develop` |\n\n> Automatic build of the `develop` tip, replaced on every push. It compiled on all 24 targets; it has **not** been through the test suite or any manual QA. For a stable build use the [latest release](https://github.com/libretro/virtualjaguar-libretro/releases/latest).\n\n### Quick downloads\n\n| Platform | Standalone app | Libretro core |\n|---|---|---|\n| macOS | [Universal app (.zip)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-macos-universal.zip) | [Apple Silicon](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-macos-arm64.dylib) · [Intel](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-macos-x86_64.dylib) |\n| Windows x64 / x86 | [x64 installer (.exe)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-x64-setup.exe) · [x64 portable (.zip)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-x64.zip) | [64-bit](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-windows-x86_64.dll) · [32-bit](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-windows-i686.dll) |\n| Windows ARM64 | [Installer (.exe)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-arm64-setup.exe) · [Portable (.zip)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-arm64.zip) | [ARM64](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-windows-arm64.dll) |\n| Linux x86-64 / x86 | [AppImage (64-bit)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-x86_64.AppImage) · [.deb (64-bit)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_nightly_amd64.deb) · [Flatpak (64-bit)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-x86_64.flatpak) | [64-bit](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-linux-x86_64.so) · [32-bit](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-linux-i686.so) |\n| Linux ARM64 | [AppImage](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-aarch64.AppImage) · [.deb](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_nightly_arm64.deb) · [Flatpak](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-aarch64.flatpak) | [ARM64](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-linux-aarch64.so) |\n| Android | — | [ARM64](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-android-arm64-v8a.so) · [ARMv7](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-android-armeabi-v7a.so) · [x86-64](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-android-x86_64.so) · [x86](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtual…",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "virtual_jaguar_core"
-      ],
-      "contentHash": "ed22f82da7379ceef57ff1a2176d8c97171c3a097d80fdaec2b745a4541fbb04",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-armsx3-1-9-2",
-      "title": "【Android更新】ARMSX3 1.9.2",
-      "originalTitle": "ARMSX3 1.9.2 Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-16T03:14:12Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/ARMSX2/ARMSX3/releases/tag/1.9.2",
-      "imageUrl": "asset://assets/emulators/armsx3.png",
-      "officialUrl": "https://github.com/ARMSX2/ARMSX3",
-      "summary": "ARMSX3 发布 Android 新版本 1.9.2，发布日期为2026年12月16日。点击查看官方版本信息与更新说明。",
-      "content": "ARMSX3 已发布 Android 最新版本 1.9.2。\n\n发布日期：2026年12月16日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nARMSX3 1.9\n\n\n\n有什么新情况:\n\nEA 体育比赛\n\n\n\nARMSX3 了解EA的工作系统。 EA的PS3时代的体育游戏共享一个SPU的工作系统。 它的工作线几乎花所有时间 询问一个共享的工作列表 是否还有工作, 在一个电话上, ARMSX3 现在通过它运行的内核代码来识别工作系统, 不仅通过它的线程名称, 因此重新命名他们的工作线程的游戏, 如Madden NFL 12和FIFA 13, 也被发现了。 它是自动的,只有这些线程受到影响。 EA体育赛事在先前的CPU上会运行高达90%的结巴,现在运行顺利,CPU用量较少。\n\nFIFA 13:\n\n\n\n\n\nNHL 12:\n\n\n\nFIFA 18:\n\n\n\nNHL 14:\n\n\n\nNBA Jam:\n\n\n\nNBA Live 08: (英语).\n\n\n\nNBA Live 09: (英语).\n\n\n\n马登12:\n\n\n\n马登13:\n\n\n\n战斗之夜:\n\n\n\n\n\nFIFA 09:\n\n\n\n\n\n\n\n二一时。 随着Auto上首选的SPU线索,最多有两条工作线索同时询问工作列表,其余部分则等待轮到。 真实的工作分布在许多指令上,很少等待,因此游戏保持了速度。 NHL 12从几乎7个繁忙的核心到大约2个(690%到230%的CPU),演奏同样顺利。 首选 SPU 线索中的数字仍然设定了自己的限制。\n\n滑冰3号\n\n一半的CPU, 同样的60英尺的。 Skate 3曾让整个模拟器的一半以上忙碌, 这样它的工作线可以反复地问, 有没有工作。 现在,这些线 休息大约一半的时间, ARMSX3在Odin 3上,CPU的使用率从80-90%下降到40-60%,而游戏持有相同的60 fps. 更少的CPU意味着一个更凉爽的手机,电池上更长的会话,在游戏忙碌时为游戏的其余部分留出更多的空间。\n\n<img宽=\"1920\"高度=\"108...",
-      "originalContent": "# ARMSX3 1.9\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/548e7f69-5fda-4181-b9ae-0781f857952d\" />\r\n\r\nWhat's new:\r\n\r\n## EA sports games\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0c8f6856-a862-4611-92df-316d70ceb2b2\" />\r\n\r\n**ARMSX3 knows EA's job system.** EA's sports games of the PS3 era share one SPU job system. Its job threads spend nearly all their time asking a shared job list whether there is work yet, and on a phone each of those questions kept a whole CPU core busy. ARMSX3 now recognises the job system by the kernel code it runs, not only by its thread names, so games that rename their job threads, like Madden NFL 12 and FIFA 13, are found too. It is automatic, and only these threads are affected. EA sports games that would previously run up to 90% on the CPU with stutters now run smoothly and with less CPU usage. \r\n\r\nFIFA 13: \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/80d21a33-a914-424e-a992-28dc3a15c8a9\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/01585926-1356-4f53-8ee4-be91ba15ad5f\" />\r\n\r\nNHL 12: \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1ddcc9d0-ee97-4a2a-9119-da2ef423f0e8\" />\r\n\r\nFIFA 18: \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/4602aa5f-15ae-43a8-9176-768f510841ad\" />\r\n\r\nNHL 14: \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/eab5fb4a-3f21-42b2-a152-e611fec4420f\" />\r\n\r\nNBA Jam: \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0c2be20d-eea1-4939-a48c-c3f540b57598\" />\r\n\r\nNBA Live 08: \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/459c01b5-d3d5-4629-992d-5e99b3f2a203\" />\r\n\r\nNBA Live 09: \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/36ae9ad2-b145-439d-b57e-d8b26b01f47d\" />\r\n\r\nMadden 12: \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/33d3e254-f0e3-44ad-9f92-de04705dafbe\" />\r\n\r\nMadden 13: \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/91348ebf-d80c-486a-8efb-8da9052692fb\" />\r\n\r\nFight Night: \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/38090db0-6a2c-4576-9158-7434a0d4ba1d\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1247997c-6e9c-4757-8197-b0ce85e1ee0e\" />\r\n\r\nFIFA 09: \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/6bf14d1d-2b87-4203-89c9-d6ef04e66782\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/5f353c90-9818-4661-8a53-934512544a9e\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/46d166fd-9058-457a-b676-20255257997f\" />\r\n\r\n**Two at a time.** With Preferred SPU Threads on Auto, at most two job threads ask the job list at once, and the rest wait their turn. Real jobs are spread over many instructions and rarely wait, so the game keeps its pace. NHL 12 went from almost 7 busy cores to about 2 (690% to 230% CPU) and plays just as smoothly. A number in Preferred SPU Threads still sets your own limit.\r\n\r\n## Skate 3\r\n\r\n**Half the CPU, same 60 fps.** Skate 3 used to keep more than half of the whole emulator busy just so its job threads could ask, over and over, whether there was any work. Now those threads rest about half the time, and ARMSX3's CPU use dropped from 80-90% to 40-60% on Odin 3, while the game holds the same 60 fps. Less CPU means a cooler phone, longer sessions on battery, and more room for the rest of the game when it gets busy.\r\n\r\n<img width=\"1920\" height=\"108…",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "armsx3"
-      ],
-      "contentHash": "73747e0e19967fb9bfbec2847f7491dc290b8aec079c304505075d267cb978dd",
       "translationPending": false
     },
     {
@@ -2867,54 +2915,6 @@
       ],
       "relatedEmulatorIds": [],
       "contentHash": "0abb7eea86d8eb2d32bbcedf2cd1f5aedaac3458984cbee7affd18b7b20c1cc6",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-iron_lemon-ironlemon-v0-3-1",
-      "title": "【Android更新】Iron Lemon ironlemon-v0.3.1",
-      "originalTitle": "Iron Lemon ironlemon-v0.3.1 Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-08T13:35:46Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/Ghael-V/Lemon-Project/releases/tag/ironlemon-v0.3.1",
-      "imageUrl": "asset://assets/emulators/lemon_android.png",
-      "officialUrl": "https://github.com/Ghael-V/Lemon-Project",
-      "summary": "Iron Lemon 发布 Android 新版本 ironlemon-v0.3.1，发布日期为2026年12月08日。点击查看官方版本信息与更新说明。",
-      "content": "Iron Lemon 已发布 Android 最新版本 ironlemon-v0.3.1。\n\n发布日期：2026年12月08日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nIron Lemon v0.3.1\n\n稍有更新: Lemon-Ade 0.0.10 驱动程序,并从报表中校正。 这是预览版; Lemon 保留主应用程序。\n\n驱动程序\nLemon-Ade v0.0.10 现在被捆绑起来,在阴影编译和渲染中为Adreno 8xx的七个Mesa修正。 在阿德雷诺8xx, 如果你有捆绑 v0.0.9 选定, Iron Lemon 移动到 v0.0.10.\n\n固定\n^ 连续开始几场游戏后声音停止,一些游戏随后崩溃。 Iron Lemon 从来没有关闭它的音频流, 所以在少数的发布后 没有关闭应用程序Android拒绝打开新的。 音频在第一局比赛后也获得了它的低纬度路径。\n^ 景观中的对白:长内容不再将按钮推离屏幕。\n• 编辑游戏中的屏幕控件,甚至在一个控制器连接时也能显示。\n^ 连接或断开的控件现在可以到达游戏中听取的每个部分。\n\n安装\nAndroid 11或较新,arm64. 签署日期: Lemon'关键: 它更新并保存您的数据。\n`IronLemon-v0.3.1-standard.apk` (Iron Lemon) · `IronLemon-Spoofed-v0.3.1-spoofed.apk` (Iron Lemon 擦伤)\n\n社区:迪斯科尔（https://discord.com/invite/PEE7Q5TVM5） · 团队制造 Lemon: Ghael, Seak, Sidgey, Bit Ranger 和 rcssf. 中国植物物种信息数据库。",
-      "originalContent": "## Iron Lemon v0.3.1\n\nA small update: the **Lemon-Ade 0.0.10** driver, and fixes from your reports. This is a preview release; Lemon stays the main app.\n\n### Driver\n**Lemon-Ade v0.0.10** is now bundled, with seven Mesa fixes for Adreno 8xx in shader compilation and rendering. On Adreno 8xx, if you had the bundled v0.0.9 selected, Iron Lemon moves you to v0.0.10.\n\n### Fixed\n- **Sound stopped after starting a few games in a row**, and some games then crashed. Iron Lemon never closed its audio streams, so after a handful of launches without closing the app Android refused to open new ones. Audio also gets its low-latency path back after the first game.\n- Dialogs in landscape: long content no longer pushes the buttons off the screen.\n- Editing the on-screen controls in game shows them even while a controller is connected.\n- A controller you connect or disconnect now reaches every part of the game that listens for it.\n\n### Install\nAndroid 11 or newer, arm64. Signed with Lemon's key: it updates in place and keeps your data.\n`IronLemon-v0.3.1-standard.apk` (Iron Lemon) · `IronLemon-Spoofed-v0.3.1-spoofed.apk` (Iron Lemon Spoofed)\n\nCommunity: [Discord](https://discord.com/invite/PEE7Q5TVM5) · Made by **Team Lemon**: Ghael, Seak, Sidgey, BitRanger and rcssf.",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "iron_lemon"
-      ],
-      "contentHash": "7e03ab33d7eb1622a1f8bd7998fe198c129857c6845cdb1356c3837aab33993d",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-lemon_android-1-7-1",
-      "title": "【Android更新】Lemon 1.7.1",
-      "originalTitle": "Lemon 1.7.1 Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-08T13:35:40Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/Ghael-V/Lemon-Project/releases/tag/v1.7.1",
-      "imageUrl": "asset://assets/emulators/lemon_android.png",
-      "officialUrl": "https://github.com/Ghael-V/Lemon-Project",
-      "summary": "Lemon 发布 Android 新版本 1.7.1，发布日期为2026年12月08日。点击查看官方版本信息与更新说明。",
-      "content": "Lemon 已发布 Android 最新版本 1.7.1。\n\n发布日期：2026年12月08日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nLemon- 项目 v1.7.1\n\n稍有更新: Lemon-Ade 0.0.10 驱动程序,并从报表中校正。\n\n驱动程序\nLemon-Ade v0.0.10 现已捆绑。 它为Adreno 8xx添加了7个 Mesa 修正: 遮荫器编译(一些遮荫器出现错误的值或跳跃后丢失的等待)和渲染(16位颜色渲染目标,空 f) 破烂的荫影。 所有从 v0.0.9 留下来。 如果你有捆绑 v0.0.9 选定, Lemon 移动到 v0.0.10仍然只能自动选在Adreno 830上\n\n固定\n• Lemon 当你离开 GPU 驱动管理器时, 当一个驱动器正在下载时, 不再关闭。\n• 一个您连接或断开的控件现在可以到达游戏的每一个部分,而不仅仅是第一个部分(来自 Eden).\n\n安装\nAndroid 12 或 更新, arm64. 签署日期: Lemon'关键: 它更新并保存您的数据。\n`Lemon-v1.7.1-standard.apk` (Lemon) · `Lemon-Spoofed-v1.7.1-spoofed.apk` (Lemon 擦伤)\n\nLemon 备忘( S) 1.4.1 或更久:本版不再载有所寻找的额外副本。 安装 `Lemon-Spoofed-v1.7.1-spoofed.apk` 用手进行一次: 它更新您的应用程序, 保存您的数据, 并找到以后的每一个更新。\n\n今天也出来: Iron Lemon v0.3.1 (检讨).\n\n社区:迪斯科尔（https://discord.com/invite/PEE7Q5TVM5） · 团队制造 Lemon: Ghael, Seak, Sidgey, Bit Ranger 和 rcssf. 中国植物物种信息数据库。",
-      "originalContent": "## Lemon-Project v1.7.1\n\nA small update: the **Lemon-Ade 0.0.10** driver, and fixes from your reports.\n\n### Driver\n**Lemon-Ade v0.0.10** is now bundled. It adds seven Mesa fixes for Adreno 8xx: shader compilation (some shaders came out with wrong values or lost waits after jumps) and rendering (16-bit colour render targets, empty fragment shaders). Everything from v0.0.9 stays. If you had the bundled v0.0.9 selected, Lemon moves you to v0.0.10; it is still picked automatically only on the Adreno 830.\n\n### Fixed\n- Lemon no longer closes when you leave the GPU driver manager while a driver is downloading.\n- A controller you connect or disconnect now reaches every part of the game that listens for it, not only the first one (from Eden).\n\n### Install\nAndroid 12 or newer, arm64. Signed with Lemon's key: it updates in place and keeps your data.\n`Lemon-v1.7.1-standard.apk` (Lemon) · `Lemon-Spoofed-v1.7.1-spoofed.apk` (Lemon Spoofed)\n\n**Lemon Lite & Spoofed 1.4.1 or older:** this release no longer carries the extra copy those builds looked for. Install `Lemon-Spoofed-v1.7.1-spoofed.apk` by hand once: it updates your app in place, keeps your data, and finds every later update on its own.\n\nAlso out today: **Iron Lemon v0.3.1** (preview).\n\nCommunity: [Discord](https://discord.com/invite/PEE7Q5TVM5) · Made by **Team Lemon**: Ghael, Seak, Sidgey, BitRanger and rcssf.",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "lemon_android"
-      ],
-      "contentHash": "ff7729054e529f689df88d9fc7bd071bd459efaa279b323f6c21acb694223fff",
       "translationPending": false
     },
     {
