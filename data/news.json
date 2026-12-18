@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T18:04:01.686554Z",
+  "generatedAt": "2026-12-18T05:52:54.243717Z",
   "retentionDays": 90,
   "source": {
     "name": "Emu-France",
@@ -9,20 +9,92 @@
   },
   "articles": [
     {
+      "id": "android-release-armsx2-3-0-4",
+      "title": "【Android更新】ARMSX2 3.0.4",
+      "originalTitle": "ARMSX2 3.0.4 Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-18T03:38:11Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/ARMSX2/ARMSX2/releases/tag/3.0.4",
+      "imageUrl": "asset://assets/emulators/armsx2.png",
+      "officialUrl": "https://github.com/ARMSX2/ARMSX2",
+      "summary": "ARMSX2 发布 Android 新版本 3.0.4，发布日期为2026年12月18日。点击查看官方版本信息与更新说明。",
+      "content": "ARMSX2 已发布 Android 最新版本 3.0.4。\n\n发布日期：2026年12月18日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nARMSX2 3.0.4\n\n\n\n有什么新情况:\n\nARMSX2 现在有一个电视模式 适应你的电视。 AYN和Retroid手持设备本身可以在一小时内保持冷静。 调整其帧速率的游戏获得动态 Pacing,纹理缓存和 Vulkan 渲染器更快,移动您的数据文件夹会带着它保存。\n\n平和和速度\n\n动态平稳。 调整其帧速率的游戏可以在设备落后时绘制更少的帧,而不是减速。 游戏上线了,比如Jak 3, Virtua Fighter 4, OutRun 2006, Enter the Matrix, Tony Hawk's Pro Skater 3 和世嘉体育版,可以设定为每集 游戏时由 @ bmdhacks 完成。\n\n\n\n更平滑的帧时间。 ARMSX2 请求显示一个与游戏的50或60个字段相匹配的刷新速率, 将游戏框架限制线与面板测量的时间相匹配, 并管理 Vulkan 目前的 qu eue for you,所以VSync开关不再需要了。 完成的图片在游戏本身的缓冲翻转上显示。 @ bmdhacks 完成\n\n\n\n(Captured on a MediaTek Dimensity 8300) (中文(简体) ).\n\n纹理缓存中的时间更少。 硬件渲染器会记住每张图的纹理检查并跳过重复的搜索,这些搜索找不到任何东西。 @bmdhacks完成的随机测试\n\n更快地回读 Vulkan。 从 GPU 读取的帧使其在平稳的步骤中保持繁忙: Getaway 运行 5.5 to 7.3 @bmdhacks完成的 RG 476H 上更快的帧\n\nGPU为慢部分时显示更多帧。 框架现在等待着轮回,而不是在看不见的情况下被替换:在RG 476H(Android 13)上的\"蜘蛛人3\"从每秒显示其23个框架中的11个到所有框架,其中较少 输入延迟。 由@bmdhacks完成。\n\n更清晰的线条在本地分辨率。 在Vulkan上,每行由 PS2 自己的行规则, AA1 包含的行被像素以一个形状点出像素来绘制。 由 @ bmdhacks 完成。\n\n\n\n线条布置。 放置使主核心保持了握住帧的线程,在游戏全速运行后留下了良好的布局单独,并在状态后开始全速计数 装入。 由 @ bmdhacks 完成\n\n\n\n电视模式\n\n\n\nARMSX2 在你的电视上。 用电视或监视器连接, ARMSX2 在它自己的窗口里打开, 以电视本身的刷新率为节奏, 所以画面保持平滑和及时。 游戏通过移动进行,并插入或解插到库和游戏中的作品。 手持设备显示一个屏幕,通过控制器,以及菜单,弹出和电视上更新的报价,所有工作都是用D-pad和左接棒。 所建的二屏,如AYN Thor和Retroid的加装,保留二屏面板。 电视模式默认启用,其开关位于Sets > App中,第二屏幕旁边。 由 @jpolo1224完成\n\n\n\n\n\n<img宽=\"3370\"高=\"2160\" alt=\"影像\" src=\".https://github.com/us…",
+      "originalContent": "# ARMSX2 3.0.4\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/5ac34f24-7faa-4020-b247-8ff80d1af684\" />\r\n\r\nWhat's new:\r\n\r\nARMSX2 now has a TV mode that adapts to your TV. AYN and Retroid handhelds can underclock themselves to stay cool. Games that adapt their frame rate get Dynamic Pacing, the texture cache and the Vulkan renderer are faster, and moving your data folder takes your saves with it.\r\n\r\n## Pacing and speed\r\n\r\n**Dynamic Pacing.** Games that adapt their frame rate can draw fewer frames when the device falls behind, instead of slowing down. It's on for games that do well with it, such as Jak 3, Virtua Fighter 4, OutRun 2006, Enter the Matrix, Tony Hawk's Pro Skater 3 and the Sega Sports releases, and it can be set per game while you play. done by @bmdhacks\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/7b552002-2a6c-40b6-a3c0-ce117d46794c\" />\r\n\r\n**Smoother frame timing.** ARMSX2 asks the display for a refresh rate that matches the game's 50 or 60 fields a second, lines its frame limiter up with the panel's measured timing, and manages the Vulkan present queue for you, so the VSync switch is no longer needed. Finished pictures are shown at the game's own buffer flip. done by @bmdhacks\r\n\r\n<img width=\"1280\" height=\"960\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ec84a1fd-2552-4c42-82bf-232b9e48a68f\" />\r\n\r\n(Captured on a MediaTek Dimensity 8300)\r\n\r\n**Less time in the texture cache.** The hardware renderer remembers each draw's texture lookup and skips repeated searches that would find nothing. Randomized tests check it against the full search. done by @bmdhacks\r\n\r\n**Faster readbacks on Vulkan.** Frames that read back from the GPU keep it busy in steady steps: The Getaway runs 5.5 to 7.3 ms faster a frame on an RG 476H. done by @bmdhacks\r\n\r\n**More frames shown when the GPU is the slow part.** Frames now wait their turn rather than being replaced unseen: Spider-Man 3 at 2x on an RG 476H (Android 13) went from showing 11 of its 23 frames a second to all of them, with less input delay. Android 14 and later already did this. done by @bmdhacks\r\n\r\n**Sharper lines at native resolution.** On Vulkan, each line is drawn as one shape lit pixel by pixel by the PS2's own line rule, AA1 lines included. done by @bmdhacks\r\n\r\n<img width=\"2392\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/90171575-092c-4aff-ad6b-6693b87053ff\" />\r\n\r\n**Thread placement.** Placement keeps the main core with the thread that holds the frame, leaves a good layout alone once the game runs at full speed, and starts its full-speed count over after a state load. done by @bmdhacks \r\n\r\n<img width=\"2520\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/c3fa9278-25ac-4954-b1d9-d18bcacf7ab6\" />\r\n\r\n## TV mode\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/87d2cb1e-1f67-4c24-a932-bac86a392694\" />\r\n\r\n**ARMSX2 on your TV.** With a TV or monitor connected, ARMSX2 opens on it in a window of its own, paced by the TV's own refresh rate, so the picture stays smooth and in time. A game carries on through the move, and plugging in or unplugging works in the library and in game. The handheld shows a screen that passes your controllers on, and menus, popups and the update offer on the TV all work with the D-pad and the left stick. Built-in second screens, such as the AYN Thor's and Retroid's add-on, keep the second-screen panel. TV mode is on by default, and its switch is in Settings > App, beside the second screen. done by @jpolo1224\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e0bc65ba-e4c6-4251-bca9-7d7af19447c4\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/f1d4997c-3be0-40f9-a4a7-da1e9aeb6e03\" />\r\n\r\n<img width=\"3370\" height=\"2160\" alt=\"image\" src=\"https://github.com/us…",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "armsx2"
+      ],
+      "contentHash": "e7eb8c4ebf9d4f42354d7754c88fbdc00c3a379e1e540e1a52b2819ff4f86aff",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-duckstation-latest",
+      "title": "【Android更新】DuckStation latest",
+      "originalTitle": "DuckStation latest Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-18T03:14:15Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/stenzek/duckstation/releases/tag/latest",
+      "imageUrl": "asset://assets/emulators/duckstation.png",
+      "officialUrl": "https://github.com/stenzek/duckstation",
+      "summary": "DuckStation 发布 Android 新版本 latest，发布日期为2026年12月18日。点击查看官方版本信息与更新说明。",
+      "content": "DuckStation 已发布 Android 最新版本 latest。\n\n发布日期：2026年12月18日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n提交\n• c01e4e8e5 CPU/CodeCache：在同一块内对加载存储进行预测性回补\n• 858b4ac1d 设置：将 DisplayExclusiveFullscreenControl 替换为 SettingOverrideMode\n• 1f21e9c9b 设置：将 disable-mailbox-presentation 设为三选一设置\n• 7988e53a8 系统：当 FIFO 反复错过 vblank 时，回退到邮箱\n• 6328e9e59 设置：减少结构中的填充\n• a27f57e14 Qt：同时更新回绕的标签启用状态\n• 1e9f1a5c9 后处理/Slang：使用阶段视口进行统一和呈现\n• da57af166 后处理/Slang：以视口大小绘制未缩放的最终通道\n• 76a5dab7d GPU/硬件：将 FMV 色度平滑限制为 24 位扫描输出\n• 75942fc87 GPU：添加 100hz/120hz 帧率模式\n• e714fd4d9 作弊码：修复较低的 CPU 时钟覆盖覆盖较高值的问题\n• 0e5df74ed GPU：减少 Lanczos 振铃并重用轴权重\n• 3fdebf60d GPU：添加边缘导向显示缩放\n• dc5be3c39 GPU：使用全分辨率亮度引导全动态影像色度平滑处理\n• 481d3d0db GPU：为 24 位 MDEC 视频添加自适应去块\n• 1c1833ad7 Qt：一些图形选项略有移动\n• ff5e51b68 巴西葡萄牙语更新（#3843）\n• e4688d686 全屏UI：略微缩小暂停菜单项的间距\n• 2c7a30497 GPUBackend：修复存档状态截屏边缘的黑线\n• ca7795fb0 Pad：修复在启用预跑功能加载状态后，内存卡备份过时的问题\n• 34b31b4d2 热键：修复在启用预跑的情况下切换开启 PGXP 时发生的崩溃\n• 71b03e846 系统：重构回放和预跑存储\n• 6034ef87a 全屏UI：对范围较大的设置使用数字调节框\n• 00a01acf6 全屏UI：仅在完成后应用输入的设置值\n• afefbc22f 全屏UI：重置设置时删除键，而非写入默认值\n• 27405ce93 全屏UI：允许将每款游戏的设置设为默认值\n• 8f55c87e1 全屏UI：为回放/提前运行提供各自的标题\n• 46b01bad0 ImGuiOverlays：修复不同宽高比之间的淡入淡出效果\n• 33b5e8d02 ImGuiOverlays：为标题文本添加图标\n• 0d36bd525 内核：在 ARM64 机器上运行 x64 版本时发出警告\n• f6546e1c2 Android：更新翻译字符串\n• d62be85a3 全屏UI：调整“在此处倒带”按钮背景\n• 501508852 系统：修复了每个游戏启用 hardcore 模式的问题\n• ff25cd12b Qt：添加更多超频预设值\n• 8c444c3c7 其他：阐明二进制分发的条件\n• 273e497f6 CMake：删除限制文本\n• 7fc081a61 核心：移除 AppImage stat() 检查\n• 3375d5c09 GameDB：修复《逮捕令》的元数据\n• 9a1748e28 GameDB：Missland的Boot-SPU-Reset\n• 651eff8f8 GameDB：收紧《Ski Air Mix》的DMA时序\n• 37cc38f84 SPU：添加混响地址环绕测试\n• 4ca0c55fb 总线：实现 nugget/pcsx GET_RANDOM 命令\n• 7b632eec5 CDImagePBP：重构并修复加载问题\n• 46fe99443 记忆卡：跳过冗余的存档和已保存的消息\n• 315e918e0 GameDB：《超级英雄作战》的 ResetSPUOnGameStart\n• 0a47906d4 SPU：以32个周期/半字的速率将RAM读取到DMA FIFO\n• 7766b192e 添加 `EnableWithWidescreen` 并将“自动启用 PGXP 补丁”扩展到其他补丁（#3845）\n• 5d851765a Justifier：修复显示器边缘和边框处的IRQ线\n• 79cf2b606 Justifier：隐藏来自定时器 0 的延迟 IRQ\n• 6ce46f655 Justifier：移除行尾和屏幕外帧设置\n• 813643c26 GunCon：将显示屏周围的边框视为屏幕外\n• ccef2fbc5 GPU：不要将光枪位置向上舍入到下一行\n• b8a7c668b GunCon：在屏幕外射击后，不要松开按住的扳机\n• 4c11fb688 作弊码：使用“拉伸填充”启用宽屏补丁\n• 92c8b5512 作弊码：在重置前，对需要更多 RAM/VRAM 的补丁保留所有覆盖\n• 60e78f097 设置：移除 UsingPGXPPatches()\n• c8aabba9e Qt：修复扬声器布局的推荐值显示\n• 4006a1083 Qt：对于软件渲染器，不显示 PGXP 警告\n• 91da1086e Mips/Encoder：修复 mthi/mtlo 的寄存器字段\n• dc98bb1d9 CPU/重编译器：修复另一个区块加载延迟后的 lwl/lwr\n• 2b513c…",
+      "originalContent": "## Commits\r\n- c01e4e8e5 CPU/CodeCache: Predictively backpatch loadstores within the same block\r\n- 858b4ac1d Settings: Replace DisplayExclusiveFullscreenControl with SettingOverrideMode\r\n- 1f21e9c9b Settings: Make disable-mailbox-presentation a three-way setting\r\n- 7988e53a8 System: Fall back to mailbox when FIFO repeatedly misses vblank\r\n- 6328e9e59 Settings: Reduce padding in struct\r\n- a27f57e14 Qt: Update label enable state for rewind as well\r\n- 1e9f1a5c9 PostProcessing/Slang: Use the stage viewport for uniforms and presentation\r\n- da57af166 PostProcessing/Slang: Draw unscaled final pass at viewport size\r\n- 76a5dab7d GPU/HW: Limit FMV chroma smoothing to 24-bit scanout\r\n- 75942fc87 GPU: Add 100hz/120hz frame rate modes\r\n- e714fd4d9 Cheats: Fix a lower CPU clock override overriding a higher value\r\n- 0e5df74ed GPU: Reduce Lanczos ringing and reuse axis weights\r\n- 3fdebf60d GPU: Add edge-directed display scaling\r\n- dc5be3c39 GPU: Guide FMV chroma smoothing with full-resolution luma\r\n- 481d3d0db GPU: Add adaptive deblocking for 24-bit MDEC video\r\n- 1c1833ad7 Qt: Slight movement on some graphics options\r\n- ff5e51b68 Atualização Português do Brasil (#3843)\r\n- e4688d686 FullscreenUI: Slightly reduce pause menu item spacing\r\n- 2c7a30497 GPUBackend: Fix black line at edge of save state screenshots\r\n- ca7795fb0 Pad: Fix stale memory card backup after loading state with runahead\r\n- 34b31b4d2 Hotkeys: Fix crash when toggling PGXP on with runahead enabled\r\n- 71b03e846 System: Refactor rewinding and runahead storage\r\n- 6034ef87a FullscreenUI: Use spin boxes for settings with wide ranges\r\n- 00a01acf6 FullscreenUI: Only apply typed setting values when finished\r\n- afefbc22f FullscreenUI: Delete key when resetting settings instead of writing default\r\n- 27405ce93 FullscreenUI: Allow per-game settings to be set to the default value\r\n- 8f55c87e1 FullscreenUI: Give rewind/runahead their own headings\r\n- 46b01bad0 ImGuiOverlays: Fix crossfade between different aspect ratios\r\n- 33b5e8d02 ImGuiOverlays: Add icon to title text\r\n- 0d36bd525 Core: Warn when running x64 build on ARM64 machines\r\n- f6546e1c2 Android: Update translation strings\r\n- d62be85a3 FullscreenUI: Adjust 'Rewind Here' button background\r\n- 501508852 System: Fix per-game hardcore mode enabled\r\n- ff25cd12b Qt: Add more overclock preset values\r\n- 8c444c3c7 Misc: Clarify conditions for binary distribution\r\n- 273e497f6 CMake: Drop restriction text\r\n- 7fc081a61 Core: Drop AppImage stat() check\r\n- 3375d5c09 GameDB: Fix metadata for Taiho Shichauzo\r\n- 9a1748e28 GameDB: Boot-SPU-Reset for Missland\r\n- 651eff8f8 GameDB: Tighten DMA timing for Ski Air Mix\r\n- 37cc38f84 SPU: Add tests for reverb address wrapping\r\n- 4ca0c55fb Bus: Implement nugget/pcsx GET_RANDOM command\r\n- 7b632eec5 CDImagePBP: Refactor and fix loading issues\r\n- 46fe99443 MemoryCard: Skip redundant saves and saved messages\r\n- 315e918e0 GameDB: ResetSPUOnGameStart for Super Hero Sakusen\r\n- 0a47906d4 SPU: Read RAM to the DMA FIFO at 32 cycles/halfword\r\n- 7766b192e Add `EnableWithWidescreen` and extend \"Auto-enable PGXP patches\" to other patches (#3845)\r\n- 5d851765a Justifier: Fix IRQ lines at display edges and in borders\r\n- 79cf2b606 Justifier: Hide late IRQs from timer 0\r\n- 6ce46f655 Justifier: Remove line end and off-screen frame settings\r\n- 813643c26 GunCon: Treat the borders around the display as off-screen\r\n- ccef2fbc5 GPU: Don't round lightgun position up to the next line\r\n- b8a7c668b GunCon: Don't release a held trigger after shooting off-screen\r\n- 4c11fb688 Cheats: Enable widescreen patches with Stretch To Fill\r\n- 92c8b5512 Cheats: Hold back all overrides from patches needing more RAM/VRAM until reset\r\n- 60e78f097 Settings: Remove UsingPGXPPatches()\r\n- c8aabba9e Qt: Fix recommended value display for speaker layout\r\n- 4006a1083 Qt: Don't display PGXP warning for software renderer\r\n- 91da1086e Mips/Encoder: Fix register field for mthi/mtlo\r\n- dc98bb1d9 CPU/Recompiler: Fix lwl/lwr after a load delay from another block\r\n- 2b513c…",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "duckstation"
+      ],
+      "contentHash": "a9deb439a95c0e304d72083818809e0c6cc447efbf11d4309db2b8eeef891b61",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-armsx3-1-9-4",
+      "title": "【Android更新】ARMSX3 1.9.4",
+      "originalTitle": "ARMSX3 1.9.4 Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-18T02:58:38Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/ARMSX2/ARMSX3/releases/tag/1.9.4",
+      "imageUrl": "asset://assets/emulators/armsx3.png",
+      "officialUrl": "https://github.com/ARMSX2/ARMSX3",
+      "summary": "ARMSX3 发布 Android 新版本 1.9.4，发布日期为2026年12月18日。点击查看官方版本信息与更新说明。",
+      "content": "ARMSX3 已发布 Android 最新版本 1.9.4。\n\n发布日期：2026年12月18日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nARMSX3 1.9.4\n\n\n\n有什么新情况:\n\n电视模式\n\n你电视上的应用软件 在 HDMI 或 USB- C 上连接电视或监视器 ARMSX3 在那里打开:库,设置,XMB和你的游戏,以1080p和电视的最佳刷新率。 插入中场比赛,比赛随其他一切进行。 手持设备显示 \"ARMSX3 在你的电视上,通过每个按钮 顺着,所以你的控制器在大屏幕上播放 随便哪个Android选取。 插头和 ARMSX3 回到手持设备。\n\n\n\n\n\n\n\nPS按钮在一款游戏,电视和手持设备中打开快菜单,只要它不受自己热键的约束。\n\n默认的 电视模式在Sets,App,正上方为第二屏幕(并旁边为XMB设置)都有自己的开关。 关闭它来镜像手持设备 或者用电视上的二屏面板代替。\n\n\n\n\n\n钟下(AYN和Retroid手持设备)\n\n\n\nARMSX3 现在在AYN和Retroid手持设备的应用软件中 提供下钟点, 这样你的手持设备就可以在电视上通过长时间的会话保持冷静, 否则Android会把电视切换 ff 一旦手持设备在更重的游戏中变得过热。 默认为手持设备使用而关闭,默认为Auto使用电视时关闭。\n\n\n\n\n\n\n\noff, Light, Media, Stronger 或 Auto,分别设置为手持屏幕和电视模式。 在电视上它从汽车开始。\n\n\n\n自动观察热量和相框率一起移动一步。 在电视上,它把保持凉爽第一,向前看热量的趋势,提前冷却,让GPU通过多忙来自己步出。 在手持设备上,它把帧率放在首位。 每个游戏的电视关卡都被记住了,所以下一场会话就从最后一场会场落地开始。 每关自动移动一个小通知名,您可以关闭通知。\n\n\n\n\n\n在没有固件的时钟服务的设备上,暂停菜单将其抛出,\"下钟\"一页解释了原因。\n\n在AYN Odin 3上通过全NHL游戏机进行测试,外加电视加班,持有55到56度,没有电视中断。\n\n\n\n模拟器\n\n与上游相会 RPCS3 as of Dec…",
+      "originalContent": "# ARMSX3 1.9.4\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/9ff97e82-1c07-42c5-9342-c1bebaba4c48\" />\r\n\r\n**What's new:**\r\n\r\n## TV mode\r\n\r\n**The whole app on your TV.** Connect a TV or monitor over HDMI or USB-C and ARMSX3 opens there: the library, the settings, the XMB and your game, at 1080p and the TV's best refresh rate. Plug in mid-game and the game moves over with everything else. The handheld shows \"ARMSX3 is on your TV\" and passes every button press along, so your controllers play on the big screen whichever one Android picks. Unplug and ARMSX3 comes back to the handheld.\r\n\r\n<img width=\"3256\" height=\"2160\" alt=\"image\" src=\"https://github.com/user-attachments/assets/c2f0d801-247b-4c25-aacb-a0454fe0cc1e\" />\r\n\r\n<img width=\"3465\" height=\"2160\" alt=\"image\" src=\"https://github.com/user-attachments/assets/7f133093-8f2a-4d54-b6fa-c8ccce8732da\" />\r\n\r\n<img width=\"3447\" height=\"2160\" alt=\"image\" src=\"https://github.com/user-attachments/assets/617ad222-60cc-41dc-98df-33bf01826de5\" />\r\n\r\n**The PS button opens the quick menu** in a game, on the TV and on the handheld, as long as it isn't bound to a hotkey of its own. \r\n\r\n**On by default.** TV mode has its own switch in Settings, App, right above Second screen (and next to it in XMB Settings). Turn it off to mirror the handheld or use the second-screen panel on your TV instead.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ee865fdc-6387-4c4a-adf6-0cfa919eaa54\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b1c9195b-8817-44cc-acae-f77f0600e847\" />\r\n\r\n## Underclocking (AYN and Retroid handhelds)\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/66abe60f-a16f-4864-a01b-4dfa9e061e18\" />\r\n\r\nARMSX3 now offers underclocking right in the app for AYN and Retroid handhelds, so your handheld can stay cool through long sessions on a TV, where Android would otherwise switch the TV off once the handheld gets too hot in heavier games. It's off by default for handheld use, and on Auto by default when using a TV.  \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/69e13148-36c5-41ea-bdaf-f2b0e9dc318b\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/25fbe23e-fbcb-4429-8e52-caca2ba98275\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/3441ec84-c0dd-409e-8ebf-11a49556ae39\" />\r\n\r\n**Off, Light, Medium, Strong or Auto**, set separately for the handheld screen and for TV mode. On the TV it starts on Auto.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/848c9702-3091-4f3d-9167-7a0d23bd1bc7\" />\r\n\r\n**Auto** watches the heat and the frame rate together and moves a step at a time. On a TV it puts staying cool first, looks ahead on the heat's trend and cools early, giving the GPU its own steps by how busy it is. On the handheld it puts the frame rate first. Each game's TV level is remembered, so the next session starts right where the last one settled. A small notice names each level Auto moves to, you can turn the notices off.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/04de528a-f8d4-4bc1-bcad-88f554aa0799\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e25e6ff1-a7cc-419c-9cad-5c99ab1799a0\" />\r\n\r\nOn devices without the firmware's clock service the pause menu leaves it out, and the Underclocking page explains why.\r\n\r\n**Tested on an AYN Odin 3** through a full NHL game plus overtime on a TV, holding 55 to 56 degrees with no TV disconnection.\r\n\r\n<img width=\"3175\" height=\"2160\" alt=\"image\" src=\"https://github.com/user-attachments/assets/37c04ba6-b684-47ba-9731-28979faf6ec3\" />\r\n\r\n## Emulator\r\n\r\n**Caught up with upstream RPCS3** as of Dec…",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "armsx3"
+      ],
+      "contentHash": "9f612d63c2d3a3509f9f78bb596064abb6b137dcc7b70774cb82b59fb349c14a",
+      "translationPending": false
+    },
+    {
       "id": "android-release-fbneo_core-latest",
       "title": "【Android更新】FinalBurn Neo (RetroArch 核心) latest",
       "originalTitle": "FinalBurn Neo (RetroArch 核心) latest Android release",
       "category": "android_update",
       "categoryLabel": "Android更新",
       "kind": "emulator",
-      "publishedAt": "2026-12-17T16:24:01Z",
+      "publishedAt": "2026-12-18T01:38:02Z",
       "sourceName": "EmuHub 版本追踪",
       "sourceUrl": "https://github.com/finalburnneo/FBNeo/releases/tag/latest",
       "imageUrl": "asset://assets/emulators/fbneo_core.png",
       "officialUrl": "https://github.com/finalburnneo/FBNeo",
-      "summary": "FinalBurn Neo (RetroArch 核心) 发布 Android 新版本 latest，发布日期为2026年12月17日。点击查看官方版本信息与更新说明。",
-      "content": "FinalBurn Neo (RetroArch 核心) 已发布 Android 最新版本 latest。\n\n发布日期：2026年12月17日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n说明\n• Macos 和 linux 独立端口没有积极维护,可能缺少重要特征,使用我们的 libretro 端口或运行窗口通过葡萄酒/越野来建造 r被认为是这些平台的安全选择\n• 马可斯建筑可能首先需要运行 `xattr -dr com.apple.quarantine FinalBurn Neo.app` 为避免出现 \"FinalBurn Neo 已损坏\"错误\n\n上个晚上以来的承诺\n• 为scplus增加方便存取器(dinkc64)",
-      "originalContent": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• add easy accessors for sccplus (dinkc64)",
+      "summary": "FinalBurn Neo (RetroArch 核心) 发布 Android 新版本 latest，发布日期为2026年12月18日。点击查看官方版本信息与更新说明。",
+      "content": "FinalBurn Neo (RetroArch 核心) 已发布 Android 最新版本 latest。\n\n发布日期：2026年12月18日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n说明\n• Macos 和 linux 独立端口没有积极维护,可能缺少重要特征,使用我们的 libretro 端口或运行窗口通过葡萄酒/越野来建造 r被认为是这些平台的安全选择\n• 马可斯建筑可能首先需要运行 `xattr -dr com.apple.quarantine FinalBurn Neo.app` 为避免出现 \"FinalBurn Neo 已损坏\"错误\n\n上个晚上以来的承诺\n• Qt6/Wayland前端:自2933起更新(#2960)(grant2258)",
+      "originalContent": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• Qt6/Wayland frontend: updates since #2933 (#2960) (grant2258)",
       "platforms": [
         "android"
       ],
@@ -30,7 +102,7 @@
         "fbneo_core",
         "fbneo_neogeo"
       ],
-      "contentHash": "d5696ebfd46e15fb7054e9931e3ac997a617fc9c7afc76222885b8d97e1aa29a",
+      "contentHash": "ea54707ee2ee89e92da92d137be8e7d45c8d01d24261984bb04ba0aa702eb5f1",
       "translationPending": false
     },
     {
@@ -57,14 +129,14 @@
     },
     {
       "id": "146324",
-      "title": "【电脑】Ember v1.3.2",
-      "originalTitle": "[Multi-systemes] Ember v1.3.2",
+      "title": "【电脑】Ember v1.4.1",
+      "originalTitle": "[Multi-systemes] Ember v1.4.1",
       "category": "computer",
       "categoryLabel": "电脑",
       "kind": "emulator",
       "publishedAt": "2026-12-17T13:35:55Z",
       "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/146324-multi-systemes-ember-v1-3-2/",
+      "sourceUrl": "https://www.emu-france.com/news/146324-multi-systemes-ember-v1-4-1/",
       "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/12/ember.png",
       "officialUrl": "https://www.emu-france.com/news/146324-multi-systemes-ember-v1-3-2/;166;498;63;105;",
       "summary": "Ember 是一款多系统模拟器，可模拟多款基于 6502 处理器的中国教育计算机以及 [NES/Famicom]。它能够模拟完整的机器，包括其 BIOS、DOS、键盘、软盘驱动器、磁带和打印机。 支持的系统： • NES/Famicom • 小霸王：SB-97、SB2000 • BBK：Floppy No.1、98 • 裕兴：C、D、98、F • Pyramid：PEC-9588、PEC-9388、PEC-586 (686) • Bat…",
@@ -74,7 +146,7 @@
         "pc"
       ],
       "relatedEmulatorIds": [],
-      "contentHash": "12cb4e7da4da8153958fe736570ef49d8f3d81bd93d5274c9d50094de23ed2e5",
+      "contentHash": "22cb56c2c6b3edd77953759f5f27462759d6b0000a35718d71456947240dc39f",
       "translationPending": false
     },
     {
@@ -325,54 +397,6 @@
         "virtual_jaguar_core"
       ],
       "contentHash": "4ed058ed55977f2ade567acb85c08f9c118e2303dcb4fa0ed5c2cf9264ac338d",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-armsx3-1-9-3",
-      "title": "【Android更新】ARMSX3 1.9.3",
-      "originalTitle": "ARMSX3 1.9.3 Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-17T05:23:06Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/ARMSX2/ARMSX3/releases/tag/1.9.3",
-      "imageUrl": "asset://assets/emulators/armsx3.png",
-      "officialUrl": "https://github.com/ARMSX2/ARMSX3",
-      "summary": "ARMSX3 发布 Android 新版本 1.9.3，发布日期为2026年12月17日。点击查看官方版本信息与更新说明。",
-      "content": "ARMSX3 已发布 Android 最新版本 1.9.3。\n\n发布日期：2026年12月17日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nARMSX3 1.9.3\n\n\n\n有什么新情况:\n\n图形\n\n蝙蝠侠:阿卡姆城在特鲁尼普上不再显示天空中的黑暗街区。 当一个导火线从清除它的深度开始, 这个清晰度现在总是在一切被划进同一个图像之后降落, 所以雾会读到所有地方的正确深度。\n\n* 在此之前:\n\n\n* 之后*:\n\n\n死岛不再在特鲁尼普身上 出现腐败 这是相同的定律:每个清除负载的传球,现在都等待早先写到其图像的传球。\n\n* 在此之前:\n\n\n* 之后*:\n\n\n这可能会帮助其他有类似问题的游戏。\n\n游戏\n\n鸣人希普登:终极忍者风暴3通过鸣人对大和战出场,每场风暴游戏(Storm 1,2,3,Full Burst,世代与革命)以3GB的vi运行。 deo 默认内存,以防止 VRAM 崩溃。\n\n\n\n业绩\n\n一个新的简介。 ARMSX3 被编译为模拟器真实运行的剖面图,所以代码游戏大多用于速度。 这个版本的简介记录在 1.9.3 自己,横跨\"我们的最后\",蝙蝠侠:阿卡姆城,Skyrim,NHL 12,蜘蛛侠:影视网,Minecraft,LEGO蝙蝠侠和城堡崩溃者。\n\n\n\n\n\n利纳打电话来 模拟器的调用 自己的代码直接到它, SPU原子写跳过计时器 读他们不需要。\n\n\n\nApp\n\n删除抓取。 RSX捕获可以从重播列表中删除:在XMB中按一个三角,或者在设置中按下旁边的“删除”。 二者先问。\n\n\n\nRSX捕捉再次正确重播,包括较老的。 现在的重播使用游戏被捕获时的相同设置,不再用完视频内存。\n\n电池百分比。 XMB的时钟栏为里面的一切留出了空间,所以电池总是显示其百分比,同样也显示你的Discord和RPCN图片。\n\n\n\n在GPU出错后,您开始的下一个游戏会正常打开。\n\n\n\n退出游戏总是返回到库中,即使是在关闭时卡住之前玩的游戏。\n\n\n\n也进入 1.9.1 和 1.9.2 (列入 1.9'changelog, 请读到这里（https://github.com/ARMSX2/ARMSX3/releases/tag/1.9.2）)\n\n如果你错过了他们:\n\n大型游戏与每个核心一起平稳编译( L)1.9.1) (中文(简体) ). 编译线程...",
-      "originalContent": "# ARMSX3 1.9.3\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/07350285-9c82-47ce-a188-22360224d03c\" />\r\n\r\nWhat's new:\r\n\r\n## Graphics\r\n\r\n**Batman: Arkham City** no longer shows a dark block in the sky on Turnip. When a render pass starts by clearing its depth, that clear now always lands after everything drawn earlier into the same image, so the fog reads the right depth everywhere.\r\n\r\n*before*: \r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/80b12eca-40bd-486a-a0f8-f8b6a7372509\" />\r\n\r\n*after*:\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/c0c61799-e0d7-426c-89bc-667139ef54c1\" />\r\n\r\n**Dead Island** no longer shows blocky corruption on Turnip. It is the same fix: each pass that clears on load now waits for the earlier writes to its images.\r\n\r\n*before*:\r\n<img width=\"1280\" height=\"720\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b5b73d8b-1f56-4977-902c-65fd0835b693\" />\r\n\r\n*after*:\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1ab7886f-8651-47d1-8ea9-b1ebe72591ef\" />\r\n\r\nThis likely helps other games with similar issues as well.\r\n\r\n## Games\r\n\r\n**Naruto Shippuden: Ultimate Ninja Storm 3** plays through the Naruto vs Yamato fight, and every Storm game (Storm 1, 2, 3, Full Burst, Generations and Revolution) runs with 3 GB of video memory by default to prevent out of VRAM crashes. \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/cddf5591-f24e-472e-954e-4fb3482ff3c7\" />\r\n\r\n## Performance\r\n\r\n**A fresh profile.** ARMSX3 is compiled with a profile of how the emulator really runs, so the code games use most is laid out for speed. This release's profile was recorded on 1.9.3 itself, across The Last of Us, Batman: Arkham City, Skyrim, NHL 12, Spider-Man: Web of Shadows, Minecraft, LEGO Batman and Castle Crashers.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/f60bee85-a977-42e8-aa02-d0c6a91f16bb\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/9bbb66bc-aa0f-43f7-bea5-1d4b98d83cbc\" />\r\n\r\n**Leaner calls.** The emulator's calls to its own code go straight to it, and SPU atomic writes skip a timer read they never needed.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1c3530d7-1b2b-4415-abec-5fd549ee44fd\" />\r\n\r\n## App\r\n\r\n**Delete captures.** RSX captures can be deleted from the replay list: press Triangle on one in the XMB, or tap Delete next to it in the settings. Both ask first.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ea819892-3601-44f5-9d1d-b002d16e8139\" />\r\n\r\nRSX captures replay correctly again, older ones included. A replay now uses the same settings the game had when it was captured, and no longer runs out of video memory.\r\n\r\n**Battery percentage.** The XMB's clock bar makes room for everything in it, so the battery always shows its percentage, also with your Discord and RPCN pictures shown.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b2ec4d1a-8e45-4760-bc79-7cfdfdb6d73f\" />\r\n\r\n**After a GPU error**, the next game you start opens normally.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/45bff1f9-3c1c-480f-89d7-7f62dd1bacaa\" />\r\n\r\nExiting a game always returns to the library, even when the game you played before it got stuck while closing.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/edc03589-6e51-49b4-b5fe-3cc7ea2d9deb\" />\r\n\r\n## Also in 1.9.1 and 1.9.2 (included in 1.9's changelog, read [here](https://github.com/ARMSX2/ARMSX3/releases/tag/1.9.2))\r\n\r\nIn case you missed them:\r\n\r\n**Large games compile smoothly with every core (1.9.1).** The compile threads…",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "armsx3"
-      ],
-      "contentHash": "dab9f1cfe1ba504f165630b803b22a4d0ee1b2f4369a6bb54310b65ae519bbaf",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-duckstation-preview",
-      "title": "【Android更新】DuckStation preview",
-      "originalTitle": "DuckStation preview Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-17T04:37:42Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/stenzek/duckstation/releases/tag/preview",
-      "imageUrl": "asset://assets/emulators/duckstation.png",
-      "officialUrl": "https://github.com/stenzek/duckstation",
-      "summary": "DuckStation 发布 Android 新版本 preview，发布日期为2026年12月17日。点击查看官方版本信息与更新说明。",
-      "content": "DuckStation 已发布 Android 最新版本 preview。\n\n发布日期：2026年12月17日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n提交\n• 为 GTA 启用 ResetSPUOnGameStart（Stenzek（https://github.com/stenzek/duckstation/commit/6ac279ed6c4c139f0bd0489611e26923479f5434））\n• 为《平成超人TIGA》和《平成超人戴拿》启用ResetSPUOnGameStart（Stenzek（https://github.com/stenzek/duckstation/commit/30b867eaa9855b270af64e9a08cff2b463a51b1e））",
-      "originalContent": "## Commits\n- Enable ResetSPUOnGameStart for GTA ([Stenzek](https://github.com/stenzek/duckstation/commit/6ac279ed6c4c139f0bd0489611e26923479f5434))\n- ResetSPUOnGameStart for Ultraman Tiga & Ultraman Dyna ([Stenzek](https://github.com/stenzek/duckstation/commit/30b867eaa9855b270af64e9a08cff2b463a51b1e))",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "duckstation"
-      ],
-      "contentHash": "bcda9fe45c5cae9e2ced5e91c104a1e10a6d4f7aeb5d38bf5685c354c8a1c337",
       "translationPending": false
     },
     {
@@ -1339,30 +1363,6 @@
         "bachata_s4"
       ],
       "contentHash": "987d6ce41e93dbf0eafeb561abada6f8dcabf519e8af93d31d10d5421da845cb",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-armsx2-nightly-20261214",
-      "title": "【Android更新】ARMSX2 nightly-20261214",
-      "originalTitle": "ARMSX2 nightly-20261214 Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-14T05:14:54Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/ARMSX2/ARMSX2/releases/tag/nightly-20261214",
-      "imageUrl": "asset://assets/emulators/armsx2.png",
-      "officialUrl": "https://github.com/ARMSX2/ARMSX2",
-      "summary": "ARMSX2 发布 Android 新版本 nightly-20261214，发布日期为2026年12月14日。点击查看官方版本信息与更新说明。",
-      "content": "ARMSX2 已发布 Android 最新版本 nightly-20261214。\n\n发布日期：2026年12月14日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n社区测试自动夜间建设(未签名).\n\n每次下载都命名 `ARMSX2-nightly-DATE-COMMIT-PLATFORM`,因此构建\n从不同的夜晚开始,在下载它们后,可以区分。\n\n• macOS arm64: macOS-arm64.tar.xz\n• Linux arm64: Linux-arm64.AppImage,4K,16K和64K页内核相同\n• Windows arm64: Windows-arm64.zip\n• RetroArch 在 Linux arm64 上: Linux-arm64-libretro-core.tar.zst\n• 零散千米手持设备: Linux-arm64-SDL-handheld.tar.zst (Rocknix和Batocera运行堆肥,所以用Qt Appimage代替)\n• 机器人: Android-arm64.apk (设置为 ARMSX2 晚上,与稳定应用一起)\n• iOS: iOS-arm64.ipa,未签名,侧载(安装为 ARMSX2 晚上,与稳定应用一起)\n\n从旧夜里来的? 噩梦现在是一个单独的应用程序, ARMSX2 晚上,在稳定旁边。\n\n• Android:稳定无法在旧的夜晚安装。 备份你的储蓄和记忆卡, 解开旧的夜晚, 然后安装稳定的APK。\niOS:你的旧夜是 ARMSX2 iOS应用程序还有你的储蓄。 把它们复制到 ARMSX2 晚上与文件应用程序。\n\n或\n• Android:在纹理备忘录上重新生成PGO简介,线条块和回回回踢距\n• GS/VK:从踢球费用和每未完成的抽奖等待时间计算回扣间隔价格\n• GS/VK:用最后框架的抽图回放空间,减少时间预算\n• Android:给Gradle守护进程6GB堆积\n• GS/TC:一个来源只有在分享目标纹理时才使用该纹理\n• GS:从泥土中更新的目标使目标产生\n• GS:加入网页清单的资料来源离开网页版本\n• 测试:移动到清单前方的目标结束按类型记起的无效性\n• 测试:备忘录的随机序列使两个目标在一个区块一个类型\n• GS:纹理备忘录检查模式比较每个目标,而不仅仅是记住的目标\n• 测试:随机序列的纹理缓存工作没有发现备忘录遗漏的任何内容\n• 测试:纹理备忘录的状态只通过其助手撰写\n• GS:只保留记忆中的纹理检查,而其来源没有减少\n• GS:纹理缓存写道,记忆中的查询是通过移动计数器的助手进行的\n• GS:记住一张图的纹理检查和它之后的无效,没有发现任何东西\n• GS/TC:清除目标源头,保持自己提取并解开\n• GS/TC:一个24位目标整体上传,而其α保持其α范围\n• GS/HW:一个新的目标预装使目标能保持绘图来源\n• GS/HW:双缓冲无效取消旧目标,而不是平局\n• GS/Vulkan:将VMA的帧指数设定为一个帧,而不是一次指令缓冲\n• GS:线规则四组不是双基;在配置垃圾堆中命名线规则\n• GS:AA1线从浮动商数覆盖,1个剩余\n• GS:携带线规则四的深度未打开,在管道中夹住\n• GS:在彩色遥控飞行器下无线规则四段\n• GS:为自动LOD纹理样品保留一条线路的2x2区块\n• GS:让α测试第二次通过线条规则\n• GS:原生分辨率为每行1个四,按像素程序中的线条规则点燃\n• GS:将行走的设置与其台阶分开\n• GS:在有反馈循环的合格证中设置运行程序组\n• 一般事务人员:分头部队在排水前拒绝从自己的登记册上提供AA1保险\n• GS/HW:比目标高度缓存所持的画幅大,不是一行\n• GS/HW:在回读后绘制的图,或第一个将深度写入未使用的深度目标,不是一行\n• GS/HW:自由的目标离开排队\n• GS/HW:逐行检查数为每行跳过六件东西,每件都单独跳过\n• 安置:状态负载重新启动全速计数\n• 定位:一旦游戏保持全速,便不得移动质数\n• 安置:质素全速与常住所有者在一起,在框架等待的地方进行\n• 安置:头儿的常住业主赢得每次近距离呼叫\n• 安置:与GS spli.",
-      "originalContent": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- Android: regenerate the PGO profile on the texture memo, line piece and readback kick spacing\n- GS/VK: price the readback kick's spacing from the kick's cost and the wait per unfinished draw\n- GS/VK: space the readback kick by the last frame's draws, drop its time budget\n- Android: give the Gradle daemon a 6 GB heap\n- GS/TC: a source takes a target's texture only when it shares it\n- GS: a target updated from its dirt leaves the target generation\n- GS: a source joining a page list leaves the page's version\n- Tests: a target moved to the front of its list ends a remembered invalidation by type\n- Tests: the memo's random sequences make two targets of one type at one block\n- GS: texture memo check mode compares every target, not only the remembered one\n- Tests: random sequences of texture cache work find nothing the memo missed\n- Tests: the texture memo's state is written only through its helpers\n- GS: a remembered texture lookup stands only while its source has dropped no blocks\n- GS: the texture cache's writes that a remembered lookup reads go through helpers that move its counters\n- GS: remember a draw's texture lookup and the invalidations after it that find nothing\n- GS/TC: removing a target's sources keeps the draw's own and detaches it\n- GS/TC: a 24-bit target uploaded whole without its alpha keeps its alpha range\n- GS/HW: a new target's preload keeps the target the draw's source was made from\n- GS/HW: the double-buffering invalidation removes the old target, not the draw's\n- GS/Vulkan: set VMA's frame index once a frame, not once a command buffer\n- GS: line-rule quads are no twin base; name LineRule in config dumps\n- GS: AA1 line coverage from the float quotient and one residual\n- GS: carry the line-rule quad's depth unclamped, and clamp it in the pipeline\n- GS: no line-rule quads under a colour ROV\n- GS: keep a line's 2x2 blocks alive for automatic-LOD texture samples\n- GS: give the alpha test's second pass the line rule\n- GS: lines at native resolution as one quad each, lit by the line rule in the pixel program\n- GS: split the line walk's setup from its steps\n- GS: run-program groups in a render pass that has a feedback loop declared\n- GS: the split front refuses AA1 coverage from its own registers before it drains\n- GS/HW: a draw bigger than the target height cache holds for its frame is not a row\n- GS/HW: a draw after a readback, or the first to write depth into an unused depth target, is not a row\n- GS/HW: a freed target leaves the row run\n- GS/HW: the row check counts six things a row skips, each on its own\n- Placement: a state load restarts the full-speed count\n- Placement: nothing moves the prime once the game holds full speed\n- Placement: the prime stays with its standing owner at full speed and goes where the frame waits\n- Placement: the prime's standing owner wins every close call\n- Placement: with the GS spli…",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "armsx2"
-      ],
-      "contentHash": "287608b0902651f27ee3d2d56c4211103691ffe4cf84621864dcda9676f5c003",
       "translationPending": false
     },
     {
