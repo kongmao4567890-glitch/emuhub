@@ -240,7 +240,7 @@ void main() {
     }
 
     expect(consoleIds.length, 130);
-    expect(emulatorIds.length, 421);
+    expect(emulatorIds.length, 422);
 
     final bachataS4 = config.consoles
         .singleWhere((console) => console.id == 'ps4')
@@ -638,6 +638,7 @@ void main() {
         'super_zsnes',
         'xbased_pc',
         'iron_lemon',
+        'azahar_rf',
       }),
     );
 
@@ -710,6 +711,12 @@ void main() {
     expect(lemon.releaseTagFilter!.hasMatch('ironlemon-v0.2.0'), isFalse);
     expect(ironLemon.releaseTagFilter!.hasMatch('ironlemon-v0.2.0'), isTrue);
     expect(ironLemon.releaseTagFilter!.hasMatch('v1.5.0'), isFalse);
+
+    // Azahar RF 的仓库同时发布模拟器与 Turnip 驱动，只认提交哈希标签。
+    final azaharRf = allEmulators.singleWhere((e) => e.id == 'azahar_rf');
+    expect(azaharRf.releaseTagFilter!.hasMatch('333d9c782'), isTrue);
+    expect(azaharRf.releaseTagFilter!.hasMatch('b4888ba34-rc'), isTrue);
+    expect(azaharRf.releaseTagFilter!.hasMatch('turnip-v51'), isFalse);
 
     final pcEmulators = config.consoles
         .expand((console) => console.emulators)
