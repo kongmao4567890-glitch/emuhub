@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T05:42:30.802477Z",
+  "generatedAt": "2026-12-19T17:18:11.837713Z",
   "retentionDays": 90,
   "source": {
     "name": "Emu-France",
@@ -15,14 +15,14 @@
       "category": "android_update",
       "categoryLabel": "Android更新",
       "kind": "emulator",
-      "publishedAt": "2026-12-19T02:16:25Z",
+      "publishedAt": "2026-12-19T16:56:43Z",
       "sourceName": "EmuHub 版本追踪",
       "sourceUrl": "https://github.com/finalburnneo/FBNeo/releases/tag/latest",
       "imageUrl": "asset://assets/emulators/fbneo_core.png",
       "officialUrl": "https://github.com/finalburnneo/FBNeo",
       "summary": "FinalBurn Neo (RetroArch 核心) 发布 Android 新版本 latest，发布日期为2026年12月19日。点击查看官方版本信息与更新说明。",
-      "content": "FinalBurn Neo (RetroArch 核心) 已发布 Android 最新版本 latest。\n\n发布日期：2026年12月19日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n说明\n• macos和linux独立端口没有积极维护,可能缺少重要特征,使用我们的libretro端口或通过葡萄酒/十字路口建造的运行窗口 r被认为是这些平台的安全选择\n• 可能首先需要运行的马可建筑 `xattr -dr com.apple.quarantine FinalBurn Neo.app` 从终点站出发,以避免出现 \"FinalBurn Neo 已损坏“ 错误\n\n自前一晚以来\n• 更新vs2026项目(taoenwen)",
-      "originalContent": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• update vs2026 project (taoenwen)",
+      "content": "FinalBurn Neo (RetroArch 核心) 已发布 Android 最新版本 latest。\n\n发布日期：2026年12月19日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n说明\n• Macos 和 linux 独立端口没有积极维护,可能缺少重要特征,使用我们的 libretro 端口或运行窗口通过葡萄酒/越野来建造 r被认为是这些平台的安全选择\n• 马可斯建筑可能首先需要运行 `xattr -dr com.apple.quarantine FinalBurn Neo.app` 为避免出现 \"FinalBurn Neo 已损坏\"错误\n\n上个晚上以来的承诺\n• rax.cpp: 从 fifo 以恒定速率重现, 而不是每个帧的拉伸( barbudreadmon)。",
+      "originalContent": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• rax.cpp: resample at a constant rate from a fifo instead of stretching per frame (barbudreadmon)",
       "platforms": [
         "android"
       ],
@@ -30,7 +30,387 @@
         "fbneo_core",
         "fbneo_neogeo"
       ],
-      "contentHash": "2c840564f55cb96904374d3ed67a98c8d5866528b170e812bf8c111846376098",
+      "contentHash": "494582cad5d94a1c413325713d2ab311d7c48ab10d4d0f4a0b95ca815d7ad3e5",
+      "translationPending": false
+    },
+    {
+      "id": "146451",
+      "title": "【驱动】S+ MAME v0.289C",
+      "originalTitle": "[Multi-systemes] S+ MAME v0.289C",
+      "category": "driver",
+      "categoryLabel": "驱动",
+      "kind": "driver",
+      "publishedAt": "2026-12-19T12:33:03Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146451-multi-systemes-s-mame-v0-289c/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/12/SMAME.webp",
+      "officialUrl": "https://www.patreon.com/cw/NEONBitchi",
+      "summary": "S+ MAME 是 MAME 模拟器的定制版本，基于 0.289c 版本，由 NEON 开发！NO.DEV.Bitchi！它集成了针对多个街机系统（包括世嘉 Model 1、世嘉 ST-V、科纳米 M2、Midway Zeus/Zeus II 和 Hyper Neo Geo 64）的修改版和优化版驱动程序。 。它还提供对 CPS2 和 CPS2eX 变体的广泛支持，以及许多修改版游戏和定制版本。",
+      "content": "S+ MAME 是 MAME 模拟器的定制版本，基于 0.289c 版本，由 NEON 开发！NO.DEV.Bitchi！它集成了针对多个街机系统（包括世嘉 Model 1、世嘉 ST-V、科纳米 M2、Midway Zeus/Zeus II 和 Hyper Neo Geo 64）的修改版和优化版驱动程序。\n。它还提供对 CPS2 和 CPS2eX 变体的广泛支持，以及许多修改版游戏和定制版本。\n\n主要功能：\n• 支持世嘉 ST-V、世嘉 Model 1、科纳米 M2、雅达利 MediaGX/GT、Midway Zeus/Zeus II 和 Hyper Neo Geo 64 系统。\n• 广泛支持 CPS2 和 CPS2eX 版本，并兼容 MiSTer 的 MRA 格式。\n• 集成自定义游戏和版本，包括《街头霸王 Alpha 3+》、《吸血鬼救世主 2+》、《ULTRA 街头霸王 II：最终挑战者》以及多款其他格斗游戏改编版。\n• 内置 Sinden 边框，适用于兼容光枪的游戏。\n• Normal2x 和 CRT 1080p 视频滤镜，带缩放功能。\n• 免费游玩功能和自动分配九个游戏币。\n注：集成到 S+ MAME 中的游戏版本不一定与在其他网站上提供的名称相似的项目相对应。它们的起源和开发过程可能有所不同。",
+      "originalContent": "S+ MAME est une version personnalisée de l'émulateur MAME, basée sur la version 0.289c et développée par NEON !NO.DEV.Bitchi!. Elle intègre des pilotes modifiés et optimisés pour plusieurs systèmes d'arcade, notamment Sega Model 1, Sega ST-V, Konami M2, Midway Zeus/Zeus II et Hyper Neo Geo 64. Elle propose également une prise en charge étendue des variantes CPS2 et CPS2eX, ainsi que de nombreux jeux modifiés et versions personnalisées.\n\nPrincipales fonctionnalités:\n- Prise en charge des systèmes Sega ST-V, Sega Model 1, Konami M2, Atari MediaGX/GT, Midway Zeus/Zeus II et Hyper Neo Geo 64.\n- Prise en charge étendue des variantes CPS2 et CPS2eX, avec compatibilité avec le format MRA de MiSTer.\n- Intégration de jeux et variantes personnalisés, notamment Street Fighter Alpha 3+, Vampire Savior 2+, ULTRA Street Fighter II: The Final Challengers et plusieurs autres adaptations de jeux de combat.\n- Bezel Sinden intégré pour les jeux compatibles avec les pistolets optiques.\n- Filtres vidéo Normal2x et CRT 1080p avec mise à l'échelle.\n- Fonctions Free Play et attribution automatique de neuf crédits.\n\nNote: Les variantes de jeux intégrées à S+ MAME ne correspondent pas nécessairement aux projets portant des noms similaires disponibles sur d'autres sites. Leur origine et leur développement peuvent être différents.",
+      "platforms": [],
+      "relatedEmulatorIds": [
+        "mame_pc",
+        "mame_gw_core",
+        "mame_arcadia_pc",
+        "mame_chip8_pc",
+        "mame_tamagotchi_pc",
+        "mame_apple2",
+        "mame_pc88",
+        "mame_pc98"
+      ],
+      "contentHash": "a838e044251cd7429c4d32ac29d8c2973f8c95cc91837e43daf560e0dab3e34e",
+      "translationPending": false
+    },
+    {
+      "id": "146448",
+      "title": "【街机】The System 16 Arcade Emulator v1.1",
+      "originalTitle": "[Arcade] The System 16 Arcade Emulator v1.1",
+      "category": "arcade",
+      "categoryLabel": "街机",
+      "kind": "emulator",
+      "publishedAt": "2026-12-19T11:54:00Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146448-arcade-the-system-16-arcade-emulator-v1-1/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/11/The-System-16-Arcade-Emulator.png",
+      "officialUrl": "https://shinobiz72.itch.io/system16",
+      "summary": "System 16 Arcade Emulator 是一款由 Thierry Lescot（ShinobiZ）开发的适用于 Windows 的世嘉街机模拟器。该项目最初于 20 世纪 90 年代创建，2026 年值其首个版本发布 30 周年之际，基于其旧源代码进行了重制。",
+      "content": "System 16 Arcade Emulator 是一款由 Thierry Lescot（ShinobiZ）开发的适用于 Windows 的世嘉街机模拟器。该项目最初于 20 世纪 90 年代创建，2026 年值其首个版本发布 30 周年之际，基于其旧源代码进行了重制。\n它支持各种世嘉街机主板，从最早的 Z80 主板到《Out Run》（《出击飞车》）和《Power Drift》（《动力漂移》）所使用的系统，共计 256 款游戏及其衍生版本。\n。它保留了用于选择系统和游戏的原始界面，并提供键盘、手柄或鼠标的控制配置。\nROM 必须单独提供，并可使用随附的 DAT 文件和 ClrMAME 进行验证。某些游戏所需的 PCM 文件必须放置在 SAMPLES 文件夹中。\n\n此周年纪念版为最终版本，不计划进行后续开发或提供技术支持。",
+      "originalContent": "The System 16 Arcade Emulator est un émulateur de bornes d'arcade Sega pour Windows, développé par Thierry Lescot (ShinobiZ). Initialement créé dans les années 1990, le projet a été remis en état en 2026 à partir de son ancien code source, à l'occasion du 30e anniversaire de sa première version.\n\nIl prend en charge différentes cartes d'arcade Sega, des premières cartes à base de Z80 jusqu'aux systèmes utilisés par Out Run et Power Drift, avec un total de 256 jeux et variantes référencés. Il conserve son interface d'origine permettant de sélectionner le système et le jeu, et propose une configuration des commandes au clavier, à la manette ou à la souris.\n\nLes ROMs doivent être fournies séparément et peuvent être vérifiées à l'aide des fichiers DAT fournis et de ClrMAME. Les fichiers PCM nécessaires à certains jeux doivent être placés dans le dossier SAMPLES.\n\nCette édition anniversaire est présentée comme une version définitive, sans développement ultérieur ni support technique prévu.",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [],
+      "contentHash": "ea404e55189524972758bdbcec4b267730f308641b8e40d31588b0c9b7d37cbb",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-zeebx-nightly",
+      "title": "【Android更新】Zeebx nightly",
+      "originalTitle": "Zeebx nightly Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-19T11:51:37Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/ZeebxTeam/zeebx-emu/releases/tag/nightly",
+      "imageUrl": "asset://assets/emulators/zeebx.png",
+      "officialUrl": "https://github.com/ZeebxTeam/zeebx-emu",
+      "summary": "Zeebx 发布 Android 新版本 nightly，发布日期为2026年12月19日。点击查看官方版本信息与更新说明。",
+      "content": "Zeebx 已发布 Android 最新版本 nightly。\n\n发布日期：2026年12月19日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n自动构建 `development` at 86fcd6c4201fd8d73e6c50edd99a9e4b0bc36d3e.\n\n这不是释放 在有人查清之前 它会有什么结果\n作品:期望它能被打破,并保存您保存的版本。 从里面得到它\n仿真器, 在设置、 更新( HTPC 中, 更新标签) 下选择夜间频道\n设置);停止,选择稳定。\n\n发布版本在发布页面上（https://github.com/ZeebxTeam/zeebx-emu/releases/latest）.",
+      "originalContent": "The automatic build of `development` at 86fcd6c4201fd8d73e6c50edd99a9e4b0bc36d3e.\n\n**This is not a release.** It has what is coming, before anyone has checked that it\nworks: expect it to break, and keep a copy of your saves. To receive it from inside the\nemulator, choose the nightly channel under Settings, Updates (in the HTPC, the Updates tab of the\nsettings); to stop, choose stable.\n\nThe released versions are on the [releases page](https://github.com/ZeebxTeam/zeebx-emu/releases/latest).",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "zeebx"
+      ],
+      "contentHash": "294e18d64a9f76773c67caf29fc2ce21a4bfb3ea1538aa71c033172290465a7b",
+      "translationPending": false
+    },
+    {
+      "id": "146446",
+      "title": "【电脑】Geardox v0.0.9",
+      "originalTitle": "[Ordi.] Geardox v0.0.9",
+      "category": "computer",
+      "categoryLabel": "电脑",
+      "kind": "emulator",
+      "publishedAt": "2026-12-19T11:50:59Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146446-ordi-geardox-v0-0-9/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/12/geardox-scaled.png",
+      "officialUrl": "https://github.com/drhelius/Geardox",
+      "summary": "Geardox 是一款兼容 IBM 的 PC 模拟器，专注于 DOS 游戏，可模拟配备英特尔 386、486 和奔腾处理器的不同代计算机。它还可以运行 Windows 3.1、Windows for Workgroups 3.11 和 Windows 95。 它集成了 CGA、EGA、VGA 和 SVGA 显卡，以及 3dfx Voodoo 加速功能。",
+      "content": "Geardox 是一款兼容 IBM 的 PC 模拟器，专注于 DOS 游戏，可模拟配备英特尔 386、486 和奔腾处理器的不同代计算机。它还可以运行 Windows 3.1、Windows for Workgroups 3.11 和 Windows 95。\n它集成了 CGA、EGA、VGA 和 SVGA 显卡，以及 3dfx Voodoo 加速功能。音频部分主要支持 Sound Blaster、AdLib、Gravis UltraSound 和 MPU-401，并集成 MT-32 和 General MIDI 合成器。\nGeardox 还提供完整的硬件调试器、状态备份、回退、视频录制以及对 CD 和软盘镜像的支持。它拥有一个游戏数据库，可自动选择合适的配置。\n其内置的 MCP 服务器终于可以连接 AI 助手，以便直接在模拟器中检查和调试程序。\n\n该软件以独立应用程序的形式适用于 Windows、macOS、Linux 和 BSD，也以 Libretro 内核的形式适用于 RetroArch。\n\n更新内容：\n\n💾 自动保存和加载状态选项\n🎹 每个游戏的 MT-32 ROM 和 SoundFont 路径\n🎮 “粘贴为按键”快捷键\n🔊 libretro 内核中的 UltraSound 音量选项\n🎯 提高了 486 和奔腾处理器的兼容性\n🎮 更新了游戏控制器数据库\n🐛 许多漏洞修复和改进",
+      "originalContent": "Geardox est un émulateur de PC compatible IBM spécialisé dans les jeux DOS, reproduisant différentes générations de machines équipées de processeurs Intel 386, 486 et Pentium. Il permet également d'exécuter Windows 3.1, Windows for Workgroups 3.11 et Windows 95.\n\nIl intègre les cartes graphiques CGA, EGA, VGA et SVGA, ainsi que l'accélération 3dfx Voodoo. La partie audio prend en charge notamment Sound Blaster, AdLib, Gravis UltraSound et MPU-401 avec synthétiseurs MT-32 et General MIDI intégrés.\n\nGeardox propose également un débogueur matériel complet, des sauvegardes d'état, le retour en arrière, l'enregistrement vidéo et la prise en charge des images CD et disquettes. Il dispose d'une base de données de jeux permettant de sélectionner automatiquement une configuration adaptée.\n\nSon serveur MCP intégré permet enfin de connecter des assistants IA afin d'inspecter et de déboguer les programmes directement dans l'émulateur.\n\nDisponible en application autonome pour Windows, macOS, Linux et BSD, il existe également sous forme de core Libretro pour RetroArch.\n\nLes changements:\n\n💾 Automatic save and load state options\n🎹 Per game MT-32 ROM and SoundFont paths\n🎮 Paste as Keystrokes hotkey\n🔊 UltraSound volume option in libretro core\n🎯 Improved 486 and Pentium compatibility\n🎮 Updated Game Controller DB\n🐛 Many bug fixes and improvements",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [],
+      "contentHash": "359fbb4d0deba3513abaea28d8de6f5a6ed832deb5fd0be51d4e54510afeb667",
+      "translationPending": false
+    },
+    {
+      "id": "146443",
+      "title": "【电脑】Geartowns v1.0.14",
+      "originalTitle": "[Ordi.] Geartowns v1.0.14",
+      "category": "computer",
+      "categoryLabel": "电脑",
+      "kind": "emulator",
+      "publishedAt": "2026-12-19T11:45:38Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146443-ordi-geartowns-v1-0-14/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/10/geartowns.png",
+      "officialUrl": "https://github.com/drhelius/geartowns",
+      "summary": "Geartowns 是富士通 FM Towns/FM Towns Marty 的开源模拟器，使用 C++ 编写，适用于 Windows、macOS、Linux 和 BSD。它还以与 RetroArch 兼容的 Libretro 内核的形式存在。 它支持 CHD、CUE/BIN 和 ISO 格式的 CD-ROM，以及 D77、D88、HDM、XDF、IMG 和 MFM 格式的软盘。",
+      "content": "Geartowns 是富士通 FM Towns/FM Towns Marty 的开源模拟器，使用 C++ 编写，适用于 Windows、macOS、Linux 和 BSD。它还以与 RetroArch 兼容的 Libretro 内核的形式存在。\n它支持 CHD、CUE/BIN 和 ISO 格式的 CD-ROM，以及 D77、D88、HDM、XDF、IMG 和 MFM 格式的软盘。它还提供状态保存、回放、着色器图形滤镜、AVI 格式视频录制、屏幕截图和 VGM 音频录制等功能。\n此外，Geartowns 还集成了带有反汇编器、断点和内存检查工具的调试器。MCP 服务器还可以将 AI 助手连接到这些工具，以方便游戏的分析和调试。该模拟器需要 FM Towns 的系统 ROM，并根据 GNU GPL v3 许可证分发。\n变更内容如下：\n💾 将主机文件和文件夹复制到软盘\n🎯 提高了 486 和奔腾处理器的准确性\n🎥 改进了 AVI 视频录制功能\n🎮 更新了游戏控制器数据库\n🐛 许多漏洞修复和改进",
+      "originalContent": "Geartowns est un émulateur open source du Fujitsu FM Towns / FM Towns Marty, écrit en C++ et disponible pour Windows, macOS, Linux et BSD. Il prend également la forme d'un cœur Libretro compatible avec RetroArch.\n\nIl prend en charge les CD-ROM aux formats CHD, CUE/BIN et ISO, ainsi que les disquettes aux formats D77, D88, HDM, XDF, IMG et MFM. Il propose également les sauvegardes d'état, le rembobinage, les filtres graphiques par shaders, la capture vidéo au format AVI, les captures d'écran et l'enregistrement audio VGM.\n\nGeartowns intègre par ailleurs un débogueur avec désassembleur, points d'arrêt et outils d'inspection de la mémoire. Un serveur MCP permet également de connecter des assistants IA à ces outils pour faciliter l'analyse et le débogage des jeux. L'émulateur nécessite les ROM système du FM Towns et est distribué sous licence GNU GPL v3.\n\nLes changements sont:\n💾 Copy host files and folders to floppy disks\n🎯 Improved 486 and Pentium CPU accuracy\n🎥 Improved AVI video recording\n🎮 Updated Game Controller DB\n🐛 Many bug fixes and improvements",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [
+        "geartowns_pc"
+      ],
+      "contentHash": "bfa4c6326959a6df3480baacbae17411bbeef7eb5c0f3aa1c4159a51e39c04d1",
+      "translationPending": false
+    },
+    {
+      "id": "146441",
+      "title": "【电脑】GearLynx v1.2.42",
+      "originalTitle": "[Consoles portables] GearLynx v1.2.42",
+      "category": "computer",
+      "categoryLabel": "电脑",
+      "kind": "emulator",
+      "publishedAt": "2026-12-19T11:44:22Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146441-consoles-portables-gearlynx-v1-2-42/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2025/10/Gearlynx-0.0.4.png",
+      "officialUrl": "https://github.com/drhelius/Gearlynx",
+      "summary": "GearLynx 是一款适用于 Windows 的 Atari Lynx 模拟器。 更新内容如下： 💾 自动保存和加载状态选项 🖥️ 可调节的液晶屏色彩控制 🎥 改进的视频录制功能 🎮 更新了游戏控制器数据库 🐛 许多漏洞修复和改进",
+      "content": "GearLynx 是一款适用于 Windows 的 Atari Lynx 模拟器。\n\n更新内容如下：\n💾 自动保存和加载状态选项\n🖥️ 可调节的液晶屏色彩控制\n🎥 改进的视频录制功能\n🎮 更新了游戏控制器数据库\n🐛 许多漏洞修复和改进",
+      "originalContent": "GearLynx est un émulateur d'Atari Lynx pour Windows.\n\nLes changements sont:\n💾 Automatic save and load state options\n🖥️ Adjustable LCD color controls\n🎥 Improved video recording\n🎮 Updated Game Controller DB\n🐛 Many bug fixes and improvements",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [
+        "gearlynx_pc"
+      ],
+      "contentHash": "abfcdcf5ba205f210eafe983eae5f9cc8d0183a0749eed1933a92dc6ba4f6796",
+      "translationPending": false
+    },
+    {
+      "id": "146439",
+      "title": "【家用机】GearGRAFX v1.8.11",
+      "originalTitle": "[Consoles de salon] GearGRAFX v1.8.11",
+      "category": "home_console",
+      "categoryLabel": "家用机",
+      "kind": "emulator",
+      "publishedAt": "2026-12-19T11:43:01Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146439-consoles-de-salon-geargrafx-v1-8-11/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2025/07/Geargrafx-1.6.0.png",
+      "officialUrl": "https://github.com/drhelius/Geargrafx",
+      "summary": "这是一款跨平台的 PC Engine / TurboGrafx-16 / CD-ROM² / Super CD-ROM² 和 Arcade CD-ROM² / SuperGrafx 模拟器。 💾 自动保存和加载状态选项 🎨 可调节的显示器色彩控制 💿 支持 CUE 镜像的 FLAC 音频 🎮 更新了游戏控制器数据库 🐛 许多漏洞修复和改进",
+      "content": "这是一款跨平台的 PC Engine / TurboGrafx-16 / CD-ROM² / Super CD-ROM² 和 Arcade CD-ROM² / SuperGrafx 模拟器。\n\n💾 自动保存和加载状态选项\n🎨 可调节的显示器色彩控制\n💿 支持 CUE 镜像的 FLAC 音频\n🎮 更新了游戏控制器数据库\n🐛 许多漏洞修复和改进",
+      "originalContent": "Il s'agit d'un émulateur de PC Engine / TurboGrafx-16 / CD-ROM² / Super CD-ROM² et Arcade CD-ROM² / SuperGrafx multi plateformes.\n\n💾 Automatic save and load state options\n🎨 Adjustable monitor color controls\n💿 FLAC audio support for CUE images\n🎮 Updated Game Controller DB\n🐛 Many bug fixes and improvements",
+      "platforms": [],
+      "relatedEmulatorIds": [
+        "geargrafx_pc",
+        "geargrafx_sgx_pc"
+      ],
+      "contentHash": "6777f2cb7711ec5af20fcca2066e1e22cb4912c1d157dbbbe27ac138bcd48585",
+      "translationPending": false
+    },
+    {
+      "id": "146437",
+      "title": "【掌机】Gearboy v3.8.24",
+      "originalTitle": "[Console portable] Gearboy v3.8.24",
+      "category": "handheld",
+      "categoryLabel": "掌机",
+      "kind": "emulator",
+      "publishedAt": "2026-12-19T11:41:50Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146437-console-portable-gearboy-v3-8-24/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2020/04/gearboy2.jpg",
+      "officialUrl": "https://github.com/drhelius/Gearboy",
+      "summary": "Gearboy 是一款用 C++ 编写的任天堂 GameBoy/Super GameBoy/Gameboy Color 模拟器，可在 iOS、Raspberry Pi、Mac、Windows 和 Linux 上运行。 重点在于源代码的可读性以及高度的兼容性。",
+      "content": "Gearboy 是一款用 C++ 编写的任天堂 GameBoy/Super GameBoy/Gameboy Color 模拟器，可在 iOS、Raspberry Pi、Mac、Windows 和 Linux 上运行。\n\n重点在于源代码的可读性以及高度的兼容性。\n\n🎨 LCD 颜色控制和 Super Bit 色彩调色板\n💾 自动保存和加载状态\n🎥 提高了 AVI 录制的可靠性\n🎮 更新了游戏控制器数据库\n🐛 许多错误修复和改进\n\n32 位版本由 Lo v2 编译。",
+      "originalContent": "Gearboy est un émulateur de Nintendo GameBoy / Super GameBoy / Gameboy Color écrit en C++ qui fonctionne sur iOS, Raspberry Pi, Mac, Windows & Linux.\n\nL'accent a été mis sur la lisibilité du code source avec un haut degré de compatibilité.\n\n🎨 LCD color controls and Super Bit palettes\n💾 Automatic save and load states\n🎥 Improved AVI recording reliability\n🎮 Updated Game Controller DB\n🐛 Many bug fixes and improvements\n\nLe builds 32 bits est compilé par Lo v2.",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [
+        "gearboy_pc"
+      ],
+      "contentHash": "534d9acd3333e1f997b95bc7795882c796874b0d31205bd1fb0ce680f8479a3c",
+      "translationPending": false
+    },
+    {
+      "id": "146435",
+      "title": "【家用机】GearColeco v1.8.3",
+      "originalTitle": "[Consoles de salon] GearColeco v1.8.3",
+      "category": "home_console",
+      "categoryLabel": "家用机",
+      "kind": "emulator",
+      "publishedAt": "2026-12-19T11:40:24Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146435-consoles-de-salon-gearcoleco-v1-8-3/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2023/02/gearcoleco-qbert.png",
+      "officialUrl": "https://github.com/drhelius/Gearcoleco",
+      "summary": "Gearcoleco 是一款用 C++ 编写的、非常精确的跨平台 ColecoVision 模拟器，可在 Windows、macOS、Linux、BSD、Raspberry Pi 和 RetroArch 上运行。 更新内容： 💾 自动保存和加载状态选项 🖥️ 可调节的显示器色彩控制 🎥 改进的视频录制同步功能 🎮 更新了游戏控制器数据库 🐛 множество исправлений ошибок и улучшений",
+      "content": "Gearcoleco 是一款用 C++ 编写的、非常精确的跨平台 ColecoVision 模拟器，可在 Windows、macOS、Linux、BSD、Raspberry Pi 和 RetroArch 上运行。\n\n更新内容：\n💾 自动保存和加载状态选项\n🖥️ 可调节的显示器色彩控制\n🎥 改进的视频录制同步功能\n🎮 更新了游戏控制器数据库\n🐛  множество исправлений ошибок и улучшений",
+      "originalContent": "Gearcoleco est un émulateur ColecoVision multiplateforme très précis écrit en C++ qui fonctionne sous Windows, macOS, Linux, BSD, Raspberry Pi et RetroArch.\n\nLes changements:\n💾 Automatic save and load state options\n🖥️ Adjustable monitor color controls\n🎥 Improved video recording sync\n🎮 Updated Game Controller DB\n🐛 Many bug fixes and improvements",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [
+        "gearcoleco_core"
+      ],
+      "contentHash": "615fcc841b410a6faf1fbbbbf4bf8a9bc03411e7c6ef3af211a7584d666b9c5c",
+      "translationPending": false
+    },
+    {
+      "id": "146433",
+      "title": "【家用机】GearSystem v3.9.28",
+      "originalTitle": "[Consoles de salon] GearSystem v3.9.28",
+      "category": "home_console",
+      "categoryLabel": "家用机",
+      "kind": "emulator",
+      "publishedAt": "2026-12-19T11:39:07Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146433-consoles-de-salon-gearsystem-v3-9-28/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2025/07/Gearsystem.png",
+      "officialUrl": "https://github.com/drhelius/Gearsystem",
+      "summary": "这是由 Ignacio Sanchez 用 C++ 编写的世嘉 8 位模拟器。 它可以模拟以下游戏机： • 世嘉 Mark III • 世嘉 Master System • 世嘉 Game Gear • 世嘉 SG-1000 • Othello Multivision 以下是更新内容： 🧊 立体 3D 眼镜输出 🎨 可调节的显示器色彩控制 💾 自动保存和加载状态选项 🎮 更新了游戏控制器数据库 🐛 许多错误修复和改进 32 位二进制文件…",
+      "content": "这是由 Ignacio Sanchez 用 C++ 编写的世嘉 8 位模拟器。\n\n它可以模拟以下游戏机：\n• 世嘉 Mark III\n• 世嘉 Master System\n• 世嘉 Game Gear\n• 世嘉 SG-1000\n• Othello Multivision\n\n以下是更新内容：\n\n🧊 立体 3D 眼镜输出\n🎨 可调节的显示器色彩控制\n💾 自动保存和加载状态选项\n🎮 更新了游戏控制器数据库\n🐛 许多错误修复和改进\n\n32 位二进制文件由 Lo v2 编译。",
+      "originalContent": "Il s'agit d'un émulateur de Sega 8 bits écrit en C++ par Ignacio Sanchez.\n\nIl émule les machines suivantes:\n- Sega Mark III\n- Sega Master System\n- Sega Game Gear\n- Sega Game 1000 (SG-1000)\n- Othello Multivision\n\nVoici donc les changements:\n\n🧊 Stereoscopic 3D glasses output\n🎨 Adjustable monitor color controls\n💾 Automatic save and load state options\n🎮 Updated Game Controller DB\n🐛 Many bug fixes and improvements\n\nLe binaire 32 bits est compilé par Lo v2.",
+      "platforms": [],
+      "relatedEmulatorIds": [
+        "gearsystem"
+      ],
+      "contentHash": "3dcfdacc65009b8e1c62a4e669d518a7cdbf6c9a9bc1e62c47ec0ce4a0bace1e",
+      "translationPending": false
+    },
+    {
+      "id": "146429",
+      "title": "【家用机】Kega Refusion v0.61",
+      "originalTitle": "[Consoles de salon] Kega Refusion v0.61",
+      "category": "home_console",
+      "categoryLabel": "家用机",
+      "kind": "tool",
+      "publishedAt": "2026-12-19T11:28:00Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146429-consoles-de-salon-kega-refusion-v0-61/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/12/refusion.png",
+      "officialUrl": "https://github.com/citrongames/Kega-Refusion",
+      "summary": "Kega Refusion 是一款适用于 Windows 和 Linux 的世嘉系统开源模拟器，灵感源自 Kega Fusion。该模拟器基于 Genesis Plus GX 内核的修改版本，内置对 32X 的支持，提供现代化的界面和众多旨在提升游戏体验的功能，包括快退、存档等。 快速保存、图形滤镜、网络游戏和 RetroAchievements 集成。该项目还受益于调试工具和 Lua 脚本。",
+      "content": "Kega Refusion 是一款适用于 Windows 和 Linux 的世嘉系统开源模拟器，灵感源自 Kega Fusion。该模拟器基于 Genesis Plus GX 内核的修改版本，内置对 32X 的支持，提供现代化的界面和众多旨在提升游戏体验的功能，包括快退、存档等。\n快速保存、图形滤镜、网络游戏和 RetroAchievements 集成。该项目还受益于调试工具和 Lua 脚本。\n它主要模拟 Mega Drive、Master System、Game Gear、SG-1000、Mega-CD 以及 Sega Pico 和 Yamaha Copera。对 32X、Paprium 和 Mega LD 的支持仍处于试验阶段。\n尽管该项目在名称上提到了 Kega Fusion，但它并不是 Kega Fusion 的升级版，也与 Kega Fusion 没有直接关联。其架构和运行方式更接近 Genesis Plus GX，特别是沿用了后者的模拟核心。",
+      "originalContent": "Kega Refusion est un émulateur open source de systèmes Sega pour Windows et Linux, inspiré de Kega Fusion. Basé sur une version modifiée du cœur de Genesis Plus GX, avec une prise en charge intégrée de la 32X, il propose une interface moderne et de nombreuses fonctionnalités destinées à améliorer l'expérience de jeu, notamment le rembobinage, les sauvegardes rapides, les filtres graphiques, le jeu en réseau et l'intégration de RetroAchievements. Le projet bénéficie également d'outils de débogage et de scripts Lua.\nIl émule notamment la Mega Drive, la Master System, la Game Gear, la SG-1000, le Mega-CD, ainsi que la Sega Pico et la Yamaha Copera. La prise en charge de la 32X, de Paprium et du Mega LD reste expérimentale.\n\nMalgré son nom et sa référence à Kega Fusion, le projet n'en constitue pas une évolution et n'entretient pas de lien direct avec celui-ci. Son architecture et son fonctionnement se rapprochent davantage de Genesis Plus GX, dont il reprend notamment le cœur d'émulation.",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [],
+      "contentHash": "7f953ac4e01c845285a11dea464f39952db3d016ee423824210249e34e200ba2",
+      "translationPending": false
+    },
+    {
+      "id": "146427",
+      "title": "【家用机】SuperSnes9x v1.63.33",
+      "originalTitle": "[Consoles de salon] SuperSnes9x v1.63.33",
+      "category": "home_console",
+      "categoryLabel": "家用机",
+      "kind": "emulator",
+      "publishedAt": "2026-12-19T11:24:56Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146427-consoles-de-salon-supersnes9x-v1-63-33/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/07/supersnes9x.png",
+      "officialUrl": "https://github.com/shanytc/snes9x",
+      "summary": "SuperSNES9X 高级叉 SNES9X,由shanytc开发,它增加了许多现代改进,同时保持速度和简洁度 SNES9X 原创的。 它既针对玩家(再生,在线),也针对创造者(斯匹特撕裂,黑客,调试). 主要改进: – 多系统支持:超级NES,GameBoy,GameBoy颜色,超级GameBoy(1和2)和超级GameBoy颜色(实验) - 超级FX 3(FX3)支持新的LRG 2026产出,GSU按周期计时 - 支持LRG SNE…",
+      "content": "SuperSNES9X 高级叉 SNES9X,由shanytc开发,它增加了许多现代改进,同时保持速度和简洁度 SNES9X 原创的。 它既针对玩家(再生,在线),也针对创造者(斯匹特撕裂,黑客,调试).\n\n主要改进:\n– 多系统支持:超级NES,GameBoy,GameBoy颜色,超级GameBoy(1和2)和超级GameBoy颜色(实验)\n- 超级FX 3(FX3)支持新的LRG 2026产出,GSU按周期计时\n- 支持LRG SNES振动 Dongle(Ultimate Doom FX3), RT.SFC)\n- SNES/SGB/GB/GBC的核心自由语\n- 从 CUE/BIN 图像模拟和回放音频 CD\n• 条形码阅读器模拟:条形码 Battler II、条形码 Boy和条形码 Taisen Bardigun\n– 模拟\"超级Fami通盒\",并有实时英语OSD翻译。\n– 任天堂超级盘支持\n- 任天堂超级系统支持\n- 事件墨盒支持:PowerFest和任天堂校园挑战\n- 语音器模拟:红外发射机/接收器连接到第二个控制器端口\n- 重复综合任务,不支持硬核模式\n- 支持由Vitor Vilela制作的超级马里奥世界的黑客ROM宽屏\n- Kaillera(客户/服务器),用于在线游戏\n- 提前运行以减少输入延迟\n- 彩色校正和原生 CRT 颜色\n- SNES、GB、GB和SGB的高级PPU取景器(Sprites/Tiles),特别是取景器和地图制作器\n- 有频道、独奏/默特功能和相声的音频波形取景器\n– 改进了Cheat搜索和编辑器:SNES和GB支持,包括BIOS SGB模式的GB代码\n- 多宾主计长任务\n- 综合Lua脚本,配有API SuperSnes9x,编辑器和调试器(文档)\n- SDL支持(简易直接媒体层)\n- 多语种包\n- 100%支持GB、GBC和SGB酸性测试\n• 备份转换器 SNES9X 梅森,这里有。\n\n注意配置文件和备份100%兼容 SNES9X et SuperSNES9X.\n\n变动如下:\n\n常规\n• 增加了一个有观众、作弊工具、Lua和一个新工具的工具菜单\nHex编辑器,每个都有一个热门的。 工具 > 工具窗口管理器接口\n工具作为一个或多个标签窗口的标签,拖动标签以重定向,以及\n打开的工具会在下一次发射时回来。 工具不再停留在上方\n除非工具窗口总是在顶端。 文件 > 脚本, 该\n骗取菜单和测试菜单移入“工具”和“反转事实”\n移动到Netplay。\n· 添加了 Hex 编辑器: 任何像 Hex 字节和字符一样的内存类型,\n编辑完毕,搜索字节或文本,通过地址,\n复制并被冻结。 被冻字节写回每个框,直到\n解冻或其他游戏负载。\n• Tilemap和Sprite取景器:层叠镜并隐藏 BG\n优先级和图示用于映射,每张图有命名的剖面图\n系统(SNES、GB、GBC、SGB)。 每个观看者都有比例设置并保持\n缩放、网格、背景和会话之间的叠加,导出至\nPNG 提供编号名称, 工具 > 显示工具提示转换新\n打开或关闭工具提示。\n• 切换后空投获得一个用隐藏滚动的检查板步骤\n层并保存为屏幕截图中的透明像素。 现在成功了\n还有Game Boy的游戏\n• Lua: emu.screenshot(路径)和 emu.set_layer, emu.is_layer_on 和\nemu.layers 用于层开关。 帮助 > 实例归为\n子菜单,带有新的图层可见度示例。\n• SA-1:在Pebble海滩的瞄准箭头没有Hatou New和Masters New no\n长者分作分。\n• 在错误的BPS补丁上读取和写出固定的边界外内容\n(kta1kri)和有错误截图的保存状态(Rafael Ieda).\n• 保存状态恢复 FastROM 内存速度,所以是一个超时速游戏\n装入后保持速度。 (BearOso)\n• 在Game Boy游戏运行后修复了装入 SNES 游戏的崩溃\n超过5分钟。\n• 屏幕上的图像信息在宽度上正确度并缩小\n图片后,可以透过白屏读取。\n• 翻译:希伯来语完整,日语更新(ut-promits-ut),\n和 win32、 Qt 和 GTK 文本中保留在英文中的文本现在可以\n翻译。 (# 41)\n• 内务部说: SuperSnes9x 改为 Snes9x.\n• GB:CPU、PPU、计时器和APU计时器从Gambotte重新执行\n违约前和违约前; 甘博特的硬件测试全部通过。\n核心也比本作之前受到喜爱。\n• GB:MBC5 朗布尔手推车的卢布(Pokemon Pinball、Perfect Dark、Top)\n工具袋,... )在端口一号垫上,在Election Rumble下。\n• GB/GBC:在液晶关闭时屏幕会空白,如同硬件一样,\n而LCD打开后的第一张图片不再是框架\n早点 固定的\"仓鼠天堂\"被冷冻了半发的屏幕。\n• GBC:千禧年的Bust-A-Move 标题屏幕不再被固定,\nF1锦标赛2000赛季田径地块就位。\n• GB:固定的F-1 Pole位置(模式2 STAT中断为短)\n驱动器,如硬件。\n• GB:Game Boy相机的取景器和被保存的照片不再是黑色的,\n和相片传输不再 报告完整的相册。\n• GB:指挥大师保存其保存,暴龙Tex(Proto)运行。\n• GB:用按钮选择行走时的活页中断起火\n已经持有(超级游戏Boy 2上的双龙3), EI 带有\n已中断的操作不再让下一个处理器中断。\n• GB:Game Boy Color上的一款带有LCDC比特0的 DMG 游戏将空出\n背景和窗口, 如在 DMG 上。\n• GB地图:智慧树推车 马尼一分之四(MMM01)\",\"只用ROM\"\n32 KiB (装入为 MBC3 ) 上头已解密的 Sintax 垃圾堆 (Emo Cheng)\nDX,卢克·英相克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克-克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克克\n大吉河,波克蒙·杰德,高代·瓜肖-东祖平和瓜肖走!\n快点! 二 (HK0701/HK0819保护).\n• SGB:启动和ICD2运行为硬件,匹配 bsnes 还有梅森\n774辆SGB车中的772辆。 夏季奥林匹克运动会,NBA Live 96和Poyon no\nDungeon Room (带有保存) 靴子, Game & Watch Gallery 2 和 Game Boy\n美术馆2/3及时交换边界 和杀手Instinct的\n格斗屏幕的颜色是正确的。\n\nwin32 图形界面\n• 模拟器设置有SNES和Game的快速前进速度滑动器\n男孩游戏 : 1.5x 至 10x,或者像以前一样无限制。 默认为4x.\n• 查看器:矩形、拉索和魔杖选择工具(Ctrl 添加:\nAlt Cuts, Snap to Grid) 选择复制和导出\n缩放画布上的滚动条和 Ctrl+ 轮回缩放, 并带有 Auto 更新\n关闭一个观众 保留它显示的框。 前面有一个观众,拯救者\n截图热键保存其选择。\n• S-PPU和GB-PU有一个后空投子菜单,层开关不切换\n关闭菜单, 暂停时更改显示。 模拟设置\n选择要切换后退步骤的背景。\n• Kirby Tilt'n'Tumble and Command Master:倾斜键,倾斜键\n翻转 灵敏度和倾斜模式热键 从游戏板左侧倾斜\n在模拟器设置中设置并进行活式倾斜测试。\n• Rumble:在Joypad配置中测试Rumble(均为马达,金L或单R),\n输入 > Rumble (Shake) > 交换 R/L 汽车,以及游戏中的卢布梦想\n所有绑在Joypad 1的垫子 固定直接输入卢布; 三瓦\n400-JYP62U 卢布在X64没有驱动器的情况下建造,开关\nPro Controller卢布每边。\n• GB: 模拟 > 游戏男孩模型 > 芯片修订版 选择 CPU CGB C, D 或 E\n(默认)和DMG-CPU-08.\n• GB:工具 > 测试 > Gambtte 测试运行 Gambotte 的硬件测试\n(分别分出。\n• 欺骗 > “Game Genie, 支持动作回放代码”现在是工具 > 欺骗\n编辑器, 和 Cheat Search 打开了游戏中与当前比较\nRAM.\n• 修改仍然远离最后一个热键字段,不再作为\n下一个热门。\n• Netplay服务器再次发送心跳,因此客户端不再被冻结\n入会后。\n• 希伯来语、阿拉伯语和波斯语翻译右到左。\n• SFC-Box热键标签不再被剪接。\n\nGTK\n• 加入没有装入的ROM的网络游戏,不再坠入;加入\n服务器发送消息时不会拒绝ROM。\n• AppImage 捆绑自由类型和字体配置 (BearOso)\n\nQt\n• 在模拟面板上添加超时扫描:各多扫描线\n只运行 CPU 的框架,所以声音时间不变。 (BearOso)\n\n免费\n• 来自Android saf://paths的MSU-1数据和音频负荷。 (# 318)\n• Game Boy 卢布手推车驱动地垫的卢布。\n• 为Libretro的建造机器人添加了GitLab CI配方。 (# 321)",
+      "originalContent": "SuperSNES9X est un fork avancé de SNES9X, développé par shanytc, qui ajoute de nombreuses améliorations modernes tout en conservant la rapidité et la simplicité du SNES9X original. Il vise autant les joueurs (retroachievements, online) que les créateurs (sprite ripping, hacking, debugging).\n\nPrincipales améliorations:\n– Support multi-système: Super NES, GameBoy, GameBoy Color, Super GameBoy (1 et 2) et Super GameBoy Color (expérimental)\n– Support Super FX 3 (FX3) pour les nouvelles sorties LRG 2026, avec synchronisation GSU cycle par cycle\n– Support du dongle de vibration LRG SNES (Ultimate Doom FX3, RT.SFC)\n– Core libretro pour SNES / SGB / GB / GBC\n– Émulation du périphérique Voicer-kun et lecture de ses CD audio depuis des images CUE/BIN\n- Émulation des lecteurs de codes-barres: Barcode Battler II, Barcode Boy et Barcode Taisen Bardigun\n– Émulation du Super Famicom Box (SNES d’hôtel), avec traduction OSD anglaise en temps réel\n– Support du Nintendo SuperDisc\n– Support du Nintendo Super System\n– Support des cartouches événementielles: PowerFest ’94 et Nintendo Campus Challenge ’92\n– Émulation du Voicer-kun: transmetteur/récepteur infrarouge connecté au deuxième port manette\n– RetroAchievements intégrés, sans support du mode Hardcore\n– Support de Wide-SNES, pour le hack ROM widescreen de Super Mario World par Vitor Vilela\n– Kaillera (Client/Serveur) pour le jeu en ligne\n– Run-Ahead pour réduire la latence d’entrée\n– Correction colorimétrique et couleurs CRT natives\n– Viewers PPU avancés (Sprites/Tiles) pour SNES, GB, GBC et SGB, destinés notamment aux rippers et map-makers\n– Visualiseur de forme d’onde audio avec pistes par canal, fonctions solo/muet et vumètres\n– Cheat Search & Editor améliorés: support SNES et GB, avec notamment les codes GB en mode BIOS SGB\n– Assignation Multi-Bind-Controller\n– Scripting Lua intégré, avec API SuperSnes9x, éditeur et débogueur (documentation)\n– Support SDL (Simple DirectMedia Layer)\n– Pack multilingue\n– Prise en charge à 100 % des tests Acid pour GB, GBC et SGB\n- Convertisseur de sauvegarde SNES9X MESEN, disponible ici.\n\nA noter que les fichiers de configuration et sauvegardes sont 100% compatibles entre SNES9X et SuperSNES9X.\n\nLes changements sont:\n\nGeneral\n- Added a Tools menu with the viewers, the cheat tools, Lua and a new\nHex Editor, each with a hotkey. Tools > Tool Window Manager docks\ntools as tabs of one or more Tabbed Windows, tabs drag to reorder, and\nthe open tools come back at the next launch. Tools no longer stay above\nthe game unless Tool Window Always on Top is on. File > Script, the\nCheat menu and the Tests menu moved into Tools, and RetroAchievements\nmoved into Netplay.\n- Added a Hex Editor: any memory type as hex bytes and characters,\nedited in place, searched for bytes or text, gone to by address,\ncopied and frozen. Frozen bytes are written back every frame until\nunfrozen or another game loads.\n- Tilemap and sprite viewers: a layer stack reorders and hides the BG\npriority layers and sprites for map ripping, with named profiles per\nsystem (SNES, GB, GBC, SGB). Every viewer has a Rate setting and keeps\nits zoom, grid, background and overlays between sessions, Export to\nPNG offers numbered names, and Tools > Show Tooltips turns the new\ntooltips on or off.\n- Toggle Backdrop gains a Checkerboard step that scrolls with the hidden\nlayer and is saved as transparent pixels in screenshots. It now works\nwith Game Boy games too.\n- Lua: emu.screenshot(path), and emu.set_layer, emu.is_layer_on and\nemu.layers for the layer switches. Help > Examples is grouped into\nsubmenus, with a new Layer Visibility example.\n- SA-1: the aim arrow in Pebble Beach no Hatou New and Masters New no\nlonger splits into pieces.\n- Fixed out-of-bounds reads and writes on malformed BPS patches\n(kta1kri) and on save states with a malformed screenshot (Rafael Ieda).\n- Save states restore the FastROM memory speed, so an overclocked game\nkeeps its speed after a load. (BearOso)\n- Fixed a crash loading a SNES game after a Game Boy game had run for\nmore than 5 minutes.\n- In-image on-screen messages scale correctly at large sizes and dim the\npicture behind them, so they can be read over a white screen.\n- Translations: Hebrew is complete, Japanese is updated (ut-commits-ut),\nand win32, Qt and GTK text that stayed in English can now be\ntranslated. (#41)\n- The UI says SuperSnes9x instead of Snes9x.\n- GB: CPU, PPU, timer and APU timing re-implemented from Gambatte's\nbehaviour and on by default; Gambatte's hardware tests pass in full.\nThe core is also faster than before this work.\n- GB: rumble for MBC5 rumble carts (Pokemon Pinball, Perfect Dark, Top\nGear Pocket, ...) on the port-1 pad, under Enable Rumble.\n- GB/GBC: the screen goes blank while the LCD is off, as on hardware,\nand the first picture after the LCD turns on is no longer a frame\nearly. Fixes Hamster Paradise's frozen half-faded screens.\n- GBC: Bust-A-Move Millennium's title screen is no longer garbled, and\nF1 Championship Season 2000's track tiles land in place.\n- GB: fixed F-1 Pole Position (the mode-2 STAT interrupt is a short\npulse, as on hardware).\n- GB: Game Boy Camera's viewfinder and saved photos are no longer black,\nand photo transfer no longer reports a full album.\n- GB: Command Master keeps its save, and Tyrannosaurus Tex (Proto) runs.\n- GB: the joypad interrupt fires when a row is selected with a button\nalready held (Double Dragon 3 on a Super Game Boy 2), and EI with\ninterrupts already on no longer lets the next handler be interrupted.\n- GB: a DMG game on a Game Boy Color with LCDC bit 0 clear blanks the\nbackground and window, as on a DMG.\n- GB mappers: Wisdom Tree carts, Mani 4 in 1 (MMM01), \"ROM only\"\nheaders over 32 KiB (loaded as MBC3), decrypted Sintax dumps (Emo Cheng\nDX, Luke Yingxiong Chuan 3) and the Taiwanese pirates Koudai Guaishou -\nDa Jihe, Pokemon Jade, Koudai Guaishou - Dongzuo Pian and Guaishou Go!\nGo! II (HK0701/HK0819 protection).\n- SGB: boot and the ICD2 run as on hardware, matching bsnes and Mesen on\n772 of 774 SGB carts. Olympic Summer Games, NBA Live 96 and Poyon no\nDungeon Room (with a save) boot, Game & Watch Gallery 2 and Game Boy\nGallery 2/3 swap their borders on time, and Killer Instinct's\nfight-screen colours are right.\n\nwin32 GUI\n- Emulator Settings has fast-forward speed sliders for SNES and for Game\nBoy games: 1.5x to 10x, or Unlimited as before. The default is 4x.\n- Viewers: Rectangle, Lasso and Magic Wand selection tools (Ctrl adds,\nAlt cuts, Snap to Grid) whose selection Copy and Export take,\nscrollbars and Ctrl+wheel zoom on zoomed canvases, and with Auto update\noff a viewer keeps the frame it shows. With a viewer in front, the Save\nscreenshot hotkey saves its selection.\n- S-PPU and GB-PPU have a Backdrop submenu, layer switches toggle without\nclosing the menu, and changes show while paused. Emulation Settings\npicks which backdrops Toggle Backdrop steps through.\n- Tilt for Kirby Tilt 'n' Tumble and Command Master: tilt keys, Tilt\nFlip, sensitivity and Tilt Mode hotkeys, and tilt from a gamepad's left\nstick or motion sensor, set in Emulator Settings with a live tilt test.\n- Rumble: Test Rumble (both motors, or L or R alone) in Joypad config,\nInput > Rumble (Shake) > Swap R/L Motors, and in-game rumble reaches\nevery pad bound to Joypad 1. Fixed DirectInput rumble; the Sanwa\n400-JYP62U rumbles in the x64 build without its driver, and the Switch\nPro Controller rumbles per side.\n- GB: Emulation > Game Boy Model > Chip Revision picks CPU CGB C, D or E\n(the default) and DMG-CPU-08.\n- GB: Tools > Tests > Gambatte Tests runs Gambatte's hardware tests\n(distributed separately).\n- Cheat > \"Game Genie, Pro-Action Replay Codes\" is now Tools > Cheat\nEditor, and Cheat Search opened mid-game compares against the current\nRAM.\n- A modifier still held from the last hotkey field no longer binds as\nthe next hotkey.\n- The netplay server sends heartbeats again, so clients no longer freeze\nafter joining.\n- Hebrew, Arabic and Persian translations lay out right to left.\n- The SFC-Box hotkeys tab is no longer clipped.\n\nGTK\n- Joining netplay with no ROM loaded no longer crashes; a join where the\nserver sends no ROM is refused with a message.\n- The AppImage bundles freetype and fontconfig. (BearOso)\n\nQt\n- Added Overclock scanlines in the Emulation panel: extra scanlines each\nframe where only the CPU runs, so sound timing is unchanged. (BearOso)\n\nlibretro\n- MSU-1 data and audio load from Android saf:// paths. (#318)\n- Game Boy rumble carts drive the pad's rumble.\n- Added a GitLab CI recipe for libretro's buildbot. (#321)",
+      "platforms": [],
+      "relatedEmulatorIds": [
+        "snes9x_core",
+        "supersnes9x_pc"
+      ],
+      "contentHash": "c5bbde37e0baf10c5bb56f8ca3301d67a3efcf2813de78f26d40a9568463fd4b",
+      "translationPending": false
+    },
+    {
+      "id": "146425",
+      "title": "【电脑】Amiberry v8.6.0",
+      "originalTitle": "[Ordi.] Amiberry v8.6.0",
+      "category": "computer",
+      "categoryLabel": "电脑",
+      "kind": "emulator",
+      "publishedAt": "2026-12-19T11:08:37Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146425-ordi-amiberry-v8-6-0/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/03/amiberry.jpg",
+      "officialUrl": "https://github.com/BlitterStudio/amiberry/",
+      "summary": "Amiberry 是一个基于心脏的优化的自由Amiga模拟器(GPLv3) WinUAE,为ARM和x86(Raspberry Pi,PC等)所设计,提供JIT ARM64/x86-64,现代界面(亲爱的ImGui),WHDLOad支持,遮荫/被子,集成 RetroArch 并设有多平台分布(Linux,macOS,Windows,Android,FreeBSD,Haiku)并具有即用安装包和脚本。",
+      "content": "Amiberry 是一个基于心脏的优化的自由Amiga模拟器(GPLv3) WinUAE,为ARM和x86(Raspberry Pi,PC等)所设计,提供JIT ARM64/x86-64,现代界面(亲爱的ImGui),WHDLOad支持,遮荫/被子,集成 RetroArch 并设有多平台分布(Linux,macOS,Windows,Android,FreeBSD,Haiku)并具有即用安装包和脚本。",
+      "originalContent": "Amiberry est un émulateur Amiga optimisé, libre (GPLv3), basé sur le cœur WinUAE, conçu pour ARM et x86 (Raspberry Pi, PC, etc.), offrant JIT ARM64/x86-64, interface moderne (Dear ImGui), support WHDLoad, shaders/bezels, intégration RetroArch et une distribution multi‑plateforme (Linux, macOS, Windows, Android, FreeBSD, Haiku) avec paquets et scripts d’installation prêts à l’emploi.",
+      "platforms": [
+        "android",
+        "pc"
+      ],
+      "relatedEmulatorIds": [
+        "amiberry_pc"
+      ],
+      "contentHash": "2150f13a8c4b9da2833bef970b6da20729b5da8dd9b32425c886e3082bff760d",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-duckstation-preview",
+      "title": "【Android更新】DuckStation preview",
+      "originalTitle": "DuckStation preview Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-19T10:47:39Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/stenzek/duckstation/releases/tag/preview",
+      "imageUrl": "asset://assets/emulators/duckstation.png",
+      "officialUrl": "https://github.com/stenzek/duckstation",
+      "summary": "DuckStation 发布 Android 新版本 preview，发布日期为2026年12月19日。点击查看官方版本信息与更新说明。",
+      "content": "DuckStation 已发布 Android 最新版本 preview。\n\n发布日期：2026年12月19日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n提交\n• 添加缺失的行检测模式条目(Stenzek)（https://github.com/stenzek/duckstation/commit/3271025a6d07ca552d6b56ea3bb4037a90b995ed）)\n• 7dbc389: GPU/HW: 在加载时列出重复纹理的散列( Stenzek)\n• 更新翻译字符串(Stenzek)（https://github.com/stenzek/duckstation/commit/db9e9802afde5bc69f81d604e4974e4b25055d81）)",
+      "originalContent": "## Commits\n- Add missing line detect mode entry ([Stenzek](https://github.com/stenzek/duckstation/commit/3271025a6d07ca552d6b56ea3bb4037a90b995ed))\n- 7dbc389: GPU/HW: List the hash of the duplicate texture when loading (Stenzek)\n- Update translation strings ([Stenzek](https://github.com/stenzek/duckstation/commit/db9e9802afde5bc69f81d604e4974e4b25055d81))",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "duckstation"
+      ],
+      "contentHash": "894da0c95356414bfff390bc5ffead09aa2b04a5b5530be0c6106d1793154fe0",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-virtual_jaguar_core-nightly-build",
+      "title": "【Android更新】Virtual Jaguar (RetroArch 核心) nightly-build",
+      "originalTitle": "Virtual Jaguar (RetroArch 核心) nightly-build Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-19T10:24:41Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/libretro/virtualjaguar-libretro/releases/tag/nightly-build",
+      "imageUrl": "asset://assets/emulators/virtual_jaguar_core.png",
+      "officialUrl": "https://github.com/libretro/virtualjaguar-libretro",
+      "summary": "Virtual Jaguar (RetroArch 核心) 发布 Android 新版本 nightly-build，发布日期为2026年12月19日。点击查看官方版本信息与更新说明。",
+      "content": "Virtual Jaguar (RetroArch 核心) 已发布 Android 最新版本 nightly-build。\n\n发布日期：2026年12月19日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n夜间构建 `4838095` — `v3.16.0` (`develop`)\n\n提交：`4838095`（https://github.com/libretro/virtualjaguar-libretro/commit/4838095178f152a95e20d2c1c50d768e21564d86）\n构建时间：2026-12-19 10:24 UTC\nCI Q: 构建日志（https://github.com/libretro/virtualjaguar-libretro/actions/runs/50470385936）\n分支：`develop`\n\n提示:自动建造 `develop` 提示,每推一次就换掉 它汇编了所有24个目标;它没有通过测试套件或任何人工质量控制。 为了稳定的建筑,使用最新发布的（https://github.com/libretro/virtualjaguar-libretro/releases/latest）.\n\n快速下载\n\n平台:自動應用程式:Libretro核心\nmacOS:通用应用程序 (.zip)（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-macos-universal.zip）: 苹果硅（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-macos-arm64.dylib） 英特尔（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-macos-x86_64.dylib）\nWindows x64 / x86: x64 安装器 (. exe)（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-x64-setup.exe） * x64便携式(.zip)（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-x64.zip）: 64 位数（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-windows-x86_64.dll） * 32位（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-windows-i686.dll）\nWindows ARM64: Installer (.exe) (英语).（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-arm64-setup.exe） 便携式(.zip)（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-arm64.zip）：ARM64（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-windows-arm64.dll）\nLinux x86-64 / x86: AppImage (64-bit) (英语).（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-x86_64.AppImage） • .deb(64位)（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_nightly_amd64.deb） 平板(64位)（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-x86_64.flatpak）: 64 位数（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-linux-x86_64.so） * 32位（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-linux-i686.so）\nLinux ARM64: 附录（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-aarch64.AppImage） • 辩论（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_nightly_arm64.deb） 平板电脑（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-aarch64.flatpak）：ARM64（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-linux-aarch64.so）\n-Android – ARM64 (英语).（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-android-arm64-v8a.so） · ARMv7（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-android-armeabi-v7a.so） · x86-64（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-android-x86_64.so） · [x86](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtual…",
+      "originalContent": "### Nightly `4838095` — `v3.16.0` (`develop`)\n\n| | |\n|---|---|\n| **Commit** | [`4838095`](https://github.com/libretro/virtualjaguar-libretro/commit/4838095178f152a95e20d2c1c50d768e21564d86) |\n| **Built** | 2026-12-19 10:24 UTC |\n| **CI run** | [build log](https://github.com/libretro/virtualjaguar-libretro/actions/runs/50470385936) |\n| **Branch** | `develop` |\n\n> Automatic build of the `develop` tip, replaced on every push. It compiled on all 24 targets; it has **not** been through the test suite or any manual QA. For a stable build use the [latest release](https://github.com/libretro/virtualjaguar-libretro/releases/latest).\n\n### Quick downloads\n\n| Platform | Standalone app | Libretro core |\n|---|---|---|\n| macOS | [Universal app (.zip)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-macos-universal.zip) | [Apple Silicon](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-macos-arm64.dylib) · [Intel](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-macos-x86_64.dylib) |\n| Windows x64 / x86 | [x64 installer (.exe)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-x64-setup.exe) · [x64 portable (.zip)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-x64.zip) | [64-bit](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-windows-x86_64.dll) · [32-bit](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-windows-i686.dll) |\n| Windows ARM64 | [Installer (.exe)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-arm64-setup.exe) · [Portable (.zip)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-arm64.zip) | [ARM64](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-windows-arm64.dll) |\n| Linux x86-64 / x86 | [AppImage (64-bit)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-x86_64.AppImage) · [.deb (64-bit)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_nightly_amd64.deb) · [Flatpak (64-bit)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-x86_64.flatpak) | [64-bit](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-linux-x86_64.so) · [32-bit](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-linux-i686.so) |\n| Linux ARM64 | [AppImage](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-aarch64.AppImage) · [.deb](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_nightly_arm64.deb) · [Flatpak](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-aarch64.flatpak) | [ARM64](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-linux-aarch64.so) |\n| Android | — | [ARM64](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-android-arm64-v8a.so) · [ARMv7](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-android-armeabi-v7a.so) · [x86-64](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-android-x86_64.so) · [x86](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtual…",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "virtual_jaguar_core"
+      ],
+      "contentHash": "e0b5df669fd9892f9e70639297a108ddc660b10b82a6f3d559acaac19790be31",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-gearsystem-3-9-28",
+      "title": "【Android更新】Gearsystem 3.9.28",
+      "originalTitle": "Gearsystem 3.9.28 Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-19T08:22:59Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/drhelius/Gearsystem/releases/tag/3.9.28",
+      "imageUrl": "asset://assets/emulators/gearsystem.png",
+      "officialUrl": "https://github.com/drhelius/Gearsystem",
+      "summary": "Gearsystem 发布 Android 新版本 3.9.28，发布日期为2026年12月19日。点击查看官方版本信息与更新说明。",
+      "content": "Gearsystem 已发布 Android 最新版本 3.9.28。\n\n发布日期：2026年12月19日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n• 立体声眼镜输出\n• 可调整的显示器颜色控制\n• 自动保存和装入状态选项\n• QQ 更新游戏控制器 DB\n• 有许多错误修正和改进\n\n完整更改日志 : https://github.com/drhelius/Gearsystem/compare/3.9.27...3.9.28",
+      "originalContent": "- 🧊 Stereoscopic 3D glasses output\r\n- 🎨 Adjustable monitor color controls\r\n- 💾 Automatic save and load state options\r\n- 🎮 Updated Game Controller DB\r\n- 🐛 Many bug fixes and improvements\r\n\r\n**Full Changelog**: https://github.com/drhelius/Gearsystem/compare/3.9.27...3.9.28",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "gearsystem"
+      ],
+      "contentHash": "bfdc18d99f6c49fde4fa027f0672c03f7a6a10359c8843cbec4a8f4b361b4e14",
       "translationPending": false
     },
     {
@@ -151,30 +531,6 @@
         "emucorev"
       ],
       "contentHash": "3d86a42362c82246f995274a3e4455aae9b11eb819ec2e9a37101dd889ea209a",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-virtual_jaguar_core-nightly-build",
-      "title": "【Android更新】Virtual Jaguar (RetroArch 核心) nightly-build",
-      "originalTitle": "Virtual Jaguar (RetroArch 核心) nightly-build Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-18T19:07:09Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/libretro/virtualjaguar-libretro/releases/tag/nightly-build",
-      "imageUrl": "asset://assets/emulators/virtual_jaguar_core.png",
-      "officialUrl": "https://github.com/libretro/virtualjaguar-libretro",
-      "summary": "Virtual Jaguar (RetroArch 核心) 发布 Android 新版本 nightly-build，发布日期为2026年12月18日。点击查看官方版本信息与更新说明。",
-      "content": "Virtual Jaguar (RetroArch 核心) 已发布 Android 最新版本 nightly-build。\n\n发布日期：2026年12月18日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n夜间构建 `b428194` — `v3.16.0` (`develop`)\n\n提交：`b428194`（https://github.com/libretro/virtualjaguar-libretro/commit/b428194c5a715b3a8c9c48ab130730c6d46fe538）\n构建时间：2026-12-18 19:06 UTC\nCI 任务：构建日志（https://github.com/libretro/virtualjaguar-libretro/actions/runs/50258112345）\n分支：`develop`\n提示：`develop` tip 的自动构建，每次推送时都会替换。它已在所有 24 个目标上编译；尚未经过测试套件或任何人工质量保证。如需稳定版本，请使用最新发布的（https://github.com/libretro/virtualjaguar-libretro/releases/latest）。\n\n快速下载\n\n平台：独立应用程序：Libretro核心\nmacOS：通用应用（.zip）（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-macos-universal.zip）：Apple Silicon（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-macos-arm64.dylib） · Intel（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-macos-x86_64.dylib）\nWindows x64 / x86：x64 安装程序 (.exe)（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-x64-setup.exe） · x64 便携版 (.zip)（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-x64.zip）：64 位（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-windows-x86_64.dll） · 32 位（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-windows-i686.dll）\nWindows ARM64：安装程序 (.exe)（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-arm64-setup.exe） · 便携版 (.zip)（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-arm64.zip）：ARM64（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-windows-arm64.dll）\nLinux x86-64 / x86：AppImage（64 位）（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-x86_64.AppImage） · .deb（64 位）（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_nightly_amd64.deb） · Flatpak（64 位）（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-x86_64.flatpak）：64 位（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-linux-x86_64.so） · 32 位（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-linux-i686.so）\nLinux ARM64：AppImage（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-aarch64.AppImage） · .deb（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_nightly_arm64.deb） · Flatpak（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-aarch64.flatpak）：ARM64（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-linux-aarch64.so）\n| Android | — | ARM64（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-android-arm64-v8a.so） · ARMv7（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-android-armeabi-v7a.so） · x86-64（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-android-x86_64.so） · [x86](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtual…",
-      "originalContent": "### Nightly `b428194` — `v3.16.0` (`develop`)\n\n| | |\n|---|---|\n| **Commit** | [`b428194`](https://github.com/libretro/virtualjaguar-libretro/commit/b428194c5a715b3a8c9c48ab130730c6d46fe538) |\n| **Built** | 2026-12-18 19:06 UTC |\n| **CI run** | [build log](https://github.com/libretro/virtualjaguar-libretro/actions/runs/50258112345) |\n| **Branch** | `develop` |\n\n> Automatic build of the `develop` tip, replaced on every push. It compiled on all 24 targets; it has **not** been through the test suite or any manual QA. For a stable build use the [latest release](https://github.com/libretro/virtualjaguar-libretro/releases/latest).\n\n### Quick downloads\n\n| Platform | Standalone app | Libretro core |\n|---|---|---|\n| macOS | [Universal app (.zip)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-macos-universal.zip) | [Apple Silicon](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-macos-arm64.dylib) · [Intel](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-macos-x86_64.dylib) |\n| Windows x64 / x86 | [x64 installer (.exe)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-x64-setup.exe) · [x64 portable (.zip)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-x64.zip) | [64-bit](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-windows-x86_64.dll) · [32-bit](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-windows-i686.dll) |\n| Windows ARM64 | [Installer (.exe)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-arm64-setup.exe) · [Portable (.zip)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-arm64.zip) | [ARM64](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-windows-arm64.dll) |\n| Linux x86-64 / x86 | [AppImage (64-bit)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-x86_64.AppImage) · [.deb (64-bit)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_nightly_amd64.deb) · [Flatpak (64-bit)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-x86_64.flatpak) | [64-bit](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-linux-x86_64.so) · [32-bit](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-linux-i686.so) |\n| Linux ARM64 | [AppImage](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-aarch64.AppImage) · [.deb](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_nightly_arm64.deb) · [Flatpak](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-aarch64.flatpak) | [ARM64](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-linux-aarch64.so) |\n| Android | — | [ARM64](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-android-arm64-v8a.so) · [ARMv7](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-android-armeabi-v7a.so) · [x86-64](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-android-x86_64.so) · [x86](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtual…",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "virtual_jaguar_core"
-      ],
-      "contentHash": "f2361ba307fa2acec5cb5dd3553d3bffe2d1945c954d42689425c282a0190af9",
       "translationPending": false
     },
     {
@@ -468,30 +824,6 @@
         "mame_pc98"
       ],
       "contentHash": "765e6c12b9ddb736b1e37c5ea56ce55b4b0951b6fe525717974fe09f086310e4",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-duckstation-preview",
-      "title": "【Android更新】DuckStation preview",
-      "originalTitle": "DuckStation preview Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-18T12:41:51Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/stenzek/duckstation/releases/tag/preview",
-      "imageUrl": "asset://assets/emulators/duckstation.png",
-      "officialUrl": "https://github.com/stenzek/duckstation",
-      "summary": "DuckStation 发布 Android 新版本 preview，发布日期为2026年12月18日。点击查看官方版本信息与更新说明。",
-      "content": "DuckStation 已发布 Android 最新版本 preview。\n\n发布日期：2026年12月18日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n提交\n• 更新翻译字符串(Stenzek)（https://github.com/stenzek/duckstation/commit/da4c122a242cf6e6869972bfeec4fcba62679825）)\n• 修复字符串缺失的翻译(Stenzek)（https://github.com/stenzek/duckstation/commit/bb256f23fa9e693d25d1d28a8da932a9e3df49ce）)",
-      "originalContent": "## Commits\n- Update translation strings ([Stenzek](https://github.com/stenzek/duckstation/commit/da4c122a242cf6e6869972bfeec4fcba62679825))\n- Fix string missing translation ([Stenzek](https://github.com/stenzek/duckstation/commit/bb256f23fa9e693d25d1d28a8da932a9e3df49ce))",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "duckstation"
-      ],
-      "contentHash": "7c427c931932afa2522c4fd74d3dca5d829656169c92e226fd81c3209d9edc9c",
       "translationPending": false
     },
     {
@@ -1510,30 +1842,6 @@
         "nesd"
       ],
       "contentHash": "dc7f036d3461812682594d5d762ca4fbd74bda37cbb162e65d280380630f01cb",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-zeebx-nightly",
-      "title": "【Android更新】Zeebx nightly",
-      "originalTitle": "Zeebx nightly Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-15T00:43:51Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/ZeebxTeam/zeebx-emu/releases/tag/nightly",
-      "imageUrl": "asset://assets/emulators/zeebx.png",
-      "officialUrl": "https://github.com/ZeebxTeam/zeebx-emu",
-      "summary": "Zeebx 发布 Android 新版本 nightly，发布日期为2026年12月15日。点击查看官方版本信息与更新说明。",
-      "content": "Zeebx 已发布 Android 最新版本 nightly。\n\n发布日期：2026年12月15日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n`development` 在 31898c8697c5f8524a8154bc42b0dcc139a10bb7 的自动构建。\n\n这不是一个版本。它包含即将推出的内容，但尚未经过任何人的测试，以确认其\n正常工作：预计它会出问题，并保留一份您的存档副本。要从模拟器内部接收它，\n请在“设置”>“更新”下选择“夜间”频道（在HTPC中，请选择“设置”>“更新”选项卡下的\n设置）；要停止，请选择“稳定”。\n\n已发布的版本位于发布页面（https://github.com/ZeebxTeam/zeebx-emu/releases/latest）。",
-      "originalContent": "The automatic build of `development` at 31898c8697c5f8524a8154bc42b0dcc139a10bb7.\n\n**This is not a release.** It has what is coming, before anyone has checked that it\nworks: expect it to break, and keep a copy of your saves. To receive it from inside the\nemulator, choose the nightly channel under Settings, Updates (in the HTPC, the Updates tab of the\nsettings); to stop, choose stable.\n\nThe released versions are on the [releases page](https://github.com/ZeebxTeam/zeebx-emu/releases/latest).",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "zeebx"
-      ],
-      "contentHash": "6dd22a455ee13c8600685e0fea0267676400052852112f75cf6dbec81e8cea40",
       "translationPending": false
     },
     {
@@ -4574,30 +4882,6 @@
       "platforms": [],
       "relatedEmulatorIds": [],
       "contentHash": "b1d75aadc48edc0b891b7f86a5380d15bf965b9cdebada4bbe705ace5119a0d4",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-azahar_plus-AZAHAR-PLUS-2127-1-A",
-      "title": "【Android更新】AzaharPlus AZAHAR_PLUS_2127_1_A",
-      "originalTitle": "AzaharPlus AZAHAR_PLUS_2127_1_A Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-04T07:47:02Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/AzaharPlus/AzaharPlus/releases/tag/AZAHAR_PLUS_2127_1_A",
-      "imageUrl": "asset://assets/emulators/azahar_plus.png",
-      "officialUrl": "https://github.com/AzaharPlus/AzaharPlus",
-      "summary": "AzaharPlus 发布 Android 新版本 AZAHAR_PLUS_2127_1_A，发布日期为2026年12月04日。点击查看官方版本信息与更新说明。",
-      "content": "AzaharPlus 已发布 Android 最新版本 AZAHAR_PLUS_2127_1_A。\n\n发布日期：2026年12月04日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nAzaharPlus 2127.1-A与Azahar 2127.1相同，但以下方面除外：\n\n• 与所有游戏文件兼容。如果某个文件适用于任何Citra分支，那么它也适用于AzaharPlus。\n• 可从官方服务器下载系统文件。无需使用真正的3DS。\n• 与较旧的CPU兼容（无需SSE4.2）\n• 与Android 9兼容\n• ZipPass：通过zip文件交换StreetPass数据的新方式\n• 内置作弊码\n• Amiibo生成\n• 与其他Citra分支的联机兼容性更好\n• cia文件（游戏、更新和DLC）可以像cci/3ds文件一样放置在游戏文件夹中，而无需安装\n• cci/3ds游戏显示在3ds主屏幕上，就像它们已安装一样\n\n关于cia文件。\n\n现在，它们可以像cci/3ds文件一样被放置在游戏文件夹中。它们将被考虑在内，无需安装。\n对于加密文件，在首次启动时必须处理一层加密。这可能需要一点时间，尤其是对于大文件。\n仍然可以像往常一样安装cia文件。\n\nAndroid版本有两种类型。\n• 替换：它与Azahar具有相同的应用程序ID，因此它将在设备上替换Azahar。\n其显示名称为“AzaharPlus”，图标背景为蓝色。\n如果您还有其他以Azahar为目标的应用程序（例如前端），请使用此应用程序。\n\n• 共存：它具有新的应用程序 ID，因此可以与 Azahar 共存，不会出现问题。\n其显示名称为“+AzaharPlus+”，图标背景为红色。",
-      "originalContent": "AzaharPlus 2127.1-A is the same as Azahar 2127.1 except for this:\r\n\r\n- Compatibility with all game files. If a file works with any Citra fork, it works with AzaharPlus.\r\n- Ability to download system files from official servers. No need for an actual 3DS.\r\n- Compatibility with older CPUs (no SSE4.2 required)\r\n- Compatibility with Android 9\r\n- ZipPass: A new way to exchange StreetPass data through zip files\r\n- Built in cheats\r\n- Amiibo generation\r\n- Better multiplayer compatibility with other Citra forks\r\n- cia files (games, updates and DLCs) can be placed in the game folder like cci/3ds files instead of being installed\r\n- cci/3ds games appear on the 3ds home screen as if they were installed\r\n\r\nAbout cia files.\r\n\r\nThey can now be placed in the game folder like cci/3ds files. They will be taken into account without needing to be installed.\r\nIn the case of encrypted files, one layer of encryption will have to be dealt with once at the first startup. It can take a moment, especially for big files.\r\nIt is still possible to install cia files as normal.\r\n\r\nThe Android build is available in 2 flavors.\r\n\r\n- Replace: It has the same application id as Azahar, so it will replace it on the device.\r\nIts display name is \"AzaharPlus\" and its icon background is blue.\r\nUse this one if you have other apps that target Azahar, like a frontend for example.\r\n\r\n- Coexist: It has a new application id so it can coexist with Azahar without issues.\r\nIts display name is \"+AzaharPlus+\" and its icon background is red.",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "azahar_plus"
-      ],
-      "contentHash": "136174de584ba143dd35431a9d54e8903679e7b69e0145157fc06223bb3972c7",
       "translationPending": false
     },
     {
@@ -20728,248 +21012,6 @@
         "winuae_pc"
       ],
       "contentHash": "d3785d8f94b9bcd1876f379d78dab91ef026eb83eb9f3eee2d7b6dce74932ae2",
-      "translationPending": false
-    },
-    {
-      "id": "137173",
-      "title": "【其他】Coffee GB v2.1.6",
-      "originalTitle": "[Consoles portables] Coffee GB v2.1.6",
-      "category": "other",
-      "categoryLabel": "其他",
-      "kind": "emulator",
-      "publishedAt": "2026-09-20T14:08:12Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137173-consoles-portables-coffee-gb-v2-1-6/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/07/coffee-gb-1.7.9.png",
-      "officialUrl": "https://github.com/trekawek/coffee-gb",
-      "summary": "Coffee GB是用Java 16 （用于核心）和Kotlin （用于GUI ）开发的Game Boy Color模拟器。它被设计为一个个人项目和一个编程练习，其特点是雄心勃勃的技术方法： CPU模拟是循环精确的，每个指令被分解为在 控制台的真实外观。 尽管它的实验方面， Coffee GB提供高兼容性，通过著名的Blargg和Mooneye GB测试验证，保证行为忠实于原始控制台 。",
-      "content": "Coffee GB是用Java 16 （用于核心）和Kotlin （用于GUI ）开发的Game Boy Color模拟器。它被设计为一个个人项目和一个编程练习，其特点是雄心勃勃的技术方法： CPU模拟是循环精确的，每个指令被分解为在\n控制台的真实外观。\n尽管它的实验方面， Coffee GB提供高兼容性，通过著名的Blargg和Mooneye GB测试验证，保证行为忠实于原始控制台\n。它支持带有MBC1到MBC5内存控制器的墨盒，以及电池备份，将游戏数据保留在真正的Game Boy上。\n模拟器还读取压缩的ROM （ .zip ） ，通过.properties文件提供密钥配置，并集成了具有回滚（仍然是实验性的）的netplay功能，以便通过状态同步在线播放。\n对于开发人员或好奇的技术人员，该项目包括通过Maven进行的自动化测试，源代码在麻省理工学院许可证下提供，可自由修改和可重用。",
-      "originalContent": "Coffee GB est un émulateur Game Boy Color développé en Java 16 (pour le cœur) et Kotlin (pour l’interface graphique). Conçu comme un projet personnel et un exercice de programmation, il se distingue par une approche technique ambitieuse: l’émulation du CPU est cycle-exacte, chaque instruction étant décomposée en micro-opérations exécutées à la cadence réelle de la console.\n\nMalgré son aspect expérimental, Coffee GB offre une compatibilité élevée, validée par les célèbres tests Blargg et Mooneye GB, garantissant un comportement fidèle à la console d’origine. Il prend en charge les cartouches avec les contrôleurs mémoire MBC1 à MBC5, ainsi que les sauvegardes sur batterie, permettant de conserver les données de jeu comme sur une vraie Game Boy.\n\nL’émulateur lit également les ROMs compressées (.zip), propose une configuration des touches via un fichier .properties, et intègre une fonctionnalité de netplay avec rollback (encore expérimentale) pour jouer en ligne avec synchronisation des états.\n\nPour les développeurs ou curieux techniques, le projet inclut des tests automatisés via Maven, et le code source est disponible sous licence MIT, librement modifiable et réutilisable.",
-      "platforms": [],
-      "relatedEmulatorIds": [
-        "coffee_gb_pc"
-      ],
-      "contentHash": "ce3063f978609e47650b8b1b4df92e63b16912c966d265f938323761243c6194",
-      "translationPending": false
-    },
-    {
-      "id": "137171",
-      "title": "【家用机】KytyPS5 r260920",
-      "originalTitle": "[Consoles de salon] KytyPS5 r260920",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "emulator",
-      "publishedAt": "2026-09-20T13:24:32Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137171-consoles-de-salon-kytyps5-r260920/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/07/kytyPS5-scaled.png",
-      "officialUrl": "https://github.com/Nmzik/KytyPS5",
-      "summary": "KytyPS5项目是由Nmzik开发的PlayStation 5 Windows模拟器，它基于InoriRus创建的原始Kyty的深度修改版本。它旨在提供比原始项目更高的PS5兼容性，专注于游戏启动、稳定性和渐进式支持 sive of commercial titles.模拟器设计为无需外部LLE模块即可工作，这简化了其使用并减少了技术依赖性。",
-      "content": "KytyPS5项目是由Nmzik开发的PlayStation 5 Windows模拟器，它基于InoriRus创建的原始Kyty的深度修改版本。它旨在提供比原始项目更高的PS5兼容性，专注于游戏启动、稳定性和渐进式支持\nsive of commercial titles.模拟器设计为无需外部LLE模块即可工作，这简化了其使用并减少了技术依赖性。开发人员表示，该项目仍处于实验阶段，但已经能够推出一些2D游戏和几款3D游戏，目标明确：提高兼容性\n在关注性能或图形准确性之前。\nKytyPS5仅在Windows上运行，似乎主要针对NVIDIA显卡进行了优化，尽管其他GPU可能具有不同的结果\n。该项目采取务实的方法：它首先寻求开始游戏，即使这意味着在第一个版本中牺牲视觉保真度或执行速度。代码积极开发，频繁更新，使其成为目前最具活力的PS5项目之一\n。开发人员强调了对透明度的渴望，明确感谢InoriRus的原始项目，同时假设对代码进行了重大重写和重新设计。\n总而言之， KytyPS5是第一代Kyty的非官方但假设的延续，后者转变为现代PS5模拟器，更雄心勃勃，更具功能性，旨在成为索尼游戏机模拟的参考。\n\n变更内容：\n•用户服务：对于不可用的用户名返回注销错误\n（从此分叉编译的临时版本正在等待正式发布。）",
-      "originalContent": "Le projet KytyPS5 est un émulateur PlayStation 5 pour Windows, développé par Nmzik, qui s’appuie sur une version profondément modifiée du Kyty original créé par InoriRus. Il vise à offrir une compatibilité PS5 nettement supérieure à celle du projet initial, en se concentrant sur le démarrage des jeux, la stabilité et la prise en charge progressive des titres commerciaux. L’émulateur est conçu pour fonctionner sans modules LLE externes, ce qui simplifie son utilisation et réduit les dépendances techniques. Le développeur indique que le projet est encore en phase expérimentale, mais déjà capable de lancer certains jeux 2D et plusieurs jeux 3D, avec un objectif clair: améliorer la compatibilité avant de se concentrer sur les performances ou la précision graphique.\n\nKytyPS5 fonctionne exclusivement sous Windows et semble optimisé en priorité pour les cartes graphiques NVIDIA, même si d’autres GPU peuvent fonctionner avec des résultats variables. Le projet adopte une approche pragmatique: il cherche d’abord à faire démarrer les jeux, quitte à sacrifier la fidélité visuelle ou la vitesse d’exécution dans les premières versions. Le code est activement développé, avec des mises à jour fréquentes, ce qui en fait l’un des projets PS5 les plus dynamiques actuellement disponibles. Le développeur met en avant une volonté de transparence, en remerciant explicitement InoriRus pour le projet original, tout en assumant une réécriture et une refonte majeure du code.\n\nEn résumé, KytyPS5 est une continuation non officielle mais assumée du premier Kyty, transformée en un émulateur PS5 moderne, plus ambitieux et plus fonctionnel, qui cherche à devenir une référence dans l’émulation de la console de Sony.\n\nLes changements:\n- user service: return logged-out error for unavailable user names\n\n(Temporary build compiled from this fork pending official releases.)",
-      "platforms": [
-        "pc"
-      ],
-      "relatedEmulatorIds": [
-        "kytyps5_pc"
-      ],
-      "contentHash": "2b6992a8a1466818c9a84c5b6b5dbacad3f06f51ac016a4704f29821049f4e21",
-      "translationPending": false
-    },
-    {
-      "id": "137169",
-      "title": "【电脑】Pom1 v1.9.7",
-      "originalTitle": "[Ordi.] Pom1 v1.9.7",
-      "category": "computer",
-      "categoryLabel": "电脑",
-      "kind": "emulator",
-      "publishedAt": "2026-09-20T13:21:16Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137169-ordi-pom1-v1-9-7/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/04/pom1-1.png",
-      "officialUrl": "http://pom1.sourceforge.net/",
-      "summary": "这款现代Apple ‑ 1仿真器使用C + +与Dear ImGui和OpenGL重写，源自最初用Java开发的旧项目，现在提供忠实、快速和跨平台的仿真，同时支持所有P ‑ LAB扩展卡— Wi-Fi调制解调器、终端、microSD、A1 ‑ SID、TMS9918显卡—以及 伯尼叔叔的GEN2彩色图案。 为庆祝苹果公司成立50周年（ 1976-2026年） ，发布了新的POM1版本，以纪念成立于1976年4月1日的苹果电脑半个世纪。",
-      "content": "这款现代Apple ‑ 1仿真器使用C + +与Dear ImGui和OpenGL重写，源自最初用Java开发的旧项目，现在提供忠实、快速和跨平台的仿真，同时支持所有P ‑ LAB扩展卡— Wi-Fi调制解调器、终端、microSD、A1 ‑ SID、TMS9918显卡—以及\n伯尼叔叔的GEN2彩色图案。\n\n为庆祝苹果公司成立50周年（ 1976-2026年） ，发布了新的POM1版本，以纪念成立于1976年4月1日的苹果电脑半个世纪。\n\n它包括对以下硬件组件的支持：\n\n• P-LAB Wi-Fi调制解调器\n• P-LAB终端卡\n• P-LAB microSD存储卡\n• P-LAB A1-SID声卡\n• Apple-1 P-LAB显卡(TMS9918)\n•伯尼叔叔GEN2彩色显卡\n\n此处提供在线版本。\n\n以下是自上一版本以来的变化：\n\n•各种改进和纠正\n\n原始官方网站（存档）",
-      "originalContent": "Cet émulateur Apple‑1 moderne, réécrit en C++ avec Dear ImGui et OpenGL, dérive d’un ancien projet initialement développé en Java et offre désormais une émulation fidèle, rapide et multiplateforme, tout en prenant en charge l’ensemble des cartes d’extension P‑LAB — modem Wi‑Fi, terminal, microSD, A1‑SID, carte graphique TMS9918 — ainsi que la carte graphique couleur GEN2 d’Uncle Bernie.\n\nPour célébrer les 50 ans d’Apple (1976–2026), une nouvelle version POM1 est publiée en hommage au demi‑siècle d’Apple Computer, fondée le 1er avril 1976.\n\nIl intègre la prise en charge des composants matériels suivants:\n\n- Modem Wi-Fi P-LAB\n- Carte Terminal P-LAB\n- Carte de stockage microSD P-LAB\n- Carte son P-LAB A1-SID\n- Carte graphique P-LAB Apple-1 (TMS9918)\n- Carte graphique couleur GEN2 d'Uncle Bernie\n\nVersion en ligne disponible ici.\n\nVoici les changements depuis la précédente version:\n\n- Diverses améliorations et corrections\n\nSite Officiel original (archive)",
-      "platforms": [],
-      "relatedEmulatorIds": [],
-      "contentHash": "525dd39e3f78a10e2bcf82b1549d975e4ad233f0a1ccf537e06481b3a697aa90",
-      "translationPending": false
-    },
-    {
-      "id": "137167",
-      "title": "【工具】PadForge v4.5.0",
-      "originalTitle": "[Utilitaires Divers] PadForge v4.5.0",
-      "category": "tools",
-      "categoryLabel": "工具",
-      "kind": "tool",
-      "publishedAt": "2026-09-20T13:19:58Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137167-utilitaires-divers-padforge-v4-5-0/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/04/pad-forge-scaled.png",
-      "officialUrl": "https://github.com/hifihedgehog/PadForge",
-      "summary": "PadForge是一款适用于Windows的现代控制器映射实用程序，可将任何输入设备（控制器、操纵杆、键盘、鼠标或触摸屏）转换为游戏和应用程序识别为真实硬件的虚拟控制器 。它依靠ViGEmBus、vJoy和Windows MIDI服务来发布Xbox 360控制器、DualShock 4、自定义DirectInput、MIDI或一对键盘+虚拟鼠标。",
-      "content": "PadForge是一款适用于Windows的现代控制器映射实用程序，可将任何输入设备（控制器、操纵杆、键盘、鼠标或触摸屏）转换为游戏和应用程序识别为真实硬件的虚拟控制器\n。它依靠ViGEmBus、vJoy和Windows MIDI服务来发布Xbox 360控制器、DualShock 4、自定义DirectInput、MIDI或一对键盘+虚拟鼠标。\n该工具允许将所有输入免费路由到多达16个同时的虚拟控制器，具有实时2D和3D可视化，检查轴、按钮、触发器和运动传感器\n。映射通过直接记录、从详尽列表中选择或通过“全部映射”模式进行配置，并支持灵敏度曲线、高级死区、反死区、偏移以及棒和触发器的多种算法。\nPadForge处理来自音频低音的力反馈、隆隆声、振动合成，以及将DirectInput力反馈传输到vJoy。它包括一个完整的宏系统，用于组合POV的按钮、轴和方向，以触发动作序列（键盘、鼠标、延迟、音量、操纵）\n轴）根据几种触发模式。\n应用程序可以根据当前程序自动激活配置文件，通过控制器快捷方式切换配置文件，通过HidHide隐藏物理控制器，并直接从界面安装或删除必要的驱动程序\n。集成的Web服务器还允许您将触摸屏变成具有视觉反馈和振动的虚拟控制器。\nPadForge在Windows 10/11 （ x64 ）上运行，作为独立可执行文件部署，提供1000 Hz轮询、动态本地化、最小化通知区域模式和Fluent Design界面\n。该项目在CC BY-NC-SA 4.0许可证下开源，基于许多第三方组件（ SDL3、ViGEmBus、vJoy、HelixToolkit、ModernWpf等）。",
-      "originalContent": "PadForge est un utilitaire moderne de mappage de contrôleurs pour Windows permettant de transformer n’importe quel périphérique d’entrée — manette, joystick, clavier, souris ou écran tactile — en un contrôleur virtuel reconnu comme du matériel réel par les jeux et applications. Il s’appuie sur ViGEmBus, vJoy et Windows MIDI Services pour émettre des contrôleurs Xbox 360, DualShock 4, DirectInput personnalisés, MIDI ou encore un couple clavier+souris virtuel.\n\nL’outil autorise le routage libre de toutes les entrées vers jusqu’à seize contrôleurs virtuels simultanés, avec visualisation en temps réel en 2D et 3D, inspection des axes, boutons, triggers et capteurs de mouvement. Les mappages se configurent par enregistrement direct, sélection dans des listes exhaustives ou via un mode « Map All », avec prise en charge des courbes de sensibilité, deadzones avancées, anti-deadzones, offsets, et algorithmes multiples pour sticks et gâchettes.\n\nPadForge gère le retour de force, le rumble, la synthèse de vibrations à partir des basses audio, ainsi que la transmission du force feedback DirectInput vers vJoy. Il inclut un système complet de macros permettant de combiner boutons, axes et directions de POV pour déclencher des séquences d’actions (clavier, souris, délais, volume, manipulations d’axes) selon plusieurs modes de déclenchement.\n\nL’application peut activer automatiquement des profils selon le programme en cours, basculer de profil via des raccourcis manette, masquer les contrôleurs physiques grâce à HidHide, et installer ou retirer les drivers nécessaires directement depuis l’interface. Un serveur Web intégré permet également de transformer un écran tactile en manette virtuelle avec retour visuel et vibration.\n\nPadForge fonctionne sur Windows 10/11 (x64), se déploie en exécutable autonome, propose un polling à 1000 Hz, une localisation dynamique, un mode minimisé en zone de notification et une interface Fluent Design. Le projet est open source sous licence CC BY-NC-SA 4.0 et repose sur de nombreux composants tiers (SDL3, ViGEmBus, vJoy, HelixToolkit, ModernWpf, etc.).",
-      "platforms": [
-        "pc"
-      ],
-      "relatedEmulatorIds": [
-        "padforge"
-      ],
-      "contentHash": "3e1dab2b729c9da91aeb0a7c01d92f163cb09742e0e31335fad4395d81e2527e",
-      "translationPending": false
-    },
-    {
-      "id": "137165",
-      "title": "【工具】OpenROM v2.8.0",
-      "originalTitle": "[Utilitaires Divers] OpenROM v2.8.0",
-      "category": "tools",
-      "categoryLabel": "工具",
-      "kind": "tool",
-      "publishedAt": "2026-09-20T13:16:31Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137165-utilitaires-divers-openrom-v2-8-0/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/09/OpenROM.png",
-      "officialUrl": "https://github.com/M5Devs/OpenROM/",
-      "summary": "OpenROM是一个通用的、免费的、开源的软件套件，专门用于复古ROM转换。 它旨在取代专有和分散的工具，完全在本地运行（ 100 ％离线） ，无需任何数据收集。 界面和人体工程学 •游戏美学：提供在Flutter下开发的现代黑暗界面，灵感来自PS5和Xbox菜单，集成了仪表板、每个ROM的卡片和平台徽章。 •可定制：提供多种内置主题（赛博朋克、终端、迷你、游戏） ，并能够通过JSON文件创建它们。",
-      "content": "OpenROM是一个通用的、免费的、开源的软件套件，专门用于复古ROM转换。 它旨在取代专有和分散的工具，完全在本地运行（ 100 ％离线） ，无需任何数据收集。\n\n界面和人体工程学\n•游戏美学：提供在Flutter下开发的现代黑暗界面，灵感来自PS5和Xbox菜单，集成了仪表板、每个ROM的卡片和平台徽章。\n•可定制：提供多种内置主题（赛博朋克、终端、迷你、游戏） ，并能够通过JSON文件创建它们。\n•平滑处理：本机拖放支持单个或分组的文件和文件夹（批量处理）。\n\n性能和技术特点\n•完整转换矩阵：支持跨主要格式（ ISO、BIN、CUE、GDI、IMG、ECM、CHD、CSO、ZSO、XISO、RVZ、WIA、WBFS、GCZ ）的20多次转换旅程。\n•智能检测：通过数字签名（魔术字节）准确识别游戏机（ PS1、PS2、PSP、Xbox、GameCube、Wii、Dreamcast ） ，并分析CHD标头（ v4/v5 ）以区分CD和DVD。\n•生成和验证：自动为BIN文件创建缺失的cue文件，并验证通过chdman生成的CHD文件的完整性。\n\n高级功能\n•终端和自动化：在转换过程中集成实时日志，并为自动化和脚本编写提供完整的命令行工具（ openrom-core ）。\n\n这些变化是：\n\n•添加NKit支持（ NKit、WUD、WUX格式）",
-      "originalContent": "OpenROM est une suite logicielle universelle, gratuite et open-source dédiée à la conversion de ROMs rétro. Conçue pour remplacer les outils propriétaires et fragmentés, elle fonctionne entièrement en local (100 % hors ligne) sans aucune collecte de données.\n\nInterface et Ergonomie\n- Esthétique Gaming : Propose une interface sombre moderne développée sous Flutter, inspirée des menus PS5 et Xbox, intégrant un tableau de bord, des cartes pour chaque ROM et des badges de plateforme.\n- Personnalisable : Propose plusieurs thèmes intégrés (Cyberpunk, Terminal, Minimal, Gaming) et la possibilité d'en créer via des fichiers JSON.\n- Prise en main fluide : Prise en charge native du glisser-déposer pour les fichiers et dossiers isolés ou groupés (traitement par lot).\n\nPerformances et Fonctionnalités Techniques\n- Matrice de conversion complète : Prend en charge plus de 20 parcours de conversion parmi les formats majeurs (ISO, BIN, CUE, GDI, IMG, ECM, CHD, CSO, ZSO, XISO, RVZ, WIA, WBFS, GCZ).\n- Détection intelligente : Identifie avec précision les consoles (PS1, PS2, PSP, Xbox, GameCube, Wii, Dreamcast) grâce aux signatures numériques (magic bytes) et analyse les en-têtes CHD (v4/v5) pour différencier CD et DVD.\n- Génération et Vérification : Crée automatiquement les fichiers CUE manquants pour les fichiers BIN et vérifie l'intégrité des fichiers CHD générés via chdman.\n\nFonctionnalités Avancées\n- Terminal et Automatisation : Intègre un journal de bord en temps réel pendant la conversion et propose un outil en ligne de commande complet (openrom-core) pour l'automatisation et les scripts.\n\nLes changements sont:\n\n- Add NKit support (NKit, WUD, WUX formats)",
-      "platforms": [],
-      "relatedEmulatorIds": [],
-      "contentHash": "412d921967b90268848a753942bad4408a6f690f81adc1b49d483345ed014396",
-      "translationPending": false
-    },
-    {
-      "id": "137162",
-      "title": "【家用机】Ruzu v0.1.0",
-      "originalTitle": "[Consoles de salon] Ruzu v0.1.0",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "emulator",
-      "publishedAt": "2026-09-20T13:12:10Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137162-consoles-de-salon-ruzu-v0-1-0/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/09/ruzu-scaled.png",
-      "officialUrl": "https://github.com/vricosti/ruzu-emu",
-      "summary": "Ruzu是用Rust编写的任天堂Switch仿真器，旨在通过语言模型（ LLM ）确定AI是否可以实现从C + +到Rust的非常大型软件项目的完整端口。 该项目基于YUZU/Eden代码，代表了大约500,000行代码，这些代码仅在LLM的帮助下在大约六个月的时间内进行。目的不仅仅是获得一个功能程序，而是尽可能地维护原始项目的结构，并在文件之间建立对应关系 以及C + +和Rust代码的不同部分。",
-      "content": "Ruzu是用Rust编写的任天堂Switch仿真器，旨在通过语言模型（ LLM ）确定AI是否可以实现从C + +到Rust的非常大型软件项目的完整端口。\n该项目基于YUZU/Eden代码，代表了大约500,000行代码，这些代码仅在LLM的帮助下在大约六个月的时间内进行。目的不仅仅是获得一个功能程序，而是尽可能地维护原始项目的结构，并在文件之间建立对应关系\n以及C + +和Rust代码的不同部分。\nRuzu包括一个带有调度器、光纤、IPC和服务的HLE内核、一个GPU命令处理器、一个着色器重新编译器和一个JIT。ARM代码的动态重新编译由Dynarmic的Rust端口rdynarmic提供，具有本机x86-64和ARM64后端\n。该项目还包括rxbyak ，这是Xbyak的Rust端口，用于生成x86-64机器码。\n\n模拟器已经能够启动和运行商业游戏，其既定目标是实现原始C + +实现的性能。 然而，该项目仍在开发中。\nRuzu还具有图形前端和命令行前端，可以在Windows、Linux、macOS和多个BSD系统上编译。\n\n这些变化是：\n•主菜单和小程序：改进启动、启动已安装的应用程序、固件特定的应用程序信息和文档加载。修复了菜单焦点问题。主菜单兼容性仍然是实验性的。\n•游戏范围和控制器导航：添加了窗口内菜单和下拉菜单，以避免剪辑或隐藏弹出窗口。改进了整个界面的导航，固定了SDL轴方向处理，并防止导航干扰控制配置。\n•兼容性和稳定性：通过Eden的更新、更正的服务会话所有权和清理以及在Web应用程序完成期间修复的递归锁定，扩展了系统服务覆盖范围。\n•渲染（ Vulkan ） ：包含上游显示合成更新。macOS Vulkan版本现在使用固定的、与Eden兼容的补丁MoltenVK。实验性Metal后端获得深度/模板固定、编译的着色器库重用和改进的诊断。\n•渲染（金属） ： （并非如此）实验性金属后端获得深度/模板固定、编译的着色器库重用和改进的诊断。\n•打包和测试：现在无需在主机上执行Zen 2二进制文件即可构建Steam Deck包；生成的AppImage仍以Zen 2为目标。扩展输入记录和重放，用于可重现的界面测试。",
-      "originalContent": "Ruzu est un émulateur Nintendo Switch écrit en Rust, développé comme une expérience visant à déterminer si l'IA, via des modèles de langage (LLM), pouvait réaliser le portage complet d'un projet logiciel de très grande taille de C++ vers Rust.\n\nLe projet est basé sur le code de yuzu/Eden et représente environ 500 000 lignes de code portées exclusivement avec l'aide de LLM, sur une période d'environ six mois. L'objectif n'était pas simplement d'obtenir un programme fonctionnel, mais de conserver au maximum la structure du projet original, avec une correspondance entre les fichiers et les différentes parties du code C++ et Rust.\n\nRuzu intègre notamment un kernel HLE avec ordonnanceur, fibres, IPC et services, un processeur de commandes GPU, un recompilateur de shaders et un JIT. La recompilation dynamique du code ARM est assurée par rdynarmic, un portage Rust de Dynarmic, avec des backends natifs x86-64 et ARM64. Le projet comprend également rxbyak, un portage Rust de Xbyak pour la génération de code machine x86-64.\n\nL'émulateur est déjà capable de démarrer et d'exécuter des jeux commerciaux, avec l'objectif affiché d'atteindre les performances de l'implémentation C++ originale. Le projet reste toutefois en développement.\n\nRuzu dispose également d'un frontend graphique ainsi que d'un frontend en ligne de commande, et peut être compilé sous Windows, Linux, macOS et plusieurs systèmes BSD.\n\nLes changements sont:\n- Home Menu and applets: improved startup, launching installed applications, firmware-specific application information, and document loading. Fixed menu-focus issues. Home Menu compatibility remains experimental.\n- Gamescope and controller navigation: added in-window menus and dropdowns to avoid clipped or hidden popups. Improved navigation throughout the interface, fixed SDL axis-direction handling, and prevented navigation from interfering with control configuration.\n- Compatibility and stability: expanded system-service coverage with updates from Eden, corrected service-session ownership and cleanup, and fixed recursive locking during web-applet completion.\n- Rendering (Vulkan): incorporated upstream display-composition updates. macOS Vulkan builds now use a pinned, Eden-compatible patched MoltenVK. The experimental Metal backend gains depth/stencil fixes, compiled shader-library reuse, and improved diagnostics.\n- Rendering (Metal): The (not so) experimental Metal backend gains depth/stencil fixes, compiled shader-library reuse, and improved diagnostics.\n- Packaging and testing: Steam Deck packages can now be built without executing Zen 2 binaries on the host; the resulting AppImage remains Zen 2-targeted. Extended input recording and replay for reproducible interface testing.",
-      "platforms": [
-        "pc"
-      ],
-      "relatedEmulatorIds": [],
-      "contentHash": "571423c4cd7168e74bb7fd73c85b12e459c75e2b7fdd54b8263fe607da65ac4c",
-      "translationPending": false
-    },
-    {
-      "id": "137160",
-      "title": "【移动设备】EKA2L1 v0.0.9 r260920",
-      "originalTitle": "[PDA et TEL] EKA2L1 v0.0.9 r260920",
-      "category": "mobile",
-      "categoryLabel": "移动设备",
-      "kind": "emulator",
-      "publishedAt": "2026-09-20T12:30:44Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137160-pda-et-tel-eka2l1-v0-0-9-r260920/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2021/05/EKA2L1.jpg",
-      "officialUrl": "https://github.com/EKA2L1/EKA2L1",
-      "summary": "Symbian操作系统的模拟器。（自动生成） 变更内容如下： •来自4akloon/FIX/scale-rectangle-watertight的合并拉取请求# 725 •窗口：以非整数显示比例保持缩放矩形水密 •来自yeatse/kernel/property-zero-on-define的合并拉取请求# 723 • FIX （内核） ：定义属性时将属性值归零 •来自yeatse/fbs/icon-mask-display-mode的…",
-      "content": "Symbian操作系统的模拟器。（自动生成）\n\n变更内容如下：\n•来自4akloon/FIX/scale-rectangle-watertight的合并拉取请求# 725\n•窗口：以非整数显示比例保持缩放矩形水密\n•来自yeatse/kernel/property-zero-on-define的合并拉取请求# 723\n• FIX （内核） ：定义属性时将属性值归零\n•来自yeatse/fbs/icon-mask-display-mode的合并拉取请求# 722\n• fbs ：保留图标几何形状并区分灰度颜色和不透明度",
-      "originalContent": "Un émulateur du système Symbian OS. (Builds automatiques)\n\nLes changements sont les suivants:\n- Merge pull request #725 from 4akloon/fix/scale-rectangle-watertight\n- window: keep scaled rectangles watertight at non-integer display scale\n- Merge pull request #723 from yeatse/kernel/property-zero-on-define\n- fix(kernel): zero a property's value when it is defined\n- Merge pull request #722 from yeatse/fbs/icon-mask-display-mode\n- fbs: preserve icon geometry and distinguish grayscale colour from opacity",
-      "platforms": [],
-      "relatedEmulatorIds": [
-        "eka2l1"
-      ],
-      "contentHash": "442e19966a2e15271185fd93d2f0686c800353bf62367036be7977953dabb650",
-      "translationPending": false
-    },
-    {
-      "id": "137158",
-      "title": "【家用机】MesenCE v2.2.1 r20260920",
-      "originalTitle": "[Consoles de salon] MesenCE v2.2.1 r20260920",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "tool",
-      "publishedAt": "2026-09-20T12:28:27Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137158-consoles-de-salon-mesence-v2-2-1-r20260920/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/05/mesen-ce.png",
-      "officialUrl": "https://github.com/nesdev-org/MesenCE",
-      "summary": "Mesen Community Edition是一款适用于Windows、Linux和macOS的开源多系统模拟器，由社区从Mesen2项目开发。 它旨在实现高精度、出色的兼容性，并为玩家和开发人员提供具有高级工具的现代界面。 MesenCE最初是为了弥补原创者（ SOUR ）暂停Mesen2的开发而诞生的，现在已成为该项目的官方和独家延续 。面对社区动态， Sour选择积极加入MesenCE团队，以集中所有未来的发展。",
-      "content": "Mesen Community Edition是一款适用于Windows、Linux和macOS的开源多系统模拟器，由社区从Mesen2项目开发。 它旨在实现高精度、出色的兼容性，并为玩家和开发人员提供具有高级工具的现代界面。\nMesenCE最初是为了弥补原创者（ SOUR ）暂停Mesen2的开发而诞生的，现在已成为该项目的官方和独家延续\n。面对社区动态， Sour选择积极加入MesenCE团队，以集中所有未来的发展。这种向完全社区管理模式的过渡有助于更快地集成补丁、提高跨平台兼容性并添加新功能\ntES ，同时保持原始项目的卓越精神。\n\n变更内容：\n\nMesen正在成为MesenCE ，这是一个由SOUR和各种社区成员维护的社区版本。 所有开发都将在这个新的分叉中进行，因此只要Sour离开项目，它就可以继续进行。\n•调试器：监视-移动条目时保留选择(# 277)",
-      "originalContent": "Mesen Community Edition est un émulateur multi‑systèmes open‑source pour Windows, Linux et macOS, développé par la communauté à partir du projet Mesen2. Il vise une haute précision, une excellente compatibilité, et propose une interface moderne accompagnée d’outils avancés pour les joueurs comme pour les développeurs.\n\nNé initialement comme un fork pour pallier la mise en pause du développement de Mesen2 par son créateur original (Sour), MesenCE est désormais devenu la continuation officielle et exclusive du projet. Face à la dynamique communautaire, Sour a choisi de rejoindre activement l'équipe de MesenCE afin d'y centraliser tout le développement futur. Cette transition sous un modèle entièrement géré par la communauté permet d'intégrer plus rapidement les correctifs, d'améliorer la compatibilité multiplateforme et d'ajouter de nouvelles fonctionnalités, tout en préservant l’esprit d’excellence du projet d'origine.\n\nLes changements:\n\nMesen is becoming MesenCE, a Community Edition maintained by Sour and various community members. All development will occur in this new fork going forward so it can continue whenever Sour is away from the project.\n\n- Debugger: Watch - Keep selection when moving entry (#277)",
-      "platforms": [
-        "pc"
-      ],
-      "relatedEmulatorIds": [
-        "mesence_pc"
-      ],
-      "contentHash": "153b05d015027be4b5dc9b1690a7f39c449ae2905fca6384787a0bcc464e7674",
-      "translationPending": false
-    },
-    {
-      "id": "137155",
-      "title": "【其他】Gambatte-JG v0.6.1",
-      "originalTitle": "[Consoles portables] Gambatte-JG v0.6.1",
-      "category": "other",
-      "categoryLabel": "其他",
-      "kind": "emulator",
-      "publishedAt": "2026-09-20T09:57:13Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137155-consoles-portables-gambatte-jg-v0-6-1/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/09/gamebatte-jg.png",
-      "officialUrl": "https://github.com/jgemu/jgbuilds/",
-      "summary": "Gambatte-JG是任天堂Game Boy/Game Boy Color的模拟器。 这是Gambatte作为Jolly Good Emulation （ JG ）项目的一部分开发的最新公开修订版的分支，它现在是其中最直接的延续。",
-      "content": "Gambatte-JG是任天堂Game Boy/Game Boy Color的模拟器。\n这是Gambatte作为Jolly Good Emulation （ JG ）项目的一部分开发的最新公开修订版的分支，它现在是其中最直接的延续。\n\n自官方0.5.1版本以来的变化：\n•从libsoxr切换到SpeexDSP进行重采样\n•移植到SDL3的liggambatte示例\n•支持Jolly GOOD API 2.0.0\n•启用将核心构建为静态存档\n•启用libgambatte作为系统范围库的使用\n•创建libgambatte示例程序，演示如何使用libgambatte\n•主要构建改进和重构\n•代码质量改进",
-      "originalContent": "Gambatte-JG est un émulateur pour Nintendo Game Boy/Game Boy Color.\nIl s'agit d'un fork de la dernière révision publique de Gambatte développée dans le cadre du projet Jolly Good Emulation (JG), dont il constitue désormais la continuité la plus directe.\n\nLes changements depuis la version officielle 0.5.1:\n\n- Switch from libsoxr to SpeexDSP for resampling\n- liggambatte example ported to SDL3\n- Support for The Jolly Good API 2.0.0\n- Enable building the core as a static archive\n- Enable the use of libgambatte as a system-wide library\n- Create a libgambatte example program to demonstrate how to use libgambatte\n- Major build improvements and refactoring\n- Code quality improvements",
-      "platforms": [],
-      "relatedEmulatorIds": [],
-      "contentHash": "f6c25ef297e660e43cad407a88fae5c8523afa3477ac10a2452828c662e65562",
-      "translationPending": false
-    },
-    {
-      "id": "137152",
-      "title": "【其他】WideMelon v1.0.4",
-      "originalTitle": "[Consoles portables] WideMelon v1.0.4",
-      "category": "other",
-      "categoryLabel": "其他",
-      "kind": "emulator",
-      "publishedAt": "2026-09-20T09:30:42Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137152-consoles-portables-widemelon-v1-0-4/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/09/widemelon-scaled.png",
-      "officialUrl": "https://github.com/pruefsumme/widemelon",
-      "summary": "WideMelon是一款基于melonDS的任天堂DS模拟器，可在真正的全景（从4: 3到32: 9 ）中显示3D游戏，而无需拉伸2D界面、菜单、精灵、视频或触摸屏 . Windows、macOS和Linux上的免费开源（ GPL-3.0 ） ，它管理从1 ×到8 ×的渲染比例（全屏，整数缩放） ，将主屏幕与最近的游戏结合起来，保存状态和拖放，使用单独的melonDS配置运行并保存，并提供偏移底部屏幕和 智能手机上的可定制控件。",
-      "content": "WideMelon是一款基于melonDS的任天堂DS模拟器，可在真正的全景（从4: 3到32: 9 ）中显示3D游戏，而无需拉伸2D界面、菜单、精灵、视频或触摸屏\n. Windows、macOS和Linux上的免费开源（ GPL-3.0 ） ，它管理从1 ×到8 ×的渲染比例（全屏，整数缩放） ，将主屏幕与最近的游戏结合起来，保存状态和拖放，使用单独的melonDS配置运行并保存，并提供偏移底部屏幕和\n智能手机上的可定制控件。",
-      "originalContent": "WideMelon est un émulateur Nintendo DS basé sur melonDS qui affiche les jeux 3D en vrai panoramique (du 4:3 au 32:9) sans jamais étirer les interfaces 2D, les menus, les sprites, les vidéos ni l'écran tactile. Gratuit et open-source (GPL-3.0) sur Windows, macOS et Linux, il gère une échelle de rendu de 1× à 8× (plein écran, integer scaling), intègre un écran d'accueil avec jeux récents, save states et drag & drop, s'exécute avec une configuration et des sauvegardes séparées de melonDS, et offre la possibilité de déporter l'écran inférieur et ses commandes personnalisables sur un smartphone.",
-      "platforms": [
-        "pc"
-      ],
-      "relatedEmulatorIds": [],
-      "contentHash": "7eb15e0040f869eaa3ff4ddbe79ac2f21b7e9f2380a14016d1a3e2a4a70ae8c4",
-      "translationPending": false
-    },
-    {
-      "id": "137150",
-      "title": "【街机】Obentou v0.2.2",
-      "originalTitle": "[Multi-systemes] Obentou v0.2.2",
-      "category": "arcade",
-      "categoryLabel": "街机",
-      "kind": "emulator",
-      "publishedAt": "2026-09-20T09:05:30Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137150-multi-systemes-obentou-v0-2-2/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/01/Obentou.png",
-      "officialUrl": "https://github.com/yughias/Obentou",
-      "summary": "Obentou是一个用C编写的多系统仿真器，旨在将作者多年来开发的所有仿真器汇集在一个单一的程序中。 该项目是开源的，并根据GPL-3.0.许可证进行分发 当前支持的系统： •太空侵略者商场 • Pacman核心— Pacman, Ms. Pacman, Jr. Pacman和其他基于Pacman的街机地图 • CHIP-8 • Bytepusher -幻想机器，带1个操作码 • GAMATE • GBC — Game Boy/Game…",
-      "content": "Obentou是一个用C编写的多系统仿真器，旨在将作者多年来开发的所有仿真器汇集在一个单一的程序中。\n该项目是开源的，并根据GPL-3.0.许可证进行分发\n\n当前支持的系统：\n•太空侵略者商场\n• Pacman核心— Pacman, Ms. Pacman, Jr. Pacman和其他基于Pacman的街机地图\n• CHIP-8\n• Bytepusher -幻想机器，带1个操作码\n• GAMATE\n• GBC — Game Boy/Game Boy Color/Mega Duck\n• GBA - Game Boy Advance\n• NES —任天堂娱乐系统\n• PCE — PC-Engine\n• PV1000 -卡西欧PV-1000\n• TMS80 — TMS9918 + Z80系统（ SMS/游戏装备/SG-1000/SC-3000 ）\n• Coleco Vision —需要BIOS\n• WATARA — WATARA Super Vision\n• SPECCY — ZX Spectrum 48K\n• JACE — Jupiter Ace\n\n这些变化是：\n\n• Watara监督：增加了magnum墨盒（西行）支持；\n• Gameboy ：映射Mbc5隆隆声到机器人振动；\n• GBA ：固定LDMIA/STMIA回写，它修复了一些自制游戏；\n• Sgb ：如果游戏可以增强SGB并且没有GBC功能，则使用SGB颜色和SGB边框进行着色；\n• Gamate ：删除LCD控制寄存器中错误的“空白屏幕”位；",
-      "originalContent": "Obentou est un émulateur multi‑systèmes écrit en C, conçu pour regrouper en un seul programme tous les émulateurs développés par son auteur au fil des années.\nLe projet est open‑source et distribué sous licence GPL‑3.0.\n\nSystèmes actuellement supportés:\n- Space Invaders Arcade\n- Pacman core — Pacman, Ms. Pacman, Jr. Pacman et autres cartes d'arcade basées sur Pacman\n- CHIP-8\n- Bytepusher — machine fantasy à 1 opcode\n- GAMATE\n- GBC — Game Boy / Game Boy Color / Mega Duck\n- GBA - Game Boy Advance\n- NES — Nintendo Entertainment System\n- PCE — PC-Engine\n- PV1000 — Casio PV-1000\n- TMS80 — systèmes TMS9918 + Z80 (SMS / Game Gear / SG-1000 / SC-3000)\n- Coleco Vision — BIOS requis\n- WATARA — Watara Super Vision\n- SPECCY — ZX Spectrum 48K\n- JACE — Jupiter Ace\n\nLes changements sont:\n\n- Watara Supervision: added magnum cartridge (journey to the west) support;\n- Gameboy: mapped Mbc5 rumble to android vibration;\n- Gba: fixed LDMIA/STMIA writeback, it fixes some homebrew games;\n- Sgb: If a gameboy game can be SGB enhanced and has not GBC features, it is colorized with SGB - colors and SGB borders;\n- Gamate: removed wrong 'blank screen' bit in lcd control register;",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [],
-      "contentHash": "042be215f5743d8e22ec5091b01ad0c5b41763e58209f5091d379be7450e6670",
       "translationPending": false
     }
   ]
