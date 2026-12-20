@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T17:18:11.837713Z",
+  "generatedAt": "2026-12-20T05:36:58.729194Z",
   "retentionDays": 90,
   "source": {
     "name": "Emu-France",
@@ -8,6 +8,121 @@
     "feedUrl": "https://www.emu-france.com/flux/rss/"
   },
   "articles": [
+    {
+      "id": "android-release-azahar_rf-c6b535df8-rc",
+      "title": "【Android更新】Azahar RF c6b535df8-rc",
+      "originalTitle": "Azahar RF c6b535df8-rc Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-20T00:14:04Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/rfandango/azahar-rf/releases/tag/c6b535df8-rc",
+      "imageUrl": "asset://assets/emulators/azahar.png",
+      "officialUrl": "https://github.com/rfandango/azahar-rf",
+      "summary": "Azahar RF 发布 Android 新版本 c6b535df8-rc，发布日期为2026年12月20日。点击查看官方版本信息与更新说明。",
+      "content": "Azahar RF 已发布 Android 最新版本 c6b535df8-rc。\n\n发布日期：2026年12月20日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n变动 333d9c782\n\n输入间隔( R)\n• 新的运行前置设置(Off / 1帧/ 2帧):\n• Speculately 运行1–2帧,前方有快速三角洲-RAM回滚,一个平坦的检查站序列器,以及被压制的帧GPU跳过以剃去1–2帧的游戏-内部输入l - 关闭时零头顶。\n• 包括在Latency环境下进行场内快速切换,在重载下自动2f=1f反翼反翼后退,a `1f`/`2f` FPS 计数器上的徽章(精确计算显示的帧),以及 VBlank 锁定的音频同步,以便在回滚、直播模式开关和 节奏游戏。\n• 新的紧急模式设置(标准/低/超度):\n• 低:尽量减少帧缓冲和延迟模拟开始,直到需要下一个帧之前,明显地减少输入滞后而不牺牲帧间隔。\n• Ultra:在支持的Android设备(包括上下屏幕的双屏手持设备)上增加直接显示扫描功能,以进一步削减堆肥休闲,后退 优雅地在不支持的显示或驱动器上。\n\n内建的 Mods 和 Mod 修正\n• Theatrhythm Final Fantasy: Call (USA)——新高细节模型 mod:在战斗音乐舞台期间将所有4个派对角色都保留在现场骨瘦如柴的3D meshes上,而不是互换。 ping 闲置字符为64×64 pixelate sprite 冒牌货。\n• Dragon Quest VIII(60 & 120 FPS mods,EUR & USA):屏幕交叉时的固定定型切片软锁(#12).\n• Ocarina of Time 3D(60 & 120 FPS mods):固定的Ocarina歌曲识别失败和加速回放,横跨美国欧洲,KOR发行。\n• Majora的面具3D(60和120 FPS mods):\n• 固定的Ocarina歌曲学习(最后说明两次登记)和加速播放所有变种(USA/EUR Rev 1、Rev 0、项目恢复和KOR)。\n^ 游戏播放时固定门未打开,下屏HUD/menus运行过快,以及天盒/星动速度不匹配。\n\n性能 & Vulkan\n• RAM级Vulkan内存预算(4至6GB设备):自动对下RAM设备的Vulkan中转和堆积预算进行规模调整,以防止内存热中启动出舱事故 vy标题(如Super Mario 3D Land),8GB+设备不变(#10).\n• 主要加速Nintendogs + 猫和深度重标题:\n• 即使在分享深度和速温缓冲时,仍可跳过未见的右眼 3D 通过,而不打破速温效应。\n• 从反复出现的小深度检查(例如Nintendogs + Cats的宠物深度采集)中消除多毫秒GPU摊位。\n• Mario Kart 7(120 FPS)和分版标题的主要加速:\n• 将分割的纹理副本移到GPU上,并修正未使用的通道跳过,取消同步档,将GPU时间在Neo Bowser City等轨道上减半。\n• Persona Q2和类似标题的主要FMV速度:\n• 在ARM64设备(如Persona Q2 FMV)的视频回放过程中,消除重度CPU内存故障减速。\n• 更快地渲染和降低高空绘图:\n• 在全屏不透明背景覆盖屏幕时(如Dragon Quest XI),跳过未使用的纹理检查并避免不必要的色彩缓冲上传。\n· 无闪光灯,GPU成本较低:\n• 消除镜头旋转时的地形和阴影闪烁(如怪物猎人4 Ultimate),同时减少碎片遮蔽工作量。\n• 更快地提供MASA:\n• 启用管理事务协议时跳过冗余管理事务协议的解析和瓦片负载。\n• 更多的GPU加速格式转换:\n• 直接在GPU上处理额外的深度和颜色格式转换,而不是回落到缓慢的CPU回读。\n• 加快CPU调度和资产加载:\n· 优先使用循环高低的主动模拟CPU核心,并改进RomFS缓存,为小型冷读装入背景。\n\n16: 9 宽屏修补\n^ 平铺 2D UI & 对话框在16:9中的缝合:断裂挤压扁平-2D HUD的顶点以精确ho...",
+      "originalContent": "## Changes since 333d9c782\n\n### Input Latency & Run-Ahead\n- **New Run-Ahead setting (Off / 1 frame / 2 frames)**:\n  - Speculatively runs 1–2 frames ahead with fast delta-RAM rollback, a flat checkpoint serializer, and suppressed-frame GPU skipping to shave off 1–2 frames of game-internal input latency — with zero overhead when off.\n  - Includes an in-game quick toggle in Latency settings, automatic 2f→1f anti-flap backoff under heavy load, a `1f`/`2f` badge on the FPS counter (counting presented frames accurately), and VBlank-locked audio synchronization for clean, distortion-free sound across rollbacks, live mode switches, and rhythm games.\n- **New Latency Mode setting (Standard / Low / Ultra)**:\n  - **Low**: minimizes frame buffering and delays emulation start until just before the next frame is needed, noticeably reducing input lag without sacrificing frame pacing.\n  - **Ultra**: adds direct display scanout on supported Android devices (including dual-screen handhelds for both top and bottom screens) to cut compositor latency further, falling back gracefully on unsupported displays or drivers.\n\n### Built-in Mods & Mod Fixes\n- **Theatrhythm Final Fantasy: Curtain Call (USA) — new High detail models mod**: keeps all 4 party characters on live bone-skinned 3D meshes during Battle Music Stages instead of swapping idle characters to 64×64 pixelated sprite impostors.\n- **Dragon Quest VIII (60 & 120 FPS mods, EUR & USA)**: fixed deterministic cutscene softlocks during screen crossfades (#12).\n- **Ocarina of Time 3D (60 & 120 FPS mods)**: fixed Ocarina song recognition failing and sped-up playback across EUR, USA, and KOR releases.\n- **Majora's Mask 3D (60 & 120 FPS mods)**:\n  - Fixed Ocarina song learning (final note registering twice) and sped-up playback across all variants (USA/EUR Rev 1, Rev 0, Project Restoration, and KOR).\n  - Fixed doors failing to open during gameplay, bottom-screen HUD/menus running too fast, and skybox/star animation speed mismatches.\n\n### Performance & Vulkan\n- **RAM-tiered Vulkan memory budget (4–6 GB devices)**: automatically scales Vulkan staging and heap budgets on lower-RAM devices to prevent startup out-of-memory crashes in memory-heavy titles (such as **Super Mario 3D Land**), with no change on 8 GB+ devices (#10).\n- **Major speedup in Nintendogs + Cats and depth-heavy titles**:\n  - Skips unseen right-eye 3D passes even when depth and stencil buffers are shared, without breaking stencil effects.\n  - Eliminates multi-millisecond GPU stalls from recurring small depth checks (such as petting depth picking in **Nintendogs + Cats**).\n- **Major speedup in Mario Kart 7 (120 FPS) and split-copy titles**:\n  - Moves split texture copies onto the GPU and fixes unused-pass skipping, eliminating sync stalls and cutting GPU time in half on tracks like Neo Bowser City.\n- **Major FMV speedup in Persona Q2 and similar titles**:\n  - Eliminates heavy CPU memory-fault slowdowns during video playback on ARM64 devices (such as **Persona Q2** FMVs).\n- **Faster rendering & lower draw overhead**:\n  - Skips unused texture lookups and avoids unnecessary color buffer uploads when full-screen opaque backdrops overwrite the screen (such as **Dragon Quest XI**).\n- **Flicker-free lighting with lower GPU cost**:\n  - Eliminates terrain and shadow flickering during camera rotation (such as **Monster Hunter 4 Ultimate**) while reducing fragment shader workload.\n- **Faster MSAA rendering**:\n  - Skips redundant MSAA resolves and tile loads when MSAA is enabled.\n- **More GPU-accelerated format conversions**:\n  - Handles additional depth and color format conversions directly on the GPU instead of falling back to slow CPU readbacks.\n- **Faster CPU scheduling & asset loading**:\n  - Prioritizes active emulated CPU cores with lower loop overhead, and improves RomFS caching with background loading for small cold reads.\n\n### 16:9 Widescreen Fixes\n- **Tiled 2D UI & dialogue box seams in 16:9**: snaps squeezed flat-2D HUD vertices to exact ho…",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "azahar_rf"
+      ],
+      "contentHash": "b586d6b41343912e9576216cec58b3a63d0c4a0ada4573c20c0223c7fbc8477f",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-armsx3-1-9-5",
+      "title": "【Android更新】ARMSX3 1.9.5",
+      "originalTitle": "ARMSX3 1.9.5 Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-19T23:34:28Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/ARMSX2/ARMSX3/releases/tag/1.9.5",
+      "imageUrl": "asset://assets/emulators/armsx3.png",
+      "officialUrl": "https://github.com/ARMSX2/ARMSX3",
+      "summary": "ARMSX3 发布 Android 新版本 1.9.5，发布日期为2026年12月19日。点击查看官方版本信息与更新说明。",
+      "content": "ARMSX3 已发布 Android 最新版本 1.9.5。\n\n发布日期：2026年12月19日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nARMSX3 1.9.5\n\n\n\n有什么新情况:\n\n\n\nLSFG 4 帧生成( 也在下一部中) ARMSX2 夜间/稳定)\n\n\n\n无损放大器的最新模型在这里。 导入 Lossless.dll 无损缩放 3.3 在框架生成中选择 LSFG 4。 它跟随大相机移动得更好, 干净地重建移动物体发现的东西, 少幽灵和光环。 比LSFG重一点 3.1 在x2时,每个额外框架的费用减少x3和x4。 在AYN Odin 3上 它运行在大约 2.6 ms是一个带有性能阴影的框。\n\n\n\n源于游戏本身的画面。 帧生成器现在在游戏的解析度工作, 即使使用 RetroArch 遮蔽器,FSR或SGSR打开。 它们在每一帧上都运行着一代又一代,所以CRT扫描线和面具通过快速的相机转弯保持锋利稳定。\n\n\n\n\n\nARMSX2 特鲁尼普建在\n\nARMSX2 特鲁尼普现在来了 ARMSX3 并且是支持的Adreno GPUs上默认的 GPU 驱动程序。 支持的意思是Adreno 6xx和7xx,从Snapdragon 845到8 Gen 3,加上使用它们的4,6和7系列芯片,以及Adreno 810,812,825,829,830,831,840,8 45和850(Snapdragon 7s Gen 3,6 Gen 5,8 Elite,8 Elite Gen 5,8 Elite Gen 6等). 它取代了Qualcomm在那里的系统驱动程序,在较重的游戏中,它容易耗尽内存。\n\n\n\n从第一次发布开始就已经准备好了,没有任何内容可以下载。 如果你在系统驱动器上或更老 ARMSX2 特鲁尼普,你被移动过一次。 你选的车手保持原样 在支持的GPU上,系统驱动程序会离开驱动列表。\n\n\n\n其他GPU不变。 阿德雷诺GPUs 那个 ARMSX2 Turnip不支持保留系统驱动程序。 马里装置没有受到影响,马里SX2留在支持它的装置上。 这是纯粹的阿德雷诺改变。\n\n\n\n和他们自己的车手玩游戏就是这么说的 当游戏设定为不同于您全球驱动器时, 通知会显示游戏何时开始。 驱动程序设置有一个按钮可以让每场游戏回到全球驱动程序上。\n\n设置\n\n核心设置现在生活在一个地方:所有核心设置。\n\n\n\n\n\n\n\n\n\n\n\n<img宽=\"1920\"高=...",
+      "originalContent": "# ARMSX3 1.9.5\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/9824b70b-7d9c-4b53-8707-fda38d59e4bf\" />\r\n\r\n**What's new:**\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a695dc50-bc50-4aa7-90fe-bdab2263ad57\" />\r\n\r\n## LSFG 4 frame generation (also in the next ARMSX2 nightly/stable)\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/9cb3523d-ecae-4b45-91f1-b3e10e4a094a\" />\r\n\r\n**Lossless Scaling's newest model is here.** Import Lossless.dll from Lossless Scaling 3.3 or later and pick LSFG 4 under Frame Generation. It follows big camera moves better and cleanly rebuilds what moving objects uncover, with less ghosting and fewer halos. It's a little heavier than LSFG 3.1 at x2, and each extra frame at x3 and x4 costs less. On an AYN Odin 3 it runs at about 2.6 ms a frame with Performance shaders on.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/10ee3225-b706-46c7-87ce-e24fa888a68b\" />\r\n\r\n**Generated from the game's own picture.** Frame generation now works at the game's resolution, even with RetroArch shaders, FSR or SGSR on. Those run after generation on every frame, so CRT scanlines and masks stay sharp and steady through fast camera turns.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1796c139-1558-4586-9688-3575fe3d6669\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a8c8aeac-ee39-4753-9124-6881d633e45c\" />\r\n\r\n## ARMSX2 Turnip is built in\r\n\r\n**ARMSX2 Turnip now comes with ARMSX3 and is the default GPU driver on supported Adreno GPUs.** Supported means Adreno 6xx and 7xx, from the Snapdragon 845 through the 8 Gen 3, plus the 4, 6 and 7 series chips that use them, and the Adreno 810, 812, 825, 829, 830, 831, 840, 845 and 850 (Snapdragon 7s Gen 3, 6 Gen 5, 8 Elite, 8 Elite Gen 5, 8 Elite Gen 6 and more). It replaces Qualcomm's system driver there, which is prone to running out of memory in heavier games.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/db493ae8-e670-4951-9c2c-88631b96548d\" />\r\n\r\n**It's ready from the first launch**, with nothing to download. If you were on the system driver or an older ARMSX2 Turnip, you're moved over once. A driver you picked yourself stays as it is. On supported GPUs the system driver leaves the driver list.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/99c47905-0bfd-4c7c-8edd-ac400726850a\" />\r\n\r\n**Other GPUs are unchanged.** Adreno GPUs that ARMSX2 Turnip doesn't support keep the system driver. Mali devices aren't affected, and MaliSX2 stays on the devices that support it. This is purely an Adreno change.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/44aafb47-9c19-4574-b778-c323afaee731\" />\r\n\r\n**Games with their own driver say so.** When a game is set to a different driver than your global one, a notice shows when it starts. Driver settings have a button to put every game back on the global driver.\r\n\r\n## Settings\r\n\r\n**Core settings now live in one place:** All Core Settings.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ce048f7e-5fa9-4701-a790-523610a82cb9\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0870b7c1-eb50-4845-9f00-d76f28722c74\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/d7bc6641-c425-4e2c-9fb3-c5b5fbad84fd\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/d10eae27-c3c6-417e-8a7f-c15b4dbebab5\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/53044b80-fc5e-488b-8faf-0d3632acda33\" />\r\n\r\n<img width=\"1920\" height=\"…",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "armsx3"
+      ],
+      "contentHash": "35ade6064860d8215a7b7dc4f98a44152c01737356b3cd3e4157cf3f7f2b5cdd",
+      "translationPending": false
+    },
+    {
+      "id": "146458",
+      "title": "【其他】Traf: nouveaux patchs",
+      "originalTitle": "[Traduction] Traf: nouveaux patchs",
+      "category": "other",
+      "categoryLabel": "其他",
+      "kind": "emulator",
+      "publishedAt": "2026-12-19T22:54:24Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146458-traduction-traf-nouveaux-patchs/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2016/03/traf.jpg",
+      "officialUrl": "http://traf.romhack.fr/",
+      "summary": "我们的TRAF合作伙伴网站(以及我们的镜像)有新的补丁,",
+      "content": "我们的TRAF合作伙伴网站(以及我们的镜像)有新的补丁,",
+      "originalContent": "De nouveaux patchs sont disponibles sur le site de nos partenaire de chez la TRAF (et sur notre miroir), de quoi s'occuper de nombreuses heures :)",
+      "platforms": [],
+      "relatedEmulatorIds": [],
+      "contentHash": "83707c9e9b67e4ca9cd3573e9b16b6de3f392f4e3f305a0cd9202cb4a037ef8f",
+      "translationPending": false
+    },
+    {
+      "id": "146456",
+      "title": "【家用机】DolphinXR v0.6.5",
+      "originalTitle": "[Consoles de salon] DolphinXR v0.6.5",
+      "category": "home_console",
+      "categoryLabel": "家用机",
+      "kind": "emulator",
+      "publishedAt": "2026-12-19T22:11:35Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146456-consoles-de-salon-dolphinxr-v0-6-5/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/04/dolphinXR.png",
+      "officialUrl": "https://github.com/iChris4/dolphinXR",
+      "summary": "Dolphin 是用于在Windows,Linux,macOS和最近的Android设备上运行GameCube和Wii游戏的模拟器。 它以GNU GPLv2+许可证发行。 此叉增加了 OpenXR 支持,以便允许在兼容的 Windows 版本上虚拟现实。",
+      "content": "Dolphin 是用于在Windows,Linux,macOS和最近的Android设备上运行GameCube和Wii游戏的模拟器。 它以GNU GPLv2+许可证发行。\n此叉增加了 OpenXR 支持,以便允许在兼容的 Windows 版本上虚拟现实。 [Shower copes] DolphinXR. v0.3\n\n海豚XR是一个VR版本的 Dolphin,基于DolphinVR基础,但完全重新设计,以提供现代,灵活和可定制的OpenXR体验。\n这个项目诞生于对以下极限的挫折: Dolphin 原版 VR:由于渲染问题,许多游戏仍然无法玩,\"伪装代码\"只解决了部分缺陷,一些标题如Metro id Prime 3提供了非常退化的VR体验(断开扫描仪,性能薄弱,卡片无法使用......).\n\n这个新版本带来了一个更强健的方法:视觉设置和实时可调整的阴影,在少数 mi 中创建定制的每个游戏的 VR 配置 以及旨在让社区在VR中播放更多标题的架构。\n\n要点 :\n• 直接X 11和Vulkan\n• 全面监测\n• 支持VR控制器\n• 扩展 VR 设置,支持创建和使用特定游戏的 VR 配置\n• 带有数个覆盖选项的Shader Hunter:跳过、全屏、虚拟屏幕、头锁、每仪表单位和旗帜\n• 关于“元素狩猎”的初步工作\n• 自定义 VR 快捷键\n• 与Triforce游戏兼容\n• 重新读取opcode的支持,将游戏播放器30/60赫兹转换为90赫兹\n\n变动情况如下:\n\n• 问题报告(PC):工具 > 问题报告打破游戏,用针头保存框架,说明什么是错的,一个保存,你的设置和画什么,所以可以看到一个问题aga 进入并固定。 也可以录制发行前的第二部。\n• Wii指针:光标在大多数指针游戏中会降落在您喜欢的地方,在电视机上或下方有感应棒,当您向后倾斜或喜欢在l顶部时,则不再消失。 阿尔格屏幕。\n• 游戏简介:索尼奇冒险2:战斗,超级马里奥阳光和索尼奇英雄清理 ; 星球大战Rogue第二中队的新或重制简介:Rogue Leader, Beyond Good & Evil, Luigi's Mansion, Wario World, Wii Sports, 居民邪恶代码:Veronica X, ATV Quad Pow er Racing 2和N64在Wii64的比赛。\n• 清除 VR 启动:当 VR 无法启动时, Dolphin 说为什么和运行游戏平面 而不是显示黑色屏幕。",
+      "originalContent": "Dolphin est un émulateur permettant de faire tourner des jeux GameCube et Wii sous Windows, Linux, macOS et sur les appareils Android récents. Il est distribué sous licence GNU GPLv2+.\nCe fork ajoute la prise en charge OpenXR afin de permettre la réalité virtuelle sur les versions Windows compatibles.[Consoles de salon] DolphinXR v0.3\n\nDolphinXR est une version VR de Dolphin, construite sur la base de DolphinVR mais entièrement repensée pour offrir une expérience OpenXR moderne, flexible et personnalisable.\nLe projet est né d’une frustration face aux limites du Dolphin VR original: de nombreux jeux restaient injouables à cause de problèmes de rendu, les « codes de masquage » ne résolvaient qu’une partie des défauts, et certains titres comme Metroid Prime 3 offraient une expérience VR très dégradée (scanner cassé, performances faibles, carte inutilisable…).\n\nCette nouvelle version apporte une approche beaucoup plus robuste: réglages visuels et shaders ajustables en temps réel, création de profils VR personnalisés par jeu en quelques minutes, et une architecture pensée pour permettre à la communauté de rendre encore plus de titres jouables en VR.\n\nPoints forts :\n- Rendu DirectX 11 et Vulkan\n- Suivi complet 6DoF\n- Prise en charge des manettes VR\n- Paramètres VR étendus, avec support pour créer et utiliser des profils VR personnalisés par jeu\n- Shader Hunter avec plusieurs options d’override: Skip, Fullscreen, Virtual Screen, Headlock, Units per Meter et Flag\n- Premiers travaux sur Elements Hunting\n- Raccourcis VR personnalisables\n- Compatibilité avec les jeux Triforce\n- Support de relecture d’opcodes pour convertir du gameplay 30/60 Hz en 90 Hz\n\nLes changements sont les suivants:\n\n- Issue Report (PC): Tools > Issue Report pauses the game and saves the frame with pins on what is wrong, a savestate, your settings and what was drawn, so an issue can be seen again and fixed. It can also record the seconds before the issue.\n- Wii pointer: the cursor lands where you aim in most pointer games, with the sensor bar above or below the TV, and no longer disappears when you lean back or aim at the top of a large screen.\n- Game profiles: Sonic Adventure 2: Battle, Super Mario Sunshine and Sonic Heroes cleaned up; new or reworked profiles for Star Wars Rogue Squadron II: Rogue Leader, Beyond Good & Evil, Luigi's Mansion, Wario World, Wii Sports, Resident Evil Code: Veronica X, ATV Quad Power Racing 2 and N64 games in Wii64.\n- Clearer VR start: when VR cannot start, Dolphin says why and runs the game flat instead of showing a black screen.",
+      "platforms": [
+        "android",
+        "pc"
+      ],
+      "relatedEmulatorIds": [
+        "dolphin"
+      ],
+      "contentHash": "d5a0496102a690783f15a865eebc27a6a263ca381151ea4092c811259cdcebce",
+      "translationPending": false
+    },
+    {
+      "id": "146454",
+      "title": "【街机】ArcadeDuck v1.0.0 + 1.0.1 DEV",
+      "originalTitle": "[Arcade] ArcadeDuck v1.0.0 + 1.0.1 DEV",
+      "category": "arcade",
+      "categoryLabel": "街机",
+      "kind": "emulator",
+      "publishedAt": "2026-12-19T21:54:02Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146454-arcade-arcadeduck-v1-0-0-1-0-1-dev/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/10/arcadeduck-ingame.jpg",
+      "officialUrl": "https://stilljc.github.io/ArcadeDuck-Site/",
+      "summary": "ArcadeDuck是一个基于PlayStation 1架构的开源仿真器,专门使用街机系统,由StillJC从代码中开发。 DuckStation。。。 它支持PS1衍生的街机硬件,包括Namco System 10/11/12,Taito G-Net,Konami GV/GQ/System 573和索尼ZN-1/ZN-2卡及其外围 花生专用(JVS,田径球,金钱球员). 想到街机,它直接管理 ROM 档案格式 MAME,命令行启动和X…",
+      "content": "ArcadeDuck是一个基于PlayStation 1架构的开源仿真器,专门使用街机系统,由StillJC从代码中开发。 DuckStation。。。 它支持PS1衍生的街机硬件,包括Namco System 10/11/12,Taito G-Net,Konami GV/GQ/System 573和索尼ZN-1/ZN-2卡及其外围 花生专用(JVS,田径球,金钱球员). 想到街机,它直接管理 ROM 档案格式 MAME,命令行启动和XML欺骗代码。\n\n与 DuckStation,这似乎模仿了商业PlayStation,ArcadeDuck整合了街机终端的具体内容:专用BIOS,ROM和HDC存储图像,命令特指 游戏,金钱管理,服务按钮,田径球和光学手枪。 它还为每款游戏提供了具体的控制和配置配置配置。\n\n变化是(稳定/不变):\n\n新建硬件支持\n• Konami System 573,包括DDR、GuitarFreaks、DrumMania、Dance Maniax、Martial Beat和数字其他街机标题。\n• Konami Twinkle,包括batmania IIDX。\n• 内阁专用控制、外围、照明、显示和支持的内阁链接功能。\n\nLinux 支持\n^ 原生Linux x64支持,有AppImage和Flatpak分布。\n• 通过evdev支持多只鼠标和轻炮。\n• 专用Windows和Linux构建文档。\n\n音频和输入\n• WASAPI独家在Windows上的音频输出。\n• 改进低频率音频缓冲和输入投票。\n• 物理转盘控制器的编码模式。\n• 改进街机模拟和数字输入配置。\n• 固定游戏专用音频、控制和时间。\n\n办公室特征\n• Punch Mania和Fight Mania内阁的上层和下层指标。\n• Punch Mania LED矩阵模拟。\n• 火炮Mania硬件和轻炮支援。\n^ PlayStation内存卡支持兼容的System 573游戏。\n· 为兼容标题提供更多的公司链接支持。\n\nROM 管理和用户界面\n· ROM 管理 DAT 输出与合并,分割,非合并布局。\n• 可选游戏列表树视图。\n• 更新拱廊数据库、兼容性信息和固件诊断。\n\n新特性\n• 增加全非金属DAT导出,包括每个ROM集中所需的所有BIOS和设备固件。\n• 增加支持直接从全非监控ROM装入BIOS和装置固件。\n• 添加默认版本选择,向用户发送选择首选克隆或区域版本,而不是自动启动母游戏。\n• 加上Off, 90°, 270°旋转选项, 仅影响垂直游戏的本地 TATE 支持。\n• 为数据库定义的方向添加每局屏幕旋转覆盖。\n\n修复和改进\n• 更正超级足球锦标赛和Prime Goal EX的控制标签。\n• 固定Linux软件包版本验证。\n• 采用语义化版本,取代以前的R/D发布编号系统。\n\n如果发射时遇到错误,可以在此下载一组必要的库和运行时间。",
+      "originalContent": "ArcadeDuck est un émulateur open source spécialisé dans les systèmes d'arcade basés sur l'architecture de la PlayStation 1, développé par StillJC à partir du code de DuckStation. Il prend en charge le matériel d'arcade dérivé de la PS1 — notamment les cartes Namco System 10/11/12, Taito G-Net, Konami GV/GQ/System 573 et Sony ZN-1/ZN-2 — ainsi que leurs périphériques dédiés (JVS, trackballs, monnayeurs). Pensé pour l'arcade, il gère directement les archives ROMs au format MAME, le lancement par ligne de commande et les codes de triche XML.\n\nContrairement à DuckStation, qui vise l'émulation de la PlayStation commerciale, ArcadeDuck intègre les spécificités des bornes d'arcade: BIOS dédiés, ROM et images de stockage CHD, commandes spécifiques aux jeux, gestion des monnayeurs, boutons de service, trackballs et pistolets optiques. Il propose également des profils de commandes et de configuration propres à chaque jeu.\n\nLes changements sont (stable/dev):\n\nNew Hardware Support\n- Konami System 573, including DDR, GuitarFreaks, DrumMania, Dance Maniax, Martial Beat, and numerous other arcade titles.\n- Konami Twinkle, including beatmania IIDX.\n- Cabinet-specific controls, peripherals, lighting, displays, and supported cabinet-link functionality.\n\nLinux Support\n- Native Linux x64 support, with AppImage and Flatpak distributions.\n- Multiple Mouse & Light gun support through evdev.\n- Dedicated Windows and Linux build documentation.\n\nAudio and Input\n- WASAPI Exclusive audio output on Windows.\n- Improved low-latency audio buffering and input polling.\n- Encoder mode for physical turntable controllers.\n- Improved arcade analog and digital input configuration.\n- Game-specific audio, control, and timing fixes.\n\nCabinet Features\n- Punch Mania and Fighting Mania cabinet overlays and pad indicators.\n- Punch Mania LED matrix emulation.\n- Gun Mania hardware and light gun support.\n- PlayStation memory card support for compatible System 573 games.\n- Additional cabinet-link support for compatible titles.\n\nROM Management and User Interface\n- ROM management DAT export with merged, split, and non-merged layouts.\n- Optional game list tree view.\n- Updated arcade database, compatibility information, and firmware diagnostics.\n\nNew Features\n- Added Full Non-Merged DAT export, including all required BIOS and device firmware in each individual ROM set.\n- Added support for loading BIOS and device firmware directly from Full Non-Merged ROM sets.\n- Added default version selection, allowing users to select a preferred clone or regional version instead of automatically launching the parent game.\n- Added native TATE support with Off, 90°, and 270° rotation options affecting only vertical games.\n- Added per-game screen rotation overrides for database-defined orientations.\n\nFixes and Improvements\n- Corrected control labels for Super Football Champ and Prime Goal EX.\n- Fixed Linux package version verification.\n- Adopted semantic versioning, replacing the previous R/D release numbering system.\n\nSi vous rencontrez des erreurs au lancement, un pack de bibliothèques et runtimes nécessaires est téléchargeable ici.",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [],
+      "contentHash": "1a11eb41d8bc15ba7dd94b2c0f6f882e3f0df167b9ef3160228884e0cff4593f",
+      "translationPending": false
+    },
     {
       "id": "android-release-fbneo_core-latest",
       "title": "【Android更新】FinalBurn Neo (RetroArch 核心) latest",
@@ -872,54 +987,6 @@
         "armsx2"
       ],
       "contentHash": "e7eb8c4ebf9d4f42354d7754c88fbdc00c3a379e1e540e1a52b2819ff4f86aff",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-armsx3-1-9-4",
-      "title": "【Android更新】ARMSX3 1.9.4",
-      "originalTitle": "ARMSX3 1.9.4 Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-18T02:58:38Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/ARMSX2/ARMSX3/releases/tag/1.9.4",
-      "imageUrl": "asset://assets/emulators/armsx3.png",
-      "officialUrl": "https://github.com/ARMSX2/ARMSX3",
-      "summary": "ARMSX3 发布 Android 新版本 1.9.4，发布日期为2026年12月18日。点击查看官方版本信息与更新说明。",
-      "content": "ARMSX3 已发布 Android 最新版本 1.9.4。\n\n发布日期：2026年12月18日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nARMSX3 1.9.4\n\n\n\n有什么新情况:\n\n电视模式\n\n你电视上的应用软件 在 HDMI 或 USB- C 上连接电视或监视器 ARMSX3 在那里打开:库,设置,XMB和你的游戏,以1080p和电视的最佳刷新率。 插入中场比赛,比赛随其他一切进行。 手持设备显示 \"ARMSX3 在你的电视上,通过每个按钮 顺着,所以你的控制器在大屏幕上播放 随便哪个Android选取。 插头和 ARMSX3 回到手持设备。\n\n\n\n\n\n\n\nPS按钮在一款游戏,电视和手持设备中打开快菜单,只要它不受自己热键的约束。\n\n默认的 电视模式在Sets,App,正上方为第二屏幕(并旁边为XMB设置)都有自己的开关。 关闭它来镜像手持设备 或者用电视上的二屏面板代替。\n\n\n\n\n\n钟下(AYN和Retroid手持设备)\n\n\n\nARMSX3 现在在AYN和Retroid手持设备的应用软件中 提供下钟点, 这样你的手持设备就可以在电视上通过长时间的会话保持冷静, 否则Android会把电视切换 ff 一旦手持设备在更重的游戏中变得过热。 默认为手持设备使用而关闭,默认为Auto使用电视时关闭。\n\n\n\n\n\n\n\noff, Light, Media, Stronger 或 Auto,分别设置为手持屏幕和电视模式。 在电视上它从汽车开始。\n\n\n\n自动观察热量和相框率一起移动一步。 在电视上,它把保持凉爽第一,向前看热量的趋势,提前冷却,让GPU通过多忙来自己步出。 在手持设备上,它把帧率放在首位。 每个游戏的电视关卡都被记住了,所以下一场会话就从最后一场会场落地开始。 每关自动移动一个小通知名,您可以关闭通知。\n\n\n\n\n\n在没有固件的时钟服务的设备上,暂停菜单将其抛出,\"下钟\"一页解释了原因。\n\n在AYN Odin 3上通过全NHL游戏机进行测试,外加电视加班,持有55到56度,没有电视中断。\n\n\n\n模拟器\n\n与上游相会 RPCS3 as of Dec…",
-      "originalContent": "# ARMSX3 1.9.4\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/9ff97e82-1c07-42c5-9342-c1bebaba4c48\" />\r\n\r\n**What's new:**\r\n\r\n## TV mode\r\n\r\n**The whole app on your TV.** Connect a TV or monitor over HDMI or USB-C and ARMSX3 opens there: the library, the settings, the XMB and your game, at 1080p and the TV's best refresh rate. Plug in mid-game and the game moves over with everything else. The handheld shows \"ARMSX3 is on your TV\" and passes every button press along, so your controllers play on the big screen whichever one Android picks. Unplug and ARMSX3 comes back to the handheld.\r\n\r\n<img width=\"3256\" height=\"2160\" alt=\"image\" src=\"https://github.com/user-attachments/assets/c2f0d801-247b-4c25-aacb-a0454fe0cc1e\" />\r\n\r\n<img width=\"3465\" height=\"2160\" alt=\"image\" src=\"https://github.com/user-attachments/assets/7f133093-8f2a-4d54-b6fa-c8ccce8732da\" />\r\n\r\n<img width=\"3447\" height=\"2160\" alt=\"image\" src=\"https://github.com/user-attachments/assets/617ad222-60cc-41dc-98df-33bf01826de5\" />\r\n\r\n**The PS button opens the quick menu** in a game, on the TV and on the handheld, as long as it isn't bound to a hotkey of its own. \r\n\r\n**On by default.** TV mode has its own switch in Settings, App, right above Second screen (and next to it in XMB Settings). Turn it off to mirror the handheld or use the second-screen panel on your TV instead.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ee865fdc-6387-4c4a-adf6-0cfa919eaa54\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b1c9195b-8817-44cc-acae-f77f0600e847\" />\r\n\r\n## Underclocking (AYN and Retroid handhelds)\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/66abe60f-a16f-4864-a01b-4dfa9e061e18\" />\r\n\r\nARMSX3 now offers underclocking right in the app for AYN and Retroid handhelds, so your handheld can stay cool through long sessions on a TV, where Android would otherwise switch the TV off once the handheld gets too hot in heavier games. It's off by default for handheld use, and on Auto by default when using a TV.  \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/69e13148-36c5-41ea-bdaf-f2b0e9dc318b\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/25fbe23e-fbcb-4429-8e52-caca2ba98275\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/3441ec84-c0dd-409e-8ebf-11a49556ae39\" />\r\n\r\n**Off, Light, Medium, Strong or Auto**, set separately for the handheld screen and for TV mode. On the TV it starts on Auto.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/848c9702-3091-4f3d-9167-7a0d23bd1bc7\" />\r\n\r\n**Auto** watches the heat and the frame rate together and moves a step at a time. On a TV it puts staying cool first, looks ahead on the heat's trend and cools early, giving the GPU its own steps by how busy it is. On the handheld it puts the frame rate first. Each game's TV level is remembered, so the next session starts right where the last one settled. A small notice names each level Auto moves to, you can turn the notices off.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/04de528a-f8d4-4bc1-bcad-88f554aa0799\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e25e6ff1-a7cc-419c-9cad-5c99ab1799a0\" />\r\n\r\nOn devices without the firmware's clock service the pause menu leaves it out, and the Underclocking page explains why.\r\n\r\n**Tested on an AYN Odin 3** through a full NHL game plus overtime on a TV, holding 55 to 56 degrees with no TV disconnection.\r\n\r\n<img width=\"3175\" height=\"2160\" alt=\"image\" src=\"https://github.com/user-attachments/assets/37c04ba6-b684-47ba-9731-28979faf6ec3\" />\r\n\r\n## Emulator\r\n\r\n**Caught up with upstream RPCS3** as of Dec…",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "armsx3"
-      ],
-      "contentHash": "9f612d63c2d3a3509f9f78bb596064abb6b137dcc7b70774cb82b59fb349c14a",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-azahar_rf-9fa3232b1-rc",
-      "title": "【Android更新】Azahar RF 9fa3232b1-rc",
-      "originalTitle": "Azahar RF 9fa3232b1-rc Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-17T18:12:14Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/rfandango/azahar-rf/releases/tag/9fa3232b1-rc",
-      "imageUrl": "asset://assets/emulators/azahar.png",
-      "officialUrl": "https://github.com/rfandango/azahar-rf",
-      "summary": "Azahar RF 发布 Android 新版本 9fa3232b1-rc，发布日期为2026年12月17日。点击查看官方版本信息与更新说明。",
-      "content": "Azahar RF 已发布 Android 最新版本 9fa3232b1-rc。\n\n发布日期：2026年12月17日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n变动 333d9c782\n\n输入延迟\n· 新的紧急模式设置(标准/低/超度):\n• 低:尽量减少帧缓冲和延迟模拟开始,直到需要下一个帧之前,明显地减少输入滞后而不牺牲帧间隔。\n• Ultra:在支持的Android设备(包括上下屏幕的双屏手持设备)上增加直接显示扫描功能,以进一步削减堆肥休闲,后退 优雅地在不支持的显示或驱动器上。\n\n性能 & Vulkan\n• 主要加速Nintendogs + 猫和深度重标题:\n• 即使在分享深度和速温缓冲时,仍可跳过未见的右眼3D通过,而不打破速温效应。\n• 从反复出现的小深度检查(例如Nintendogs + Cats的宠物深度采集)中消除多毫秒GPU摊位。\n• Mario Kart 7(120 FPS)和分版标题的主要加速:\n• 将分割的纹理副本移到GPU上,并修正未使用的通道跳过,取消同步档,在Neo Bowser City等轨道上将GPU时间减半。\n• Persona Q2和类似标题的主要FMV加速:\n• 在ARM64设备(如Persona Q2 FMV)的视频回放过程中,消除严重的CPU内存故障减速。\n• 更快地渲染和降低高空绘图:\n^ 在全屏不透明背景覆盖屏幕时(如Dragon Quest XI),跳过未使用的纹理检查并避免不必要的色彩缓冲上传。\n· 无闪光灯,GPU成本较低:\n• 消除镜头旋转时的地形和阴影闪烁(如怪物猎人4 Ultimate),同时减少碎片遮蔽工作量。\n• 更快地提供MASA:\n• 启用管理事务协议时跳过冗余管理事务协议的解析和瓦片负载。\n• 更多的GPU加速格式转换:\n• 直接在GPU上处理额外的深度和颜色格式转换,而不是回落到缓慢的CPU回读。\n• 加快CPU调度和资产加载:\n· 优先使用循环高低的主动模拟CPU核心,并改进RomFS缓存,为小型冷读装入背景。\n\n16: 9 宽屏修补\n• Persona Q2 模糊背景:固定模糊的背景层在16:9中脱离对齐或闪烁。\n• 火徽:觉醒开花:16:9固定开花过滤文物。\n^ 全屏暗/虚覆盖:固定16:9暗淡覆盖留下未发现的侧条(如拉基图落地在马里奥卡特7).\n• 一致的3D网格缩放:消除顶点闪烁和16:9的3D网格上爆炸(如马里奥高尔夫的Toad:World Tour)而不影响2D HUD元素。\n\n塞尔达三维模具(60和120 FPS)\n• Time 3D的Ocarina——固定的Ocarina演奏:固定的歌曲识别失败和加速的Ocarina在全美国EUR的60和120FPS Mods播放,KOR发行。\n• Majora的Mask 3D——固定Ocarina的歌曲学习和播放:将记录两次和失败的歌曲学习的最后音符固定下来,以及加快Ocarina的播放,横跨所有varia nts(美国/欧元Rev1,Rev0,项目恢复,和KOR)。\n• Majora的面具3D——固定门,底屏,和天空动画:固定门在游戏播放时未能打开,底屏HUD/menus运行太快,以及天盒/星Animatio n 速度不匹配。\n\n保存状态, 保存涡轮( T)\n• 流经保存状态的写法(感谢@illuspas, PR #5):流经保存状态压缩成小块,而不是缓冲RAM中的全部状态,防止外出杀死 o n 低存储器设备同时保持与现有保存状态完全兼容。\n^ Save-file wip fix (thanks @Kyss007, PR #4):由于不必要的文件调整大小错误,在Luigi's Mansion中造成固定的保存-slot擦拭。\n• 涡轮增速(谢谢@bkp23,PR #1):固定涡轮增速在涡轮增速100%时被vsync封顶。\n\nAndroid UI 稳定性( S)\n• ROM 图书馆的复制:复制 g...",
-      "originalContent": "## Changes since 333d9c782\r\n\r\n### Input Latency\r\n- **New Latency Mode setting (Standard / Low / Ultra)**:\r\n  - **Low**: minimizes frame buffering and delays emulation start until just before the next frame is needed, noticeably reducing input lag without sacrificing frame pacing.\r\n  - **Ultra**: adds direct display scanout on supported Android devices (including dual-screen handhelds for both top and bottom screens) to cut compositor latency further, falling back gracefully on unsupported displays or drivers.\r\n\r\n### Performance & Vulkan\r\n- **Major speedup in Nintendogs + Cats and depth-heavy titles**:\r\n  - Skips unseen right-eye 3D passes even when depth and stencil buffers are shared, without breaking stencil effects.\r\n  - Eliminates multi-millisecond GPU stalls from recurring small depth checks (such as petting depth picking in **Nintendogs + Cats**).\r\n- **Major speedup in Mario Kart 7 (120 FPS) and split-copy titles**:\r\n  - Moves split texture copies onto the GPU and fixes unused-pass skipping, eliminating sync stalls and cutting GPU time in half on tracks like Neo Bowser City.\r\n- **Major FMV speedup in Persona Q2 and similar titles**:\r\n  - Eliminates heavy CPU memory-fault slowdowns during video playback on ARM64 devices (such as **Persona Q2** FMVs).\r\n- **Faster rendering & lower draw overhead**:\r\n  - Skips unused texture lookups and avoids unnecessary color buffer uploads when full-screen opaque backdrops overwrite the screen (such as **Dragon Quest XI**).\r\n- **Flicker-free lighting with lower GPU cost**:\r\n  - Eliminates terrain and shadow flickering during camera rotation (such as **Monster Hunter 4 Ultimate**) while reducing fragment shader workload.\r\n- **Faster MSAA rendering**:\r\n  - Skips redundant MSAA resolves and tile loads when MSAA is enabled.\r\n- **More GPU-accelerated format conversions**:\r\n  - Handles additional depth and color format conversions directly on the GPU instead of falling back to slow CPU readbacks.\r\n- **Faster CPU scheduling & asset loading**:\r\n  - Prioritizes active emulated CPU cores with lower loop overhead, and improves RomFS caching with background loading for small cold reads.\r\n\r\n### 16:9 Widescreen Fixes\r\n- **Persona Q2 blurred backgrounds**: fixed blurred background layers shifting out of alignment or smudging in 16:9.\r\n- **Fire Emblem: Awakening bloom**: fixed bloom filtering artifacts in 16:9.\r\n- **Full-screen dark/fade overlays**: fixed 16:9 dark fade overlays leaving uncovered side strips (such as Lakitu drop-off fades in **Mario Kart 7**).\r\n- **Consistent 3D mesh scaling**: eliminated vertex flickering and explosions on 3D meshes in 16:9 (such as Toad in **Mario Golf: World Tour**) without affecting 2D HUD elements.\r\n\r\n### Zelda 3D Mods (60 & 120 FPS)\r\n- **Ocarina of Time 3D — fixed Ocarina playing**: fixed song recognition failing and sped-up Ocarina playback in the 60 and 120 FPS mods across EUR, USA, and KOR releases.\r\n- **Majora's Mask 3D — fixed Ocarina song learning & playback**: fixed the final note registering twice and failing song learning, as well as sped-up Ocarina playback, across all variants (USA/EUR Rev 1, Rev 0, Project Restoration, and KOR).\r\n- **Majora's Mask 3D — fixed doors, bottom screen, and sky animations**: fixed doors failing to open during gameplay, bottom-screen HUD/menus running too fast, and skybox/star animation speed mismatches.\r\n\r\n### Save states, saves & turbo\r\n- **Streaming save-state writes** (thanks @illuspas, PR #5): streams save-state compression in small chunks instead of buffering the full state in RAM, preventing out-of-memory kills on lower-RAM devices while remaining fully compatible with existing save states.\r\n- **Save-file wipe fix** (thanks @Kyss007, PR #4): fixed save-slot wipes in **Luigi's Mansion** caused by unnecessary file resize errors.\r\n- **Turbo speed fix** (thanks @bkp23, PR #1): fixed turbo speed being capped by vsync when toggling turbo past 100%.\r\n\r\n### Android UI & stability\r\n- **ROM library deduplication**: deduplicates g…",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "azahar_rf"
-      ],
-      "contentHash": "3ad57ab4501279d77bc3a4841c77d09f4ea1e15da0f7ff4aed0c90ae3a646570",
       "translationPending": false
     },
     {
@@ -20968,50 +21035,6 @@
         "azahar"
       ],
       "contentHash": "10f3c6fbb06af1f5797ba28661ddda44d6d47dfdfd3351a07c9c89367e8578a7",
-      "translationPending": false
-    },
-    {
-      "id": "137179",
-      "title": "【家用机】Snes9x TestBuild v1.63 R1649",
-      "originalTitle": "[Consoles de salon] Snes9x TestBuild v1.63 R1649",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "emulator",
-      "publishedAt": "2026-09-21T05:35:32Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137179-consoles-de-salon-snes9x-testbuild-v1-63-r1649/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2017/10/snes9x.png",
-      "officialUrl": "http://www.s9x-w32.de/dl/testbuilds/",
-      "summary": "这是Snes9x的最新官方“不稳定”版本，添加了GIT来源的最新消息、改进和/或更正。 存档中的32位和64位版本。 Starfox 2 （ SNES迷你版）的一小部分？ ...ou也许是法力法语iOS版的秘密？ 算了，我改做《时空之轮》的非正式续集: p 自上次生成以来的更改： •恢复“PPU ：渲染A.S.P.空袭巡逻队的束流中扫描线效果(# 1079)” •锁定模式7参数时，以周期为单位比较位置，而不是点。",
-      "content": "这是Snes9x的最新官方“不稳定”版本，添加了GIT来源的最新消息、改进和/或更正。 存档中的32位和64位版本。\n\nStarfox 2 （ SNES迷你版）的一小部分？\n\n...ou也许是法力法语iOS版的秘密？\n算了，我改做《时空之轮》的非正式续集: p\n\n自上次生成以来的更改：\n\n•恢复“PPU ：渲染A.S.P.空袭巡逻队的束流中扫描线效果(# 1079)”\n•锁定模式7参数时，以周期为单位比较位置，而不是点。\n• cpuexec ：修复无免疫IRQ或NMI时的WAI指令。\n• PPU ：锁存模式7提前寄存器。\n•固定杂项",
-      "originalContent": "Il s'agit de la dernière version officielle dite \"instable\" de Snes9x ajoutant les dernières nouveautés, améliorations et/ou corrections en provenance des sources GIT. Versions 32 et 64 bits dans l'archive.\n\nUne petite partie de Starfox 2 (SNES Mini Edition) ?\n\n...ou peut-être un Secret of Mana Français iOS Edition ?\n\nLaissez tomber, je vais me faire la suite non officielle de Chrono Trigger plutôt :p\n\nLes changements depuis le dernier build:\n\n- Revert \"PPU: render A.S.P. Air Strike Patrol's beam-raced mid-scanline effects (#1079)\"\n- When latching Mode 7 parameters, compare position in cycles, not dots.\n- cpuexec: Fix WAI instruction when no immiment IRQ or NMI.\n- ppu: Latch Mode 7 registers early.\n- Misc fixes",
-      "platforms": [],
-      "relatedEmulatorIds": [
-        "snes9x_core"
-      ],
-      "contentHash": "1c911d01e4b7e853b8a96870abcfdd85795d8542e8789d0bc5dbcb8e10ef3c8c",
-      "translationPending": false
-    },
-    {
-      "id": "137176",
-      "title": "【电脑】WinUAE (Public Beta) v6.1.0 Beta 15",
-      "originalTitle": "[Ordi.] WinUAE (Public Beta) v6.1.0 Beta 15",
-      "category": "computer",
-      "categoryLabel": "电脑",
-      "kind": "emulator",
-      "publishedAt": "2026-09-20T18:13:44Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137176-ordi-winuae-public-beta-v6-1-0-beta-15/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2016/09/winuae.png",
-      "officialUrl": "http://eab.abime.net",
-      "summary": "优秀的WinUAE的最新公测版本， Commodore Amiga仿真器。 译文由Tradu-France签名。 这里的变化。",
-      "content": "优秀的WinUAE的最新公测版本， Commodore Amiga仿真器。 译文由Tradu-France签名。\n\n这里的变化。",
-      "originalContent": "La dernière version béta publique de l'excellent WinUAE, l'émulateur Commodore Amiga. La traduction est signée Tradu-France.\n\nLes changements ici.",
-      "platforms": [],
-      "relatedEmulatorIds": [
-        "winuae_pc"
-      ],
-      "contentHash": "d3785d8f94b9bcd1876f379d78dab91ef026eb83eb9f3eee2d7b6dce74932ae2",
       "translationPending": false
     }
   ]
