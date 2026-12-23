@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T19:38:07.501775Z",
+  "generatedAt": "2026-12-23T06:31:02.123351Z",
   "retentionDays": 90,
   "source": {
     "name": "Emu-France",
@@ -8,6 +8,100 @@
     "feedUrl": "https://www.emu-france.com/flux/rss/"
   },
   "articles": [
+    {
+      "id": "android-release-fbneo_core-latest",
+      "title": "【Android更新】FinalBurn Neo (RetroArch 核心) latest",
+      "originalTitle": "FinalBurn Neo (RetroArch 核心) latest Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-23T02:39:11Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/finalburnneo/FBNeo/releases/tag/latest",
+      "imageUrl": "asset://assets/emulators/fbneo_core.png",
+      "officialUrl": "https://github.com/finalburnneo/FBNeo",
+      "summary": "FinalBurn Neo (RetroArch 核心) 发布 Android 新版本 latest，发布日期为2026年12月23日。点击查看官方版本信息与更新说明。",
+      "content": "FinalBurn Neo (RetroArch 核心) 已发布 Android 最新版本 latest。\n\n发布日期：2026年12月23日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n说明\n• Macos 和 linux 独立端口没有积极维护,可能缺少重要特征,使用我们的 libretro 端口或运行窗口通过葡萄酒/越野来建造 r被认为是这些平台的安全选择\n• 马可斯建筑可能首先需要运行 `xattr -dr com.apple.quarantine FinalBurn Neo.app` 为避免出现 \"FinalBurn Neo 已损坏\"错误\n\n上个晚上以来的承诺\n• psx, 添加 multitap (4p), DIP 选项使其能在 p1/ p2 的插槽中( dinkc64)。",
+      "originalContent": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• psx, add multitap (4p), DIP option enables it in p1/p2's slot (dinkc64)",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "fbneo_core",
+        "fbneo_neogeo"
+      ],
+      "contentHash": "b5d7ccb7e34266eb07779ef5fa113a576f4e608ea06156cf6281b312f4f1f11f",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-armsx2-nightly-20261223",
+      "title": "【Android更新】ARMSX2 nightly-20261223",
+      "originalTitle": "ARMSX2 nightly-20261223 Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-23T01:30:21Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/ARMSX2/ARMSX2/releases/tag/nightly-20261223",
+      "imageUrl": "asset://assets/emulators/armsx2.png",
+      "officialUrl": "https://github.com/ARMSX2/ARMSX2",
+      "summary": "ARMSX2 发布 Android 新版本 nightly-20261223，发布日期为2026年12月23日。点击查看官方版本信息与更新说明。",
+      "content": "ARMSX2 已发布 Android 最新版本 nightly-20261223。\n\n发布日期：2026年12月23日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n社区测试自动夜间建设(未签名).\n\n每一次下载都命名 `ARMSX2-nightly-DATE-COMMIT-PLATFORM`,因此构建\n从不同的夜晚开始,在下载后,可以区分。\n\n• macOS arm64: macOS-arm64.tar.xz\n• Linux arm64: Linux-arm64.AppImage,4K,16K和64K页内核相同\n• Windows arm64: Windows-arm64.zip\n• RetroArch 在 Linux arm64 上显示: Linux-arm64-libretro-core.tar.zst\n• 零散千米手持设备: Linux-arm64-SDL-handheld.tar.zst (Rocknix和Batocera运行堆肥器,故取而代之的是Qt Appimage).\n• 机器人: Android-arm64.apk (作为 ARMSX2 晚上,与稳定应用一起)\n• iOS: iOS-arm64.ipa,未签名,侧载(安装为 ARMSX2 晚上,与稳定应用一起)\n\n从旧nightly? 夜行现在是一个单独的应用程序, ARMSX2 晚上,在稳定旁边。\n\n• Android:在旧夜里无法稳定地安装。 备份您的保存和内存卡, 解开旧的夜晚, 然后安装稳定的APK.\niOS:你的旧夜是 ARMSX2 iOS应用程序还有你的储蓄。 把它们复制到 ARMSX2 晚上与文件应用程序。\n\n有什么新情况\n• EE再编译器:在不预编译页眉的情况下构建,再读出ARM64页眉\n• 测试:用clang 17汇编嵌入式资源测试\n• GS,gsrunner:每个案例的注解名称\n• 测试:VU1程序从VIF1提供的地址开始,同时采用当时的ITOP\n• CDVD:无法读取的扇区对游戏列表和验证器也是错误\n• CDVD:一个有尼禄头的图像,以圆盘为终点\n• CDVD:游戏持续要求的不良区域被记录一次\n• 测试:包含一个简短部分的保存状态重排游戏\n• 测试:发送到GS线上的电话不会让其海报等待\n• 评论:谁可以寄给一般事务人员,以及过时的其他说明\n• GS测试:MIPMAP密钥测试不计自身外观\n• GS/HW:块散列计数器的评论名称\n• GS/HW:绘图状态表的评论说哪些点击没有计算\n• GS/HW:一旦未进入原始水平,纹理散列就会达到区块循环\n• GS/Vulkan:运行分类员要求宽线一次\n• GS/Vulkan:一个完整的环,分批延伸,报告为任意一环\n• GS/Vulkan:一个图形管道建造器有两个遮蔽阶段,而不是三个阶段\n• GS/Vulkan:删除3个接听器的无话电话\n• GS/Vulkan:5个评论意见与编码相符\n• GS:在倾销时抽取的第一个抽取统计文件\n• gsrunner:帮助说,当一个回放被控制到速度时\n• gsrunner:一个-logfile日志没有第一行的时间戳\n• gsrunner:什么 -logfile 移动到重放设置\n• GS/HW:记忆中的纹理检查只计算其测试结果\n• GS/HW:爆炸的备忘录只计算其测试结果\n• GS/HW:绘图状态表只计算其测试内容\n• GS/Vulkan:删除一行不是平地画的原因\n• GS/HW:取出两个无人读取的打出柜台\n• GS/HW:南科固定读取渲染器自己的本土分辨率旗帜\n• GS/HW:复制操作步骤是一个功能\n• GS/HW:一份连续副本有一份表格\n• GS/HW:去掉纹理升级器的圆形开关\n• GS/HW:取消对无所謂的纹理升级工人的等待\n• GS/HW:无纹理的纹理散射失去分支\n• GS/HW:块散列缓存没有开关\n• GS/HW:块散列验证模式直接比较一个窗口的两个键\n• GS/HW:关于检查模式的评论,块键与代码相匹配\n• GS/Vulkan:一个完整的指数环不再报告为完整的顶点环\n• GS/Vulkan:不问一行是否为平面图\n• GS/Vulkan:一个清单,列出一个简单的抽取规则\n• GS/Vulkan:合并的抽取管道从一个地方取出顶点布局\n• GS/Vulkan:对绘图最小和最大的指数进行一次扫描\n• GS/Vulkan:现在绘制的一行与所持一行的同名代码计算\n• GS/Vulkan:“回放是几帧前”的一项测试\n• GS/Vulkan:上传的两种方式。",
+      "originalContent": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- EE recompiler: builds without precompiled headers read the ARM64 header again\n- Tests: the embedded resources tests compile with clang 17\n- GS, gsrunner: two notes name every case they are about\n- Tests: VU1 programs start at the address VIF1 gives, with the ITOP of that time\n- CDVD: a sector that cannot be read is an error for the game list and the verifier too\n- CDVD: an image with a Nero header ends where its disc ends\n- CDVD: a bad sector the game keeps asking for is logged once\n- Tests: a save state with one short part resets the game\n- Tests: a call posted to the GS thread does not make its poster wait\n- Comments: who may post to the GS thread, and other notes that were out of date\n- GS tests: the mipmap key test does not count its own lookups\n- GS/HW: the block hash counters' comments name every format they count\n- GS/HW: the draw state table's comment says which hits go uncounted\n- GS/HW: texture hashing says once that no raw level reaches the block loop\n- GS/Vulkan: the run classifier asks for wide lines once\n- GS/Vulkan: a full ring in a batch of stretches is reported as either ring\n- GS/Vulkan: a graphics pipeline builder holds two shader stages, not three\n- GS/Vulkan: remove three getters nothing calls\n- GS/Vulkan: five comments match the code\n- GS: the first draw's statistics file counts that draw when dumping is switched on\n- gsrunner: the help says when a replay is held to a speed\n- gsrunner: a -logfile log has no timestamps from its first line\n- gsrunner: what -logfile does moves to ReplaySettings\n- GS/HW: the remembered texture lookups count only what their tests read\n- GS/HW: the burst memo counts only what its tests read\n- GS/HW: the draw state table counts only what its tests read\n- GS/Vulkan: remove the counts of why a row was not a plain draw\n- GS/HW: remove two hit counters nobody reads\n- GS/HW: the Namco fix reads the renderer's own native-resolution flag\n- GS/HW: a copy run's step is one function\n- GS/HW: a continued copy has one form\n- GS/HW: remove the texture upscaler's rounding switch\n- GS/HW: remove a wait for the texture upscale workers that nothing calls\n- GS/HW: texture hashing loses a branch no texture reaches\n- GS/HW: the block hash cache has no off switch\n- GS/HW: block hash verify mode compares a window's two keys directly\n- GS/HW: comments on the check modes and the block keys match the code\n- GS/Vulkan: a full index ring is no longer reported as a full vertex ring\n- GS/Vulkan: a row is not asked twice whether it is a plain draw\n- GS/Vulkan: one list of what rules a draw out as a plain one\n- GS/Vulkan: merged draws' pipelines take the vertex layout from one place\n- GS/Vulkan: one scan for a draw's smallest and largest index\n- GS/Vulkan: a row drawn now is counted by the same code as a row held\n- GS/Vulkan: one test for \"a readback was a few frames ago\"\n- GS/Vulkan: the two ways to upload…",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "armsx2"
+      ],
+      "contentHash": "54df6d0eaca1548226059b91832a805322a50423c4491e6fd3d353abab4b21df",
+      "translationPending": false
+    },
+    {
+      "id": "146629",
+      "title": "【移动设备】Rejoignez-nous sur Discord ! / Join Us on Discord !",
+      "originalTitle": "[Auto Pub] Rejoignez-nous sur Discord ! / Join Us on Discord !",
+      "category": "mobile",
+      "categoryLabel": "移动设备",
+      "kind": "emulator",
+      "publishedAt": "2026-12-22T22:53:28Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146629-auto-pub-rejoignez-nous-sur-discord-join-us-on-discord/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/02/discord-ad2.png",
+      "officialUrl": "",
+      "summary": "想与同好者一起讨论模拟器、实时关注最新动态，或者单纯地享受美好时光吗？ 我们的社区在 Emu-France 的官方 Discord 上恭候您的光临。 欢迎前来交流、提问、分享您的发现，并享受一个专为模拟器和复古游戏打造的温馨空间。 立即加入我们！ 想聊聊模拟器吗？想实时关注最新动态吗？或者只是想与志同道合的朋友们一起消磨时光？ 我们的社区在 Emu‑France 官方 Discord 服务器上恭候您的光临。",
+      "content": "想与同好者一起讨论模拟器、实时关注最新动态，或者单纯地享受美好时光吗？\n\n我们的社区在 Emu-France 的官方 Discord 上恭候您的光临。\n\n欢迎前来交流、提问、分享您的发现，并享受一个专为模拟器和复古游戏打造的温馨空间。\n\n立即加入我们！\n想聊聊模拟器吗？想实时关注最新动态吗？或者只是想与志同道合的朋友们一起消磨时光？\n我们的社区在 Emu‑France 官方 Discord 服务器上恭候您的光临。\n\n来分享您的发现，提出问题，并享受一个专门针对模拟和复古游戏的温馨空间。\n\n立即加入我们！！",
+      "originalContent": "Envie de discuter émulation, de suivre l’actu en direct ou simplement de passer un bon moment entre passionnés ?\n\nNotre communauté vous attend sur le Discord officiel d’Emu-France.\n\nVenez échanger, poser vos questions, partager vos trouvailles et profiter d’un espace convivial dédié à l’émulation et au rétro‑gaming.\n\nRejoignez-nous dès maintenant !\n\nWant to chat about emulation, follow the latest updates in real time, or just hang out with fellow enthusiasts?\nOur community is waiting for you on the official Emu‑France Discord server.\n\nCome share your discoveries, ask questions, and enjoy a welcoming space dedicated to emulation and retro gaming.\n\nJoin us now !!",
+      "platforms": [],
+      "relatedEmulatorIds": [],
+      "contentHash": "8d7614404ee2b4a9b5f35cde9b8ad652caf1bb312085b63ada5b31f2fed1c6cf",
+      "translationPending": false
+    },
+    {
+      "id": "146627",
+      "title": "【其他】PPSSPP v2.0.2",
+      "originalTitle": "[Consoles portables] PPSSPP v2.0.2",
+      "category": "other",
+      "categoryLabel": "其他",
+      "kind": "emulator",
+      "publishedAt": "2026-12-22T22:42:09Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146627-consoles-portables-ppsspp-v2-0-2/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2025/06/ppsspp.jpg",
+      "officialUrl": "http://www.ppsspp.org/",
+      "summary": "非常高效, PPSSPP 由Henrik Rydgard(Ector)在C++中自由并自由地写作(对于Windows、Android和其他通过SDL写作者来说)的Sony PSP(Ector)的模拟器。 PSP Potemkin 制造商,特别是以 Dolphin也曾使用过许多Dreamcast模拟器。",
+      "content": "非常高效, PPSSPP 由Henrik Rydgard(Ector)在C++中自由并自由地写作(对于Windows、Android和其他通过SDL写作者来说)的Sony PSP(Ector)的模拟器。 PSP Potemkin 制造商,特别是以 Dolphin也曾使用过许多Dreamcast模拟器。\n\n主要变动如下:\n\n2.0.2 报告的更多问题 2.0 和 2.0.1,从旧版本中省出未加载的版本,以及Google Play报告的许多崩溃。\n\n• 固定游戏\n• 命运/无限代码, Bleach:将灵魂1到7加热, 卡门骑手Climax英雄游戏, Brnout Director 和 Crazy 出租车: Fare Wars 不再以双倍速度在临时多机中运行 播放器 ([#23511], [#23514], [#23533])\n• 战争之神:斯巴达之鬼:在沉重的场景中,不再有像斯巴达街道那样的人物被倒下相框和一帧相窗([#23509]).\n• Jeanne d'Arc运行在平方英尺30分,或60分,并带有\"Limit framrate to 30 fps\"([#23510])\n• 寂静山:被擦伤的回忆:手电筒固定在更多场景中([#23566]).\n• WWE SmackDown vs. Raw 2008至2011: 固定人群渲染 ([#23556]).\n• 迈阿密 Vice: Game and Sonic Rivals:出场并开花的步子不再变成块,将纹理过滤设置为最接近([#23548]).\n• 需要新固件的游戏([#23588])\n• 使用 slash 在所保存ta 名称中保存的游戏可以再次保存([# 23577])\n• 移动列车模拟器:在视频上显示时钟、速度和距离([#23555])\n\n• 拯救国家\n• 保存旧版本中无法装入的状态,包括来自 1.12时保存的状态 1.20,在游戏关闭后保存的状态([#23527], [#23529], [#23545])\n• 一项未加载高速公路的调查([#23528])\n\n• PSP固件和XMB\n• 在启动时启动XMB的新方案, `--xmb` 用作 `--vsh` ([#23541])\n\n• 多人\n• 临时服务器列表显示服务器状态,服务器屏幕显示玩家计数和调取时间([# 23540)\n^ 当您的MAC地址不能临时使用时,通知会阻止其他玩家与您连接。 2020年之前产生的地址有一半存在这一问题([#23576]).\n\n• 图形\n将平面屏幕立体声支持移出开发者工具。 添加新的分离设置, 以及它自己的设置页面。 它现在也在金属上工作([#23553],[#23563]).\n• VR: 三维相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相相接相接相接相\n• 固定GPU驱动程序:用OpenGL ES在马里屏幕上横穿三角形 2.0如\"战争之神:斯巴达之鬼\"([#23560]),\"荫道\"未能在\"Intel HD Graphics 2000\"上编译出3000与\"OpenGL\"([#23571]),\"竖琴双线\"上提升了马里的荫道。 400 ([# 23577]),以及更古老的有Mac上金属的Intel,AMD和NVIDIA GPU ([# 23562])\n\n• 用户界面\n• 骗局得到一个信息按钮,显示每行起司是什么,在游戏中写在哪里([#23532])\n• 游戏的起步入场不再被装入屏幕所覆盖([#23530])\n\n• 平台支助\n• 机器人\n• 远程ISO可以再次在SD卡上服务文件夹,触控振动在更多手机上起作用([#23530])\n• Google Play报告([#23512],[#23513],[#23524],[#23525],[#23543],[#23561],[#23578],[#23591])中固定了一个UI固定,崩溃和ANR.\n• Meta Quest:常规(非VR)建筑不再显示黑色窗口([#23568]).\n• Freetro:控制器振动到达前端,由Misael Vieira93([#23587])",
+      "originalContent": "Très performant, PPSSPP est un émulateur de Sony PSP (pour Windows, Android et autres via SDL) gratuit et libre écrit en C + + par Henrik Rydgard (très connu sous le pseudo de Ector, déjà auteur de l'émulateur de PSP Potemkin et surtout connu pour Dolphin, ayant également exercé sur nombre d'émulateurs Dreamcast).\n\nLes changements principaux sont les suivants:\n\n2.0.2 fixes more problems reported with 2.0 and 2.0.1, savestates from older versions that failed to load, and many crashes from Google Play reports.\n\n- Game fixes\n- Fate/Unlimited Codes, Bleach: Heat the Soul 1 to 7, the Kamen Rider Climax Heroes games, Burnout Dominator and Crazy Taxi: Fare Wars no longer run at double speed in ad hoc multiplayer ([#23511], [#23514], [#23533])\n- God of War: Ghost of Sparta: no more dropped frames and one-frame glitches on characters in heavy scenes, like the streets of Sparta ([#23509])\n- Jeanne d'Arc runs at an even 30fps, or 60fps with \"Limit framerate to 30 fps\" off ([#23510])\n- Silent Hill: Shattered Memories: the flashlight fixed in more scenes ([#23566])\n- WWE SmackDown vs. Raw 2008 to 2011: fix crowd rendering ([#23556])\n- Miami Vice: The Game and Sonic Rivals: depth of field and bloom no longer turn into blocks with Texture filtering set to Nearest ([#23548])\n- Games that need a newer firmware than the one installed play their videos again ([#23588])\n- Games that use a slash in their savedata names can save again ([#23577])\n- Mobile Train Simulator: the clock, speed and distance show over the video ([#23555])\n\n- Savestates\n- Savestates from older versions that failed to load now load, including states from 1.12, states saved during a video in 1.20, and states saved after a game closed its fonts ([#23527], [#23529], [#23545])\n- A savestate that fails to load no longer always claims to be from a newer version ([#23528])\n\n- PSP firmware and XMB\n- New option to launch the XMB at startup, and `--xmb` as an alias for `--vsh` ([#23541])\n\n- Multiplayer\n- The ad hoc server list shows server status, server screen shows player count and uptime ([#23540])\n- A notice when your MAC address can't be used in ad hoc, which kept other players from connecting to you. Half the addresses generated before 2020 have this problem ([#23576])\n\n- Graphics\n- Move the flat screen stereo support out of Developer Tools. Add a new separation setting, and its own settings page. It now works on Metal too ([#23553], [#23563])\n- VR: 3D in MotorStorm: Arctic Edge and Ultimate Ghosts 'n Goblins, by lvonasek ([#23515])\n- GPU driver fixes: stray triangles across the screen on Mali with OpenGL ES 2.0, like in God of War: Ghost of Sparta ([#23560]), shaders failing to compile on Intel HD Graphics 2000 and 3000 with OpenGL ([#23571]), the sharp bilinear upscaling shader on Mali-400 ([#23577]), and older Intel, AMD and NVIDIA GPUs with Metal on Mac ([#23562])\n\n- User interface\n- Cheats get an info button that shows what each line of a cheat does, and where in the game it writes ([#23532])\n- The game's start intro is no longer covered by the loading screen ([#23530])\n\n- Platform support\n- Android\n- Remote ISO can serve a folder on an SD card again, and touch control vibration works on more phones ([#23530])\n- One UI fix, crash and ANR fixes from Google Play reports ([#23512], [#23513], [#23524], [#23525], [#23543], [#23561], [#23578], [#23591])\n- Meta Quest: the regular (non-VR) build no longer shows a black window ([#23568])\n- libretro: controller vibration reaches the frontend, by MisaelVieira93 ([#23587])",
+      "platforms": [
+        "android",
+        "pc"
+      ],
+      "relatedEmulatorIds": [
+        "ppsspp"
+      ],
+      "contentHash": "6a9b320e6ff858911b8c1223292830497ed9ba8dccc3c6ccececdd52fbbb14ec",
+      "translationPending": false
+    },
     {
       "id": "146621",
       "title": "【工具】JoyToKey v7.4.1",
@@ -29,47 +123,23 @@
       "translationPending": false
     },
     {
-      "id": "android-release-ppsspp-2-0-2",
-      "title": "【Android更新】PPSSPP 2.0.2",
-      "originalTitle": "PPSSPP 2.0.2 Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-22T18:07:30Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/hrydgard/ppsspp/releases/tag/v2.0.2",
-      "imageUrl": "asset://assets/emulators/ppsspp.png",
-      "officialUrl": "https://github.com/hrydgard/ppsspp",
-      "summary": "PPSSPP 发布 Android 新版本 2.0.2，发布日期为2026年12月22日。点击查看官方版本信息与更新说明。",
-      "content": "PPSSPP 已发布 Android 最新版本 2.0.2。\n\n发布日期：2026年12月22日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nPPSSPP是一款跨平台PSP模拟器。请参阅发布公告（https://www.ppsspp.org/news/release-2.0/）了解最新动态，并参阅下载页面（https://www.ppsspp.org/download/）了解所有平台。",
-      "originalContent": "PPSSPP is a cross-platform PSP emulator. See the [release announcement](https://www.ppsspp.org/news/release-2.0/) for what's new, and the [downloads page](https://www.ppsspp.org/download/) for all platforms.",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "ppsspp"
-      ],
-      "contentHash": "695444c872090182beaa807bf1a6e865fb491c07dae318b37fb6819ba07e7a03",
-      "translationPending": false
-    },
-    {
       "id": "146619",
-      "title": "【家用机】5DO v1.28",
-      "originalTitle": "[Consoles de salon] 5DO v1.28",
+      "title": "【家用机】5DO v1.28.x",
+      "originalTitle": "[Consoles de salon] 5DO v1.28.x",
       "category": "home_console",
       "categoryLabel": "家用机",
       "kind": "emulator",
       "publishedAt": "2026-12-22T17:30:43Z",
       "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/146619-consoles-de-salon-5do-v1-28/",
+      "sourceUrl": "https://www.emu-france.com/news/146619-consoles-de-salon-5do-v1-28-x/",
       "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/12/5do.png",
       "officialUrl": "https://github.com/purelogiccode/5DO",
-      "summary": "5DO 是使用 C#/.NET 开发的 3DO Interactive Multiplayer 游戏机的开源模拟器。它基于 FreeDO 模拟核心，提供跨平台图形用户界面以及命令行操作。该项目注重模拟的准确性、兼容性以及结果的可重复性。 。它还集成了许多功能，包括存档管理、作弊码、回放、图形滤镜、RetroAchievements成就和联网游戏。 [wpfilebase tag=file id=8559 tpl=simple3 /]",
-      "content": "5DO 是使用 C#/.NET 开发的 3DO Interactive Multiplayer 游戏机的开源模拟器。它基于 FreeDO 模拟核心，提供跨平台图形用户界面以及命令行操作。该项目注重模拟的准确性、兼容性以及结果的可重复性。\n。它还集成了许多功能，包括存档管理、作弊码、回放、图形滤镜、RetroAchievements成就和联网游戏。\n\n[wpfilebase tag=file id=8559 tpl=simple3 /]",
+      "summary": "5DO 是使用 C#/.NET 开发的 3DO Interactive Multiplayer 游戏机的开源模拟器。它基于 FreeDO 模拟核心，提供跨平台图形用户界面以及命令行操作。该项目注重模拟的准确性、兼容性以及结果的可重复性。 。它还集成了许多功能，包括存档管理、作弊码、倒带、图形滤镜、RetroAchievements成就和网络游戏。 [wpfilebase tag=file id=8559 tpl=simple3 /]",
+      "content": "5DO 是使用 C#/.NET 开发的 3DO Interactive Multiplayer 游戏机的开源模拟器。它基于 FreeDO 模拟核心，提供跨平台图形用户界面以及命令行操作。该项目注重模拟的准确性、兼容性以及结果的可重复性。\n。它还集成了许多功能，包括存档管理、作弊码、倒带、图形滤镜、RetroAchievements成就和网络游戏。\n\n[wpfilebase tag=file id=8559 tpl=simple3 /]",
       "originalContent": "5DO est un émulateur open source de la console 3DO Interactive Multiplayer, développé en C#/.NET. Basé sur le cœur d'émulation FreeDO, il propose une interface graphique multiplateforme ainsi qu'un fonctionnement en ligne de commande. Le projet met l'accent sur la précision de l'émulation, la compatibilité et la reproductibilité des résultats. Il intègre également de nombreuses fonctionnalités, notamment la gestion des sauvegardes, des cheats, du rembobinage, des filtres graphiques, des succès RetroAchievements et du jeu en réseau.\n\n[wpfilebase tag=file id=8559 tpl=simple3 /]",
       "platforms": [],
       "relatedEmulatorIds": [],
-      "contentHash": "04494f98887c9769418ea90c5de79128afd206ca90d0f31e954836426194544e",
+      "contentHash": "57cd4cbabd489e59fcf7b98b87aa760e414be8a91981a7c799b6566c81c5fc78",
       "translationPending": false
     },
     {
@@ -141,30 +211,6 @@
       "translationPending": false
     },
     {
-      "id": "android-release-armsx2-3-0-5",
-      "title": "【Android更新】ARMSX2 3.0.5",
-      "originalTitle": "ARMSX2 3.0.5 Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-22T16:53:39Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/ARMSX2/ARMSX2/releases/tag/3.0.5",
-      "imageUrl": "asset://assets/emulators/armsx2.png",
-      "officialUrl": "https://github.com/ARMSX2/ARMSX2",
-      "summary": "ARMSX2 发布 Android 新版本 3.0.5，发布日期为2026年12月22日。点击查看官方版本信息与更新说明。",
-      "content": "ARMSX2 已发布 Android 最新版本 3.0.5。\n\n发布日期：2026年12月22日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nARMSX2 3.0.5\n\n\n\n有什么新情况:\n\n框架生成\n\n立方阵4. 导入 Lossless.dll 从无损失缩放 3.3 或后在模型行中选择LSFG 4. 它更能跟踪大相机的移动 重建移动物体更清晰的发现 减少幽灵和光环 有点重 3.1 在x2时,空隙在x3和x4时会缩小,所以 3.1 用于更轻的设备。 现在的导入读取了文件中的每一个阴影并告诉你它找到了什么,模型行说当一个DLL没有由@jpolo1224完成的LSFG 4.\n\n\n\n框架生成方式 RetroArch 荫道 (# 1191). 框架在阴影链之前生成,因此 CRT 和其他预设的阴影每个框架, 真实和生成, 大小相同, 上面的覆盖保持尖端 . 由 @jpolo1224 完成。\n\n\n\n转起相屏。 在屏幕被翻转的手持设备上,帧生成工作在游戏自己的图片上。 半精度默认为 ARMSX3. 由 @jpolo1224 完成。\n\n\n\n平和和速度\n\n口吃减少,输入延迟减少。 这个发布是关于一致性的,帧到达均匀,您的输入更快到达屏幕。\n\n\n\n面板同步。 ARMSX2 以游戏本身的速度询问屏幕模式,然后在游戏保持时将游戏锁定在面板的真实时间,因此每张图片都会在自己的刷新上降落。 片子太重了 锁在几秒钟内就能恢复更快的屏幕 面板同步默认在进行, 可以设定为每场游戏, 并替换同步到主机刷新。 由 @ bmdhacks 完成。\n\n\n\n装入磁盘入内存。 高级 > 内存可以在启动时将整盘装入内存,用于慢存储的游戏。 当从SD卡读取的读取延迟时,游戏在到达时会像真正的驱动器一样继续运行。 完成者是 @ bmdhacks\n\n\n\n动态平息更多游戏 : Bully, Silent Hill 3, Need for Spee, Ratchet & Clank,Suikoden V,007:\"火下特工\"和\"克洛斯斯斯\"的每一个\"影子\"发布.由 @bmdhacks完成 .\n\n\n\n快速前进和涡轮。 一个被持有的热键通过重叠绑定来持有,正常的音量会通过速度变化来保持,而切换速度会保存游戏的缓存图形.由 @bmdhacks完成\n\n\n\n拱门\n\n南科街机游戏的读卡器。 THE IDOLM@STER,\"超级龙球Z\",Tekken 5发行版,\"眼镜蛇\":Arcade等卡片游戏现在都有了读取卡器,有磁卡和IC卡,打印卡面相通。 刷卡门 游戏中菜单中的新卡片条目,在PS2模式中,插入,去除,制作和删除卡片。 从 PCSX2x6,由@Keropon完成,由@jpolo1224移植\n\n\n\n控件\n\n两个任天堂控制器扮演两个玩家。 代理主计长...",
-      "originalContent": "# ARMSX2 3.0.5\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/d1ca2b30-2d04-45dc-850b-bf5a9deaee5e\" />\r\n\r\nWhat's new:\r\n\r\n## Frame generation\r\n\r\n**LSFG 4.** Import the Lossless.dll from Lossless Scaling 3.3 or later and pick LSFG 4 in the model row. It follows large camera movements better and rebuilds what moving objects uncover more cleanly, with less ghosting and fewer halos. It is a little heavier than 3.1 at x2, and the gap narrows at x3 and x4, so 3.1 stays available for lighter devices. The import now reads every shader in the file and tells you what it found, and the model row says when a DLL has no LSFG 4. done by @jpolo1224\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/69c076aa-94a8-4a87-86af-7a0287e8dc01\" />\r\n\r\n**Frame generation with RetroArch shaders (#1191).** Frames are generated before the shader chain, so CRT and other presets shade every frame, real and generated, at the same size, and the overlay stays sharp on top. done by @jpolo1224\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/267854b5-d185-43f4-b434-b0e0c8ad9442\" />\r\n\r\n**Turned screens.** On handhelds whose screen is turned, frame generation works on the game's own picture. Half Precision is on by default, as in ARMSX3. done by @jpolo1224\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/fe75bd58-73e8-4b91-b328-2404399fd368\" />\r\n\r\n## Pacing and speed\r\n\r\n**Fewer stutters, less input delay.** This release is about consistency, frames arrive evenly and your inputs reach the screen sooner.\r\n\r\n<img width=\"1280\" height=\"960\" alt=\"image\" src=\"https://github.com/user-attachments/assets/d3977e79-32ab-4a8f-9b48-6cabd3234132\" />\r\n\r\n**Panel Sync.** ARMSX2 asks your screen for a mode at the game's own rate, then locks the game to the panel's real timing while the game keeps up, so every picture lands on its own refresh. A scene too heavy for the lock gets the faster screen back within seconds. Panel Sync is on by default, can be set per game, and replaces Sync to Host Refresh. done by @bmdhacks\r\n\r\n<img width=\"1280\" height=\"960\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0df7035d-796b-40ab-a8af-ab3d020f9ac2\" />\r\n\r\n**Load Disc Into Memory.** Advanced > Memory can load the whole disc into memory at boot, for games on slow storage. And when a read from an SD card runs late, the game now keeps running while it arrives, as a real drive does while it seeks. done by @bmdhacks\r\n\r\n<img width=\"1280\" height=\"960\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1aeb2624-c229-4dfb-91af-5a20fbb16e5f\" />\r\n\r\n**Dynamic Pacing for more games:** Bully, Silent Hill 3, Need for Speed, Ratchet & Clank, Suikoden V, 007: Agent Under Fire and every Shadow of the Colossus release. done by @bmdhacks\r\n\r\n<img width=\"1280\" height=\"960\" alt=\"image\" src=\"https://github.com/user-attachments/assets/9e023bfd-fa35-4ea9-8b08-7775d0ecff5c\" />\r\n\r\n**Fast-forward and Turbo.** A held hotkey holds through overlapping bindings, the normal volume is kept across speed changes, and switching speed keeps the game's cached graphics. done by @bmdhacks\r\n\r\n<img width=\"1440\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/cc3335ae-9e3a-420e-9df5-f052a1e2e4ee\" />\r\n\r\n## Arcade\r\n\r\n**Card readers for Namco arcade games.** THE IDOLM@STER, Super Dragon Ball Z, the Tekken 5 releases, Cobra: The Arcade and the other card games now have their card readers, with magnetic and IC cards, printed card faces and the card shutter. A new Cards entry in the in-game menu, and in PS2 Mode, inserts, removes, makes and deletes cards. From PCSX2x6, done by @Keropon, ported by @jpolo1224\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/8da92551-2c11-4859-899f-ff8e1430df9e\" />\r\n\r\n## Controls\r\n\r\n**Two Nintendo controllers play as two players.** Pro Controller…",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "armsx2"
-      ],
-      "contentHash": "233f544318bde64e9cdc3ba387ddaaa338b033afbc0476c279dc6ea078f1bcbf",
-      "translationPending": false
-    },
-    {
       "id": "android-release-duckstation-preview",
       "title": "【Android更新】DuckStation preview",
       "originalTitle": "DuckStation preview Android release",
@@ -186,31 +232,6 @@
         "duckstation"
       ],
       "contentHash": "631b24b58fe105f777e190bc483b7738bf9828e842d51c0e19301715d5937687",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-fbneo_core-latest",
-      "title": "【Android更新】FinalBurn Neo (RetroArch 核心) latest",
-      "originalTitle": "FinalBurn Neo (RetroArch 核心) latest Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-22T16:05:14Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/finalburnneo/FBNeo/releases/tag/latest",
-      "imageUrl": "asset://assets/emulators/fbneo_core.png",
-      "officialUrl": "https://github.com/finalburnneo/FBNeo",
-      "summary": "FinalBurn Neo (RetroArch 核心) 发布 Android 新版本 latest，发布日期为2026年12月22日。点击查看官方版本信息与更新说明。",
-      "content": "FinalBurn Neo (RetroArch 核心) 已发布 Android 最新版本 latest。\n\n发布日期：2026年12月22日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n说明\n• Macos 和 linux 独立端口没有积极维护,可能缺少重要特征,使用我们的 libretro 端口或运行窗口通过葡萄酒/越野来建造 r被认为是这些平台的安全选择\n• 马可斯建筑可能首先需要运行 `xattr -dr com.apple.quarantine FinalBurn Neo.app` 为避免出现 \"FinalBurn Neo 已损坏\"错误\n\n上个晚上以来的承诺\n• cv1k(dinkc64)作弊修复\n• 对psx hw(dinkc64)上的作弊进行更多的修复",
-      "originalContent": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• cheat fixes for cv1k (dinkc64)\n• more fix for cheats on psx hw (dinkc64)",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "fbneo_core",
-        "fbneo_neogeo"
-      ],
-      "contentHash": "22cf7f483250a468cd7ca98799e050d81fe0086f835f91200507ff3e372f1e86",
       "translationPending": false
     },
     {
@@ -5270,6 +5291,30 @@
         "gamenative"
       ],
       "contentHash": "b9eb5dd090f3e83e7f68895a8db320c497a6387ee31f311c25e1d7c567d59a53",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-swiff-1-5-0",
+      "title": "【Android更新】Swiff 1.5.0",
+      "originalTitle": "Swiff 1.5.0 Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-07T02:15:04Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/NaviVani-dev/Swiff/releases/tag/v1.5.0",
+      "imageUrl": "asset://assets/emulators/swiff.png",
+      "officialUrl": "https://github.com/NaviVani-dev/Swiff",
+      "summary": "Swiff 发布 Android 新版本 1.5.0，发布日期为2026年12月07日。点击查看官方版本信息与更新说明。",
+      "content": "Swiff 已发布 Android 最新版本 1.5.0。\n\n发布日期：2026年12月07日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n1.5.0版本\n两个月后，新版本来了！这是迄今为止Swiff的最大更新之一。存档、两个新平台、RetroArch着色器以及大量性能优化。\n\n存档\n现在，您可以像使用模拟器一样，保存和加载游戏的具体时刻！存档功能适用于 Ruffle（原生和网页版）、J2ME、Scratch 和 PICO-8 游戏。打开快速菜单以保存或加载存档槽，或使用热键\n。您还可以让 Swiff 在您退出游戏时自动保存，并在您返回时再次加载，可以全局设置，也可以针对每款游戏设置。可以在“数据管理”中管理和删除存档状态。\n提示：[!WARNING]\n提示：这是一项高度实验性的功能！我已尽力对其进行测试，但无法保证它能正常工作。如果您发现存档状态存在问题，请在问题页面或Discord中报告。\n\nPICO-8游戏\nSwiff现在可以玩PICO-8游戏卡带了！将 Lexaloffle BBS 中的链接粘贴到“导入网址”中，或从您的设备添加 .p8/.p8.png 文件，然后开始游玩。支持 Swiff 迄今为止提供的所有功能。\n\nJava游戏\n来自Flashpoint的Java小程序和Java Web Start游戏现在可以在Swiff中运行，无需Wine或浏览器。请务必更新您的FP数据库，以便开始使用！\n\nRetroArch着色器\n您现在可以在每个运行时使用RetroArch着色器（.glslp）！从运行时设置下载RetroArch着色器包，全局选择一个着色器，按运行时或按游戏选择，或在玩游戏时从快速菜单中更改。如果需要，您还可以添加自己的着色器。\n\n热键\n与 RetroArch 一样，您现在可以将操作分配给按键或游戏手柄按键组合（快速菜单、暂停、保存和加载状态、更改插槽、音量、缩放、鼠标、键盘等）。前往“设置”>“输入”进行设置。\n\n多款 SWF 游戏支持\n多文件游戏支持来了！（不仅仅是 Flash 游戏），导入包含您所有游戏的文件夹，指定主文件，即可开始游戏！\n\n功能\n• 为 Ruffle、J2ME、Scratch 和 PICO-8 游戏添加了存档状态\n• 添加了在退出和进入游戏时自动保存和自动加载存档的功能\n• 添加了 PICO-8 作为平台\n• 添加了 Java 小程序和 Java Web Start 作为平台\n• 为每个运行时添加了RetroArch着色器支持\n• 添加了键盘和游戏手柄快捷键\n• 添加了Kongregate成就，它们会显示在您的Newgrounds奖牌旁边\n• 在“设置”>“库”中添加了备份和还原选项（仅数据或包含游戏文件）\n• 添加了“文件夹”选项，用于导入游戏及其所有文件（例如，具有关卡或资源位于 SWF 旁边的游戏）\n• 现在可以将 .zip 文件作为单个游戏导入，并选择其平台和主文件\n• 导入多个文件时，可以选择单独添加或作为一个条目添加\n• 现在可以导入本地J2ME .jar文件\n• 现在可以从“本地文件”导入Flashpoint播放列表\n• 在“主页”菜单上添加了“每日游戏”卡片\n• 添加了“自动显示键盘”选项，当游戏需要输入文本时，该选项将打开键盘\n• 为使用 OpenGL ES 或 Vulkan 的 Ruffle（原生）添加了渲染器选项\n• 现在可以在应用内下载 Adrenotools drivers，并附带适用于您 GPU 的推荐驱动程序\n• Wine剪贴板现在可以双向工作\n• 添加了在直接输入模式下用两指轻触实现右键单击的功能\n• 在颜色选择器中添加了十六进制字段\n• 轻触游戏截图即可以全屏模式打开\n• 用户界面应能正确适应更大的屏幕\n• 在“开发者选项”中添加了导出和导入所有数据的选项（主要面向测试人员）\n• 将 Ruffle 更新至最新的夜间版本\n\n性能\n• Ruffle 在大型游戏中的运行速度更快（Ruffle 已进行补丁以实现此功能，在我将来将这些更改合并到 Ruffle 之前，请将此视为“公开测试版”！）\n• Wine 游戏启动更快，运行更快\n• 旧版Flash游戏在Wine下会自动使用旧版Flash Player，以获得更好的兼容性（如有需要，可更改）\n• Shockwave 3D游戏应该可以在Mali GPU上运行，Stage3D游戏可以与……配合使用。",
+      "originalContent": "# Version 1.5.0\r\nAfter two months, a new release is here! This being one of the biggest updates to Swiff so far. Savestates, two new platforms, RetroArch shaders and a LOT of performance work.\r\n\r\n## Savestates\r\nYou can now save and load the exact moment of your game, just like an emulator! Savestates work with Ruffle (Native and Web), J2ME, Scratch and PICO-8 games. Open the quick menu to save or load a slot, or use a hotkey. You can also make Swiff save automatically when you exit a game and load it again when you come back, globally or per game. Savestates can be managed and deleted from Data management.\r\n> [!WARNING]\r\n> This is a highly experimental feature! I tried to test it as much as I could but I cannot guarantee that it will work properly, if you find issues with savestates please report them on the issues page or in the Discord\r\n\r\n## PICO-8 games\r\nSwiff now plays PICO-8 carts! Paste a link from the Lexaloffle BBS into \"Import URL\" or add a .p8/.p8.png file from your device, and start playing. Supports every feature Swiff offers so far.\r\n\r\n## Java games\r\nJava applets and Java Web Start games from Flashpoint now work inside Swiff, no Wine or browser needed. Be sure to update your FP database to get started!\r\n\r\n## RetroArch shaders\r\nYou can now use RetroArch shaders (.glslp) on every runtime! Download the RetroArch shader pack from the runtime settings, pick a shader globally, per runtime or per game, or change it from the quick menu while playing. You can also add your own shaders if you want.\r\n\r\n## Hotkeys\r\nLike RetroArch, you can now assign actions to a key or a gamepad button combination (Quick menu, pause, save and load states, change slot, volume, zoom, mouse, keyboard and more). Go to Settings > Input to set them up.\r\n\r\n## Multi SWF games support\r\nMulti files games support is here! (Not only Flash games), import a folder that contains all your games, specify the main file and you should be good to go!\r\n\r\n## Features\r\n- Added savestates for Ruffle, J2ME, Scratch and PICO-8 games\r\n- Added auto save and auto load of savestates when exiting and entering a game\r\n- Added PICO-8 as a platform\r\n- Added Java applets and Java Web Start as a platform\r\n- Added RetroArch shaders support for every runtime\r\n- Added keyboard and gamepad hotkeys\r\n- Added Kongregate achievements, they show up next to your Newgrounds medals \r\n- Added a backup and restore option in Settings > Library (Data only or with the game files included)\r\n- Added a \"Folder\" option to import a game with all its files (Ex. games with levels or assets next to the SWF)\r\n- You can now import .zip files as a single game, choosing its platform and main file\r\n- When importing multiple files you can choose to add them individually or as a single entry\r\n- You can now import local J2ME .jar files\r\n- Flashpoint playlists can now be imported from \"Local files\"\r\n- Added a Game of the Day card on the Home menu\r\n- Added an \"Auto show keyboard\" option that opens the keyboard when a game asks for text\r\n- Added a Renderer option for Ruffle (Native) with OpenGL ES or Vulkan\r\n- Adrenotools drivers can now be downloaded inside the app, with a recommended driver for your GPU\r\n- Wine clipboard now works in both directions\r\n- Added a two-finger tap for right click in direct input mode\r\n- Added a hex field to the color picker\r\n- Tapping a game screenshot opens it in fullscreen\r\n- UI should adapt properly to bigger screens\r\n- Added an option to export and import all your data in Developer options (mainly for testers)\r\n- Updated Ruffle to the latest nightly version\r\n\r\n## Performance\r\n- Ruffle is way faster on heavy games (Ruffle was patched to make this work, consider this a \"public beta\" before I merge this changes onto Ruffle in the future!)\r\n- Wine games start faster and run faster\r\n- Old Flash games use older Flash Player versions automatically under Wine for better compatibility (Can be changed if needed)\r\n- Shockwave 3D games should work on Mali GPUs, and Stage3D games work with t…",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "swiff"
+      ],
+      "contentHash": "8e076dbf3c94230cfbd60c37f84f860a793e4a393b98840224b9d7609b1339c1",
       "translationPending": false
     },
     {
@@ -21843,31 +21888,6 @@
       "platforms": [],
       "relatedEmulatorIds": [],
       "contentHash": "d50d86ee88aa52135d31cfeec82773326ea95983452df047f23136abeb87d9ef",
-      "translationPending": false
-    },
-    {
-      "id": "137260",
-      "title": "【街机】Dolphin v2609",
-      "originalTitle": "[Console] Dolphin v2609",
-      "category": "arcade",
-      "categoryLabel": "街机",
-      "kind": "emulator",
-      "publishedAt": "2026-09-24T05:52:18Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137260-console-dolphin-v2609/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2025/06/dolphin2025.jpg",
-      "officialUrl": "http://dolphin-emu.org/",
-      "summary": "由Ector和F | RES创建，这是Dolphin的最新版本，这是一款GameCube/Wii模拟器，也是Tri-Force （由任天堂-世嘉-南柯开发的街机系统，其硬件基于GameCube ）。 https://www.youtube.com/watch?v=gIRilYj3Tg4 https://youtu.be/xtlihSygbRw 在此处阅读有关此版本所做更改的文章。",
-      "content": "由Ector和F | RES创建，这是Dolphin的最新版本，这是一款GameCube/Wii模拟器，也是Tri-Force （由任天堂-世嘉-南柯开发的街机系统，其硬件基于GameCube ）。\n\nhttps://www.youtube.com/watch?v=gIRilYj3Tg4\nhttps://youtu.be/xtlihSygbRw\n\n在此处阅读有关此版本所做更改的文章。\n\n更新日志摘要：\n•添加了Android NetPlay支持：使用Jetpack Compose在Android上实现NetPlay GUI ，支持多人同步、控制器端口配置以及桌面版本的跨平台游戏。\n•跨平台NetPlay详细信息：支持跨Android和桌面平台播放，但需要注意CPU架构JIT差异和GPU驱动程序帧缓冲区取消同步风险。\n•添加了XFB分辨率OSD显示：在配置>屏幕显示（ “显示XFB分辨率” ）下添加了一个选项，以在屏幕上显示实时原生渲染/输出分辨率。\n•为Android DolphinBar路由的Wii平衡板：修复了Android上的缺失检查，允许Mayflash DolphinBar将Wii平衡板输入直接路由到平衡板插槽。\n• CMake构建系统迁移：在所有平台上用CMake替换自定义Visual Studio项目文件，减少了超过12,000行特定于平台的代码，并升级到Visual Studio 2026/最新的VC + +可再发行版本。\n• DSPTool删除： DSPTool不再随Windows预编译版本一起提供，如果需要，必须手动编译。\n• Android上的全局设置搜索：在Android设置UI中添加了搜索栏，以轻松定位子菜单和设置。\n• Android Rumble改进：\n•修复了传递错误的振动器ID的问题，在具有非零ID的设备（ e.g.、Retroid设备）上启用了隆隆声。\n•将振动属性设置为USAGE_MEDIA ，以便Android系统触摸反馈设置不再禁用游戏内隆隆声。\n•实现了定时隆隆声取消，允许游戏准确控制隆隆声持续时间，而不是限制在100毫秒。\n•安全和人工智能漏洞报告管理：采用GitHub的漏洞报告流程来处理人工智能生成的安全漏洞提交的激增；解决了几项缓冲区溢出修复和文件验证检查。\n•基础设施更新：在零日macOS屏幕共享漏洞（ macOS Tahoe 26.6.1 ）事件发生后，安全的macOS构建机器人基础设施；已验证所有分布式macOS版本（包括2606a和2606-294至2606-302 ）均不受影响。\n\n[wpfilebase tag = file id = 8215 tpl = simple3/]",
-      "originalContent": "Créé par Ector et F|res, voici la dernière version de Dolphin, un émulateur GameCube/Wii et également Tri-Force (système d'arcade élaboré par Nintendo-Sega-Namco dont le hardware est basé sur celui de la GameCube).\n\nhttps://www.youtube.com/watch?v=gIRilYj3Tg4\nhttps://youtu.be/xtlihSygbRw\n\nLire l'article concernant les changements apportés par cette version ici.\n\nLe changelog en résumé:\n\n- Android NetPlay support added: NetPlay GUI implemented on Android using Jetpack Compose, enabling lockstep multiplayer, controller port configuration, and cross-platform play with desktop builds.\n- Cross-Platform NetPlay details: Support for playing across Android and desktop platforms, with caveats regarding CPU architecture JIT differences and GPU driver frame-buffer desync risks.\n- Added XFB Resolution OSD Display: Added an option under Config > On Screen Display (\"Show XFB Resolution\") to show real-time native rendering/output resolution on screen.\n- Wii Balance Board routed for Android DolphinBar: Fixed missing check on Android allowing the Mayflash DolphinBar to route Wii Balance Board input directly to the Balance Board slot.\n- CMake build system migration: Replaced custom Visual Studio project files with CMake across all platforms, reducing over 12,000 lines of platform-specific code and upgrading to Visual Studio 2026 / latest VC++ Redistributable.\n- DSPTool removal: DSPTool is no longer shipped with Windows pre-compiled builds and must be compiled manually if needed.\n- Global Settings Search on Android: Added a search bar to the Android settings UI to easily locate submenus and settings.\n- Android Rumble improvements:\n- Fixed an issue where wrong vibrator IDs were passed, enabling rumble on devices with non-zero IDs (e.g., Retroid devices).\n- Set vibration attribute to USAGE_MEDIA so Android system touch feedback settings no longer disable in-game rumble.\n- Implemented timed rumble cancellation, allowing games to control rumble duration accurately instead of capping at 100ms.\n- Security & AI Vulnerability Reports management: Adopted GitHub's vulnerability reporting flow to handle the surge in AI-generated security bug submissions; addressed several buffer overflow fixes and file validation checks.\n- Infrastructure updates: Secured macOS build bot infrastructure following a zero-day macOS Screen Sharing exploit (macOS Tahoe 26.6.1) incident; verified all distributed macOS builds (including 2606a and 2606-294 through 2606-302) were uncompromised.\n\n[wpfilebase tag=file id=8215 tpl=simple3 /]",
-      "platforms": [
-        "android",
-        "pc"
-      ],
-      "relatedEmulatorIds": [
-        "dolphin"
-      ],
-      "contentHash": "beacd3150b7fa845281cfc1d68cee024a12fa43c948d1e34325b524eb1cdc93c",
       "translationPending": false
     }
   ]
