@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T06:55:54.729187Z",
+  "generatedAt": "2026-12-25T19:00:53.971962Z",
   "retentionDays": 90,
   "source": {
     "name": "Emu-France",
@@ -8,6 +8,357 @@
     "feedUrl": "https://www.emu-france.com/flux/rss/"
   },
   "articles": [
+    {
+      "id": "146763",
+      "title": "【家用机】DolphinXR v0.6.6",
+      "originalTitle": "[Consoles de salon] DolphinXR v0.6.6",
+      "category": "home_console",
+      "categoryLabel": "家用机",
+      "kind": "emulator",
+      "publishedAt": "2026-12-25T18:57:41Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146763-consoles-de-salon-dolphinxr-v0-6-6/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/04/dolphinXR.png",
+      "officialUrl": "https://github.com/iChris4/dolphinXR",
+      "summary": "Dolphin 是一款模拟器，可用于在 Windows、Linux、macOS 和最新款 Android 设备上运行 GameCube 和 Wii 游戏。它根据 GNU GPLv2+ 许可证发布。 此分支增加了对 OpenXR 的支持，以便在兼容的 Windows 版本上实现虚拟现实。",
+      "content": "Dolphin 是一款模拟器，可用于在 Windows、Linux、macOS 和最新款 Android 设备上运行 GameCube 和 Wii 游戏。它根据 GNU GPLv2+ 许可证发布。\n此分支增加了对 OpenXR 的支持，以便在兼容的 Windows 版本上实现虚拟现实。[家用游戏机] DolphinXR v0.3\nDolphinXR 是 Dolphin 的 VR 版本，基于 DolphinVR 构建，但经过全面重新设计，旨在提供现代化、灵活且可定制的 OpenXR 体验。\n该项目的诞生源于对原版 Dolphin VR 局限性的不满：由于渲染问题，许多游戏仍然无法游玩；“遮罩代码”只能解决部分缺陷；而《银河战士 Prime 3》等一些游戏在 VR 中的体验非常糟糕（扫描仪无法使用、性能低下、地图无用）。\n可读性……）。\n\n新版本采用了一种更加稳健的方法：可实时调整的视觉设置和着色器，可在几分钟内为每款游戏创建个性化 VR 配置文件，以及旨在让社区能够使更多游戏在 VR 中可玩的游戏架构。\n\n亮点：\n• DirectX 11 和 Vulkan 渲染\n• 全方位 6DoF 追踪\n• 支持 VR 控制器\n• 扩展的 VR 设置，支持创建和使用针对每款游戏的自定义 VR 配置文件\n• 着色器猎手 (Shader Hunter) 提供多种覆盖选项：跳过 (Skip)、全屏 (Fullscreen)、虚拟屏幕 (Virtual Screen)、头部锁定 (Headlock)、每米单位 (Units per Meter) 和标记 (Flag)\n• Elements Hunting 的初步工作\n• 可自定义的 VR 快捷键\n• 与 Triforce 游戏兼容\n• 支持操作码重读，将 30/60 Hz 的游戏转换为 90 Hz\n\n变更如下：\n\n• VR 游戏库（PC）：您的游戏以封面网格的形式显示在头显中，并附有设置和控制选项，因此您无需摘下头显即可选择游戏。\n• 控制器映射器：全新外观、实时摇杆和扳机，以及您可以在头显中加载和保存的配置文件。\n• VR 中的消息、统计数据和成就：Dolphin 窗口中显示的内容现在也会显示在虚拟屏幕上，并且 VR 菜单中设有“成就”选项卡。\n• Valve Index 控制器：握力现在取决于您握捏的力度，并且触控板可以进行绑定。\n• 《马里奥赛车 Wii》：在游戏的每个版本和所有模组中均提供第一人称驾驶舱视角。",
+      "originalContent": "Dolphin est un émulateur permettant de faire tourner des jeux GameCube et Wii sous Windows, Linux, macOS et sur les appareils Android récents. Il est distribué sous licence GNU GPLv2+.\nCe fork ajoute la prise en charge OpenXR afin de permettre la réalité virtuelle sur les versions Windows compatibles.[Consoles de salon] DolphinXR v0.3\n\nDolphinXR est une version VR de Dolphin, construite sur la base de DolphinVR mais entièrement repensée pour offrir une expérience OpenXR moderne, flexible et personnalisable.\nLe projet est né d’une frustration face aux limites du Dolphin VR original: de nombreux jeux restaient injouables à cause de problèmes de rendu, les « codes de masquage » ne résolvaient qu’une partie des défauts, et certains titres comme Metroid Prime 3 offraient une expérience VR très dégradée (scanner cassé, performances faibles, carte inutilisable…).\n\nCette nouvelle version apporte une approche beaucoup plus robuste: réglages visuels et shaders ajustables en temps réel, création de profils VR personnalisés par jeu en quelques minutes, et une architecture pensée pour permettre à la communauté de rendre encore plus de titres jouables en VR.\n\nPoints forts :\n- Rendu DirectX 11 et Vulkan\n- Suivi complet 6DoF\n- Prise en charge des manettes VR\n- Paramètres VR étendus, avec support pour créer et utiliser des profils VR personnalisés par jeu\n- Shader Hunter avec plusieurs options d’override: Skip, Fullscreen, Virtual Screen, Headlock, Units per Meter et Flag\n- Premiers travaux sur Elements Hunting\n- Raccourcis VR personnalisables\n- Compatibilité avec les jeux Triforce\n- Support de relecture d’opcodes pour convertir du gameplay 30/60 Hz en 90 Hz\n\nLes changements sont les suivants:\n\n- VR game library (PC): your games as a grid of covers in the headset, with the settings and controls, so you no longer have to take the headset off to pick a game.\n- Controller mapper: a new look, live sticks and triggers, and profiles you can load and save, in the headset.\n- Messages, statistics and achievements in VR: what Dolphin shows over its window now also shows on the virtual screen, and the VR menu has an Achievements tab.\n- Valve Index controllers: the grip is now how hard you squeeze, and the trackpads can be bound.\n- Mario Kart Wii: a first-person cockpit view, in every version of the game and in mods.",
+      "platforms": [
+        "android",
+        "pc"
+      ],
+      "relatedEmulatorIds": [
+        "dolphin"
+      ],
+      "contentHash": "5bd95f03f0976d4b2a9a6861a9c0885ebfad04f5b70688129127c0937a462c95",
+      "translationPending": false
+    },
+    {
+      "id": "146761",
+      "title": "【多系统】SPMP8000Emu v1.1.0 build 261225",
+      "originalTitle": "[Consoles portables] SPMP8000Emu v1.1.0 build 261225",
+      "category": "multi_system",
+      "categoryLabel": "多系统",
+      "kind": "emulator",
+      "publishedAt": "2026-12-25T18:54:25Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146761-consoles-portables-spmp8000emu-v1-1-0-build-261225/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/10/SPMP8000Emu.png",
+      "officialUrl": "https://github.com/AloysHF/SPMP8000Emu",
+      "summary": "SPMP8000Emu 是一款使用 Rust 语言开发的 Sunplus SPMP8000 游戏平台模拟器，主要用于某些便携式多媒体播放器和便携式游戏机。它可用于运行 NGame1.0 格式的游戏，此类游戏通常以 .bin 文件的形式分发。 该项目提供适用于 Windows、Linux 和 macOS 的独立版本，以及可与 RetroArch 一起使用的 Libretro 内核版本。",
+      "content": "SPMP8000Emu 是一款使用 Rust 语言开发的 Sunplus SPMP8000 游戏平台模拟器，主要用于某些便携式多媒体播放器和便携式游戏机。它可用于运行 NGame1.0 格式的游戏，此类游戏通常以 .bin 文件的形式分发。\n该项目提供适用于 Windows、Linux 和 macOS 的独立版本，以及可与 RetroArch 一起使用的 Libretro 内核版本。最新版本还支持 Android、iOS 和 webOS。\n该模拟器提供立体声音频管理、即时存档、作弊码以及通过 RetroPad 进行控制的功能。它还集成了处理器诊断功能和对模拟内存的访问功能。",
+      "originalContent": "SPMP8000Emu est un émulateur développé en Rust pour la plateforme de jeux Sunplus SPMP8000, utilisée notamment dans certains lecteurs multimédias portables et consoles de jeux portables. Il permet d'exécuter des jeux au format NGame1.0, généralement distribués sous forme de fichiers .bin.\n\nLe projet est disponible en version autonome pour Windows, Linux et macOS, ainsi que sous la forme d'un cœur libretro utilisable avec RetroArch. Cette dernière version prend également en charge Android, iOS et webOS.\n\nL'émulateur propose la gestion du son stéréo, des sauvegardes instantanées, des codes de triche et des commandes via RetroPad. Il intègre également des fonctions de diagnostic du processeur et d'accès à la mémoire émulée.",
+      "platforms": [
+        "android",
+        "pc"
+      ],
+      "relatedEmulatorIds": [],
+      "contentHash": "8f8babef5915924abfc0bfb1207a208f3d4fdaca6203457d028802c1042ad4e5",
+      "translationPending": false
+    },
+    {
+      "id": "146759",
+      "title": "【街机】SuperModel PonMi r261225",
+      "originalTitle": "[Arcade] SuperModel PonMi r261225",
+      "category": "arcade",
+      "categoryLabel": "街机",
+      "kind": "tool",
+      "publishedAt": "2026-12-25T18:51:34Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146759-arcade-supermodel-ponmi-r261225/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2024/03/ponmi2.png",
+      "officialUrl": "https://github.com/BackPonBeauty/Supermodel3-PonMi",
+      "summary": "此版本的 SuperModel 针对 PonMi 分支进行了特定调整，尤其是在某些高级操作（暂停、执行行为管理等）方面提供了更好的键盘快捷键管理，从而方便了模拟器在现代环境中的日常使用。 它还旨在实现与前端的最佳集成，例如，可以更轻松地管理游戏的显示和识别（包括通过前端区分同一游戏的多个克隆版本）。",
+      "content": "此版本的 SuperModel 针对 PonMi 分支进行了特定调整，尤其是在某些高级操作（暂停、执行行为管理等）方面提供了更好的键盘快捷键管理，从而方便了模拟器在现代环境中的日常使用。\n它还旨在实现与前端的最佳集成，例如，可以更轻松地管理游戏的显示和识别（包括通过前端区分同一游戏的多个克隆版本）。\n\n项目目标：\n• 提供 SuperModel 的修改版本\n• 进行官方版本中未包含的特定调整\n• 改善模拟器的用户体验和日常使用\n• 为第三方项目（前端、工具、自定义集成）提供技术基础\n\n主要功能：\n• 世嘉 Model 3 模拟器\n• 支持 Model 3 街机游戏（《Daytona USA 2》《Scud Race》《Virtua Fighter 3》等）\n• 通过配置文件进行高级设置\n• 丰富的图形选项（分辨率、全屏、渲染、不同版本的视觉效果）\n• 支持键盘、手柄和兼容的外设\n• 内部调整和 PonMi 分叉的特定功能\n• 保持与官方 SuperModel 项目的兼容性\n\n该功能仍与 SuperModel 生态系统完全兼容，同时特别适合与前端配合使用\nSega Model 3 用户界面，与该界面自然融合，以提供更加友好、结构更加合理的体验。\n\nSupermodel3-PonMi-Streaming 是著名世嘉 Model 3 模拟器的修改版本，旨在实现通过互联网（广域网）进行远程游玩。\n这是一个专门用于最多 4 名玩家远程联机游戏的衍生版本，内置视频/音频流媒体系统。\n\nStreamReceiver 是使用 Supermodel3-PonMi-Streaming 所必不可少的客户端应用程序。\n它接收主机发送的视频/音频流，并返回 XInput 手柄指令。",
+      "originalContent": "Cette version de SuperModel propose des ajustements spécifiques au fork PonMi, permettant notamment une meilleure gestion des raccourcis clavier pour certaines actions avancées (pause, gestion du comportement d’exécution, etc.), facilitant l’usage quotidien de l’émulateur dans un environnement moderne.\n\nElle est également pensée pour une intégration optimale avec des frontends, ce qui permet par exemple de gérer plus facilement l’affichage et l’identification des jeux (y compris la différenciation entre plusieurs clones d’un même titre via le frontend).\n\nObjectifs du projet:\n- Fournir une version modifiée de SuperModel\n- Apporter des ajustements spécifiques absents du build officiel\n- Améliorer l’ergonomie et l’usage quotidien de l’émulateur\n- Servir de base technique à des projets tiers (frontends, outils, intégrations personnalisées)\n\nFonctionnalités principales:\n- Émulation du Sega Model 3\n- Support des jeux d’arcade Model 3 (Daytona USA 2, Scud Race, Virtua Fighter 3, etc.)\n- Paramétrage avancé via fichiers de configuration\n- Options graphiques étendues (résolution, plein écran, rendu, effets visuels selon version)\n- Support du clavier, des manettes et de périphériques compatibles\n- Ajustements internes et fonctionnalités spécifiques au fork PonMi\n- Maintien de la compatibilité avec les évolutions du projet SuperModel officiel\n\nLe fonctionnement reste pleinement compatible avec l’écosystème SuperModel, tout en étant particulièrement bien adapté à une utilisation conjointe avec le frontend\nSega Model 3 UI, avec lequel il s’intègre naturellement pour offrir une expérience plus conviviale et mieux structurée.\n\nSupermodel3-PonMi-Streaming est une version modifiée du célèbre émulateur Sega Model 3 conçue pour permettre du remote play via Internet (WAN).\nIl s’agit d’un fork spécialisé pour jouer jusqu’à 4 joueurs en link play à distance, avec un système de streaming vidéo/audio intégré.\n\nStreamReceiver est l’application client indispensable pour utiliser Supermodel3-PonMi-Streaming.\nElle reçoit le flux vidéo/audio envoyé par l’hôte et renvoie les commandes manette XInput.",
+      "platforms": [],
+      "relatedEmulatorIds": [
+        "supermodel_ponmi",
+        "supermodel_pc"
+      ],
+      "contentHash": "900f980b25a680dbed49c294c485dd33bbdef5fbd7a69cf829786abed3d80596",
+      "translationPending": false
+    },
+    {
+      "id": "146757",
+      "title": "【其他】Traf: nouveaux patchs",
+      "originalTitle": "[Traduction] Traf: nouveaux patchs",
+      "category": "other",
+      "categoryLabel": "其他",
+      "kind": "emulator",
+      "publishedAt": "2026-12-25T17:46:52Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146757-traduction-traf-nouveaux-patchs/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2016/03/traf.jpg",
+      "officialUrl": "http://traf.romhack.fr/",
+      "summary": "新的补丁已在我们的TRAF合作伙伴网站（以及我们的镜像网站）上发布，足以让您忙碌好几个小时 :)",
+      "content": "新的补丁已在我们的TRAF合作伙伴网站（以及我们的镜像网站）上发布，足以让您忙碌好几个小时 :)",
+      "originalContent": "De nouveaux patchs sont disponibles sur le site de nos partenaire de chez la TRAF (et sur notre miroir), de quoi s'occuper de nombreuses heures :)",
+      "platforms": [],
+      "relatedEmulatorIds": [],
+      "contentHash": "83707c9e9b67e4ca9cd3573e9b16b6de3f392f4e3f305a0cd9202cb4a037ef8f",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-armsx3-1-9-10",
+      "title": "【Android更新】ARMSX3 1.9.10",
+      "originalTitle": "ARMSX3 1.9.10 Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-25T16:57:22Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/ARMSX2/ARMSX3/releases/tag/1.9.10",
+      "imageUrl": "asset://assets/emulators/armsx3.png",
+      "officialUrl": "https://github.com/ARMSX2/ARMSX3",
+      "summary": "ARMSX3 发布 Android 新版本 1.9.10，发布日期为2026年12月25日。点击查看官方版本信息与更新说明。",
+      "content": "ARMSX3 已发布 Android 最新版本 1.9.10。\n\n发布日期：2026年12月25日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nARMSX3 1.9.10\n\n\n\n或\n\n\n\n主计长预览。 看每个按钮,粘住和触发 点亮现场, 你的游戏的方式得到他们。 它位于控件设置,游戏中菜单和XMB模式中,使用自己的皮肤。\n\n\n\n\n\n\n\n\n\n\n\n在一个文件中的所有游戏设置。 导出每个游戏的设置,补丁和控件,然后在另一个设备上导入。 ARMSX3 显示它会带来什么 在它改变任何事情之前。\n\n\n\n\n\n电话里更响 游戏朗布尔现在可以达到你手机的全部强度,触摸按钮的振动也随着强度的设定。\n\n选择您的屏幕移动控制。 显示D板,左棍或两者,每局或仅一局。\n\n\n\n游戏\n\n未知的1、2和3开头 RPCS3推荐的补丁打开, 加禁用未知1中的动态阴影, 以获得更多速度。\n\n\n\n肥公主为最多32名玩家自动连接在线游戏,没有DNS设置(需要RPCN登录).\n\n\n\nMinecraft 将您的世界以 PSN 设定下线到模拟或断开连接,而不是停止游戏。 选择RPCN在线播放。\n\n\n\nPSN设定为模拟:当游戏要求在线服务时,它现在知道PSN是不可用并持续运行。\n\n控制器和热键\n\n\n\n^ Xbox型克隆垫获得其右棒和触发器而没有任何设置。\n^ 两个任天堂控制器作为两个玩家玩。 一对欢乐孔还是一对 感谢@Joao Zanutto\n^ 关闭游戏,关闭游戏 & 退出和重置热键先问,游戏暂停。 要他们立刻来吗? 现在两个近热点的版本也没有确认。\n· 溶解热键总是朝你所按的方向迈出一步。\n· 持有热键触发一次。\n\n\n\n到处是滑的\n\n• 远程游戏保持其画面的弱连接。 感谢@Thalyson42和@bmdhacks。\n^ 放弃一个游戏会更快的响应,即使使用慢速SD卡。\n- 打开...",
+      "originalContent": "# ARMSX3 1.9.10\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/bcb28250-8d7c-47ac-80ec-e1e1ff39984f\" />\r\n\r\n## What's new\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/df0ca4e2-b865-4485-9fc2-939018f854e3\" />\r\n\r\n**Controller Preview.** See every button, stick and trigger light up live, the way your game gets them. It's in the Controls settings, in the in-game menu and in XMB Mode, and it uses your own skin. \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/d2ffbc72-faf3-4b33-8800-803543b57ac7\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e22dda5d-6a4f-4863-b864-68da67ec339b\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1effa1d9-3bc9-4bc2-9e71-fe78e29c570d\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/8004d1af-00d5-4d31-8f7b-9b647ac641e4\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/2f85d0ae-ae82-48de-9655-5219b881cd00\" />\r\n\r\n**All your game settings in one file.** Export every game's settings, patches and controls, then import them on another device. ARMSX3 shows what it will bring in before it changes anything.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/fc1ae441-e990-4fbc-88c0-a0b3874a911b\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/f4153047-8d44-467e-905a-159d9755e741\" />\r\n\r\n**Stronger rumble on your phone.** Game rumble can now reach your phone's full strength, and the touch buttons' vibration follows the strength setting too.\r\n\r\n**Pick your on-screen movement controls.** Show the D-pad, the left stick or both, for every game or just one. \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/c4b6d4ef-2751-48f1-a542-a910dab3ce33\" />\r\n\r\n## Games\r\n\r\n**Uncharted 1, 2 and 3** start with RPCS3's recommended patches on, plus Disable Dynamic Shadows in Uncharted 1 for more speed.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/dddadf66-304d-43c4-a946-dc6b34662aca\" />\r\n\r\n**Fat Princess** connects to online games automatically for up to 32 players, with no DNS setup (RPCN login required).\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a0ac2e3d-0cbc-4cfd-aa30-016e5609fa0a\" />\r\n\r\n**Minecraft** loads your worlds offline with PSN set to Simulated or Disconnected instead of stopping the game. Pick RPCN to play online.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/c4fcc3b4-e662-4237-a6d2-04b8b312495c\" />\r\n\r\n**PSN set to Simulated:** when a game asks for an online service, it now knows that PSN is unavailable and keeps running.\r\n\r\n## Controllers and hotkeys\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/9ed5ef95-3a61-4114-b0e4-9c1c1af3b88f\" />\r\n\r\n- **Xbox-style clone pads** get their right stick and triggers without any setup.\r\n- **Two Nintendo controllers** play as two players. A pair of Joy-Cons still counts as one. Thanks to @Joao Zanutto\r\n- **Close Game, Close Game & Quit and Reset** hotkeys ask first, with the game paused. Want them instant? There are no-confirm versions of the two close hotkeys now also.\r\n- **Resolution hotkeys** always go one step in the direction you press.\r\n- **Holding a hotkey** triggers it once.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/c0ccb360-f416-4671-9093-019660b02d4e\" />\r\n\r\n## Smoother all around\r\n\r\n- **Remote Play** keeps its picture on a weak connection. Thanks to @Thalyson42 and @bmdhacks.\r\n- **Quitting a game** is quicker to respond, even with a slow SD card.\r\n- **Open…",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "armsx3"
+      ],
+      "contentHash": "e6d4eb58bd96967459a99a40f71899fdc0ad21ffe9639d9d2d3c9bfdf05b5b5d",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-fbneo_core-latest",
+      "title": "【Android更新】FinalBurn Neo (RetroArch 核心) latest",
+      "originalTitle": "FinalBurn Neo (RetroArch 核心) latest Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-25T16:16:59Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/finalburnneo/FBNeo/releases/tag/latest",
+      "imageUrl": "asset://assets/emulators/fbneo_core.png",
+      "officialUrl": "https://github.com/finalburnneo/FBNeo",
+      "summary": "FinalBurn Neo (RetroArch 核心) 发布 Android 新版本 latest，发布日期为2026年12月25日。点击查看官方版本信息与更新说明。",
+      "content": "FinalBurn Neo (RetroArch 核心) 已发布 Android 最新版本 latest。\n\n发布日期：2026年12月25日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n说明\n• macos和linux独立端口没有积极维护,可能缺少重要特征,使用我们的libretro端口或通过葡萄酒/十字路口建造的运行窗口 r被认为是这些平台的安全选择\n• 可能首先需要运行的马可建筑 `xattr -dr com.apple.quarantine FinalBurn Neo.app` 从终点站出发,以避免出现 \"FinalBurn Neo 已损坏“ 错误\n\n自前一晚以来\n• 增加驱动程序:apache3、croup5(太美)(dinkc64)",
+      "originalContent": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• add driver: apache3, roundup5 (Tatsumi) (dinkc64)",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "fbneo_core",
+        "fbneo_neogeo"
+      ],
+      "contentHash": "d5357d21dfb3f3aaf8d23cd50d3701de54be58fe4d11ced32ae512fc454db03a",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-duckstation-preview",
+      "title": "【Android更新】DuckStation preview",
+      "originalTitle": "DuckStation preview Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-25T15:54:27Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/stenzek/duckstation/releases/tag/preview",
+      "imageUrl": "asset://assets/emulators/duckstation.png",
+      "officialUrl": "https://github.com/stenzek/duckstation",
+      "summary": "DuckStation 发布 Android 新版本 preview，发布日期为2026年12月25日。点击查看官方版本信息与更新说明。",
+      "content": "DuckStation 已发布 Android 最新版本 preview。\n\n发布日期：2026年12月25日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n提交\n• c9c53b0: 西班牙语 (西班牙)更新2026/12/25 (#3857) (维克多·\"伊尔杜奇\")#3857（https://github.com/stenzek/duckstation/pull/3857）",
+      "originalContent": "## Commits\n- c9c53b0: Spanish (Spain) update 2026/12/25 (#3857) (Víctor \"IlDucci) [#3857](https://github.com/stenzek/duckstation/pull/3857)",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "duckstation"
+      ],
+      "contentHash": "e7bdbb72496046416fd3e03a0de3987042dc345e7cd7ee656727c3f4ae40d6df",
+      "translationPending": false
+    },
+    {
+      "id": "146746",
+      "title": "【家用机】SuperZSNES v0.400",
+      "originalTitle": "[Consoles de salon] SuperZSNES v0.400",
+      "category": "home_console",
+      "categoryLabel": "家用机",
+      "kind": "emulator",
+      "publishedAt": "2026-12-25T08:10:10Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146746-consoles-de-salon-superzsnes-v0-400/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/04/SuperZsnes-Logo.png",
+      "officialUrl": "https://www.zsnes.com/",
+      "summary": "SUPER ZSNES 是标志性 ZSNES 模拟器的完整现代写法。 两位原设计师再次共同开发了由GPU加速的现代SNES仿真器,更加精确,Foster,并配备了一套专门针对SNES的改进系统。 每场比赛 主要特点: • CPU和音频心脏比旧的ZSNES更精确。",
+      "content": "SUPER ZSNES 是标志性 ZSNES 模拟器的完整现代写法。\n两位原设计师再次共同开发了由GPU加速的现代SNES仿真器,更加精确,Foster,并配备了一套专门针对SNES的改进系统。 每场比赛\n\n主要特点:\n\n• CPU和音频心脏比旧的ZSNES更精确。\n\nGPU加速的 PPU :\n• 高分辨率7模式和伪512hi-res\n• 改善特效、照明/光层和遮阳/高光\n• 更清洁、更稳定(1x至8x的可调节缓冲,可升级为4xBRZ,与4x自定义兼容16x)\n\n现代化的 ZSNES 经典界面 :\n• 保留雪效应\n• 高定义和伊斯兰大学重制(v0.400)\n• 增强UX(文件排序、游戏配置、PAL/NTSC超载和增强检测)\n\n高级函数 :\n• 快速前进\n• 倒置\n• 拯救国家\n• 自动保存历史\n• 书签\n• 欺骗密码和欺骗搜查\n• 快速装载和密钥组合编辑器\n• 流体模式(120Hz+和卷轴的平滑)\n\n超级增强引擎 :\n• 游戏改进系统,已经在9个基本游戏上活跃(Chrono Trigger,F-Zero,Gradius 3,Mega Man X,Super Castlevania 4,Super Ghouls & Ghosts,Super Mario Kart,Super) 马里奥世界,超级大都会).\n• \"最终幻想3/6\"和\"吉\"的首个视觉通行证v0.400)\n• 支持使用.zsmod格式的自定义改进文件(将根据当前构建进行检查)\n\n改进的类型:\n\n高分辨率 :\n• 手工重新设计内部渲染\n• 清洁和清洁的高分辨率细节\n\n纹理/ 普通地图 :\n• 其他细节\n• 更丰富和更深的外观\n\n超时 :\n• 取消减速(全球和游戏设置)\n• 流动性增加\n\n宽屏( 如果内部支持) :\n• 当游戏有部分或完整的内部代码(超宽屏幕选项在 v0.400)\n• 当游戏特定宽屏活动时,内部宽屏被禁用\n\n未压缩音频替换 :\n• 用未压缩版本(音频包)取代压缩样品 v0.400 由米隆·鲁西(Milon Luxy):超级轰炸机2,吉斯岛,驴角乡1,巨型人7,X2,X3)制作。\n\n3D(模式7视角和2D测试):\n• 以三维高压数据取代瓷砖\n^ 透视模式7的3D效果,首个3D通过2D游戏(开始于Mega Man X和Super Castlevania 4)\n\n所有改进可以单独启动或禁用。\n改进文件不包括任何ROM提取文件:它们只包含附加数据,从未包含游戏本身的内容。\n\n平台和技术说明( T) :\n• 所列平台 v0.400 : Windows, Mac, Linux, Android (Google Play /) 互联网档案馆的存檔,存档日期2013-12-20. 互联网档案馆的存檔,存档日期2014-09-02. Itch.io),iOS (App Store) (中文(简体) ).\n• SPC7110 模拟加入 v0.400 (其他特殊芯片尚待最后确定)\n• 需要时需要重新验证的旧音符: Apple TV / Android TV / 肖像模式 / 本地网络服务器 /.zlua / Star Fox 3D脚本\n\n预定举行:\n• 错误修正\n• 继续支持特别芯片(有些仍然缺失)\n• 逆转(硬核模式)\n• 为补丁自定义宽屏幕\n• 其他优化\n• 新型改进\n• 网络游戏\n• 其他特点\n\nhttps://www.youtube.com/watch?v=ARHSvJ87z9A\nhttps://www.youtube.com/watch?v=r5twUkvYFpA\n\n这些变化:\n\n欢迎光临领队 对于这栋建筑,他做了很多工作,包括大UI大修,流体模式,密钥组合编辑器,作弊搜索,以及SPC7110模拟。\n\n• 新的流畅性模式:允许120Hz+帧率和滑动滚动度较低的运动\n^ 大UI Overhaul,新密钥Combo编辑器,和Cheat搜索功能!\n• 第1次通过 最终幻想3/6和吉岛的视觉增强\n^ Miron Luxy为超级轰炸机2,吉祥岛,驴角乡1,Megaman 7,X2,和X3制作的新音频增强包!\n^ 2d游戏的初始3D模式执行,开始于巨头X & Super Castlevania 4(目前只有第一阶段)\n• 昵称512 hi-res模式\n• SPC7110芯片模具\n• 新的照明/增光层\n• 新的遮阳/高亮遮阳,用于增强视觉\n• 4xBRZ升降机。 同时与现有的4x客户增强工作,用于16x升级的视觉\n• 能够自定义输出缓冲分辨率乘数(1x至8x)\n• 能够自定义标准模式、增强模式和3d模式之间的缓冲和过滤类型\n• 在配置菜单中添加游戏特定配置\n• 超宽屏设置 -- -- 实施全宽屏时工作\n• 更多的控制器固定工作\n• 各种骗局固定代码\n• 增加设置游戏特定覆盖的能力,以防标题无法通过标题数据检测增强数据\n• 添加载入对话框文件退出选项\n• 添加游戏特定 pal/ntsc 计时功能\n• 全球超时设置\n• 各种固定模拟",
+      "originalContent": "SUPER ZSNES est une réécriture complète et moderne de l’emblématique émulateur ZSNES.\nRéunis à nouveau, les deux créateurs originaux développent un émulateur SNES moderne, accéléré par GPU, plus précis, plus rapide et doté d’un système d’améliorations spécifiques à chaque jeu.\n\nCaractéristiques principales:\n\n- Cœurs CPU et audio plus précis que l’ancien ZSNES.\n\nPPU accéléré par GPU:\n- Mode 7 haute résolution et pseudo 512 hi-res\n- Effets spéciaux améliorés, calques d’éclairage/glow et ombrage/highlights\n- Rendu plus propre et plus stable (buffer réglable de 1x à 8x, upscaler 4xBRZ compatible jusqu’à 16x avec le 4x custom)\n\nInterface classique ZSNES modernisée:\n- Effet de neige conservé\n- Haute définition et refonte UI (v0.400)\n- UX améliorée (tri des fichiers, configurations par jeu, overrides PAL/NTSC et détection d’amélioration)\n\nFonctions avancées:\n- Fast forward\n- Rewind\n- Save states\n- Auto-save history\n- Bookmarks\n- Cheat codes et recherche de cheats\n- Quick load et éditeur de combos de touches\n- Mode fluidité (120Hz+ et lissage des défilements)\n\nSuper Enhancement Engine:\n- Système d’améliorations par jeu, déjà actif sur 9 jeux de base (Chrono Trigger, F-Zero, Gradius 3, Mega Man X, Super Castlevania 4, Super Ghouls & Ghosts, Super Mario Kart, Super Mario World, Super Metroid)\n- Premières passes visuelles sur Final Fantasy 3/6 et Yoshi’s Island (v0.400)\n- Support des fichiers d’amélioration personnalisés au format .zsmod (à vérifier selon build actuel)\n\nTypes d’améliorations:\n\nHigh Resolution:\n- Rendu interne redessiné manuellement\n- Détails haute résolution propres et nets\n\nTexture / Normal Map:\n- Ajout de détails supplémentaires\n- Aspect plus riche et plus profond\n\nOverclock:\n- Suppression du slowdown (réglage global et par jeu)\n- Fluidité accrue\n\nWidescreen (si support interne):\n- Activation du widescreen lorsque le jeu possède un code interne partiel ou complet (options ultra widescreen en v0.400)\n- Le widescreen interne est désactivé lorsqu’un widescreen spécifique au jeu est actif\n\nUncompressed Audio Replacement:\n- Remplacement des samples compressés par des versions non compressées (packs audio v0.400 par Milon Luxy : Super Bomberman 2, Yoshi’s Island, Donkey Kong Country 1, Mega Man 7, X2, X3)\n\n3D (Mode 7 perspective & essais 2D):\n- Remplacement des tiles par des données 3D height-mapped\n- Effet 3D sur le Mode 7 en perspective, et premières passes 3D sur jeux 2D (débuts sur Mega Man X et Super Castlevania 4)\n\nToutes les améliorations peuvent être activées ou désactivées individuellement.\nLes fichiers d’amélioration n’incluent aucun extrait de ROM : ils ne contiennent que des données additionnelles, jamais de contenu provenant du jeu lui-même.\n\nPlateformes & notes techniques:\n- Plateformes listées en v0.400 : Windows, Mac, Linux, Android (Google Play / Itch.io), iOS (App Store)\n- Émulation SPC7110 ajoutée en v0.400 (d’autres puces spéciales restent à finaliser)\n- Mentions d’anciennes notes à revalider si besoin : Apple TV / Android TV / mode portrait / serveur Web local / scripts .zlua / Star Fox 3D\n\nÀ venir:\n- Corrections de bugs\n- Poursuite du support des puces spéciales (certaines restent manquantes)\n- RetroAchievements (mode Hardcore)\n- Widescreen personnalisé pour les patches\n- Optimisations supplémentaires\n- Nouveaux types d’améliorations\n- Netplay\n- Autres fonctionnalités\n\nhttps://www.youtube.com/watch?v=ARHSvJ87z9A\nhttps://www.youtube.com/watch?v=r5twUkvYFpA\n\nLes changements:\n\nWelcome pagefault back to the lead team! For this build, he's worked on a lot including the big UI overhaul, fluidity mode, key combo editor, cheat search, and SPC7110 emulation.\n\n- New fluidity mode: Allows for 120Hz+ framerate and smoothing of lesser scrolling motions\n- Big UI Overhaul, New Key Combo Editor, and Cheat Search functionality!\n- 1st pass Visual enhancements for Final Fantasy 3/6 and Yoshi's Island\n- New Audio Enhancement packs by Milon Luxy for Super Bomberman 2, Yoshi's Island, Donkey Kong Country 1, Megaman 7, X2, and X3!\n- Initial 3D mode implementation on 2d games, started with megaman X & Super Castlevania 4 (first stages only at the moment)\n- Pseudo 512 hi-res mode\n- SPC7110 Chip Emulation\n- New lighting/glow layer for visual enhancements\n- New shadow/highlight shading for visual enhancements\n- 4xBRZ upscalar. Also works with the existing 4x custom enhancement for 16x upscaled visuals\n- Ability to customize output buffer resolution multiplier (1x to 8x)\n- Ability to customize buffer and filter type between standard, enhanced, and 3d modes\n- Added game specific config to config menu\n- Ultra Widescreen settings - works when full widescreen is implemented\n- More controller fix work\n- Various Cheat code fixes\n- Added ability to set game specific override in case the title doesn't detect the enhancement data through title data\n- Added load dialog file sorting option\n- Added game specific pal/ntsc timing override\n- Global overclock setting\n- Various emulation fixes",
+      "platforms": [],
+      "relatedEmulatorIds": [
+        "super_zsnes"
+      ],
+      "contentHash": "9f3285ba7fb1193cb34744fc3c4149133a3b905e6928c5d6cd2b7bcaa4b67c93",
+      "translationPending": false
+    },
+    {
+      "id": "146743",
+      "title": "【其他】Coffee GB v2.1.11",
+      "originalTitle": "[Consoles portables] Coffee GB v2.1.11",
+      "category": "other",
+      "categoryLabel": "其他",
+      "kind": "emulator",
+      "publishedAt": "2026-12-25T08:01:02Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146743-consoles-portables-coffee-gb-v2-1-11/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/07/coffee-gb-1.7.9.png",
+      "officialUrl": "https://github.com/trekawek/coffee-gb",
+      "summary": "Coffee GB 是Game Boy Color模拟器,开发于Java 16(用于心脏)和Kotlin(用于图形界面). 设计为个人项目和编程工作,以雄心勃勃的技术方法来区分: CPU的模拟是循环精确的,每个指令都是 t分解为以控制台实际速度完成的微操作。 尽管实验性方面, Coffee GB 提供高度兼容性,经过著名的布拉格和月球GB测试验证,确保了对原控制台的事实行为。",
+      "content": "Coffee GB 是Game Boy Color模拟器,开发于Java 16(用于心脏)和Kotlin(用于图形界面). 设计为个人项目和编程工作,以雄心勃勃的技术方法来区分: CPU的模拟是循环精确的,每个指令都是 t分解为以控制台实际速度完成的微操作。\n\n尽管实验性方面, Coffee GB 提供高度兼容性,经过著名的布拉格和月球GB测试验证,确保了对原控制台的事实行为。 它支持带有 MBC1 到 MBC5 内存控制器的墨盒以及电池备份,允许将游戏数据保存在真实的G上。 灵魂男孩\n\n模拟器还读取压缩ROMs(.zip),通过.properties文件提供密钥配置,实体使用回滚(enc)的网络播放功能。 矿石实验)与状态同步在线播放。\n\n对于开发者或好奇的技术,该项目包括通过Maven进行自动化测试,源代码根据MIT许可提供,可自由编辑和再使用b 那个",
+      "originalContent": "Coffee GB est un émulateur Game Boy Color développé en Java 16 (pour le cœur) et Kotlin (pour l’interface graphique). Conçu comme un projet personnel et un exercice de programmation, il se distingue par une approche technique ambitieuse: l’émulation du CPU est cycle-exacte, chaque instruction étant décomposée en micro-opérations exécutées à la cadence réelle de la console.\n\nMalgré son aspect expérimental, Coffee GB offre une compatibilité élevée, validée par les célèbres tests Blargg et Mooneye GB, garantissant un comportement fidèle à la console d’origine. Il prend en charge les cartouches avec les contrôleurs mémoire MBC1 à MBC5, ainsi que les sauvegardes sur batterie, permettant de conserver les données de jeu comme sur une vraie Game Boy.\n\nL’émulateur lit également les ROMs compressées (.zip), propose une configuration des touches via un fichier .properties, et intègre une fonctionnalité de netplay avec rollback (encore expérimentale) pour jouer en ligne avec synchronisation des états.\n\nPour les développeurs ou curieux techniques, le projet inclut des tests automatisés via Maven, et le code source est disponible sous licence MIT, librement modifiable et réutilisable.",
+      "platforms": [],
+      "relatedEmulatorIds": [
+        "coffee_gb_pc"
+      ],
+      "contentHash": "0eb0343b52c28f8262c2928532b28b6de0812c14069b0317595355d883838513",
+      "translationPending": false
+    },
+    {
+      "id": "146741",
+      "title": "【家用机】Gopher64 v1.2.8",
+      "originalTitle": "[Consoles de salon] Gopher64 v1.2.8",
+      "category": "home_console",
+      "categoryLabel": "家用机",
+      "kind": "emulator",
+      "publishedAt": "2026-12-25T07:56:38Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146741-consoles-de-salon-gopher64-v1-2-8/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2024/07/gopher64.png",
+      "officialUrl": "https://github.com/gopher64/gopher64/",
+      "summary": "它是罗根·麦克诺顿(英语:Logan McNaughton (simp64))用Rust(英语:Rust)写的N64的仿真器,其部分来自Mupen64plus和(或) ares. 目标概括如下: • 业绩。 作者希望能在笔记本电脑上使用这个仿真器。 • 易于使用。 • 易于合作。 动态再编译器效率很高,但很难读懂。 这个仿真器将只有CPU和RSP的翻译。",
+      "content": "它是罗根·麦克诺顿(英语:Logan McNaughton (simp64))用Rust(英语:Rust)写的N64的仿真器,其部分来自Mupen64plus和(或) ares.\n\n目标概括如下:\n• 业绩。 作者希望能在笔记本电脑上使用这个仿真器。\n• 易于使用。\n• 易于合作。 动态再编译器效率很高,但很难读懂。 这个仿真器将只有CPU和RSP的翻译。 此外,它完全用Rust(除了并行-RDP)写成,这是一种现代编程语言,用户数量继续增长。 作者排序是为了避免使用宏,这可能会降低代码的可重复性,同时也会降低其可读性。\n\n这些变化是:\n\n• 解决网球失事",
+      "originalContent": "Il s'agit d'un émulateur de N64 écrit en Rust par Logan McNaughton (simple64) et dont certaines portions proviennent de mupen64plus et/ou ares.\n\nLes objectifs en résumé sont les suivants:\n- Performance. L'auteur veux pouvoir utiliser cet émulateur sur son ordinateur portable.\n- Facile à utiliser.\n- Facile de travailler avec. Les recompilateurs dynamiques sont performants mais ils sont très difficiles à lire et à comprendre. Cet émulateur n'aura des interprèteurs que pour le CPU et RSP. De plus, il est entièrement écrit en Rust (en dehors de Parallel-RDP), un langage de programmation moderne dont le nombre d'utilisateurs ne cesse de croître. L'auteur a essayé d'éviter l'utilisation de macros, qui peuvent réduire la répétitivité du code, mais aussi sa lisibilité.\n\nLes changements sont:\n\n- Fix a netplay crash",
+      "platforms": [],
+      "relatedEmulatorIds": [
+        "gopher64"
+      ],
+      "contentHash": "ad09c8790ecd560c29dfb1ddb3d522de4885483d1890045cfcb733248ac71561",
+      "translationPending": false
+    },
+    {
+      "id": "146739",
+      "title": "【工具】Romora v0.1.2",
+      "originalTitle": "[Utilitaires Multi-systemes] Romora v0.1.2",
+      "category": "tools",
+      "categoryLabel": "工具",
+      "kind": "tool",
+      "publishedAt": "2026-12-25T07:55:19Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146739-utilitaires-multi-systemes-romora-v0-1-2/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/12/aroma-scaled.png",
+      "officialUrl": "https://github.com/ensapra/romora/",
+      "summary": "罗莫拉是一个从独一无二的库中集中和推出游戏的前端。 它支持ROM,仿真器和PC端口,特别是从重新汇编和解析中获取的端口。 它便利了兼容仿真器和端口的安装和配置,以及BIOS和备份的管理。 它还提供与RomM的集成,使其库和备份同步。 • 与Windows,Linux,Android,MacOS兼容。 • 支助控制员和退货。 • 与ROMM和当地文件兼容的来源。 • 推广系统(Addons),以整合模拟器和搬运工。",
+      "content": "罗莫拉是一个从独一无二的库中集中和推出游戏的前端。 它支持ROM,仿真器和PC端口,特别是从重新汇编和解析中获取的端口。 它便利了兼容仿真器和端口的安装和配置,以及BIOS和备份的管理。 它还提供与RomM的集成,使其库和备份同步。\n\n• 与Windows,Linux,Android,MacOS兼容。\n• 支助控制员和退货。\n• 与ROMM和当地文件兼容的来源。\n• 推广系统(Addons),以整合模拟器和搬运工。",
+      "originalContent": "Romora est un frontend permettant de centraliser et de lancer des jeux depuis une bibliothèque unique. Il prend en charge les ROM, les émulateurs et les portages PC, notamment ceux issus de recompilations et de décompilations. Il facilite l'installation et la configuration des émulateurs et des portages compatibles, ainsi que la gestion des BIOS et des sauvegardes. Il propose également une intégration avec RomM pour synchroniser sa bibliothèque et ses sauvegardes.\n\n- Compatible Windows, Linux, Android, MacOS.\n- Prise en charge des manettes et de RetroAchievements.\n- Sources compatibles avec RomM et dossiers locaux.\n- Système d'extensions (Addons) pour intégrer les émulateurs et portages.",
+      "platforms": [
+        "android",
+        "pc"
+      ],
+      "relatedEmulatorIds": [],
+      "contentHash": "9a483649794037b0f473991da3169955abd58d0aca016e425ca08cf2a030eee5",
+      "translationPending": false
+    },
+    {
+      "id": "146737",
+      "title": "【工具】PlayNite v10.68",
+      "originalTitle": "[Utilitaires Multi-systemes] PlayNite v10.68",
+      "category": "tools",
+      "categoryLabel": "工具",
+      "kind": "tool",
+      "publishedAt": "2026-12-25T07:53:52Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146737-utilitaires-multi-systemes-playnite-v10-68/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2017/10/playnite.png",
+      "officialUrl": "http://playnite.link/",
+      "summary": "PlayNite 是一个开源电子游戏库管理器和一个发布器,支持第三方图书馆,如Steam,GOG,Origin, Battle.net 和乌普莱。 包括游戏仿真支持,并为您的游戏提供统一的界面。 更改可在此可见(不兼容窗口8和下方).",
+      "content": "PlayNite 是一个开源电子游戏库管理器和一个发布器,支持第三方图书馆,如Steam,GOG,Origin, Battle.net 和乌普莱。 包括游戏仿真支持,并为您的游戏提供统一的界面。\n\n更改可在此可见(不兼容窗口8和下方).",
+      "originalContent": "PlayNite est un gestionnaire open source de bibliothèque de jeux vidéo et un launcher avec prise en charge des bibliothèques tierces telles que Steam, GOG, Origin, Battle.net et Uplay. Incluant le support d'émulation de jeu et fournissant une interface unifiée pour vos jeux.\n\nLes changements sont visibles ici (non compatible windows 8 et inférieur).",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [
+        "play_ps2",
+        "playnite"
+      ],
+      "contentHash": "f26a3c4219b2d5e0243987a30bffc6b4189a40f1c01fec4524728eec0ca86892",
+      "translationPending": false
+    },
+    {
+      "id": "146733",
+      "title": "【多系统】SidPlayWX v0.21",
+      "originalTitle": "[Musiques et sons] SidPlayWX v0.21",
+      "category": "multi_system",
+      "categoryLabel": "多系统",
+      "kind": "emulator",
+      "publishedAt": "2026-12-25T07:15:27Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146733-musiques-et-sons-sidplaywx-v0-21/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2025/11/sidplaywx-player.png",
+      "officialUrl": "https://github.com/bytespiller/sidplaywx/",
+      "summary": "Sidplaywx 是一个PC图形播放器,旨在播放Commodore 64的SID音乐,具有现代和直观的界面。 它在 libsidplayfp 上连接到高质量音效仿真,在 wxWidgets 上连接到本地多平台界面,而音频输出则由 Port Audi 管理 o 确保扩展兼容性。 该项目完全可用,具有拖放,搜索,Unicode兼容性和高分辨率屏幕管理等实用功能。 它在Windows和Linux上工作,有预编译的二进制可用。",
+      "content": "Sidplaywx 是一个PC图形播放器,旨在播放Commodore 64的SID音乐,具有现代和直观的界面。\n\n它在 libsidplayfp 上连接到高质量音效仿真,在 wxWidgets 上连接到本地多平台界面,而音频输出则由 Port Audi 管理 o 确保扩展兼容性。\n\n该项目完全可用,具有拖放,搜索,Unicode兼容性和高分辨率屏幕管理等实用功能。 它在Windows和Linux上工作,有预编译的二进制可用。",
+      "originalContent": "Sidplaywx est un lecteur graphique pour PC conçu pour lire les musiques SID du Commodore 64, avec une interface moderne et intuitive.\n\nIl repose sur libsidplayfp pour une émulation sonore de haute qualité et sur wxWidgets pour une interface native multi‑plateforme, tandis que la sortie audio est gérée par PortAudio afin d’assurer une compatibilité étendue.\n\nLe projet est pleinement utilisable, avec des fonctions pratiques comme le glisser‑déposer, la recherche, la compatibilité Unicode et la gestion des écrans haute résolution. Il fonctionne sur Windows et Linux avec des binaires pré‑compilés disponibles.",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [
+        "play_ps2",
+        "sidplaywx"
+      ],
+      "contentHash": "add93499f9eab7c9008e078fcb58274826ac31caf28e6a75379c0d32aec33804",
+      "translationPending": false
+    },
+    {
+      "id": "146730",
+      "title": "【家用机】Sharpemu v0.0.10 R2",
+      "originalTitle": "[Consoles de salon] Sharpemu v0.0.10 R2",
+      "category": "home_console",
+      "categoryLabel": "家用机",
+      "kind": "emulator",
+      "publishedAt": "2026-12-25T07:11:01Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146730-consoles-de-salon-sharpemu-v0-0-10-r2/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/07/sharpemu-logo.png",
+      "officialUrl": "https://github.com/par274/sharpemu",
+      "summary": "SharpEmu 是一个实验性PlayStation 5仿真器,由par274开发,完全用C#写成,设计运行于Windows,Linux和macOS上,即使开发有焦点。 特别是在Windows上。 该项目是从零开始编码的,没有接管其他仿真器,并充当仿真器以及研究PS5架构的平台。 模拟器仍然非常年轻:没有商业游戏可以玩,但它仍然可以装入 eboot.bin,执行CPU指令,读取游戏元数据,加载系统模块,并启动图形管道中的某些步骤。",
+      "content": "SharpEmu 是一个实验性PlayStation 5仿真器,由par274开发,完全用C#写成,设计运行于Windows,Linux和macOS上,即使开发有焦点。 特别是在Windows上。 该项目是从零开始编码的,没有接管其他仿真器,并充当仿真器以及研究PS5架构的平台。\n\n模拟器仍然非常年轻:没有商业游戏可以玩,但它仍然可以装入 eboot.bin,执行CPU指令,读取游戏元数据,加载系统模块,并启动图形管道中的某些步骤。 测试过的几款游戏达到了高级实习,如视频Out或AGC,这表明渲染工作已经开始,即使仍然有限。\n\n开发活动活跃,有可用的Windows建设和钢制进步。 SharpEmu 注重在查看先进的兼容性或可播放性之前建立坚实的技术基础。\n\n总之, SharpEmu 是一个雄心勃勃的、有方法的和完全建成的PS5项目,它为今后完全模拟控制台奠定了基础。\n\n以下是变动:\n• [编辑器]从选票(#1255)上读回半波的车道(27e0830@TarkusR),\n• [GPU]固定渲染、碰撞和切片悬挂在Yōtei之鬼(# 1253)(6b234a2由@Kuaryn,@par274翻译。\n• [HLE]在Mega Man Star Force Legacy Collection(#1258)中修复启动并保存图标(HLE)7683654由 @Im-Usif提供\n• [内 向每个嘉宾推进所持程序时间计数器(#1259)(f8a999a由@tragicdiscordly-spec提供\n• [Docs] 在 README (# 1260) 中修复日志文件选项(749a234由@tragicdiscordly-spec提供\n• [GPU]通过绘图共享大型缓冲内存(# 1261)(8f60c41由@tragicdiscordly-spec提供\n• 绘制记录(# 1263)(27e9668由 @par274 翻译。\n• [GPU] 拒绝没有主机格式的纹理描述符(a694a68由 @par274 翻译。\n• [GPU]减少先使用遮荫剂和纹理流出的结巴(# 1264)(69915a9由 @par274 翻译。\n• [GUI]在游戏开始之初提供推荐的补丁(25b0e69由 @par274 翻译。\n• [编 执行 PS5 S_SEXT_I32_I16(895300e由 @par274 翻译。\n• 闲客线(# 1265)(ea8da2d由 @par274 翻译。\n• 编剧:bomp版本 0.0.10-release.2 (#1266) (4bec27b由 @par274 翻译。",
+      "originalContent": "SharpEmu est un émulateur PlayStation 5 expérimental développé par par274, entièrement écrit en C# et conçu pour fonctionner sur Windows, Linux et macOS, même si le développement se concentre surtout sur Windows. Le projet est codé from scratch, sans reprendre d’autres émulateurs, et sert autant d’émulateur que de plateforme d’étude de l’architecture PS5.\n\nL’émulateur est encore très jeune: aucun jeu commercial n’est jouable, mais il peut déjà charger des eboot.bin, exécuter des instructions CPU, lire les métadonnées des jeux, charger des modules système et initier certaines étapes du pipeline graphique. Plusieurs jeux testés atteignent des stades avancés comme sceVideoOut ou AGC, ce qui montre que le rendu commence à fonctionner, même si encore limité.\n\nLe développement est actif, avec des builds Windows disponibles et des progrès réguliers. SharpEmu se concentre sur la mise en place d’une base technique solide avant de viser la compatibilité avancée ou la jouabilité.\n\nEn résumé, SharpEmu est un projet PS5 ambitieux, méthodique et en pleine construction, qui pose les fondations nécessaires pour une future émulation complète de la console.\n\nVoici les changements:\n- [ShaderCompiler] Read a half wave's lane predicate back from its ballot (#1255) (27e0830) by @TarkusR\n- [GPU] Fix rendering, crashes and cutscene hangs in Ghost of Yōtei (#1253) (6b234a2) by @Kuaryn, @par274\n- [HLE] Fix startup and save icons in Mega Man Star Force Legacy Collection (#1258) (7683654) by @Im-Usif\n- [Kernel] Advance the held process time counter on each guest read (#1259) (f8a999a) by @tragicdiscordly-spec\n- [Docs] Fix log file option in README (#1260) (749a234) by @tragicdiscordly-spec\n- [GPU] Share large buffer memory across mappings (#1261) (8f60c41) by @tragicdiscordly-spec\n- Draw record reuse (#1263) (27e9668) by @par274\n- [GPU] Reject texture descriptors without a host format (a694a68) by @par274\n- [GPU] Reduce stutter from shader first use and texture streaming (#1264) (69915a9) by @par274\n- [GUI] Offer recommended patches when a game first starts (25b0e69) by @par274\n- [ShaderCompiler] Implement PS5 S_SEXT_I32_I16 (895300e) by @par274\n- Idle guest threads (#1265) (ea8da2d) by @par274\n- chore: bump version to 0.0.10-release.2 (#1266) (4bec27b) by @par274",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [
+        "sharpemu_pc"
+      ],
+      "contentHash": "22df349c77264fb096702cb9bd3c7bc8a9a095f16cd5162e47c6bef53746602f",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-armsx2-nightly-20261225",
+      "title": "【Android更新】ARMSX2 nightly-20261225",
+      "originalTitle": "ARMSX2 nightly-20261225 Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-25T07:10:51Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/ARMSX2/ARMSX2/releases/tag/nightly-20261225",
+      "imageUrl": "asset://assets/emulators/armsx2.png",
+      "officialUrl": "https://github.com/ARMSX2/ARMSX2",
+      "summary": "ARMSX2 发布 Android 新版本 nightly-20261225，发布日期为2026年12月25日。点击查看官方版本信息与更新说明。",
+      "content": "ARMSX2 已发布 Android 最新版本 nightly-20261225。\n\n发布日期：2026年12月25日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n社区测试自动夜间建设(未签名).\n\n每次下载都命名 `ARMSX2-nightly-DATE-COMMIT-PLATFORM`,因此构建\n从不同的夜晚开始,在下载它们后,可以区分。\n\n• macOS arm64: macOS-arm64.tar.xz\n• Linux arm64: Linux-arm64.AppImage,4K,16K和64K页内核相同\n• Windows arm64: Windows-arm64.zip\n• RetroArch 在 Linux arm64 上: Linux-arm64-libretro-core.tar.zst\n• 零散千米手持设备: Linux-arm64-SDL-handheld.tar.zst (Rocknix和Batocera运行堆肥,所以用Qt Appimage代替)\n• 机器人: Android-arm64.apk (设置为 ARMSX2 晚上,与稳定应用一起)\n• iOS: iOS-arm64.ipa,未签名,侧载(安装为 ARMSX2 晚上,与稳定应用一起)\n\n从旧夜里来的? 噩梦现在是一个单独的应用程序, ARMSX2 晚上,在稳定旁边。\n\n• Android:稳定无法在旧的夜晚安装。 备份你的储蓄和记忆卡, 解开旧的夜晚, 然后安装稳定的APK。\niOS:你的旧夜是 ARMSX2 iOS应用程序还有你的储蓄。 把它们复制到 ARMSX2 晚上与文件应用程序。\n\n或\n• 微VU:当VU0在VU1上的钩子被释放时,请说\n• VU1顶点循环程序:将其变化的登记册写成一个存储器\n• Vurunner: --loops 将微VU与手写环比对和不比\n• VU1:在输入它的块前运行顶点循环程序\n• VU1顶点循环常规:运行已到位的访问\n• VU1:用于变换、分割和存储顶点循环的近地天体网络常规\n• GS:测试两组三角形后的线路\n• GS:平滑三角线没有覆盖\n• GS:当画条结束时,扇子保持第一个顶点\n• GS:未装入在清除内存后制定的深度目标\n• GS:从已清理的深度缓冲器中提取帧的颜色保持其α\n• GS:仍然清晰的当地记忆,没有写作\n• Android:一个热键组合在游戏盘和不在游戏盘上的键上工作\n• VU:将整数装入浮标中,取PS2的添加器\n• GameDB:为每次发布Juiced启用动态间距\n• 一般事务人员:不提取的点数不再结束\n• 纹理包:无法读取时未替换已安装的包清单\n• 补丁下载:在游戏设置无法读取的情况下,没有安装任何东西\n• 游戏列表:无法读取的自定义标题文件不被替换\n• 线索放置:无法读取的游戏记录不被替换\n• Android:在游戏设置无法读取时切换补丁失败\n^ Big Picture:一个游戏的设置比被取出的卡长效\n• 全局设置:在无法保存时会告诉玩家\n• Qt:无法读取的输入配置文件不作为空配置打开\n• Qt:关闭音量菜单仅在移动时储存音量\n• Qt:无法读取的游戏设置文件不被替换\n• 文件夹:不再用卡片取代取出的卡片\n• 游戏设置:运行中的游戏在文件无法读取时保留它们\n• 文件系统:文件夹不读作文件\n• 文件系统:从无法到达的地方告诉一个不在那里的文件\n• GameDB:再次启用速度地下 2 需要的动态间距\n• GameDB:为战神和二战神启用动态间距\n• GameDB:为Xenosaga 第一集启用动态间距\n• GameDB:为新梅加米Tensei III - 节点启用动态间距\n• GameDB:动态Pacing只保留两款速度游戏\n• iOS:音量、音频输出和欺骗更改运行中的游戏\n• iOS:不包含纹理包保持玩家自己的纹理\n• iOS:皮肤重置和重置处理按钮布局右侧\n• GS:仅在交换前的数据之后及早取下Vblank端的登记册\n• 测试:在vuClampMode 4中,将微型VU的故障控制在255操作器上\n• VU:在模式4通过MADD和MSUB,在微VU中通过255 ACC\n• VU:通过x +...",
+      "originalContent": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- microVU: say when VU0's hook on VU1's STATUS is emitted\n- VU1 vertex loop routine: write the registers it changes in one store each\n- vurunner: --loops compares microVU with and without the hand-written loops\n- VU1: run the vertex loop routine in front of the blocks that enter it\n- VU1 vertex loop routine: run visits that work in place\n- VU1: a NEON routine for the transform, divide and store vertex loop\n- GS: a test for lines after two groups of triangles\n- GS: antialiased lines that smooth triangles are left out where their coverage is not drawn\n- GS: a fan keeps its first vertex when a draw of strips ends inside it\n- GS: A depth target made over cleared memory is not loaded\n- GS: Taking a frame's colour from a cleared depth buffer keeps its alpha\n- GS: A clear of local memory that is still clear writes nothing\n- Android: a hotkey combo works across a gamepad and a key that is not on it\n- VU: adds that pack an integer into a float take the PS2's adder\n- GameDB: Enable dynamic pacing for every release of Juiced\n- GS: a point that is not drawn no longer ends a draw\n- Texture packs: the list of installed packs is not replaced when it cannot be read\n- Patch downloads: nothing is installed while the game's settings cannot be read\n- Game list: a file of custom titles that cannot be read is not replaced\n- Thread placement: a game's record that cannot be read is not replaced\n- Android: switching patches fails while the game's settings cannot be read\n- Big Picture: a game's settings outlive a card that is taken out\n- Global settings: the player is told when they could not be saved\n- Qt: an input profile that cannot be read is not opened as an empty one\n- Qt: closing the volume menu stores the volume only when it was moved\n- Qt: a game's settings file that cannot be read is not replaced\n- Folders: none are made again in place of a card that was taken out\n- Game settings: a running game keeps them while their file cannot be read\n- File system: a folder is not read as a file\n- File system: tell a file that is not there from one whose place cannot be reached\n- GameDB: Enable dynamic pacing for Need for Speed Underground 2 again\n- GameDB: Enable dynamic pacing for God of War and God of War II\n- GameDB: Enable dynamic pacing for Xenosaga Episode I\n- GameDB: Enable dynamic pacing for Shin Megami Tensei III - Nocturne\n- GameDB: Dynamic Pacing stays on for only two Need for Speed games\n- iOS: volume, audio output and cheats change a running game\n- iOS: uninstalling a texture pack keeps the player's own textures\n- iOS: skin reinstalls and resets treat the button layout right\n- GS: Take the vblank end's registers early only after the data before the swap\n- tests: hold microVU's misses on exponent-255 operands at vuClampMode 4\n- VU: pass an exponent-255 ACC through MADD and MSUB in microVU at mode 4\n- VU: pass exponent-255 operands through x +…",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "armsx2"
+      ],
+      "contentHash": "44cedccb1394ec9f546da31a90dbe34a8b60f2f454f68a0c6140d4c836eee190",
+      "translationPending": false
+    },
     {
       "id": "146715",
       "title": "【街机】Dolphin v2612",
@@ -34,30 +385,6 @@
       "translationPending": false
     },
     {
-      "id": "android-release-duckstation-preview",
-      "title": "【Android更新】DuckStation preview",
-      "originalTitle": "DuckStation preview Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-25T05:55:26Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/stenzek/duckstation/releases/tag/preview",
-      "imageUrl": "asset://assets/emulators/duckstation.png",
-      "officialUrl": "https://github.com/stenzek/duckstation",
-      "summary": "DuckStation 发布 Android 新版本 preview，发布日期为2026年12月25日。点击查看官方版本信息与更新说明。",
-      "content": "DuckStation 已发布 Android 最新版本 preview。\n\n发布日期：2026年12月25日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n提交\n• 为Strider 2(欧洲/美国)(Stenzek)添加光盘（https://github.com/stenzek/duckstation/commit/3d559ec78080e4cc45cc24a642a4bf132474ae3b）)\n• 添加问题模板(Stenzek)（https://github.com/stenzek/duckstation/commit/25b66a8a2890647ff7d0ba2654790c3ba049a23b）)\n• 波浪背景小优化(Stenzek)（https://github.com/stenzek/duckstation/commit/d9f3b18bd0f1a4512edb273be4571f8f21c965f6）)\n• 制造 state_ram_resize.py 也更改 0x888 (Stenzek)（https://github.com/stenzek/duckstation/commit/e182d89d86dd35b338bd03b7f0ef1dfcdec6f752）)\n• 增加OverridePGXPCPUMODE旗帜(Stenzek)（https://github.com/stenzek/duckstation/commit/323a0dce02174fb75c06008ab0d7ea88847b1c7c）)",
-      "originalContent": "## Commits\n- Add disc sets for Strider 2 (Europe/USA) ([Stenzek](https://github.com/stenzek/duckstation/commit/3d559ec78080e4cc45cc24a642a4bf132474ae3b))\n- Add issue templates ([Stenzek](https://github.com/stenzek/duckstation/commit/25b66a8a2890647ff7d0ba2654790c3ba049a23b))\n- Small optimizations for Waves background ([Stenzek](https://github.com/stenzek/duckstation/commit/d9f3b18bd0f1a4512edb273be4571f8f21c965f6))\n- Make state_ram_resize.py change 0x888 too ([Stenzek](https://github.com/stenzek/duckstation/commit/e182d89d86dd35b338bd03b7f0ef1dfcdec6f752))\n- Add OverridePGXPCPUMode flag ([Stenzek](https://github.com/stenzek/duckstation/commit/323a0dce02174fb75c06008ab0d7ea88847b1c7c))",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "duckstation"
-      ],
-      "contentHash": "a1930cfafa1e9bbcb81b31b35a0ccb83e2105ed184923d6ec2f4f66a06a03330",
-      "translationPending": false
-    },
-    {
       "id": "android-release-gamenative-1-4-3-prerelease",
       "title": "【Android更新】GameNative 1.4.3-prerelease",
       "originalTitle": "GameNative 1.4.3-prerelease Android release",
@@ -79,31 +406,6 @@
         "gamenative"
       ],
       "contentHash": "5ba3246ffe2d2efaa09ef4b6da0d0560affca10a4535ef4148b0f41bddfea2bf",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-fbneo_core-latest",
-      "title": "【Android更新】FinalBurn Neo (RetroArch 核心) latest",
-      "originalTitle": "FinalBurn Neo (RetroArch 核心) latest Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-25T02:21:20Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/finalburnneo/FBNeo/releases/tag/latest",
-      "imageUrl": "asset://assets/emulators/fbneo_core.png",
-      "officialUrl": "https://github.com/finalburnneo/FBNeo",
-      "summary": "FinalBurn Neo (RetroArch 核心) 发布 Android 新版本 latest，发布日期为2026年12月25日。点击查看官方版本信息与更新说明。",
-      "content": "FinalBurn Neo (RetroArch 核心) 已发布 Android 最新版本 latest。\n\n发布日期：2026年12月25日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n说明\n• macos和linux独立端口没有积极维护,可能缺少重要特征,使用我们的libretro端口或通过葡萄酒/十字路口建造的运行窗口 r被认为是这些平台的安全选择\n• 可能首先需要运行的马可建筑 `xattr -dr com.apple.quarantine FinalBurn Neo.app` 从终点站出发,以避免出现 \"FinalBurn Neo 已损坏“ 错误\n\n自前一晚以来\n• Tms32010,固定添加(dinkc64)",
-      "originalContent": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• tms32010, fix addh (dinkc64)",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "fbneo_core",
-        "fbneo_neogeo"
-      ],
-      "contentHash": "7b979d1dc85df7d36b60ba544ec3176772861717d02496710a004776a5e49741",
       "translationPending": false
     },
     {
@@ -148,30 +450,6 @@
         "gopher64"
       ],
       "contentHash": "f5b9cfe0664b3c7aa548a7ce7c6098119819ca488eff32ad7a595bb90e31266b",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-armsx2-3-0-6",
-      "title": "【Android更新】ARMSX2 3.0.6",
-      "originalTitle": "ARMSX2 3.0.6 Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-24T18:19:05Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/ARMSX2/ARMSX2/releases/tag/3.0.6",
-      "imageUrl": "asset://assets/emulators/armsx2.png",
-      "officialUrl": "https://github.com/ARMSX2/ARMSX2",
-      "summary": "ARMSX2 发布 Android 新版本 3.0.6，发布日期为2026年12月24日。点击查看官方版本信息与更新说明。",
-      "content": "ARMSX2 已发布 Android 最新版本 3.0.6。\n\n发布日期：2026年12月24日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nARMSX2 3.0.6\n\n\n\n一个新的暂停菜单和设置\n\n\n\n暂停菜单和设置通过任务重组:在游戏中间你需要的东西就在你面前,其他的都很容易找到。 \"快救\"和\"快入\"现在在\"游戏\"分页上是前方和中心,上面有状态和制作时的照片。 或从列表中选择一个。 选择旋转, 快速保存在您编号的插槽旁的自身历史。 由 @ bmdhacks 完成\n\n\n\n做你该做的 游戏,显示,修补,速度,控制以及特性 都为这项工作持有现场动作。 用水龙头、刷子或控制器在它们之间切换\n\n\n\n\n\n\n\n\n\n特征 纹理包,Discord,远程游戏,网络播放,第二屏幕,电视模式和3D/纸板模式现在共享一个家,他们的设置和地位就在那里。\n\n\n\n\n\n控制系统 触摸控制及其不透明,布局编辑,朗布尔,右棒选项,本地多人,控制器映射和热键都放在一个分页上。\n\n\n\n\n\n\n\n复次阿chi多罗三藐三菩提。 在暂停菜单中,成就是一拍即逝,当Discord账户连接时,你的朋友在顶端有一个快捷键。\n\n\n\n所有设置, 在前面搜索。 搜索在顶端有自己的一行,并直接带你到您想要的设置:它打开了区域,在那里滚动并突出显示,通过触摸或控制器。 每个分类都有可以直接进入的标签。 * Global 或 Game, 总是清晰。 开关坐在头部,屏幕在编辑游戏设置时会取出游戏名。 一个设定只有在游戏的值与全局的值真的不同时才会被标记,而标记在放回时会消失。\n\n\n\n\n\nGPU 驱动程序很合理 我们最新的车手在每张名单中都排名第一位, 作为游戏,跟随全球车手坐在旁边。\n\n<img宽=\"1920\"高=\"1080\" alt=\"影像\" src=\".https://github.com/user-attachments/assets/e26c0a56-6c6d-4b40-9c…",
-      "originalContent": "# ARMSX2 3.0.6\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a9624f05-756c-4ac2-8cca-11a377a6362e\" />\r\n\r\n## A new pause menu and settings\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/8c7967b2-eb29-42f0-b33d-f6c4056d2698\" />\r\n\r\nThe pause menu and settings are reorganized by task: what you need in the middle of a game is right in front of you, and everything else is easy to find. Quick Save and Quick Load are front and center on the Game tab now, with a picture of the state and when it was made. Step through the slots or pick one from the list. Choose Rotate, and quick saves keep a history of their own beside your numbered slots. done by @bmdhacks\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/d508768e-ed3c-49e9-9f28-a1d300185395\" />\r\n\r\n**Tabs for what you do.** Game, Display, Fixes, Speed, Controls and Features each hold the live actions for that job. Switch between them with a tap, a swipe or your controller.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/621f6ad9-2afc-4ef2-bc1f-75f5f9ae4f40\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/957ff8be-a516-4139-bca3-a0ccc4cf727c\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/935cf49b-0ab3-4def-b877-a69b3d3f435f\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/53992ac1-5593-4f03-b754-be80319f8df8\" />\r\n\r\n**Features.** Texture packs, Discord, Remote Play, network play, the second screen, TV mode and 3D / Cardboard Mode now share one home, with their setup and status right there.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/346c8063-f7b1-44a8-bd22-be470d2accff\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/cde96a0e-5887-46c9-9e24-1a2155f4a127\" />\r\n\r\n**Controls.** Touch controls and their opacity, layout editing, rumble, right stick options, local multiplayer, controller mapping and hotkeys are together on one tab.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/7c85c8cb-d783-4185-bed9-5e994e7a705a\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/7bb9d7b1-7789-4b78-9fc8-8fffc92e4569\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e1de9dfa-41ba-45fe-9487-177bbd75615a\" />\r\n\r\n**RetroAchievements and friends.** Achievements are one tap away in the pause menu, and your friends have a shortcut at the top when your Discord account is connected.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/82b63bb9-bc3e-4dd0-aac9-59a280369c16\" />\r\n\r\n**All Settings, with search up front.** Search has its own row at the top and takes you straight to the setting you want: it opens the section, scrolls there and highlights it, by touch or controller. Every category has a tab you can go to directly.*Global or Game, always clear. The switch sits in the header, and the screen takes the game's name while you edit its settings. A setting is marked only when the game's value really differs from the global one, and the mark goes away when you put it back.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ef9ae0dd-89b0-4dcd-8133-4cfabb18ce09\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/cc07e0bd-01e7-4f71-87f9-08e48edeea9e\" />\r\n\r\n**GPU drivers in a sensible order.** Our newest driver comes first in every list, and for a game, following the global driver sits right beside it.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e26c0a56-6c6d-4b40-9c…",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "armsx2"
-      ],
-      "contentHash": "d03bd534f551d266f68c8827e25c0de08459a5a3568b0e05d30f6639e1be1890",
       "translationPending": false
     },
     {
@@ -529,30 +807,6 @@
         "winarcadia_pc"
       ],
       "contentHash": "fe3ef2288087d348898109adac47848140242eae7441c9151194847e8565fab2",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-armsx3-1-9-9",
-      "title": "【Android更新】ARMSX3 1.9.9",
-      "originalTitle": "ARMSX3 1.9.9 Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-23T17:05:22Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/ARMSX2/ARMSX3/releases/tag/1.9.9",
-      "imageUrl": "asset://assets/emulators/armsx3.png",
-      "officialUrl": "https://github.com/ARMSX2/ARMSX3",
-      "summary": "ARMSX3 发布 Android 新版本 1.9.9，发布日期为2026年12月23日。点击查看官方版本信息与更新说明。",
-      "content": "ARMSX3 已发布 Android 最新版本 1.9.9。\n\n发布日期：2026年12月23日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nARMSX3 1.9.9\n\n\n\n或\n\nRatchet & Clank: 干净的爆炸。 \"毁灭工具中的火花\"(迷惑和搜索工具中的闪光)再次成为小火花,没有横跨屏幕的长线。 感谢乔尔甘吉抓获(#394)（https://github.com/ARMSX2/ARMSX3/issues/394）).\n\n* 在此之前:\n\n\n* 之后*:\n\n\n在XMB Mode中固定了一些核心设置,如微信手机设备,打开常规菜单。\n\nXMB 模式中比较容易的数字设置。 扣住箭头移动一步,握住箭头走得更快,或者拖拉杆。\n\n\n\n更新图形驱动程序。 内置 ARMSX2 Turnip更新为axfl3-012,在Galaxy A36等手机上带有更清洁的图片。 如果您使用 MaliSX2 , 则使用 ARMSX3 现在告诉你,当一个新的版本出来。\n\n\n\n更稳。 关闭游戏和在渲染目标之间切换既可靠,又更多土豪正确绘制其背景。\n\nSymphonia Chronicles的故事默认会获得正确的帧限制。\n\n谷歌游戏上的Android 10. Play版本现在安装在Android 10上,就像GitHub上的版本。\n\n一个涡轮的热键。 (下一位也是) ARMSX2 夜间) 启动和关闭涡轮所有涡轮按钮,同时不打开按钮映射。 设定为按键,双扣组合或棒方向。\n\n\n\n假日奖金:三个新的PS3端口\n\n现在还有三款马里奥游戏在PS3上 正好赶上节日 他们都玩得很好 ARMSX3。。。。 这些是我的本土PS3端口:每个端口运行在60 FPS,需要自己复制原版游戏。 sm64coopdx,从上次更新开始,完成设定。 我主要为PS3家庭酿酒公司做这些 但我也觉得让他们继续玩很酷 ARMSX3 还有!\n\n游戏: 下载: 来源和指南\n超级马里奥3D土地:释放（https://github.com/jpolo1224/3dland-ps3/releases/tag/1.0）: 3dland- ps3（https://github.com/jpolo1224/3dland-ps3）\n\n\n\n新超级马里奥兄弟。 Wii:释放（https://github.com/jpolo1224/nsmbw-ps3/releases/tag/1.0）: nsmbw- ps3 数据（https://github.com/jpolo1224/nsmbw-ps3）\n\n\n\n超级马里奥阳光:释放（https://github.com/jpolo1224/sunshine-ps3/releases/tag/1.0）:阳光ps3（https://github.com/jpolo1224/sunshine-ps3）\n\n\n\n超级马里奥64在线(sm64coopdx):发布（https://github.com/jpolo1224/coopdx-ps3/releases/tag/1.0）: coopdx - ps3 键（https://github.com/jpolo1224/coopdx-ps3）\n\n\n\n\n\nARMSX3 1.9.9 他们都知道:每个都有自己的Discord图标,3中的反异名选项......",
-      "originalContent": "# ARMSX3 1.9.9\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ca69ad4b-84c4-46d5-bd8e-44f915a4121d\" />\r\n\r\n## What's new\r\n\r\n**Ratchet & Clank: clean explosions.** Sparks in Tools of Destruction and Quest for Booty are small sparks again, without long lines across the screen. Thanks to JoelGanji for the captures ([#394](https://github.com/ARMSX2/ARMSX3/issues/394)).\r\n\r\n*before*: \r\n<img width=\"1560\" height=\"878\" alt=\"image\" src=\"https://github.com/user-attachments/assets/c70cdd5d-b978-49bb-9d20-80b07313c60d\" />\r\n\r\n*after*:\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/f63c8dff-29ae-46e6-a913-654d84035782\" />\r\n\r\nFixed some core settings in XMB Mode, such as Microphone Devices, opening the regular menus.\r\n\r\n**Easier number settings in XMB Mode.** Tap the arrows to move one step, hold them to go faster, or drag the bar. \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/2a428ba6-d55c-4310-953e-a1358d79c425\" />\r\n\r\n**Newer graphics drivers.** The built-in ARMSX2 Turnip is updated to axfl3-012, with a cleaner picture on phones like the Galaxy A36. If you use MaliSX2, ARMSX3 now tells you when a newer version is out.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0ad5d22c-19bc-4f82-8b50-239b0e483fcf\" />\r\n\r\n**More stable.** Closing a game and switching between render targets are both more reliable, and more homebrew draws its backgrounds correctly.\r\n\r\n**Tales of Symphonia Chronicles** gets the right frame limit by default.\r\n\r\n**Android 10 on Google Play.** The Play version now installs on Android 10, like the one on GitHub.\r\n\r\n**A hotkey for Turbo.** (Also in next ARMSX2 nightly) Turn Turbo on and off for all your turbo buttons at once, without opening Button Mapping. Set it to a button, a two-button combo or a stick direction. \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/4accab9a-cb16-41eb-93e5-a43d622b5778\" />\r\n\r\n## Holiday Bonus: three new PS3 ports\r\n\r\nThree more Mario games are now on PS3 just in time for the holidays, and they all play great in ARMSX3. These are my own native PS3 ports: each runs at 60 FPS and needs your own copy of the original game. sm64coopdx, from the last update, completes the set. I primarily did these for the PS3 home-brew community, but I also thought it'd be cool to have them play on ARMSX3 as well! \r\n\r\n| Game | Download | Source and guide |\r\n|---|---|---|\r\n| **Super Mario 3D Land** | **[Release](https://github.com/jpolo1224/3dland-ps3/releases/tag/1.0)** | [3dland-ps3](https://github.com/jpolo1224/3dland-ps3) |\r\n\r\n<img width=\"2400\" height=\"2043\" alt=\"image\" src=\"https://github.com/user-attachments/assets/61903f2f-9188-484c-b684-bf5e4ffb3d6d\" />\r\n\r\n| **New Super Mario Bros. Wii** | **[Release](https://github.com/jpolo1224/nsmbw-ps3/releases/tag/1.0)** | [nsmbw-ps3](https://github.com/jpolo1224/nsmbw-ps3) |\r\n\r\n<img width=\"2400\" height=\"1712\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a95a1834-cf11-47e4-89d9-d3a66afe5b3a\" />\r\n\r\n| **Super Mario Sunshine** | **[Release](https://github.com/jpolo1224/sunshine-ps3/releases/tag/1.0)** | [sunshine-ps3](https://github.com/jpolo1224/sunshine-ps3) |\r\n\r\n<img width=\"2400\" height=\"1824\" alt=\"image\" src=\"https://github.com/user-attachments/assets/5ec2cdb6-06ad-4a63-a9b8-c1813fab4886\" />\r\n\r\n| **Super Mario 64 online** (sm64coopdx) | **[Release](https://github.com/jpolo1224/coopdx-ps3/releases/tag/1.0)** | [coopdx-ps3](https://github.com/jpolo1224/coopdx-ps3) |\r\n\r\n<img width=\"2400\" height=\"3064\" alt=\"image\" src=\"https://github.com/user-attachments/assets/12a7d15d-4067-4197-9bd5-f79be98d8f0e\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/5ab785bb-6fee-4989-a4f0-5f3fff321650\" />\r\n\r\nARMSX3 1.9.9 knows all of them: each has its own Discord icon, the anti-aliasing options in 3…",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "armsx3"
-      ],
-      "contentHash": "a527b2bf5e7747a27a4abf950799c795958089ffca69683de6244d44d469c223",
       "translationPending": false
     },
     {
@@ -21955,137 +22209,6 @@
       "platforms": [],
       "relatedEmulatorIds": [],
       "contentHash": "21f43b0a69e1da58742da67e801aa9152f900b8588697ff44497e4a6f2fd5288",
-      "translationPending": false
-    },
-    {
-      "id": "137322",
-      "title": "【电脑】Copperline v1.0 RC1",
-      "originalTitle": "[Ordi.] Copperline v1.0 RC1",
-      "category": "computer",
-      "categoryLabel": "电脑",
-      "kind": "emulator",
-      "publishedAt": "2026-09-26T15:27:39Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137322-ordi-copperline-v1-0-rc1/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/06/coperline.png",
-      "officialUrl": "https://copperline.dev/",
-      "summary": "Copperline是一个完全用Rust编写的Amiga模拟器。它旨在忠实地再现原始硬件的操作，精确仿真到时钟周期的水平（周期精确） 。其模块化架构便于开发，并且可以模拟机器的主要组件，例如CPU、Copper、Blitter、Paula和CIA。",
-      "content": "Copperline是一个完全用Rust编写的Amiga模拟器。它旨在忠实地再现原始硬件的操作，精确仿真到时钟周期的水平（周期精确）\n。其模块化架构便于开发，并且可以模拟机器的主要组件，例如CPU、Copper、Blitter、Paula和CIA。",
-      "originalContent": "Copperline est un émulateur Amiga écrit entièrement en Rust. Il vise à reproduire fidèlement le fonctionnement du matériel d'origine, avec une émulation précise jusqu'au niveau des cycles d'horloge (cycle-accurate). Son architecture modulaire facilite le développement et permet d'émuler les principaux composants de la machine, comme le CPU, le Copper, le Blitter, Paula et les CIA.",
-      "platforms": [],
-      "relatedEmulatorIds": [
-        "copperline_pc"
-      ],
-      "contentHash": "3d8bc28090738fe0c07c00e5f13fc0a429f4440eb29cd8cb977d3501397405ca",
-      "translationPending": false
-    },
-    {
-      "id": "137316",
-      "title": "【家用机】bsnes Netplay v2 HF2 Build 20260811",
-      "originalTitle": "[Consoles de salon] bsnes Netplay v2 HF2 Build 20260811",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "emulator",
-      "publishedAt": "2026-09-26T10:18:46Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137316-consoles-de-salon-bsnes-netplay-v2-hf2-build-20260811/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/09/bsnes-netplay.png",
-      "officialUrl": "https://github.com/HeatXD/bsnes-netplay",
-      "summary": "这是与GekkoNet集成的bsnes仿真器的定制版本，可提供强大、低延迟的网络功能。 目前，它最多支持5名玩家的会话。 端口转发（或其他解决方案，例如模拟本地网络的VPN ）可能是必要的。 还支持观众模式，也可通过直接连接。其他连接方法正在开发中。",
-      "content": "这是与GekkoNet集成的bsnes仿真器的定制版本，可提供强大、低延迟的网络功能。\n\n目前，它最多支持5名玩家的会话。 端口转发（或其他解决方案，例如模拟本地网络的VPN ）可能是必要的。\n还支持观众模式，也可通过直接连接。其他连接方法正在开发中。",
-      "originalContent": "Il s'agit d'une version personnalisée de l'émulateur bsnes, intégrée à GekkoNet, pour offrir des fonctionnalités de netplay robustes et à faible latence.\n\nActuellement, il prend en charge des sessions allant jusqu'à 5 joueurs. La redirection de ports (ou une autre solution, comme un VPN simulant un réseau local) peut être nécessaire.\n\nLe mode spectateur est également pris en charge, lui aussi via connexion directe. D'autres méthodes de connexion sont en cours de développement.",
-      "platforms": [],
-      "relatedEmulatorIds": [
-        "bsnes_pc"
-      ],
-      "contentHash": "1596e148f18aa4c9a5a6441b607188a139b39fc33a011045a2822d7c7312d65b",
-      "translationPending": false
-    },
-    {
-      "id": "137312",
-      "title": "【家用机】Sharpemu v0.0.4 R2",
-      "originalTitle": "[Consoles de salon] Sharpemu v0.0.4 R2",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "emulator",
-      "publishedAt": "2026-09-26T10:02:08Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137312-consoles-de-salon-sharpemu-v0-0-4-r2/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/07/sharpemu-logo.png",
-      "officialUrl": "https://github.com/par274/sharpemu",
-      "summary": "SharpEmu是由par274开发的实验性PlayStation 5模拟器，完全用C #编写，旨在在Windows、Linux和macOS上运行，尽管开发主要集中在Windows上 。该项目从头开始编码，不接管其他仿真器，充当仿真器以及研究PS5架构的平台。 模拟器还很年轻：没有可玩的商业游戏，但它已经可以加载eboot.bin ，执行CPU指令，读取游戏元数据，加载系统模块并启动图形流水线的某些步骤 。",
-      "content": "SharpEmu是由par274开发的实验性PlayStation 5模拟器，完全用C #编写，旨在在Windows、Linux和macOS上运行，尽管开发主要集中在Windows上\n。该项目从头开始编码，不接管其他仿真器，充当仿真器以及研究PS5架构的平台。\n模拟器还很年轻：没有可玩的商业游戏，但它已经可以加载eboot.bin ，执行CPU指令，读取游戏元数据，加载系统模块并启动图形流水线的某些步骤\n。几个经过测试的游戏达到了sceVideoOut或AGC等高级阶段，这表明渲染开始工作，即使仍然有限。\n开发处于活跃状态， Windows构建可用且进度稳定。 SharpEmu专注于在瞄准高级兼容性或游戏玩法之前建立强大的技术基础。\n总而言之， SharpEmu是一个雄心勃勃的PS5项目，有条不紊，正在建设中，为未来全面模拟控制台奠定了基础。\n\n更改内容如下：\n• Vk版本更新(# 897) (6fe8555)\n• [Spirvtranslator]为SPIR-V转换器（ # 894 ） （ 6d6a5a1 ）添加了许多指令集\n• [CPU]主机RBX从下面保存的主机帧恢复（ a036bc1 ）\n• [Vk]实现VK_EXT_SHADER_VIEWPORT_INDEX_LAYER扩展支持（ d9433ff ）\n• [GUI/CLI]添加选项以禁用Vulkan隐式层(# 900) (f70e333)\n• [SpirvTranslator]仅在着色器使用时声明vgprPackedHalf (# 901) (22e73fb)\n• AMD FIX操作码NID文件缓存wave32 (# 903) (d4ff32a)\n• [GUI/CLI]添加对控制台设置和语言选择的支持(# 907) (7dbdd8b)\n• FIX (gen5) ：处理运行时和着色器缓冲区路径(# 904) (8feea60)\n•家务： BUMP版本到0.0.4-release.2 （ ＃ 908 ） （ f98ff99 ）",
-      "originalContent": "SharpEmu est un émulateur PlayStation 5 expérimental développé par par274, entièrement écrit en C# et conçu pour fonctionner sur Windows, Linux et macOS, même si le développement se concentre surtout sur Windows. Le projet est codé from scratch, sans reprendre d’autres émulateurs, et sert autant d’émulateur que de plateforme d’étude de l’architecture PS5.\n\nL’émulateur est encore très jeune: aucun jeu commercial n’est jouable, mais il peut déjà charger des eboot.bin, exécuter des instructions CPU, lire les métadonnées des jeux, charger des modules système et initier certaines étapes du pipeline graphique. Plusieurs jeux testés atteignent des stades avancés comme sceVideoOut ou AGC, ce qui montre que le rendu commence à fonctionner, même si encore limité.\n\nLe développement est actif, avec des builds Windows disponibles et des progrès réguliers. SharpEmu se concentre sur la mise en place d’une base technique solide avant de viser la compatibilité avancée ou la jouabilité.\n\nEn résumé, SharpEmu est un projet PS5 ambitieux, méthodique et en pleine construction, qui pose les fondations nécessaires pour une future émulation complète de la console.\n\nVoici les changements:\n- Vk version update (#897) (6fe8555)\n- [Spirvtranslator] Added many instruction set for SPIR-V translator (#894) (6d6a5a1)\n- [CPU] Host RBX is restored from the saved host frame below (a036bc1)\n- [Vk] Implement VK_EXT_shader_viewport_index_layer extension support (d9433ff)\n- [GUI/CLI] Add option to disable Vulkan implicit layers (#900) (f70e333)\n- [SpirvTranslator] Declare vgprPackedHalf only when a shader uses it (#901) (22e73fb)\n- Amd fix opcode nid filecache wave32 (#903) (d4ff32a)\n- [GUI/CLI] Add support for console settings and language selection (#907) (7dbdd8b)\n- fix(gen5): handle runtime and shader buffer paths (#904) (8feea60)\n- chore: bump version to 0.0.4-release.2 (#908) (f98ff99)",
-      "platforms": [
-        "pc"
-      ],
-      "relatedEmulatorIds": [
-        "sharpemu_pc"
-      ],
-      "contentHash": "ab427e1d44fd309df985cee860447ae9bf1e454951a619d9d406da3c5be6002d",
-      "translationPending": false
-    },
-    {
-      "id": "137310",
-      "title": "【家用机】PS5rs v0.6.5",
-      "originalTitle": "[Consoles de salon] PS5rs v0.6.5",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "tool",
-      "publishedAt": "2026-09-26T10:00:30Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137310-consoles-de-salon-ps5rs-v0-6-5/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/09/ps5rs.png",
-      "officialUrl": "https://github.com/claimore22/ps5rs",
-      "summary": "PS5rs是用Rust编写的PlayStation 5二进制分析、虚拟加载和仿真框架。它尤其支持自身、ELF和PRX格式的分析、NID导入的解析以及PS5可执行文件的虚拟加载 。它还包含一个主机端仿真器，能够在PC的x86-64处理器上运行PS5二进制文件，并通过Rust中的HLE模块处理对系统库的调用。该项目还提供不同的分析和报告工具。",
-      "content": "PS5rs是用Rust编写的PlayStation 5二进制分析、虚拟加载和仿真框架。它尤其支持自身、ELF和PRX格式的分析、NID导入的解析以及PS5可执行文件的虚拟加载\n。它还包含一个主机端仿真器，能够在PC的x86-64处理器上运行PS5二进制文件，并通过Rust中的HLE模块处理对系统库的调用。该项目还提供不同的分析和报告工具。",
-      "originalContent": "PS5rs est un framework d’analyse de binaires, de chargement virtuel et d’émulation PlayStation 5 écrit en Rust. Il prend notamment en charge l’analyse des formats SELF, ELF et PRX, la résolution des imports NID et le chargement virtuel des exécutables PS5. Il intègre également un émulateur côté hôte capable d’exécuter les binaires PS5 sur le processeur x86-64 du PC et de gérer les appels aux bibliothèques système via des modules HLE en Rust. Le projet fournit également différents outils d’analyse et de génération de rapports.",
-      "platforms": [],
-      "relatedEmulatorIds": [],
-      "contentHash": "963e43785c8d0f6f69cb169d3b222b10989445e897623de7451ee591a9cc9d68",
-      "translationPending": false
-    },
-    {
-      "id": "137308",
-      "title": "【家用机】SuperSnes9x v1.63.31",
-      "originalTitle": "[Consoles de salon] SuperSnes9x v1.63.31",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "emulator",
-      "publishedAt": "2026-09-26T09:56:23Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137308-consoles-de-salon-supersnes9x-v1-63-31/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/07/supersnes9x.png",
-      "officialUrl": "https://github.com/shanytc/snes9x",
-      "summary": "SuperSNES9X是由shanytc开发的SNES9X的先进分叉，它在保持原始SNES9X的速度和简单性的同时，增加了许多现代化的改进。 它针对玩家（追溯成就、在线）和创作者（精灵翻录、黑客攻击、调试）。 主要改进： –多系统支持： Super NES、GameBoy、GameBoy Color、Super GameBoy （ 1和2 ）和Super GameBoy Color （实验） – Super FX 3 （ FX3 ）支持…",
-      "content": "SuperSNES9X是由shanytc开发的SNES9X的先进分叉，它在保持原始SNES9X的速度和简单性的同时，增加了许多现代化的改进。 它针对玩家（追溯成就、在线）和创作者（精灵翻录、黑客攻击、调试）。\n\n主要改进：\n–多系统支持： Super NES、GameBoy、GameBoy Color、Super GameBoy （ 1和2 ）和Super GameBoy Color （实验）\n– Super FX 3 （ FX3 ）支持新的LRG 2026输出，具有循环GSU同步\n– SNES LRG振动加密狗支持（ Ultimate Doom FX3、RT.SFC ）\n–适用于SNES/SGB/GB/GBC的Libretro内核\n–模拟Voicer-kun设备并从CUE/BIN图像播放其音频CD\n–模拟Super Famicom Box （ HOTEL SNES ） ，提供实时英语OSD翻译\n–任天堂SuperDisc支持\n–任天堂超级系统支持\n–活动墨盒支持： PowerFest ’94和Nintendo Campus Challenge’ 92\n– Voicer-kun仿真：连接到第二个控制器端口的红外发射器/接收器\n–集成RetroAchievements ，不支持硬核模式\n–对Vitor Vilela的《超级马里奥世界》宽屏ROM破解的Wide-SNES支持\n–适用于在线游戏的Kaillera （客户端/服务器）\n–提前运行以减少输入延迟\n–颜色校正和原生CRT颜色\n–适用于SNES、GB、GBC和SGB的高级PPU查看器（精灵/瓷砖） ，尤其适用于撕裂者和地图制作者\n–音频波形查看器，具有每通道音轨、独奏/静音功能和仪表\n–改进的作弊搜索和编辑器： SNES和GB支持，包括SGB BIOS模式下的GB代码\n–多绑定控制器分配\n–支持SDL （ Simple DirectMedia Layer ）\n–多语言套餐\n– 100%支持GB、GBC和SGB的酸性测试\n• SNES9X Mesen备用转换器，可在此处获得。\n请注意，配置文件和备份在SNES9X和SuperSNES9X之间100%兼容。\n\n这些变化是：\n\n任天堂超级系统\n•增加了任天堂超级系统街机支持： Z80主管、钥匙芯片、屏幕显示器、三个墨盒插座和前面板。\n•十三个倾倒墨盒中有十二个运行，包括HiROM和DSP-1板。\n•为ActRaiser、The Addams Family、Lethal Weapon和Robocop 3命名了墨盒DIP开关。\n•主管的重置也会使APU静音，重启必须保持在机柜上，并且nocash的测试程序被接受为BIOS。\n•游戏手柄看门狗默认关闭。 修复将致命武器从机器上扔下的问题。\n•添加了热键选项卡\n•加载预览现在显示预览\n\n任天堂超级光盘\n•在BIOS管理器中添加了对BIOS的支持。\n•添加了对光盘插入和弹出的支持（弹出重置到主屏幕） ，以及窗口标题中的光盘名称。\n•工作头衔： Super Boss Gaiden ，测试CD ， sdtest.zip\n•添加了热键选项卡\n•加载预览现在显示预览\n\n超级任天堂礼盒\n•键盘开关位置被记住，窗口标题命名正在运行的游戏。\n•添加了一个超级任天堂盒菜单（硬币、钥匙开关、OSD语言和背景） ，从黑客对话框中移出。\n•加载预览现在显示预览\n\nSNES\n•修复A.S.P.报告屏幕输出。\n•重新应用A.S.P.的中间扫描线效果，现在在每行的HBlank重新渲染，避免了最终幻想VI的伤害数字故障。\n\nXeno Crisis\n•添加了RP2040墨盒仿真支持。\n•固件在ROM旁边或ZIP内从_rp2040.bin读取，游戏的闪存保存在.srm中。\n\nWide-SNES\n•宽屏超级马里奥世界游戏使用Vitor Vilela （已批准）的四种宽度修补内存：普通、额外、超级（实验）、超级（实验）\n\nTekken2/SF EX安全芯片仿真\n•模拟未经许可的铁拳2号推车上的安全芯片。\n•街头霸王EX现在使用相同的芯片而不是ROM补丁。\n\n米奇魔法演示\n•增加了对Mickey Magic演示的支持： H/V IRQ在稍后进行一次投票， WAI更快地唤醒一个周期，并且窗口每行只能启动和停止一次。\n•固定隔行模式0-4获取每个字段的单独背景行。\n\n超级Game Boy\n• ICD2数据包解码器遵循硬件规则。 修复了Bonk's Revenge/B.C. KID 2引导到空白边框和Castlevania Legends中的KCE徽标。\n• Super Game Boy Color仅适用于SGB增强型购物车，缺少BIOS的Super Game Boy选择退回到Automatic。\n\nGame Boy\n•引导ROM切换现在与硬件周期相匹配。\n•默认情况下， NRx2故障删除处于关闭状态。\n•添加了Game Boy Color LCD颜色校正、Game Boy输出的图片调整和自定义Game Boy (DMG)调色板。\n•加载预览显示SFC-Box、NSS、Super Disc和Xeno Crisis的预览。\n•修复了计算16MB ROM校验和的挂起。\n\n其他\n•锁存模式7提前寄存器（上游）。\n•当没有IRQ或NMI迫在眉睫时，固定WAI。（上游）\n•修复了SuperFX 8位绘图透明度和RPIX过早清除DREG的问题。（上游）\n•加载无效快照不再挂起。（上游）\n•一个按钮或轴现在可以绑定到多个操作。（上游）\n\nWin32 GUI\n•在另一个游戏运行时加载游戏现在是即时的（保存最新的游戏会导致速度变慢）。\n•在“视频”菜单中添加了“始终位于顶部”和“锁定屏幕调整大小”。\n•每个控制台保持自己的窗口大小，窗口大小以加载内容自己的分辨率为步长。\n•修复了虚拟菜单栏边距在某些窗口尺寸下留下黑色栏的问题。\n•在S-PPU菜单中添加了图层切换。\n• “色彩校正”对话框是无模型的，可实时应用更改，并保留单独的SNES和GBC设置。\n•为瓦片地图和Game Boy精灵查看器添加了背景颜色选择。\n•硬件菜单（任天堂Super System、Super Disc、S-PPU、GB-PPU ）仅在硬件加载时显示。\n• ACID测试通过BIOS管理器的启动ROM和SGB BIOS启动，并在后台运行无模型。\n\nBIOS管理器\n• BIOS文件仅来自BIOS管理器；加载器不再按名称搜索文件夹。\n•当X加宽窗口时， BIOS管理器状态注释不再涂抹\n\nQt/GTK (Linux)\n•添加了S-PPU图块、瓦片地图和精灵查看器，以及带有Game Boy查看器和图层切换的GB-PPU菜单。\n•为NSS和SFC-Box以及PowerFest '94/Campus Challenge' 92会话计时器添加了前面板、热键和设置。\n•添加了超级光盘菜单和热键。\n•添加了“始终位于顶部”、“锁定屏幕调整大小”、“S-PPU图层”菜单和“宽屏”选项。\n• Game Boy内容保持自己的形状，新配置默认为方形像素。\n•图层热键1/2/5在Game Boy会话中切换Game Boy图层。\n•显示缺少BIOS通知而不是ROM信息。\n\nGTK\n•修复了SIGTERM和Ctrl-C上的崩溃问题。\n•修复了超出范围的声音驱动程序设置，没有声音。\n•更新了日语翻译。（ Nekokabu ）\n\nQt\n•修复了启动过程中忽略退出信号的问题。\n•修复了配置为零的PulseAudio中止。\n•现在，绑定到多个热键的密钥会触发所有热键。\n•添加了--dark命令行选项。（ BearOso ）\n•调整大小时重新绘制OpenGL。（ BearOso ）\n\nLibretro\n•添加了Game Boy Model核心选项，因此任何购物车都可以在Super Game Boy上运行。\n•为《超级马里奥世界》添加了宽屏核心选项。\n•超级光盘支持RetroArch的光盘控制。\n• Xeno Crisis从ZIP运行，其保存保存在SAVE_RAM中，可与其他端口的.srm互换。\n•缺少BIOS通知显示在前端的OSD上。",
-      "originalContent": "SuperSNES9X est un fork avancé de SNES9X, développé par shanytc, qui ajoute de nombreuses améliorations modernes tout en conservant la rapidité et la simplicité du SNES9X original. Il vise autant les joueurs (retroachievements, online) que les créateurs (sprite ripping, hacking, debugging).\n\nPrincipales améliorations:\n– Support multi-système: Super NES, GameBoy, GameBoy Color, Super GameBoy (1 et 2) et Super GameBoy Color (expérimental)\n– Support Super FX 3 (FX3) pour les nouvelles sorties LRG 2026, avec synchronisation GSU cycle par cycle\n– Support du dongle de vibration LRG SNES (Ultimate Doom FX3, RT.SFC)\n– Core libretro pour SNES / SGB / GB / GBC\n– Émulation du périphérique Voicer-kun et lecture de ses CD audio depuis des images CUE/BIN\n– Émulation du Super Famicom Box (SNES d’hôtel), avec traduction OSD anglaise en temps réel\n– Support du Nintendo SuperDisc\n– Support du Nintendo Super System\n– Support des cartouches événementielles: PowerFest ’94 et Nintendo Campus Challenge ’92\n– Émulation du Voicer-kun: transmetteur/récepteur infrarouge connecté au deuxième port manette\n– RetroAchievements intégrés, sans support du mode Hardcore\n– Support de Wide-SNES, pour le hack ROM widescreen de Super Mario World par Vitor Vilela\n– Kaillera (Client/Serveur) pour le jeu en ligne\n– Run-Ahead pour réduire la latence d’entrée\n– Correction colorimétrique et couleurs CRT natives\n– Viewers PPU avancés (Sprites/Tiles) pour SNES, GB, GBC et SGB, destinés notamment aux rippers et map-makers\n– Visualiseur de forme d’onde audio avec pistes par canal, fonctions solo/muet et vumètres\n– Cheat Search & Editor améliorés: support SNES et GB, avec notamment les codes GB en mode BIOS SGB\n– Assignation Multi-Bind-Controller\n– Support SDL (Simple DirectMedia Layer)\n– Pack multilingue\n– Prise en charge à 100 % des tests Acid pour GB, GBC et SGB\n- Convertisseur de sauvegarde SNES9X MESEN, disponible ici.\n\nA noter que les fichiers de configuration et sauvegardes sont 100% compatibles entre SNES9X et SuperSNES9X.\n\nLes changements sont:\n\nNintendo Super System\n- Added Nintendo Super System arcade support: Z80 supervisor, key chip, on-screen display, three cartridge sockets and the front panel.\n- Twelve of the thirteen dumped cartridges run, including HiROM and DSP-1 boards.\n- Named the cartridge DIP switches for ActRaiser, The Addams Family, Lethal Weapon and Robocop 3.\n- The supervisor's reset silences the APU too, Restart has to be held as on the cabinet, and nocash's test program is accepted as a BIOS.\n- The joypad watchdog is off by default. Fixes Lethal Weapon being thrown off the machine.\n- Added hotkey tabs\n- Load with Preview now shows previews\n\nNintendo Super Disc\n- Added support for the BIOS in the BIOS Manager.\n- Added support for disc insert and eject (eject resets to the home screen), and the disc's name in the window title.\n- Working Titles: Super Boss Gaiden, Test CD, sdtest.zip\n- Added hotkey tabs\n- Load with Preview now shows previews\n\nSuper Famicom Box\n- The keyswitch position is remembered, and the window title names the running game.\n- Added a Super Famicom Box menu (coin, keyswitch, OSD language and backdrop), moved from the Hacks dialog.\n- Load with Preview now shows previews\n\nSNES\n- Fixes the A.S.P. sortie report screen.\n- Re-applied A.S.P.'s mid-scanline effects, now re-rendered at each line's HBlank, which avoids the Final Fantasy VI damage-number glitches.\n\nXeno Crisis\n- Added RP2040 cartridge emulation support.\n- The firmware is read from _rp2040.bin beside the ROM or inside its zip, and the game's flash saves are kept in the .srm.\n\nWide-SNES\n- The widescreen Super Mario World game is patched in memory using Vitor Vilela's (approved) hack at four widths: Normal, Extra, Ultra (Experimental), Hyper (Experimental)\n\nTekken2/SF EX Security Chip Emulation\n- Emulated the security chip on the unlicensed Tekken 2 cart.\n- Street Fighter EX now uses the same chip instead of a ROM patch.\n\nMickey Magic demo\n- Added support for Mickey Magic demo: H/V IRQs are taken one poll later, WAI wakes a cycle sooner, and a window can start and stop only once per line.\n- Fixed interlaced modes 0-4 fetching separate BG rows per field.\n\nSuper Game Boy\n- The ICD2 packet decoder follows the hardware's rules. Fixes Bonk's Revenge / B.C. Kid 2 booting to a blank border and the KCE logo in Castlevania Legends.\n- Super Game Boy Color is only offered for SGB-enhanced carts, and a Super Game Boy pick whose BIOS is missing falls back to Automatic.\n\nGame Boy\n- The boot-ROM handoff now matches hardware cycle for cycle.\n- NRx2 glitch suppression is off by default.\n- Added Game Boy Color LCD color correction, picture adjustments for Game Boy output and a custom Game Boy (DMG) palette.\n- Load with Preview shows previews for SFC-Box, NSS, Super Disc and Xeno Crisis savestates.\n- Fixed a hang computing the checksum of an exactly 16MB ROM.\n\nOther\n- Latch Mode 7 registers early (upstream).\n- Fixed WAI when no IRQ or NMI is imminent. (upstream)\n- Fixed SuperFX 8-bit plotting transparency and RPIX clearing DREG too early. (upstream)\n- Loading an invalid snapshot no longer hangs. (upstream)\n- One button or axis can now be bound to multiple actions. (upstream)\n\nWin32 GUI\n- Loading a game while another is running is now instant (saving the latest games caused slowdowns).\n- Added Always on Top and Lock Screen Resize to the Video menu.\n- Each console keeps its own window size, and Window Size steps in the loaded content's own resolution.\n- Fixed a phantom menu-bar margin leaving a black bar at some window sizes.\n- Added layer toggles to the S-PPU menu.\n- The Color Correction dialog is modeless, applies changes live, and keeps separate SNES and GBC settings.\n- Added a background color choice to the tilemap and Game Boy sprite viewers.\n- Hardware menus (Nintendo Super System, Super Disc, S-PPU, GB-PPU) only appear while their hardware is loaded.\n- Acid Tests boot through the BIOS Manager's boot ROMs and SGB BIOS, and run modeless in the background.\n\nBios Manager\n- BIOS files come only from the BIOS Manager; the loaders no longer search folders for them by name.\n- BIOS Manager status notes no longer smear when X widens the window\n\nQt/GTK (Linux)\n- Added the S-PPU Tile, Tilemap and Sprite Viewers, and a GB-PPU menu with the Game Boy viewers and layer toggles.\n- Added front panels, hotkeys and settings for the NSS and SFC-Box, and the PowerFest '94 / Campus Challenge '92 session timer.\n- Added the Super Disc menu and hotkeys.\n- Added Always on Top, Lock Screen Resize, the S-PPU layer menu and a Widescreen option.\n- Game Boy content keeps its own shape, and new configs default to square pixels.\n- Layer hotkeys 1/2/5 switch the Game Boy layers in a Game Boy session.\n- Missing-BIOS notices are shown instead of the ROM info.\n\nGTK\n- Fixed a crash on SIGTERM and Ctrl-C.\n- Fixed an out-of-range sound driver setting leaving no sound.\n- Updated Japanese translation. (Nekokabu)\n\nQt\n- Fixed quit signals being ignored during startup.\n- Fixed a PulseAudio abort with a zeroed config.\n- A key bound to several hotkeys now fires all of them.\n- Added a --dark command line option. (BearOso)\n- OpenGL repaints on resize. (BearOso)\n\nLibretro\n- Added a Game Boy Model core option, so any cart can run on the Super Game Boy.\n- Added a Widescreen core option for Super Mario World.\n- Super Disc supports RetroArch's Disc Control.\n- Xeno Crisis runs from a zip, and its saves are kept in SAVE_RAM, interchangeable with the other ports' .srm.\n- Missing-BIOS notices are shown on the frontend's OSD.",
-      "platforms": [],
-      "relatedEmulatorIds": [
-        "snes9x_core",
-        "supersnes9x_pc"
-      ],
-      "contentHash": "e845bd8a02b39d4cb2b8aa98d96ae445a03f7ab8c383a0e91ecf0281bfee9e99",
-      "translationPending": false
-    },
-    {
-      "id": "137306",
-      "title": "【工具】Oxyromon v0.24",
-      "originalTitle": "[Utilitaires Multi-systemes] Oxyromon v0.24",
-      "category": "tools",
-      "categoryLabel": "工具",
-      "kind": "tool",
-      "publishedAt": "2026-09-26T09:50:10Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137306-utilitaires-multi-systemes-oxyromon-v0-24/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2021/03/oxyroms.png",
-      "officialUrl": "https://github.com/alucryd/oxyromon/",
-      "summary": "OxyROMon是一个多平台的ROM管理器,用Rust来书写(因此它更容易被安装在服务器上,但也可以被使用在PC上). 和大多数ROM管理器一样,它对照已知的数据库检查ROM文件。 它的设计主要是为了存档目的。 变动情况如下: 特征 • 添加到网络用户界面的ROM,用于单一系统或所有系统。",
-      "content": "OxyROMon是一个多平台的ROM管理器,用Rust来书写(因此它更容易被安装在服务器上,但也可以被使用在PC上). 和大多数ROM管理器一样,它对照已知的数据库检查ROM文件。 它的设计主要是为了存档目的。\n\n变动情况如下:\n\n特征\n• 添加到网络用户界面的ROM,用于单一系统或所有系统。\n• 在网络用户界面中添加一个完整性检查,用于单一系统或所有系统启动时\n• 在网络用户界面中添加一个清洗对话框,用于丢失、孤儿、被废弃和外国ROM文件\n• 为单一系统将ROM格式转换成网络用户界面\n• 在网络用户界面的导入对话框中添加了多个匹配选项(第一次匹配或跳过)\n• 添加补丁文件导入到网络用户界面中,用于单个ROM\n• 添加 PlayStation 3 IRD 导入并清理到网络 UI\n• 将 M3U 播放列表生成添加到网络用户界面,用于每个系统一次\n• 添加了 PREFER_FORMAT 每个系统设置:输入到系统的ROM自动转换到其首选格式,导入-ROMs -- -- 是跳过转换\n· 现已接受的转换转盘 -- -- 以维持处理过的系统PREFER_FORMAT的目的地格式\n• 在网络用户界面每个系统的设置对话框中添加首选格式\n\n变动\n• DK/NSZ支持现在来自nsz-rs 箱子,而不是外部nsz工具,在(去)压缩期间有一个进度栏\n• prod.keys 现在只需要压缩包含 NCAA 的 NSP, 信息显示它缺失时\n• 将nsz-rs和xso-rs的箱子移入箱/箱下休息;放行档案中的CLIS(nszrs,xsors)船\n• GDI转换现在来自一个新的gdi-rs crae,一个gdidrop的港口,有一个进步栏;其CLI(gdirs)船也在释放档案中\n• 民间社会组织/ZSO的支持现在来自xso-rs蛋糕,而不是外部的maxcso工具,有一个进步栏\n• CUE/BIN转换为ISO, 玉米从bchunk, 不再需要; 对于轨道来说, 其CUE描述太短的BIN是一个错误, 而不是一个短的ISO\n• 每个音轨有一个本位的游戏现在导出到ISO,保留第一个音轨\n• CSO转换目前使用8个KiB区块,16个KiB后2个GiB,文件较小度约为4%\n• ZSO的转换停留在2个KiB块上,唯一大小的 Open PS2 加载器读取\n• 排序程序现在接受 -- -- 系统在没有交互提示的情况下排序命名的系统\n• 现在接受检查程序 -- -- 检查命名系统的系统没有交互提示\n• 现已接受的导入-rom 以 id 方式选择目标 ROM, 跳过提示\n• 导入引擎和清洗引擎现在接受 -- system以出乎意料的方式运行;导入引擎然后将每个IRD匹配到同名游戏中,并在没有游戏或断开时拒绝 ưμ㼯A\n\n改进\n• 仅在网络UI的PlayStation 3系统的系统菜单中显示IRD导入和清洗动作\n• 在网络用户界面的系统、游戏和ROM行中添加了主格莱弗,因此完成状态可以不带颜色识别\n• 按风险对清洗对话框的选择进行分组,在删除文件时采用警告样式\n• 将橙色品牌颜色应用于网络用户界面,并将页面标题设定为oxyromon\n• 改进网页用户界面副本和可访问性:贴有标签的游戏过滤器、更清晰的导入和设置措辞以及页面描述\n• 缩小网络用户界面默认的窗格分拆,使游戏清单有更多的空间\n• 将网络用户界面的动作按它们的行为分类:在导航栏中上传(ROM、DAT)和下载(DAT)菜单,即系统面板头中每个系统运行的菜单 (检查、 排序、 播放列表、 清洗) , 并且每个系统像以前一样使用自己的菜单; 菜单让位给自旋器, 直到其动作在服务器上完成, 所以动作不能堆叠。\n• 添加了标识的光模变体,因此在白色导航栏和About对话框上仍可辨认\n• 在网络用户界面系统列表中增加了每个系统的压缩计数(e.g. \"482/500\")\n• 让网络用户界面中的每个文件拾取者都取一个已丢弃的文件,包括IRD和补丁对话框\n• 使网页 UI 的游戏列表为 WAI- ARIA 列表框,可使用箭头、家、端、入和空间键导航\n\n修复内容\n• 在每次引用CLI时,固定的进口标记都惊慌失措,补丁文件列表是从一个未申报的参数名读取的\n• 固定xdelta3 补丁交换输出和补丁参数,覆盖补丁而不是生成补丁的ROM\n• 修复网络用户界面的排序、检查、转换和清洗系统行动,在未知系统上惊慌失措_id\n• 一旦从网络内部的倒下取出一个值,即可修复网络用户界面的对话框\n• 修正网页UI, 不显示导入的变化: ROM 和 DAT 的导入, 现在刷新了所选系统的游戏和ROM 以及系统列表, 更改的数据是 重新绘制, 排序等动作在刷新时不再丢失选中的游戏\n• 当无法获取数据库连接时, 固定的网络 UI 背景动作将永远挂起; 它们现在释放出 SSE 错误\n• 在无法获取数据库连接时,固定网络用户界面的设置和行动突变恐慌\n• 固定重叠的系统名称模式(e.g. PlayStation and PlayStation 3)导致同一系统被外包,检查或两次转换\n• 将网页UI的统计卡固定在窗宽的右边缘\n• 固定的GDI出口到CUE/BIN自己的目录,以覆盖其数据轨迹\n• 固定的GDI转换一个CUE,其中多个音轨在一个音箱中,它为每个音轨写出整个音箱\n• 固定的GDI转换,在通常含有HH-DNSITY AREA的评论中放入45 000个区段的音轨",
-      "originalContent": "OxyROMon est un gestionnaire de ROM multi-plateforme écrit en Rust (il est donc plutôt voué à être installé sur un serveur, mais peut aussi très bien s'utiliser sur un PC). Comme la plupart des gestionnaires de ROM, il vérifie les fichiers ROM par rapport aux bases de données connues. Il est conçu principalement dans un objectif d'archivage.\n\nLes changements sont les suivants:\n\nFeatures\n- Added ROM sorting to the web UI, for a single system or all of them at once\n- Added an integrity check to the web UI, for a single system or all of them at once\n- Added a purge dialog to the web UI, for missing, orphan, trashed, and foreign ROM files\n- Added ROM format conversion to the web UI, for a single system\n- Added a multiple-matches option (first match or skip) to the web UI's import dialog\n- Added patch file import to the web UI, for a single ROM\n- Added PlayStation 3 IRD import and purge to the web UI\n- Added M3U playlist generation to the web UI, for every system at once\n- Added the PREFER_FORMAT per-system setting: ROMs imported into a system are automatically converted to its preferred format, import-roms --as-is skips the conversion\n- convert-roms now accepts --save to persist the destination format as the processed systems' PREFER_FORMAT\n- Added a Prefer Format dropdown to the web UI's per-system settings dialog\n\nChanges\n- NSP/NSZ support now comes from the nsz-rs crate instead of the external nsz tool, with a progress bar during (de)compression\n- prod.keys is now only needed to compress NSPs containing NCAs, and info says when it is missing\n- Moved the nsz-rs and xso-rs crates into this repository under crates/; their CLIs (nszrs, xsors) ship in the release archives\n- GDI conversion now comes from the new gdi-rs crate, a port of gdidrop, with a progress bar; its CLI (gdirs) ships in the release archives too\n- CSO/ZSO support now comes from the xso-rs crate instead of the external maxcso tool, with a progress bar\n- CUE/BIN to ISO conversion is now built in, ported from bchunk, which is no longer needed; a BIN too short for the track its CUE describes is an error rather than a short ISO\n- Games with one bin per track now export to ISO, keeping the first track\n- CSO conversions now use 8 KiB blocks, 16 KiB past 2 GiB, for files around 4% smaller\n- ZSO conversions stay at 2 KiB blocks, the only size Open PS2 Loader reads\n- sort-roms now accepts --system to sort named systems without an interactive prompt\n- check-roms now accepts --system to check named systems without an interactive prompt\n- import-patches now accepts --rom to select the target ROM by id, skipping the prompts\n- import-irds and purge-irds now accept --system to run unattended; import-irds then matches each IRD to the one game of the same title, and refuses it when there is none or several\n\nImprovements\n- Only show the IRD import and purge actions in the web UI's system menu for PlayStation 3 systems\n- Added a leading glyph to the web UI's system, game, and ROM rows, so the completion state is legible without colour\n- Grouped the purge dialog's options by risk, with a warning style on the file-deleting ones\n- Applied the orange brand colour to the web UI and set the page title to oxyROMon\n- Refined web UI copy and accessibility: a labelled games filter, clearer import and settings wording, and a page description\n- Narrowed the web UI's default pane split, giving the games list more room\n- Grouped the web UI's actions by what they act on: Upload (ROMs, DATs) and Download (DATs) menus in the navbar, a menu in the Systems panel's header for what runs on every system (check, sort, playlists, purge), and each system's own menu as before; a menu gives way to a spinner until its action has finished on the server, so actions cannot be stacked\n- Added a light-mode variant of the logo, so it stays legible on the white navbar and About dialog\n- Added a per-system completion count to the web UI's system list (e.g. \"482/500\")\n- Let every file picker in the web UI take a dropped file, the IRD and patch dialogs' included\n- Made the web UI's games list a WAI-ARIA listbox, navigable with the arrow, Home, End, Enter, and Space keys\n\nFixes\n- Fixed import-patches panicking on every CLI invocation, the patch file list was read from an undeclared argument name\n- Fixed xdelta3 patching swapping the output and patch arguments, overwriting the patch instead of producing the patched ROM\n- Fixed the web UI's sort, check, convert, and purge-system actions panicking on an unknown system_id\n- Fixed the web UI's dialogs closing as soon as a value was picked from a dropdown inside them\n- Fixed the web UI not showing what an import changed: ROM and DAT imports now refresh the selected system's games and ROMs as well as the systems list, rows whose data changed are redrawn, and actions such as sort no longer lose the selected game when they refresh\n- Fixed web UI background actions hanging forever when a database connection could not be acquired; they now emit an SSE error\n- Fixed the web UI's settings and action mutations panicking when a database connection could not be acquired\n- Fixed overlapping system name patterns (e.g. PlayStation and PlayStation 3) causing the same system to be sorted, checked, or converted twice\n- Fixed the web UI's statistics cards being cut off at the right edge at some window widths\n- Fixed GDI exports into the CUE/BIN's own directory overwriting its data tracks\n- Fixed GDI conversion of a CUE with several tracks in one bin, which wrote the whole bin for every track\n- Fixed GDI conversion placing a track at sector 45000 on comments that merely contain HIGH-DENSITY AREA",
-      "platforms": [],
-      "relatedEmulatorIds": [],
-      "contentHash": "bcd6cb0ae3044281fded08a43bcb49a12d1aa1317fd59d364a8c9aa7895a0a6b",
       "translationPending": false
     }
   ]
