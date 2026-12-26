@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T19:00:53.971962Z",
+  "generatedAt": "2026-12-26T06:37:07.973270Z",
   "retentionDays": 90,
   "source": {
     "name": "Emu-France",
@@ -8,6 +8,278 @@
     "feedUrl": "https://www.emu-france.com/flux/rss/"
   },
   "articles": [
+    {
+      "id": "android-release-duckstation-latest",
+      "title": "【Android更新】DuckStation latest",
+      "originalTitle": "DuckStation latest Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-26T03:04:07Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/stenzek/duckstation/releases/tag/latest",
+      "imageUrl": "asset://assets/emulators/duckstation.png",
+      "officialUrl": "https://github.com/stenzek/duckstation",
+      "summary": "DuckStation 发布 Android 新版本 latest，发布日期为2026年12月26日。点击查看官方版本信息与更新说明。",
+      "content": "DuckStation 已发布 Android 最新版本 latest。\n\n发布日期：2026年12月26日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n提交\n• cd2529535 GameList: 添加自动图标源\n• 1b857c6b9 GameList: 支持类属性\n• 51c41257f Qt: 在游戏列表中添加最爱和类别\n• 19686d5da Qt: 按菜单动作定义固定排序 mainwindow.ui\n• 14db5825d GameList: 在相对扫描目录中修复游戏的自定义属性\n• 164f8338c 构建: 不要将 AVX2 光栅化器编译为 SSE2 构建\n• da4c122a2 Android: 更新翻译字符串\n• bb256f23f Hotkeys: 修正字符串缺失的翻译\n• 3271025a6 GameDB: 添加缺失的行检测模式条目\n• 7dbc389d5 GPU/HW: 载入时列出重复纹理的散列\n• db9e9802a Android: 更新翻译字符串\n• abab1b352 选项: 更新到 20261220\n• d645cd0e1 GPUBackend: 修复没有互换链的截图\n• 998e13668 GPU: 匹配重叠 VRAM 复制的硬件\n• dfd6f97de GPU: 从新测量中更新图示和 VRAM 复制成本\n• c9225fddb GPU/HW: 将拷贝直接放到自己身上\n• e52870d42 GPU/HW: 修复遮盖拷贝覆盖遮盖像素\n• 4e6bcce01 测试:添加硬件渲染器测试\n• cdc2eefed GPU/HW: 将矩形边缘固定在 1x 上\n• f94599406 GPU/HW: 1x 将翻转的纹理矩整齐\n• 78a41b135 GPU/HW: 修复遮盖的上传 耗尽深度值\n• 276e48070 Qt: 当窗口太小时隐藏游戏列表工具栏部件\n• 60f1fd430 Qt: 在 BIOS 区域标签中添加旗帜图标\n• e8b88ab5e SPU: 在读取 KON/ KOFF 之前生成待采样\n• f195ec31b SPU: 添加即时键打开/关闭选项\n• 098649a0b 全屏UI:允许 InlineRun 使用其他字体\n• 34c4f2271 ImGui Overlays:使统计数据更容易读取\n• 835aaf687 ImGui Overlays: 匹配媒体抓取框到数据 OSD\n• 0a8c6dcaf ImGui Overlays: 匹配设置和输入覆盖到统计数据 OSD\n• 7876430a1 ImGui Overlays: 当只有图示被过滤时显示纹理过滤器\n• 1e19fc4e6 Qt: 修正一些缺少图标的信息框\n• 33bd572b0 Qt: 交换一些图标\n• 516b36e45 gitignore: 添加 Visual Studio 專案只建紀錄\n• b974749a2 输入管理器: 将输入绑定类型从核心移动到工具\n• c848557ff Qt: 将输入DEViceList Model 移动到自己的文件\n• d2c1afe58 杂项: 减少信头依赖性来改进编译时间\n• ed663d24a 常见: 添加预编译页眉\n• e21b06a05 MSBuild: 添加 CMakeLists.txt 给项目\n• 01e413bae SPU: 将 CoreAudioStream 移动到核心并丢弃 AudioStream Paremeters\n• 1b930a01c CoreAudioStream: 在缓存行上分别显示写入和音频线索状态\n• 46ff97167 测试:扩展 CoreAudioStream 和音频设置覆盖\n• 4dec93206 CMake: 添加 Disable_PCH 选项并清理配置警告\n• 73c36cbaf 杂项: 添加缺失的包括没有 PCH 的建筑\n• fd4960ac0 CoreAudioStream: 动态装入声音Touch\n• 017931b7a VideoPresenter: 失败后删除冗余冲洗\n• 15ba54abf D3D12 Device: 跳过时提交命令列表\n• c5728f06d Android: 更新翻译字符串\n• 7b84426ce Qt: 添加额外的占位符图标\n• 34f40ad68 Qt: 重新装入补丁文件后重新应用设置\n• d58c5b258 欺骗: 用补丁元数据添加 OverrideCPU Overclock\n• 984454a9f UTI/ Sockets: 设置 stale 错误时修复断开\n• 39d4984a1 设置: 支持字符串设置的默认值\n• 96c255e72 Qt: 添加命令行选项以覆盖 DataRoot\n• 510d54a1b GPU/HW: 从纹理缓存回落时修正 stale VRAM 读取\n• 2bfeb0452 GPU/HW: 不复制用于纹理间隙的 VRAM 读取\n• ff5ff5a09 后处理/FX: 清除创建目标\n• cf8210ed6 Vulkan Device: 失败后停止等待礼物\n• 0d67424c8 UTI/ Sockets: 添加ASync 连接, 名称查找和直接读取\n• 3a61f63e3 脚本: 添加脚本以调整保存状态的内存大小\n• 623021257 Qt: 重命名百分数选择器到值选择器, 支持其他单位\n• 9e15fc6ea Qt: 将并行端口设置移动到新的链接扩展页面\n• a2a1e914f Sockets: 添加听觉Socket:: 关闭与客户端( )\n• 075651e17 索克特:从民意调查中掉下来的固定套接字...",
+      "originalContent": "## Commits\r\n- cd2529535 GameList: Add Automatic icon source\r\n- 1b857c6b9 GameList: Support category properties\r\n- 51c41257f Qt: Add favorites and categories to the game list\r\n- 19686d5da Qt: Define fixed Sort By menu actions in mainwindow.ui\r\n- 14db5825d GameList: Fix custom properties of games in relative scan directories\r\n- 164f8338c Build: Don't compile AVX2 rasterizer into SSE2 builds\r\n- da4c122a2 Android: Update translation strings\r\n- bb256f23f Hotkeys: Fix string missing translation\r\n- 3271025a6 GameDB: Add missing line detect mode entry\r\n- 7dbc389d5 GPU/HW: List the hash of the duplicate texture when loading\r\n- db9e9802a Android: Update translation strings\r\n- abab1b352 Deps: Update to 20261220\r\n- d645cd0e1 GPUBackend: Fix screenshots without a swap chain\r\n- 998e13668 GPU: Match hardware for overlapping VRAM copies\r\n- dfd6f97de GPU: Update sprite and VRAM copy costs from new measurements\r\n- c9225fddb GPU/HW: Fix copies straight down onto themselves\r\n- e52870d42 GPU/HW: Fix masked copies overwriting masked pixels\r\n- 4e6bcce01 Tests: Add hardware renderer tests\r\n- cdc2eefed GPU/HW: Fix rectangle edges with MSAA at 1x\r\n- f94599406 GPU/HW: Fix flipped textured rectangles at 1x\r\n- 78a41b135 GPU/HW: Fix masked uploads exhausting depth values\r\n- 276e48070 Qt: Hide game list toolbar widgets when window is too small\r\n- 60f1fd430 Qt: Add flag icons to BIOS region labels\r\n- e8b88ab5e SPU: Generate pending samples before reading KON/KOFF\r\n- f195ec31b SPU: Add immediate key on/off option\r\n- 098649a0b FullscreenUI: Allow InlineRun to use other fonts\r\n- 34c4f2271 ImGuiOverlays: Make stats OSD easier to read\r\n- 835aaf687 ImGuiOverlays: Match media capture box to stats OSD\r\n- 0a8c6dcaf ImGuiOverlays: Match settings and input overlays to stats OSD\r\n- 7876430a1 ImGuiOverlays: Show texture filter when only sprites are filtered\r\n- 1e19fc4e6 Qt: Fix a few message boxes with missing icons\r\n- 33bd572b0 Qt: Swap out a few icons\r\n- 516b36e45 gitignore: Add Visual Studio project-only build logs\r\n- b974749a2 InputManager: Move input binding types from core to util\r\n- c848557ff Qt: Move InputDeviceListModel to its own file\r\n- d2c1afe58 Misc: Reduce header dependencies to improve compile times\r\n- ed663d24a Common: Add precompiled header\r\n- e21b06a05 MSBuild: Add CMakeLists.txt to projects\r\n- 01e413bae SPU: Move CoreAudioStream to core and drop AudioStreamParameters\r\n- 1b930a01c CoreAudioStream: Separate writer and audio thread state onto cache lines\r\n- 46ff97167 Tests: Expand CoreAudioStream and audio settings coverage\r\n- 4dec93206 CMake: Add DISABLE_PCH option and tidy up configure warnings\r\n- 73c36cbaf Misc: Add missing includes found by building without PCH\r\n- fd4960ac0 CoreAudioStream: Load SoundTouch dynamically\r\n- 017931b7a VideoPresenter: Remove redundant flush after failed present\r\n- 15ba54abf D3D12Device: Submit command list when skipping present\r\n- c5728f06d Android: Update translation strings\r\n- 7b84426ce Qt: Add additional placeholder icons\r\n- 34f40ad68 Qt: Reapply settings after reloading patch files\r\n- d58c5b258 Cheats: Add OverrideCPUOverclockWith patch metadata\r\n- 984454a9f Util/Sockets: Fix missed disconnect when a stale error is set\r\n- 39d4984a1 Settings: Support default values for string settings\r\n- 96c255e72 Qt: Add command line option to override DataRoot\r\n- 510d54a1b GPU/HW: Fix stale VRAM reads when falling back from texture cache\r\n- 2bfeb0452 GPU/HW: Don't copy VRAM for gaps between texture reads\r\n- ff5ff5a09 PostProcessing/FX: Clear render targets on creation\r\n- cf8210ed6 VulkanDevice: Stop waiting for presents after a failure\r\n- 0d67424c8 Util/Sockets: Add async connect, name lookup and direct reads\r\n- 3a61f63e3 Scripts: Add script to resize RAM of save states\r\n- 623021257 Qt: Rename PercentSelector to ValueSelector, support other units\r\n- 9e15fc6ea Qt: Move parallel port settings to new Link & Expansion page\r\n- a2a1e914f Sockets: Add ListenSocket::CloseWithClients()\r\n- 075651e17 Sockets: Fix sockets being dropped from poll…",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "duckstation"
+      ],
+      "contentHash": "498472c3f7a7d9751a0c7c45821a188671bb876894e67f9b4b33a76f165bdd29",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-fbneo_core-latest",
+      "title": "【Android更新】FinalBurn Neo (RetroArch 核心) latest",
+      "originalTitle": "FinalBurn Neo (RetroArch 核心) latest Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-26T02:51:45Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/finalburnneo/FBNeo/releases/tag/latest",
+      "imageUrl": "asset://assets/emulators/fbneo_core.png",
+      "officialUrl": "https://github.com/finalburnneo/FBNeo",
+      "summary": "FinalBurn Neo (RetroArch 核心) 发布 Android 新版本 latest，发布日期为2026年12月26日。点击查看官方版本信息与更新说明。",
+      "content": "FinalBurn Neo (RetroArch 核心) 已发布 Android 最新版本 latest。\n\n发布日期：2026年12月26日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n说明\n• macos和linux独立端口没有积极维护,可能缺少重要特征,使用我们的libretro端口或通过葡萄酒/十字路口建造的运行窗口 r被认为是这些平台的安全选择\n• 可能首先需要运行的马可建筑 `xattr -dr com.apple.quarantine FinalBurn Neo.app` 从终点站出发,以避免出现 \"FinalBurn Neo 已损坏“ 错误\n\n自前一晚以来\n• psx更新(dinkc64)",
+      "originalContent": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• psx update (dinkc64)",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "fbneo_core",
+        "fbneo_neogeo"
+      ],
+      "contentHash": "364d3a59834cfa926c0c44061c65c90b613f563ab119f6352b9d41bc345253ac",
+      "translationPending": false
+    },
+    {
+      "id": "146779",
+      "title": "【工具】PadForge v7.0",
+      "originalTitle": "[Utilitaires Divers] PadForge v7.0",
+      "category": "tools",
+      "categoryLabel": "工具",
+      "kind": "tool",
+      "publishedAt": "2026-12-25T23:55:15Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146779-utilitaires-divers-padforge-v7-0/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/04/pad-forge-scaled.png",
+      "officialUrl": "https://github.com/hifihedgehog/PadForge",
+      "summary": "PadForge 是 Windows 的现代控制器映射工具, 允许转换任何输入设备—— 控制器、 乐杆、 键盘、 鼠标或触控屏幕 e ——在一个虚拟控制器中被游戏和应用程序确认为真正的硬件。 它在HIDMaestro上链接发送Xbox 360,DualShock 4,自定义直接输入,MIDI或虚拟键盘+mouse夫妇。",
+      "content": "PadForge 是 Windows 的现代控制器映射工具, 允许转换任何输入设备—— 控制器、 乐杆、 键盘、 鼠标或触控屏幕 e ——在一个虚拟控制器中被游戏和应用程序确认为真正的硬件。 它在HIDMaestro上链接发送Xbox 360,DualShock 4,自定义直接输入,MIDI或虚拟键盘+mouse夫妇。\n\n该工具允许所有输入到最多16个同步虚拟控制器的自由路由,在2D和3D中实时可视化,轴检查,tipo ns,触发器和运动传感器。 映射是通过直接记录、在详尽列表中选择或通过“映射全部”模式进行配置的,支持敏感曲线、死区 高级,反死区,抵消, 和多种算法 棒和触发。\n\nPadForge 处理回力,卢布,音频低音的振动合成,以及直接输入反馈力传输到HID Maestro. 它包括一个完整的宏系统,允许组合POV的按钮,轴和方向来触发动作序列(键盘,鼠标,延迟,音量,操纵). 离子)在几个触发模式中。\n\n应用程序可以根据当前程序自动激活配置文件, 通过控制器快捷键切换配置文件, 使用 Hide 隐藏物理控制器 ,并直接从界面安装或移除必要的驱动程序。 集成的Web服务器也允许您将触摸屏转换成具有视觉反馈和振动的虚拟控制器。\n\nPadForge 运行于 Windows 10/11 (x64) 和 Windows 11 ARM64, 独立可执行文件中的员工, 提供1000 Hz 投票, 动态本地化, 最小化模式 通知区和流利设计接口。 依据创用CC BY-NC-SA许可, 4.0 并且基于许多第三方组件(SDL3,HIDMaestro,HelixToolkit,ModernWpf等).",
+      "originalContent": "PadForge est un utilitaire moderne de mappage de contrôleurs pour Windows permettant de transformer n’importe quel périphérique d’entrée — manette, joystick, clavier, souris ou écran tactile — en un contrôleur virtuel reconnu comme du matériel réel par les jeux et applications. Il s’appuie sur HIDMaestro pour émettre des contrôleurs Xbox 360, DualShock 4, DirectInput personnalisés, MIDI ou encore un couple clavier+souris virtuel.\n\nL’outil autorise le routage libre de toutes les entrées vers jusqu’à seize contrôleurs virtuels simultanés, avec visualisation en temps réel en 2D et 3D, inspection des axes, boutons, triggers et capteurs de mouvement. Les mappages se configurent par enregistrement direct, sélection dans des listes exhaustives ou via un mode « Map All », avec prise en charge des courbes de sensibilité, deadzones avancées, anti-deadzones, offsets, et algorithmes multiples pour sticks et gâchettes.\n\nPadForge gère le retour de force, le rumble, la synthèse de vibrations à partir des basses audio, ainsi que la transmission du force feedback DirectInput vers HIDMaestro. Il inclut un système complet de macros permettant de combiner boutons, axes et directions de POV pour déclencher des séquences d’actions (clavier, souris, délais, volume, manipulations d’axes) selon plusieurs modes de déclenchement.\n\nL’application peut activer automatiquement des profils selon le programme en cours, basculer de profil via des raccourcis manette, masquer les contrôleurs physiques grâce à HidHide, et installer ou retirer les drivers nécessaires directement depuis l’interface. Un serveur Web intégré permet également de transformer un écran tactile en manette virtuelle avec retour visuel et vibration.\n\nPadForge fonctionne sur Windows 10/11 (x64) ainsi que sur Windows 11 ARM64, se déploie en exécutable autonome, propose un polling à 1000 Hz, une localisation dynamique, un mode minimisé en zone de notification et une interface Fluent Design. Le projet est source-available sous licence CC BY-NC-SA 4.0 et repose sur de nombreux composants tiers (SDL3, HIDMaestro, HelixToolkit, ModernWpf, etc.).",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [
+        "padforge"
+      ],
+      "contentHash": "3a17eff008feeeef62733a1a013dfe204b11daa29aab440c8776c130409d7ec9",
+      "translationPending": false
+    },
+    {
+      "id": "146777",
+      "title": "【家用机】Lichii v2026.12.5 build 817",
+      "originalTitle": "[Consoles de salon] Lichii v2026.12.5 build 817",
+      "category": "home_console",
+      "categoryLabel": "家用机",
+      "kind": "emulator",
+      "publishedAt": "2026-12-25T22:29:18Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146777-consoles-de-salon-lichii-v2026-12-5-build-817/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/11/lichii.png",
+      "officialUrl": "https://github.com/zortos293/Lichii",
+      "summary": "Lichii是任天堂Switch和任天堂Switch 2的开源实验仿真器,开发于C++. 这个独立的叉子依赖于 Eglantine, Eden,Yuzu和Sudachi,在继续游戏的兼容性以及图形渲染引擎的校正工作的同时保留他们的贡献。",
+      "content": "Lichii是任天堂Switch和任天堂Switch 2的开源实验仿真器,开发于C++. 这个独立的叉子依赖于 Eglantine, Eden,Yuzu和Sudachi,在继续游戏的兼容性以及图形渲染引擎的校正工作的同时保留他们的贡献。",
+      "originalContent": "Lichii est un émulateur expérimental open source de Nintendo Switch et Nintendo Switch 2, développé en C++. Ce fork indépendant s'appuie sur Eglantine, Eden, Yuzu et Sudachi, en conservant leurs contributions tout en poursuivant le travail sur la compatibilité des jeux et les corrections du moteur de rendu graphique.",
+      "platforms": [],
+      "relatedEmulatorIds": [],
+      "contentHash": "9c9db118dab1b9831d82bd18aab3d587beaf5f65ca15b4a3c0f724c3309cc903",
+      "translationPending": false
+    },
+    {
+      "id": "146775",
+      "title": "【电脑】64E v1.3.7 (2026/12/25)",
+      "originalTitle": "[Ordi.] 64E v1.3.7 (2026/12/25)",
+      "category": "computer",
+      "categoryLabel": "电脑",
+      "kind": "emulator",
+      "publishedAt": "2026-12-25T19:28:13Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146775-ordi-64e-v1-3-7-2026-12-25/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/10/64e.png",
+      "officialUrl": "https://snow-g.itch.io/64emulator",
+      "summary": "64E是C开发的Commodore 64的模拟器,由C. Snow- G - 不错 它基于机器组件的循环模拟,包括处理器,VIC-II,SID,CIA和软盘驱动器。 它在PAL和NTSC中模仿了C64和C64C的型号,支持SID 6581和8580音效芯片。",
+      "content": "64E是C开发的Commodore 64的模拟器,由C. Snow- G - 不错 它基于机器组件的循环模拟,包括处理器,VIC-II,SID,CIA和软盘驱动器。\n\n它在PAL和NTSC中模仿了C64和C64C的型号,支持SID 6581和8580音效芯片。 它处理1541和1581个磁盘驱动器,D64,G64,P64和D81格式,TAP格式的磁带,以及22种弹匣,包括Action Replay,Final Cartridge e III和EasyFlash。 它还支持最多可达16 MB 的 REU 内存扩展和最多可达4 MB 的 GeorAM ,状态备份和自动加载加速。\n\n64E可以在Windows 64比特,Linux和Android上找到,以及一个独立的HTML版本,可以直接用于浏览器,甚至离线。 Windows版本作为不需要任何安装的便携式可执行文件存在,并作为经典安装器存在。 该模拟器提供了一个多语言界面,包括法语,以及Windows和浏览器上的媒体游戏控制器。\n\nCommodore 64 ROM是模拟器操作所必需的。 1541年和1581年的读者是可选的,但建议完全效仿。 其中64E只支持8号驱动器,不管理1571号驱动器,打印机,或用户端口。",
+      "originalContent": "64E est un émulateur du Commodore 64 développé en C par Snow-G. Il repose sur une émulation cycle par cycle des composants de la machine, notamment le processeur, le VIC-II, le SID, les CIAs et les lecteurs de disquettes.\n\nIl émule les modèles C64 et C64C en PAL et NTSC, avec prise en charge des puces sonores SID 6581 et 8580. Il gère les lecteurs de disquettes 1541 et 1581, les formats D64, G64, P64 et D81, les cassettes au format TAP, ainsi que 22 types de cartouches, dont Action Replay, Final Cartridge III et EasyFlash. Il prend également en charge les extensions mémoire REU jusqu'à 16 Mo et GeoRAM jusqu'à 4 Mo, les sauvegardes d'état et l'accélération automatique des chargements.\n\n64E est disponible sous Windows 64 bits, Linux et Android, ainsi que dans une version HTML autonome utilisable directement dans un navigateur, même hors ligne. La version Windows existe sous forme d'exécutable portable ne nécessitant aucune installation et d'installateur classique. L'émulateur propose une interface multilingue, dont le français, et prend en charge les manettes de jeu sous Windows et dans le navigateur.\n\nLes ROM du Commodore 64 sont nécessaires au fonctionnement de l'émulateur. Celles des lecteurs 1541 et 1581 sont facultatives, mais recommandées pour bénéficier de leur émulation complète. Parmi ses limitations, 64E ne prend en charge que le lecteur numéro 8 et ne gère ni le lecteur 1571, ni les imprimantes, ni le port utilisateur.",
+      "platforms": [
+        "android",
+        "pc"
+      ],
+      "relatedEmulatorIds": [],
+      "contentHash": "f998f0f770ea1f6c4f7869c2db7795645fc73da2b5c7cd5aac3481198a581f96",
+      "translationPending": false
+    },
+    {
+      "id": "146773",
+      "title": "【电脑】ARAnyM v2.2.0",
+      "originalTitle": "[Ordi.] ARAnyM v2.2.0",
+      "category": "computer",
+      "categoryLabel": "电脑",
+      "kind": "emulator",
+      "publishedAt": "2026-12-25T19:26:01Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146773-ordi-aranym-v2-2-0/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2019/04/aranym.png",
+      "officialUrl": "https://aranym.github.io",
+      "summary": "它并不是真正的模拟器,而是开发和运行 Atari ST 应用程序的虚拟机, 同时也是运行在窗口下的 TT& Falcon s/Mac,并可在开放源码中查阅。 运行程序 : • 一旦EmuTOS或TOS启动,即启动Atari程序(PRG、APP、TOS、TTP、GTP)。 FILE也可以是一个带有程序及其文件的ZIP档案(最多可达20 MB无包装),或者一个软盘图像从中启动。 这个程序从驱动器A:,它保存的东西在AranyM退出时丢失。",
+      "content": "它并不是真正的模拟器,而是开发和运行 Atari ST 应用程序的虚拟机, 同时也是运行在窗口下的 TT& Falcon s/Mac,并可在开放源码中查阅。\n\n运行程序 :\n• 一旦EmuTOS或TOS启动,即启动Atari程序(PRG、APP、TOS、TTP、GTP)。 FILE也可以是一个带有程序及其文件的ZIP档案(最多可达20 MB无包装),或者一个软盘图像从中启动。 这个程序从驱动器A:,它保存的东西在AranyM退出时丢失。 配置文件不更改。 参见\"运行一个程序\"在ranym(1)\n• TOS和EmuTOS仍然先从一个可启动的硬盘上启动:在启动时按下替代键以跳过它,或用 -- option IDE0 关闭磁盘以运行: Present: no\n• TOS跳过其硬盘旋转延迟(默认为32秒NVRAM)和运行程序时的内存测试\n• ZIP档案需要zlib(可选的),因此,现在在每栋大楼中都进行配置,而不仅仅是使用-enable-lilo或-enable-netbsd\n\nAArch64 JIT: (英语).\n• JITCACHESize 限制为 131070 KB:生成的代码只能跳远128 MB,如果翻译女儿超过这个范围,就会有一个更大的缓存ARAYM崩溃。\n• 当主机拒绝既可写又可执行的内存(SELinux defense_execem,PaX MPROTECT)时,ARAnyM返回解释器,而不是在启动时中止\n• 正如x86 JIT所做的那样,翻译了在每个区块末段中断、停止和跟踪的编码检查,而不仅仅是当其时间切片用完时\n• 在运行时打开或关闭的 FPU JIT 将所有已翻译的代码调换, 也使用 JITLazyFlush\n\nCPU和两个JIT:\n• EmulOp,它提出一个例外,以后不再将PC移动过EMULOP,它从例外返回到错误的地址(除AArch64外的所有主机)\n• JIT控制 EmulOp 报告指令缓存状态正确(它总是说关闭),所以写回状态的程序不再关闭 JIT 翻译\n• CPU 重置后删除已翻译代码, 因为指令缓存在它之后关闭\n• x86 JIT:带有微量位集(在TEN或MOVE到SR之后),微量例外出现在第一个指令之后,而不是在整块翻译代码之后\n^ x86-64 JIT:大约130分之一在Linux上以\"流产\"开始.malloc.c: sysmaloc: 断言失败, 因为堆积可以放置在 Atari 内存映射的位置\n• x86-64 JIT:不再在安装/dev noexec的主机上崩溃。 由于2023配置失败了内存分配器测试,所以JIT代码是从 /dev/zero 绘制的,无法在那里执行\n\n其他变动:\n• 在没有IDE驱动器时,TOS不再等待10秒\n· EmuTOS不再在记忆中补丁。 图像太老了,无法报告他们的 Line-A 地址仍然启动,但ARANYM 打印了一个警告,无法跟随 Atari 鼠标的位置与他们在一起。 EmuTOS 的 Shift 密钥检查再次有效\n• 鼠标在阿塔里低分辨率(例如TOS的320x200桌面)的右边缘和下边缘离开窗口,阿塔里指针则查看主机指针e的位置 nters 中心、 像素嵌入或缩放屏幕\n• 抓住鼠标后, Atari 指针会同时看主机指针, 不仅仅是鼠标移动时( # 128)\n・ ROM 的全部 1 MB 的搅拌机拷贝, 不仅来自前 512 KB, 因此 EmuTOS 标志在桌面信息对话框中显示, 并带有 ARANYM 下载的 1 MB EmuTOS 图像 s (# 134) (中文(简体) ).\n• opcode $a0ff 提高 Line-A 例外, 与其他 $Axxx opcode 一样; Atari 程序可能随它崩溃 AranyM\n• ARANIM大楼与32位ARM上加格利布克 2.43 (# 129) 和 32 位 x86 (# 130)\n• 从未建造的32位ARM的FPU JIT代码已不复存在\n• CI在AArch64和x86-64 JIT上运行新的回归程序,将其与口译员进行比较(测试/jit-gest) 在AArch64上,还有超过限度的JITCACHESize,以及书面和可执行的内存被拒绝",
+      "originalContent": "Il ne s'agit pas vraiment d'un émulateur mais plutôt d'une machine virtuelle pour développer et faire tourner des applications Atari ST, mais aussi TT & Falcon tournant sous Windows/Mac et disponible en Open Source.\n\nRunning a program:\n- \"aranym FILE\" starts an Atari program (PRG, APP, TOS, TTP, GTP) as soon as EmuTOS or TOS has booted. FILE can also be a ZIP archive with the program and its files (up to about 20 MB unpacked), or a floppy image to boot from. The program runs from drive A:, and what it saves there is lost when ARAnyM exits. The config file is not changed. See \"RUNNING A PROGRAM\" in aranym(1)\n- TOS and EmuTOS still boot from a bootable hard disk first: hold Alternate while they boot to skip it, or switch the disk off for this run with --option IDE0:Present:No\n- TOS skips its hard disk spin-up delay (NVRAM, 32 seconds by default) and the memory test when running a program\n- ZIP archives need zlib (optional), so configure now looks for it in every build, not only with --enable-lilo or --enable-netbsd\n\nAArch64 JIT:\n- JITCacheSize is limited to 131070 KB: generated code can only jump 128 MB far, and with a larger cache ARAnyM crashed once the translations filled it beyond that\n- when the host refuses memory that is both writable and executable (SELinux deny_execmem, PaX MPROTECT), ARAnyM falls back to the interpreter instead of aborting at start\n- translated code checks for pending interrupts, STOP and trace at the end of every block, as the x86 JIT does, not only when its time slice runs out\n- switching the FPU JIT on or off at run time drops all translated code, also with JITLazyFlush\n\nCPU and both JITs:\n- an EmulOp that raises an exception no longer moves the PC past the EMULOP afterwards, which returned from the exception to a wrong address (all hosts but AArch64)\n- the JIT control EmulOp reports the instruction cache state correctly (it always said off), so a program that writes that state back no longer switches the JIT translation off\n- a CPU reset drops the translated code, as the instruction cache is off after it\n- x86 JIT: with the trace bit set (after RTE or MOVE to SR), the trace exception comes after the first instruction, not after a whole block of translated code\n- x86-64 JIT: about 1 in 130 starts on Linux aborted with \"malloc.c: sysmalloc: assertion failed\", because the heap could be placed where the Atari memory is mapped\n- x86-64 JIT: no longer crashes at start on hosts where /dev is mounted noexec. Since 2023 configure failed its memory allocator tests, so the JIT code was mapped from /dev/zero, which can't be executable there\n\nOther changes:\n- TOS no longer waits 10 seconds at boot when there is no IDE drive\n- EmuTOS is no longer patched in memory. Images too old to report their Line-A address still boot, but ARAnyM prints a warning and can't follow the Atari mouse position with them. The Shift key check of EmuTOS at boot works again\n- the mouse leaves the window at the right and bottom edge in low Atari resolutions too (such as the 320x200 desktop of TOS), and the Atari pointer appears where the host pointer enters a centered, pixel-doubled or zoomed screen\n- after grabbing the mouse, the Atari pointer appears at the host pointer at once, not only when the mouse moves (#128)\n- the blitter copies from the whole 1 MB of ROM, not only from the first 512 KB, so the EmuTOS logo shows in the desktop info dialog with the 1 MB EmuTOS image that ARAnyM downloads (#134)\n- the opcode $a0ff raises the Line-A exception like the other $Axxx opcodes; an Atari program could crash ARAnyM with it\n- ARAnyM builds again on 32-bit ARM with glibc 2.43 (#129) and on 32-bit x86 (#130)\n- the FPU JIT code for 32-bit ARM, which was never built, is gone\n- CI runs new regression programs on the AArch64 and x86-64 JITs, comparing them with the interpreter (tests/jit-guest); on AArch64 also with a JITCacheSize beyond the limit and with writable and executable memory refused",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [],
+      "contentHash": "590f520d772571b3a352e38b5416faf6cbf85097c2a8881bfe706022fcf48a62",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-emucorex-0-6-8",
+      "title": "【Android更新】EmuCoreX 0.6.8",
+      "originalTitle": "EmuCoreX 0.6.8 Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-25T19:12:59Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/sashkinbro/EmuCoreX/releases/tag/v0.6.8",
+      "imageUrl": "asset://assets/emulators/emucorex.png",
+      "officialUrl": "https://github.com/sashkinbro/EmuCoreX",
+      "summary": "EmuCoreX 发布 Android 新版本 0.6.8，发布日期为2026年12月25日。点击查看官方版本信息与更新说明。",
+      "content": "EmuCoreX 已发布 Android 最新版本 0.6.8。\n\n发布日期：2026年12月25日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n完整更改日志 : https://github.com/sashkinbro/EmuCoreX/compare/v0.6.7...v0.6.8\n\n\n怎么样? 0.6.8\n\n• 电视接口:重建为远程和游戏板,有自己的文件浏览器,因此,可以选择游戏和BIOS,无需系统文件管理器\n• 文件可从手机或计算机上的浏览器通过Wi-Fi发送给电视\n• 指南:在暂停的游戏上打开一个行走通道(TXT、MD、HTML或PDF),其中包含搜索、文本大小和被记住的地方\n• “界面”滑动器,从50%到150%\n^ \"Display 解析度\"选项:一个较小的图片到屏幕上,显示会拉伸,这可以解除GPU(在设置中,在游戏中菜单中,以及每个游戏中)\n\n电视接口\n\n• 每个屏幕单独使用远程:设置、库、设置、枢纽、存储、管理器、游戏菜单和PS2模式\n· 将游戏的选项按好,按右键以获得帮助\n• 发送Wi-Fi请求在电视上显示代码,一个中断的文件在停止的地方继续\n• 当电视没有浏览器时,链接显示QR代码\n• 电视无法使用的选项被隐藏,发射台有新的横幅\n\n指南\n\n• 从游戏菜单、快速动作面板、Select+Triangle(当游戏板热键打开时)打开,或您选择的按钮\n• 游戏可设若干向导,每个向导有自己的位置\n• 用字符绘制的地图和表格保持形状,可以选择旧文件的编码\n\n改进\n\n• 设置可以使用一个空的游戏文件夹完成,一个空的库说是这样的\n• 为奥林匹斯、丛林背景和侧面艺术品绘制新图片\n\n修复内容\n\n• 屏幕不再在游戏期间打开保存或加载问题或任何其他窗口时跳过\n• 有时应用程序以“找不到游戏”或缺失的BIOS开头,尽管两者都在那里\n• 设置卡片再次呈现其主题的外观,在轻主题中为白色\n• 滚动枢纽时发生碰撞\n^ PS2 模式在无保存时将永远不再显示\"阅读保存\"\n• “我们的其他项目”中的网站按钮在宽屏幕上被切断\n• Hub的字体芯片显示游戏板焦点",
+      "originalContent": "**Full Changelog**: https://github.com/sashkinbro/EmuCoreX/compare/v0.6.7...v0.6.8\r\n\r\n\r\n## What's New 0.6.8\r\n\r\n- **TV interface:** rebuilt for a remote and a gamepad, with its own file browser, so games and BIOS can be chosen without a system file manager\r\n- Files can be sent to the TV over Wi-Fi from a browser on a phone or a computer\r\n- **Guides:** a walkthrough (TXT, MD, HTML, or PDF) opens over the paused game, with search, text size, and a remembered place\r\n- \"Interface scale\" slider from 50% to 150%\r\n- \"Display resolution\" option: a smaller picture goes to the screen and the display stretches it, which can relieve the GPU (in settings, in the in-game menu, and per game)\r\n\r\n## TV interface\r\n\r\n- Every screen works with a remote alone: setup, library, settings, Hub, Store, managers, the in-game menu, and PS2 mode\r\n- Hold OK on a game for its options, press Right on a switch for its help\r\n- Sending over Wi-Fi asks for the code shown on the TV, and an interrupted file goes on where it stopped\r\n- Links show a QR code when the TV has no browser\r\n- Options that a TV cannot use are hidden, and the launcher has a new banner\r\n\r\n## Guides\r\n\r\n- Open from the in-game menu, the quick-actions panel, Select+Triangle (when gamepad hotkeys are on), or a button of your choice\r\n- A game can have several guides, each with its own place\r\n- Maps and tables drawn with characters keep their shape, and the encoding of old files can be chosen\r\n\r\n## Improvements\r\n\r\n- Setup can be finished with an empty games folder, and an empty library says so\r\n- New pictures for the Olympus and jungle backgrounds and side artwork\r\n\r\n## Fixes\r\n\r\n- The screen no longer jumps aside when the save or load question, or any other window, opens during a game\r\n- Sometimes the app started with \"No games found\" or a missing BIOS although both were there\r\n- Settings cards have the look of their theme again, and are white in light themes\r\n- Crash while scrolling the Hub\r\n- PS2 mode no longer shows \"Reading saves\" forever when there are no saves\r\n- The Website button in \"Our other projects\" was cut off on wide screens\r\n- Font chips from the Hub show the gamepad focus",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "emucorex"
+      ],
+      "contentHash": "1ff37b7537a908d233c800ba794c5f219caeccb435e2f962f57c8d7a1f6d6587",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-winlator_ludashi-5-1",
+      "title": "【Android更新】Winlator Ludashi 5.1",
+      "originalTitle": "Winlator Ludashi 5.1 Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-25T19:12:20Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/StevenMXZ/Winlator-Ludashi/releases/tag/5.1",
+      "imageUrl": "asset://assets/emulators/winlator_ludashi.png",
+      "officialUrl": "https://github.com/StevenMXZ/Winlator-Ludashi",
+      "summary": "Winlator Ludashi 发布 Android 新版本 5.1，发布日期为2026年12月25日。点击查看官方版本信息与更新说明。",
+      "content": "Winlator Ludashi 已发布 Android 最新版本 5.1。\n\n发布日期：2026年12月25日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n有什么新情况:\n\nXServer/渲染器\n\n\\ — 重制原版后端, 并减少每帧 CPU 和 渲染器。\n\\- DisplayX现在是默认的渲染器,而不是Vulkan(Vulkan仍然和EGL一样可用).\n\\ — 新建 FPS 限制器和帧间距。\n\\- 改进了显示X传输, 更新了捆绑的显示X层, 包裹, 并改进了 X11/ QQ 的对等性。\n\n组件、 驱动器和音频\n\n\\- 更新捆绑 Freedreno, 列出 Freedreno 组件释放, 并使用本地 OpenGL 版本而不是强制 3.3.\n\\ — 整合 Gladio- Direct OpenGL 驱动程序支持, 类似于 Freedreno 在非 Adreno 设备上的性能, 仍为实验性\n\\- 用 Oboe 更新 PulseAudio 到 17, 更新 ALSA 插件, 并添加 per game ALSA 输出和 PulseAudio 内置控制。\n\\ — 更新了质子 11( 如果您有问题, 使用质子 9) 与剪切场景相关的修复问题\n\n· 仓库(Steam、GOG、 itch.io, 图片)\n\n\\ - 添加一个统一的 Store 枢纽 与 Steam, GOG, itch.io 和 Epic Games Store 集成(还加入了 Epic Games 支持,在 kotlin 中新建了自己的 popl).\n\\ - stores 现在默认已禁用。\n\\- Steam: 添加自定义的 DLC 安装, 自定义下载速度限制( MB/s), 全局语言和每游戏语言覆盖, 共享仓库分辨率, 精确大小, 每游戏选项以跳过 依赖安装器,快捷键启动参数,背景会话持续性,演示/艺术修正,直接离线启动和Cloud保存重试/本地倒置。\n\\- GOG & itch.io: 添加游戏细节,可恢复/暂停/续作/uninstall下载控制,传输历史和静态下载完成通知。\n\nQQ 框架生成\n\n添加零福建 v1.3.0 作为 Vulkan 和 DisplayX 的新默认框架生成引擎。\n\\ - 为 ZeroFG 、 Vulkan 添加了 AdrenoTools 驱动程序 1.3 需要驱动程序。\n\\ — 添加了 LSFG 丢失的缩放 DLL 导入、 更新、 删除。\n\\ — 从游戏中侧边栏直接添加切换帧生成引擎。\n\n& PostFX 升级器\n\n\\ - 添加了用于显示X 和 EGL 的SGSR、FSR、Lannczos 2 和 LSR 升级器\n\\- 曝光显示 X 在容器和快捷方式设置中的上缩放过滤器选项, 并有用于上缩放、 锐度和屏幕效果的按短/ 容器的持久性。\n\\ — 优化 VKRender PostFX, 在 Vulkan/ DisplayX 显示模式中添加整数缩放, 手动 Tonemap\n\nQQ 组合边栏, HUD & UI\n\n\\ — 重新设计了游戏中的侧边栏、 HUD 和效果 UI\n\\ — 重新设计并改进文件管理器\n\\- 添加和机器人游戏模式, ADPF 助推器, 景观 UI 抛光和全局控制器导航。\n\\ - 添加自定义光标颜色和葡萄酒主题(.mstyles)支持。\n\\ - Labs Graphics Information 概览中长值的固定压碎标签。\n\n& 快捷键\n\n\\- 从容器默认设置中分离快捷键游戏设置, 保存快捷键 FPS 限制并添加每个游戏保存/ 备份文件夹。\n\\ — 添加Steam快捷键导出并改进发射装载/取消流量。\n\n\n{\\fn华文楷体\\fs16\\1cHE0E0E0}修补\n\n\\ - 添加 X11 和 QQ 的持久性光标可见度控制, 并保持外部光标可见和未抓取, 而侧边栏抽屉是打开的。\n\\ - 使外部鼠标处理更加稳健, 包括移动过屏幕边缘和光标抓取之后的指针恢复。\n\\- 将游戏板名称过滤器替换为持续设备屏蔽,忽略小米虚拟输入设备,并改进了混合控制器的D-pad/键盘路由。\n\\ - 默认在 Xclipse 设备上禁用 BCn 仿真\n\\- 集装箱装载速度提高\n\\- 添加开发频道和增量更新( BLDP / LDU1), 改进更新器 UI 和背景下载。\n\n贷项\n\n• 皮佩托-克莱普托-温拉托（https://github.com/Pipetto-crypto/winlator） (EffectComposer/DisplayX重写,EGL修正)和梅萨包装器（https://github.com/Pipetto-crypto/mesa）\n• @teldommm — WinLite-模拟器（https://github.com/teldommm/WinLite-Emulator） (很多UI修正,游戏中侧边栏,Xcursor默认,SHM FPS间隔,Vulkan Frame Pacing,控制编辑器覆盖和HUD改进). .",
+      "originalContent": "What's new:\r\n\r\n🖥️ XServer/Renderer\r\n\r\n\\- Rewrote the native X++ backend and reduced per-frame CPU and renderer overhead.\r\n\\- DisplayX is now the default renderer instead of Vulkan (Vulkan is still available aswell as EGL).\r\n\\- New FPS limiter and frame pacing for X++.\r\n\\- Improved DisplayX transport, updated bundled DisplayX layer, wrapper, and improved X11/X++ parity.\r\n\r\n📦 Components, Drivers & Audio\r\n\r\n\\- Updated bundled Freedreno, listed Freedreno releases in Components and used native OpenGL version instead of forcing 3.3.\r\n\\- Integrated Gladio-Direct OpenGL driver support, similar performance to Freedreno on non-Adreno devices, still experimental \r\n\\- Updated PulseAudio to 17 with Oboe, updated the ALSA plugin and added per-game ALSA output and PulseAudio latency controls.\r\n\\- Updated Proton 11 (use Proton 9 if you have issues) fixed issues with cutscenes\r\n\r\n🎮 Stores (Steam, GOG, itch.io, Epic)\r\n\r\n\\- Added a unified Store Hub with Steam, GOG, itch.io and Epic Games Store integrations (also added Epic Games support, new own impl in kotlin).\r\n\\- Stores are now disabled by default.\r\n\\- Steam: added owned DLC installation, custom download speed limit (MB/s), global and per-game language override, shared depot resolution, accurate sizes, per-game option to skip dependency installers, shortcut launch arguments, background session persistence, demo/artwork fixes, direct offline launch and Cloud save retry/local fallback.\r\n\\- GOG & itch.io: added game details, resumable/pause/resume/uninstall download controls, transfer history and static download-complete notifications.\r\n\r\n🎞️ Frame Generation\r\n\r\n\\-Added ZeroFG v1.3.0 as the new default frame generation engine for both Vulkan and DisplayX.\r\n\\- Added AdrenoTools driver selection for ZeroFG, Vulkan 1.3 driver is required.\r\n\\- Added LSFG Lossless Scaling DLL import, update, removal.\r\n\\- Added switching frame generation engines directly from the in-game sidebar.\r\n\r\n✨ Upscalers & PostFX\r\n\r\n\\- Added SGSR, FSR,Lanczos 2 and LSR upscalers for DisplayX and EGL\r\n\\- Exposed DisplayX upscaler filter options in container and shortcut settings, with per-shortcut/container persistence for upscaler, sharpness and screen effects.\r\n\\- Optimized VKRenderer PostFX, added Integer scaling to Vulkan/DisplayX display modes, Manual Tonemap\r\n\r\n📈 In-Game Sidebar, HUD & UI\r\n\r\n\\- Redesigned the in-game sidebar, HUD and Effects UI\r\n\\-Redesigned the File Manager and improved it\r\n\\- Added android game mode, ADPF booster, landscape UI polish and global controller navigation.\r\n\\- Added custom cursor colors and Wine themes (.msstyles) support.\r\n\\- Fixed crushed labels for long values in Labs Graphics Information overview.\r\n\r\n 💾 Library & Shortcuts\r\n\r\n\\- Isolated shortcut game settings from container defaults, preserved shortcut FPS limits and added per-game save/backup folders.\r\n\\- Added Steam shortcut export and improved launch loading/cancellation flow.\r\n\r\n\r\n 🛠️ Fixes\r\n\r\n\\- Added persistent cursor visibility controls for X11 and X++ and kept the external cursor visible and uncaptured while the sidebar drawer is open.\r\n\\- Made external mouse handling more robust, including pointer recovery after moving past screen edges and cursor grabs.\r\n\\- Replaced gamepad name filters with persistent device blocking, ignored Xiaomi virtual input devices and improved D-pad/keyboard routing for hybrid controllers.\r\n\\- disabled BCn emulation by default on Xclipse devices\r\n\\- improved container loading speed\r\n\\- Added Development channel and incremental updates (BLDP / LDU1), improved updater UI and background downloads.\r\n\r\n## Credits\r\n\r\n- @Pipetto-crypto — [Winlator](https://github.com/Pipetto-crypto/winlator) (EffectComposer/DisplayX rewrite, EGL fixes) and [Mesa wrapper](https://github.com/Pipetto-crypto/mesa)\r\n- @teldommm — [WinLite-Emulator](https://github.com/teldommm/WinLite-Emulator) (a lot of UI fixes, in-game sidebar, Xcursor defaults, SHM FPS pacing, Vulkan Frame Pacing, controls editor overlay and HUD improvements).…",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "winlator_ludashi"
+      ],
+      "contentHash": "691de49974d59a641e6e6ae476379ac34b438db0013913644706905d0de4c08b",
+      "translationPending": false
+    },
+    {
+      "id": "146771",
+      "title": "【家用机】Erings v1.4.0",
+      "originalTitle": "[Consoles de salon] Erings v1.4.0",
+      "category": "home_console",
+      "categoryLabel": "家用机",
+      "kind": "tool",
+      "publishedAt": "2026-12-25T19:06:34Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146771-consoles-de-salon-erings-v1-4-0/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/07/erings-v0.3.3.png",
+      "officialUrl": "https://github.com/user-none/erings",
+      "summary": "Erings 是一种世嘉土星模拟器,主要设计为简单易懂的游戏阅读器,而非完美的材料模拟工具。 其主要目的是允许您在优异的条件下利用大多数官方目录,而不崇拜复杂的技术调整或需要充分利用。 e 不必要的发展特点。 通过干净的blitui桌面接口运行,它被完全优化为宽屏幕使用,并带有控制器导航,用于独奏播放器。",
+      "content": "Erings 是一种世嘉土星模拟器,主要设计为简单易懂的游戏阅读器,而非完美的材料模拟工具。 其主要目的是允许您在优异的条件下利用大多数官方目录,而不崇拜复杂的技术调整或需要充分利用。 e 不必要的发展特点。\n\n通过干净的blitui桌面接口运行,它被完全优化为宽屏幕使用,并带有控制器导航,用于独奏播放器。 它以.chd和.cue/.bin格式支持磁盘映像,处理NTSC和PAL区域,集成RetroAchievements成功,并自动将备份保存在 以及你的拯救状态 从一个会话到另一个会话\n\n在硬件方面,它具有4MB RAM扩展弹匣和MPEG卡的特点。 为了简化你的生活,它包括一个BIOS HLE环绕搜索外部文件,同时管理区域补丁,如果使用原始的BIOS. 简而言之,通过 Erings 在全屏中,安顿舒适 并恢复你最喜欢的土星游戏\n\n改进措施包括:\n\n特征\n• 用模拟棒和触发器添加土星3D控制板支持。 在控制器配置中选择左侧的模拟以启用它用于支持的游戏\n• 将区域发布、审查、示范和原型放在一个图书馆条目下\n• 在游戏概览中显示已知的版本、变体和制作前的建筑物,包括图书馆缺少的版本\n• 增加更多杂志的批评评级\n\n修复内容\n• 将垂直单元格滚动应用到 VDP2 位图背景并包装 16.7-million-color 水平边界的位图\n• 纠正死者之家的欧洲产品编号\n\n变动\n· 跳转保存状态格式。 从先前版本中保存状态不兼容 1.4.0\n• 共享控制台将内存保存在一个图书馆条目中,并保持手动状态,为每个盘片图像单独恢复状态\n• 首次启动时自动升级图书馆。 初步扫描需要一段时间,因为它读了每个盘片\n• 通过散列识别盘片,并将欺骗和卢布与检测到的建筑相匹配\n• 平行的散射盘和在随后扫描中节省的散射盘\n• 以内置标题过滤器取代库搜索覆盖\n• 在图标视图的可见行附近平行装入框艺术,以减少大型库中的内存使用\n• 加快HDC数据和音频解压与核查\n• 默认将土星L和R按钮映射到L2和R2\n• 改进M68k模拟和性能\n\n固定游戏\n• 圣诞节(MK-81067)\n\n[wpfilebase tag=file id=8365 tpl=simple3/] (中文(简体) ).",
+      "originalContent": "Erings est un émulateur Sega Saturn conçu avant tout comme un lecteur de jeux simple et accessible, plutôt que comme un outil d'émulation matérielle parfaite. Son objectif principal est de vous permettre de profiter de la majorité du catalogue officiel dans d'excellentes conditions, sans vous soucier de réglages techniques complexes ou de fonctionnalités de développement inutiles.\n\nFonctionnant via l'interface bureau épurée eblitui, il est totalement optimisé pour une utilisation sur grand écran avec une navigation à la manette pour un joueur solo. Il prend en charge les images disque au format .chd et .cue/.bin, gère les zones NTSC et PAL, intègre les succès RetroAchievements, et conserve automatiquement vos sauvegardes internes ainsi que vos save states d'une session à l'autre.\n\nCôté matériel, il embarque la cartouche d'extension RAM 4 Mo et la carte MPEG. Pour vous simplifier la vie, il inclut un BIOS HLE évitant la recherche de fichiers externes, tout en gérant le patch de région si vous utilisez des BIOS originaux. En résumé, passez Erings en plein écran, installez-vous confortablement et relancez vos jeux Saturn préférés en toute simplicité.\n\nLes améliorations sont les suivantes:\n\nFeatures\n- Add Saturn 3D Control Pad support with an analog stick and triggers. Select Left analog in the controller profile to enable it for supported games\n- Group regional releases, revisions, demos, and prototypes under one library entry\n- Show known versions, variants, and pre-production builds in the game overview, including releases missing from the library\n- Add critic ratings from more magazines\n\nFixes\n- Apply vertical cell scrolling to VDP2 bitmap backgrounds and wrap 16.7-million-color bitmaps at their horizontal boundaries\n- Correct the European product number for The House of the Dead\n\nChanges\n- Bump the save state format. Save states from earlier versions are incompatible with 1.4.0\n- Share console save memory across releases in a library entry and keep manual and resume states separate for each disc image\n- Automatically upgrade the library on first launch. The initial scan can take a while because it reads every disc in full\n- Identify discs by hash and match cheats and rumble to the detected build\n- Hash discs in parallel and reuse saved hashes on subsequent scans\n- Replace the library search overlay with an inline title filter\n- Load box art in parallel near the visible rows in icon view to reduce memory use in large libraries\n- Speed up CHD data and audio decompression and verification\n- Map the Saturn L and R buttons to L2 and R2 by default\n- Improve m68k emulation and performance\n\nGame fixes\n- Christmas NiGHTS (MK-81067)\n\n[wpfilebase tag=file id=8365 tpl=simple3 /]",
+      "platforms": [],
+      "relatedEmulatorIds": [
+        "erings_pc"
+      ],
+      "contentHash": "4d537f37f31a636b3f734d36bb856cbc5dc264fc5d6cd5192ddde2efb6f6fb81",
+      "translationPending": false
+    },
+    {
+      "id": "146769",
+      "title": "【街机】SuperModel v0.4 Build 261225",
+      "originalTitle": "[Arcade] SuperModel v0.4 Build 261225",
+      "category": "arcade",
+      "categoryLabel": "街机",
+      "kind": "emulator",
+      "publishedAt": "2026-12-25T19:03:55Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146769-arcade-supermodel-v0-4-build-261225/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/11/SUPERMODEL-Arcade-Emulateur.png",
+      "officialUrl": "https://github.com/trzy/Supermodel",
+      "summary": "Supermodel 最初由Bart Trzynadlowski、City Linde和Stefano Teso开发 , 以非常忠实地恢复名人游戏 世嘉模式3(Scud Race, Daytona USA 2, Le Mans 24等). 作为该项目的志愿人员,其贡献者大大扩展了能力,以整合前几代拱廊的全力支持,包括: 世嘉模式1和世嘉模式2系统(其所有变体为2A,2B和2C). 它还模仿世嘉系统32及其变体Multi 32以及系统22…",
+      "content": "Supermodel 最初由Bart Trzynadlowski、City Linde和Stefano Teso开发 , 以非常忠实地恢复名人游戏 世嘉模式3(Scud Race, Daytona USA 2, Le Mans 24等).\n\n作为该项目的志愿人员,其贡献者大大扩展了能力,以整合前几代拱廊的全力支持,包括: 世嘉模式1和世嘉模式2系统(其所有变体为2A,2B和2C). 它还模仿世嘉系统32及其变体Multi 32以及系统22和超级系统22.\n\n由于它的数值技术优化,包括使用GPU加速的现代图形渲染,处理器和音效芯片的实际复制 以及广泛支持专用于街机终端的控制装置, Supermodel 提供一种特别真实和流畅的仿真经验,在最佳条件下可以找到世嘉拱廊的伟大经典。\n\n• 以前的参考资料[此处]。\n• 在此编写的配置文件。\n\n变化 :\n\n更新系统从SVN改为GIT,所以版本名称改变,简而言之,我将在发布日期前使用一个系统,比默认更理解 (原始内容存档于2018-09-21). GIT.\n\n• 第32号系统:命名图示清单的状态\n• 固定雾c\n\n请注意,这里有一个叉子增加了辛登人的支持。",
+      "originalContent": "Supermodel s'impose comme l'émulateur de référence, initialement développé par Bart Trzynadlowski, Ville Linde et Stefano Teso pour restituer avec une grande fidélité les jeux de la célèbre architecture Sega Model 3 (Scud Race, Daytona USA 2, Le Mans 24, etc.).\n\nAu fil des évolutions du projet, ses contributeurs ont considérablement étendu ses capacités pour intégrer la prise en charge complète des générations d'arcades précédentes, englobant désormais les systèmes Sega Model 1 et Sega Model 2 (avec toutes leurs variantes 2A, 2B et 2C). Il émule également le Sega System 32 et sa variante le Multi 32 ainsi que le System 22 et Super System 22.\n\nGrâce à ses nombreuses optimisations techniques, notamment un rendu graphique moderne exploitant l'accélération GPU, une reproduction fidèle des processeurs et des puces sonores d'origine, ainsi qu'une prise en charge étendue des périphériques de contrôle spécifiques aux bornes d'arcade (volants, boîtes de vitesses, manches de vol et pistolets optiques), Supermodel offre une expérience d'émulation particulièrement fidèle et fluide, permettant de retrouver les grands classiques de l'arcade Sega dans des conditions optimales.\n\n- Anciennes références [ici/là].\n- Fichiers de configurations préparés ici.\n\nLes changements:\n\nLe système de mise à jour passe de SVN à GIT, du coup le nom des versions changent, par simplicité j'utiliserai un système par date de release plus compréhensible que le par défaut de GIT.\n\n- System 32: name the sprite list's states\n- Misc fixes\n\nA noter qu'un fork ajoutant le support du Sinden est dispo ici.",
+      "platforms": [],
+      "relatedEmulatorIds": [
+        "supermodel_pc"
+      ],
+      "contentHash": "3211064850d2d8eceed745654610caa4dbabaadaf51a529737b2e79276a506e1",
+      "translationPending": false
+    },
+    {
+      "id": "146767",
+      "title": "【电脑】POM2 v1.3.4",
+      "originalTitle": "[Ordi.] POM2 v1.3.4",
+      "category": "computer",
+      "categoryLabel": "电脑",
+      "kind": "emulator",
+      "publishedAt": "2026-12-25T19:00:38Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146767-ordi-pom2-v1-3-4/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/10/POM2-desktop.png",
+      "officialUrl": "https://github.com/habib256/pom2/",
+      "summary": "POM2是一个现代免费的Apple II模拟器(GPL v3). 它模仿苹果II 8位家族,从苹果][1977年到苹果//c More 1988:苹果][,+,/e,/e,/e增强,/c和/c+,以及3个欧洲PAL 50 Hz配置,d 有//c\"毛夫猫\"。 它似乎完美地复制了原机的行为:Disk II在比特级别上模仿,并在CPU周期上同步视频。",
+      "content": "POM2是一个现代免费的Apple II模拟器(GPL v3). 它模仿苹果II 8位家族,从苹果][1977年到苹果//c More 1988:苹果][,+,/e,/e,/e增强,/c和/c+,以及3个欧洲PAL 50 Hz配置,d 有//c\"毛夫猫\"。\n\n它似乎完美地复制了原机的行为:Disk II在比特级别上模仿,并在CPU周期上同步视频。 它还支持Mockingboard和Phasor音频卡,语音合成,以及许多扩展卡(Super Serial,CFFA). 2.0,网络的Uthernet,CP/M的SoftCard Z80,Le Chat Mauve RGB...和ImageWriter II打印机。\n\n具体特征包括复合NTSC渲染,CRT/磷效应,阴极中的3D视图和逆函数(倒风).\n\n模拟器管理许多5.25\"软盘格式(.dsk,.do,.po,.d13,.nib,.nb2,.woz),3.5\"软盘格式(2mg,.woz,.moof,.image,磁盘复制.dc /.dc42),抓取 a2r),ProDOS硬盘(.hdv,2mg)和磁带(.wav,.aci). 桌面版本也允许您打开来自ZIP或GZ档案,网络地址或TNFS服务器的图像。 一个WebAssembly版本最终允许您在浏览器中直接使用。\n\n它所模仿的:\n• 9台机器:Apple [、+、/e(未改进和改进)、/c、/c+和3台欧洲PAL 50赫兹剖面图(/e和/c),对法国同步演示至关重要 在扫描。\n• 设备自那时起已运走 MAME芯片 和自动测试 法国触摸(DIX Anthology)的演示作为参考测试座椅。\n• 存储:比特级(WOZ、DSK、PO、NIB)、SmartPort)的磁盘II 3.5\",HDV/CFFA硬盘,带有其真实ROM的Liron卡,作为ProDOS卷挂载的计算机文件夹。 自动磁盘备份。\n• 声音:吸盘、Phasor、SSI263语音合成、读取器的机械噪音。\n• 约30张卡片:鼠标、时钟、超级系列、Uthernet I/II(网络)、Grappler+和图像Writer II在PDF、Le Chat Mauve RGB、Videx 80列中打印 曲,软卡Z80(CP/M)...\n^ OpenEmolator 复合NTSC显示器,RGB,绿色/琥珀/白色单色显示器,CRT效果,甚至Voxels中屏幕的3D视图。\n• 调试器,时间倒转(倒转),备份状态,全屏终端模式。\n\n四个软盘以包装方式交付,立即开始:\n• A2FileCmd XL v0.9.6 (见下文)。\n• DIX-fix:French Touch演示解剖学,带有菜单修正。\n• 赤色裂缝 1.0 :带有鼠标的16色DHGR(//e改进或/c128 Ko).\n• 微型索科班 1.2 : 5个学习级别+454个微型班级(Apple + et seq.).\n\n关于软件,简而言之:\n^ A2FileCmd:以诺顿/Midnighing Commander的精神运行于一个真实的Apple II上的双板文件管理器。 80列(128 KB, //e,/c, IIgs)的ProDOS版,其中复制树,文本查看器, AppleWorks 文档, HGR / DHGR 图像, Moc 音乐播放器 Ingboard, ShrinkIt 归档提取和磁盘图像管理;以及 DOS 版 3.3 在40列中,在苹果上保存48 KB [+.\n• Pom2games:Apple II游戏为赛事写作或色情,在可启动的软盘上:ChromaBreak,Arkabreakout,Micro-Sokoban,国际象棋,一个3D大小,弹球构造 ction Set, Wilderness的重新执行, 一个LOGO...\n\nLa v1.2.5 用于编写 Apple II 软件的用户: 使用快捷键的可读调试器AppleWin,光束位置,循环计数器,闲置可达0.1%,以及显示当前显示的图像的\"Screen Victor\",逐行排列。",
+      "originalContent": "POM2 est un émulateur Apple II moderne et libre (GPL v3). Il émule la famille Apple II 8 bits, de l'Apple ][ de 1977 à l'Apple //c Plus de 1988: Apple ][, ][+, //e, //e Enhanced, //c et //c+, ainsi que trois profils PAL 50 Hz européens, dont le //c « Le Chat Mauve ».\n\nIl vise à reproduire fidèlement le comportement de la machine d'origine: Disk II émulé au niveau du bit et vidéo synchronisée sur les cycles du CPU. Il prend également en charge les cartes audio Mockingboard et Phasor, la synthèse vocale, de nombreuses cartes d'extension (Super Serial, CFFA 2.0, Uthernet pour le réseau, SoftCard Z80 pour CP/M, Le Chat Mauve RGB…) et l'imprimante ImageWriter II.\n\nParmi ses particularités figurent le rendu NTSC composite, les effets CRT/phosphore, une vue 3D en voxels et une fonction de retour en arrière (rewind).\n\nL'émulateur gère de nombreux formats de disquettes 5,25\" (.dsk, .do, .po, .d13, .nib, .nb2, .woz), de disquettes 3,5\" (.2mg, .woz, .moof, .image, Disk Copy .dc / .dc42), les captures de flux Applesauce (.a2r), les disques durs ProDOS (.hdv, .2mg) et les cassettes (.wav, .aci). La version bureau permet également d'ouvrir des images depuis des archives ZIP ou GZ, des adresses web ou des serveurs TNFS. Une version WebAssembly permet enfin de l'utiliser directement dans un navigateur.\n\nCe que ça émule :\n- Neuf machines: Apple ][, ][+, //e (non amélioré et amélioré), //c, //c+, et trois profils PAL 50 Hz européens (//e et //c), indispensables pour les démos françaises synchronisées sur le balayage.\n- Le matériel est porté depuis MAME, puce par puce, et épinglé par des tests automatiques. Les démos de French Touch (l'anthologie DIX) servent de banc d'essai de référence.\n- Stockage : Disk II au niveau du bit (WOZ, DSK, PO, NIB), SmartPort 3.5\", disques durs HDV / CFFA, carte Liron avec sa vraie ROM, dossier de l'ordinateur monté comme volume ProDOS. Sauvegarde automatique des disques.\n- Son : Mockingboard, Phasor, synthèse vocale SSI263, bruit mécanique des lecteurs.\n- Une trentaine de cartes : souris, horloge, Super Serial, Uthernet I/II (réseau), Grappler+ avec une ImageWriter II qui imprime en PDF, Le Chat Mauve RGB, Videx 80 colonnes, TransWarp, SoftCard Z80 (CP/M)…\n- Affichage composite NTSC façon OpenEmulator, RGB, moniteurs monochromes vert / ambre / blanc, effets CRT, et même une vue 3D en voxels de l'écran.\n- Débogueur, retour arrière dans le temps (rewind), états de sauvegarde, mode borne plein écran.\n\nQuatre disquettes sont livrées dans les paquets, pour démarrer tout de suite :\n- A2FileCmd XL v0.9.6 (voir plus bas).\n- DIX-fix : l'anthologie de démos de French Touch, avec un correctif de menu.\n- ChromaBreak 1.0 : un casse-briques DHGR 16 couleurs à la souris (//e amélioré ou //c 128 Ko).\n- Micro-Sokoban 1.2 : 5 niveaux d'apprentissage + 454 niveaux Microban (Apple ][+ et suivants).\n\nCôté logiciels, en bref :\n- A2FileCmd: un gestionnaire de fichiers à deux panneaux, dans l'esprit de Norton / Midnight Commander, qui tourne sur un vrai Apple II. Une édition ProDOS en 80 colonnes (128 Ko, //e, //c, IIgs) avec copie d'arborescences, visionneuses de textes, de documents AppleWorks, d'images HGR / DHGR, lecteur de musique Mockingboard, extraction des archives ShrinkIt et gestion des images disques ; et une édition DOS 3.3 en 40 colonnes qui tient dans 48 Ko sur un Apple ][+.\n- pom2games: des jeux Apple II écrits ou portés pour l'occasion, sur disquettes amorçables : ChromaBreak, Arkabreakout, Micro-Sokoban, des échecs, un labyrinthe 3D, Pinball Construction Set, une réimplémentation de Wilderness, un LOGO…\n\nLa v1.2.5 s'adresse à ceux qui écrivent des logiciels Apple II: débogueur plus lisible avec les raccourcis d'AppleWin, position du faisceau, compteur de cycles, ralenti jusqu'à 0,1 % et un « Screen Inspector » qui montre l'image réellement affichée, ligne par ligne.",
+      "platforms": [],
+      "relatedEmulatorIds": [],
+      "contentHash": "bea45200327f9fbb2bf9e605d595f8c9ce5058d199fc0a6e96652359dd4b9721",
+      "translationPending": false
+    },
+    {
+      "id": "146765",
+      "title": "【其他】NgpCraft Emulator v4.0.4",
+      "originalTitle": "[Consoles portables] NgpCraft Emulator v4.0.4",
+      "category": "other",
+      "categoryLabel": "其他",
+      "kind": "emulator",
+      "publishedAt": "2026-12-25T18:59:07Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/146765-consoles-portables-ngpcraft-emulator-v4-0-4/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/07/NgpCraft.png",
+      "officialUrl": "https://github.com/Tixul/Ngpcraft_emulator",
+      "summary": "Ngpcraft是一个Neo Geo Pocket模拟器和Neo Geo Pocket颜色,结合了原生C++心脏的速度和PyQt6图形界面的优雅。 它的马达在原始硬件上进行细致的校准,调整每个微处理器循环和闪存访问时间,以便像De这样的自动卡带游戏 Nsha de Go终于翻到他们每真实秒30张图像。 由于一个充满了邮袋缩略图,高级搜索,游戏时间约会和最喜爱的管理的动态库,游戏体验尤其受到关注。",
+      "content": "Ngpcraft是一个Neo Geo Pocket模拟器和Neo Geo Pocket颜色,结合了原生C++心脏的速度和PyQt6图形界面的优雅。 它的马达在原始硬件上进行细致的校准,调整每个微处理器循环和闪存访问时间,以便像De这样的自动卡带游戏 Nsha de Go终于翻到他们每真实秒30张图像。\n\n由于一个充满了邮袋缩略图,高级搜索,游戏时间约会和最喜爱的管理的动态库,游戏体验尤其受到关注。 控制台以原有的内置序列复制官方BIOS靴子,将电池按钮保存在内存以保持日期和时钟RTC更新,甚至允许d e 触发提醒在正确的时间整合到游戏中。\n\n对于视觉和硬件的舒适性,软件会适应你的愿望,这要归功于一个分割或全屏幕的重新大小,各种视频过滤器(LCD-grid,CRT,扫描线),管理 不重复的黑暗和清晰的主题, 以及 Xbox 控制器( XInput) 的全力支持, 并带有可调整的自燃和直观的直观可视方案 d e 控制台。\n\n部分情况下,您每个游戏有8个保存状态位置, NVRAM 内部备份, 一个活式倒置选项( 带有缓冲器 : 10至30秒),分步成像,单击截图(F12)和0.25×至4×加速或闲置。 即使是黑白弹匣在Pocket Color模式下调音时,也会受益于自动调色板。\n\n最后,它是开发和保存ROM的伟大工具:其引擎包含一个完整的调试器(停止点、电池检查、搜索) 他的RAM, VGM 音频导出),一个在400帧上进行自动扫描模块测试的游戏,没有植入,以及一个发生错误时超详细崩溃报告的生成器。 在一个指示。",
+      "originalContent": "Ngpcraft est un émulateur Neo Geo Pocket et Neo Geo Pocket Color qui combine la vitesse d'un cœur natif en C++ avec l'élégance d'une interface graphique en PyQt6. Son moteur est méticuleusement calibré sur le matériel d'origine, ajustant chaque cycle microprocesseur et temps d'accès à la mémoire flash pour que des jeux auto-cadencés comme Densha de Go tournent enfin à leurs 30 images par seconde réelles.\n\nL'expérience de jeu y est particulièrement soignée grâce à une bibliothèque dynamique avec vignettes de pochettes, recherche avancée, tri par temps de jeu et gestion des favoris. La console reproduit le démarrage BIOS officiel avec sa séquence d'intro originale, garde en mémoire la pile bouton pour maintenir la date et l'horloge RTC à jour, et permet même de déclencher les alarmes intégrées aux jeux au bon moment.\n\nPour le confort visuel et matériel, le logiciel s'adapte à vos envies grâce à un redimensionnement fenêtré ou plein écran, divers filtres vidéo (LCD-grid, CRT, scanlines), la gestion des thèmes sombre et clair sans redémarrage, ainsi qu'une prise en charge complète des manettes Xbox (XInput) avec autofire réglable et remappage intuitif sur un schéma visuel de la console.\n\nCôté fonctionnalités en partie, vous disposez de 8 emplacements de save states par jeu, de sauvegardes internes NVRAM, d'une option de rembobinage en direct (rewind avec tampon de 10 à 30 secondes), du pas-à-pas image par image, de la capture d'écran d'un clic (F12) et de l'accélération ou du ralenti de 0,25× à 4×. Même les cartouches noir et blanc profitent d'une palette de colorisation automatique lorsqu'elles tournent en mode Pocket Color.\n\nEnfin, c'est un outil formidable pour le développement et la préservation de ROMs: son moteur intègre un véritable débogueur complet (points d'arrêt, inspection de la pile, recherche RAM, export audio VGM), un module d'analyse automatique testant les jeux sur 400 frames sans planter, ainsi qu'un générateur de rapports de crash ultra-détaillés en cas d'erreur sur une instruction.",
+      "platforms": [],
+      "relatedEmulatorIds": [
+        "ngpcraft_pc"
+      ],
+      "contentHash": "eacd534bcf7788130b4d96d7a633a26c654b40852ef3069427c3bbf51fecedb9",
+      "translationPending": false
+    },
     {
       "id": "146763",
       "title": "【家用机】DolphinXR v0.6.6",
@@ -121,55 +393,6 @@
         "armsx3"
       ],
       "contentHash": "e6d4eb58bd96967459a99a40f71899fdc0ad21ffe9639d9d2d3c9bfdf05b5b5d",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-fbneo_core-latest",
-      "title": "【Android更新】FinalBurn Neo (RetroArch 核心) latest",
-      "originalTitle": "FinalBurn Neo (RetroArch 核心) latest Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-25T16:16:59Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/finalburnneo/FBNeo/releases/tag/latest",
-      "imageUrl": "asset://assets/emulators/fbneo_core.png",
-      "officialUrl": "https://github.com/finalburnneo/FBNeo",
-      "summary": "FinalBurn Neo (RetroArch 核心) 发布 Android 新版本 latest，发布日期为2026年12月25日。点击查看官方版本信息与更新说明。",
-      "content": "FinalBurn Neo (RetroArch 核心) 已发布 Android 最新版本 latest。\n\n发布日期：2026年12月25日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n说明\n• macos和linux独立端口没有积极维护,可能缺少重要特征,使用我们的libretro端口或通过葡萄酒/十字路口建造的运行窗口 r被认为是这些平台的安全选择\n• 可能首先需要运行的马可建筑 `xattr -dr com.apple.quarantine FinalBurn Neo.app` 从终点站出发,以避免出现 \"FinalBurn Neo 已损坏“ 错误\n\n自前一晚以来\n• 增加驱动程序:apache3、croup5(太美)(dinkc64)",
-      "originalContent": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• add driver: apache3, roundup5 (Tatsumi) (dinkc64)",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "fbneo_core",
-        "fbneo_neogeo"
-      ],
-      "contentHash": "d5357d21dfb3f3aaf8d23cd50d3701de54be58fe4d11ced32ae512fc454db03a",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-duckstation-preview",
-      "title": "【Android更新】DuckStation preview",
-      "originalTitle": "DuckStation preview Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-25T15:54:27Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/stenzek/duckstation/releases/tag/preview",
-      "imageUrl": "asset://assets/emulators/duckstation.png",
-      "officialUrl": "https://github.com/stenzek/duckstation",
-      "summary": "DuckStation 发布 Android 新版本 preview，发布日期为2026年12月25日。点击查看官方版本信息与更新说明。",
-      "content": "DuckStation 已发布 Android 最新版本 preview。\n\n发布日期：2026年12月25日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n提交\n• c9c53b0: 西班牙语 (西班牙)更新2026/12/25 (#3857) (维克多·\"伊尔杜奇\")#3857（https://github.com/stenzek/duckstation/pull/3857）",
-      "originalContent": "## Commits\n- c9c53b0: Spanish (Spain) update 2026/12/25 (#3857) (Víctor \"IlDucci) [#3857](https://github.com/stenzek/duckstation/pull/3857)",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "duckstation"
-      ],
-      "contentHash": "e7bdbb72496046416fd3e03a0de3987042dc345e7cd7ee656727c3f4ae40d6df",
       "translationPending": false
     },
     {
@@ -1053,30 +1276,6 @@
       ],
       "relatedEmulatorIds": [],
       "contentHash": "20e3b733f5b9a5ded0919127a2028ad450a714664f0bbe5cb840d504c6c4be9e",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-emucorex-0-6-7",
-      "title": "【Android更新】EmuCoreX 0.6.7",
-      "originalTitle": "EmuCoreX 0.6.7 Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-23T07:52:54Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/sashkinbro/EmuCoreX/releases/tag/v0.6.7",
-      "imageUrl": "asset://assets/emulators/emucorex.png",
-      "officialUrl": "https://github.com/sashkinbro/EmuCoreX",
-      "summary": "EmuCoreX 发布 Android 新版本 0.6.7，发布日期为2026年12月23日。点击查看官方版本信息与更新说明。",
-      "content": "EmuCoreX 已发布 Android 最新版本 0.6.7。\n\n发布日期：2026年12月23日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n完整更改日志 : https://github.com/sashkinbro/EmuCoreX/compare/v0.6.6...v0.6.7\n\n怎么样? 0.6.7\n\n• ECX 0.4:模拟核心现在有自己的名称,所有桌面代码都从中移除\n^ \"Ultra-fast控制响应\"选项:触摸和棒动作到达游戏到达时,提前约4ms(默认关闭)\n• Vulkan 的“ GS Back Thread” 选项: 环球, 每场游戏, 以及游戏菜单\n• 设置搜索覆盖每个标签上的每个选项,免除一个类型,并导致选项本身\n• 侧菜单中的PS2模式项目\n• 每个游戏可以设置“同步”硬件下载模式(实验性)\n\n游戏板\n\n• 触发器、棍子和按钮在XInput、DirectInput、PS4和普通HID模式中正确无误\n• 可在蓝牙上的Xbox控制器上指定触发器\n• 每局按钮可以再次指定,当游戏的另一种设置改变时不再丢失\n• 键盘键可再次分配\n• 中枢文章可以滚动并用B键关闭,可以到达 Store 的按钮\n• 左右修改焦点幻灯片,上下滚动页\n• 焦点是控制本身形状的点亮边界\n\n改进\n\n• 游戏中菜单立即打开,菜单关闭后游戏恢复\n• 游戏中的设置立即改变,并保存在背景中\n• 宽屏补丁在游戏中关闭而不重新启动\n• 游戏不再错过屏幕按钮上的快速窃听\n• FPS计数器:从每秒3个失落帧变黄,从5个失落帧变红,不闪烁,在50和60赫兹\n• 对话框、下拉和游戏菜单显示主题模式\n• 缺少所有语文的翻译\n\n业绩\n\n• EE:更多的近地物体N登记册、超级屏障、返回堆栈、更快的环路和不匹配的内存访问\n• COP2/VU0:宏指令是本地编译的,只有在游戏读取时才计算旗帜\n• VU1和MTVU:更快的节目检索,线条之间的工作减少\n• GS:更快的纹理散热,管道预先准备,不必要的内存清除被跳过\n• 设置和屏幕控制在使用时效果较低\n\n修复内容\n\n• 一些新设备上的自定义司机加载器发生故障\n• 镜像内存中具有长VU分支链或代码的游戏中的崩溃\n• 在游戏中更改阴影预设或离开游戏时发生崩溃\n• 游戏结束时冻结最多10秒\n• Vulkan 荫蔽缓存一旦超过128 MB 便不再保存\n• 启动没有可选特性的设备\n• 一些游戏效果中的深度缓冲复制(GS)\n• 补丁被完全取消,并报告CDD到ISO转换失败",
-      "originalContent": "**Full Changelog**: https://github.com/sashkinbro/EmuCoreX/compare/v0.6.6...v0.6.7\r\n\r\n## What's New 0.6.7\r\n\r\n- **ECX 0.4:** the emulation core has its own name now, and all desktop code is removed from it\r\n- \"Ultra-fast control response\" option: touch and stick moves reach the game as they arrive, about 4 ms sooner (off by default)\r\n- \"GS Back Thread\" option for Vulkan: global, per game, and in the in-game menu\r\n- Settings search covers every option on every tab, forgives a typo, and leads to the option itself\r\n- PS2 mode item in the side menu\r\n- \"Asynchronous\" hardware download mode (experimental) can be set per game\r\n\r\n## Gamepad\r\n\r\n- Triggers, sticks, and buttons are correct in XInput, DirectInput, PS4, and plain HID modes\r\n- Triggers can be assigned on Xbox controllers over Bluetooth\r\n- Per-game buttons can be assigned again and are no longer lost when another setting of that game changes\r\n- Keyboard keys can be assigned again\r\n- Hub articles can be scrolled and closed with B, and the Store's buttons can be reached\r\n- Left and right change the focused slider, up and down scroll the page\r\n- The focus is a lit border in the shape of the control itself\r\n\r\n## Improvements\r\n\r\n- The in-game menu opens at once, and the game resumes after the menu has closed\r\n- Settings changed in a game apply at once and are saved in the background\r\n- Widescreen patches turn off in a game without a restart\r\n- Games no longer miss quick taps on on-screen buttons\r\n- FPS counter: yellow from 3 lost frames per second, red from 5, without flicker, at both 50 and 60 Hz\r\n- Dialogs, dropdowns, and the in-game menu show the theme's pattern\r\n- Missing translations added in all languages\r\n\r\n## Performance\r\n\r\n- **EE:** more NEON registers, superblocks, a return stack, faster loops and unaligned memory access\r\n- **COP2/VU0:** macro instructions are compiled natively, flags are computed only where a game reads them\r\n- **VU1 and MTVU:** faster program lookup, less work between threads\r\n- **GS:** faster texture hashing, pipelines are prepared in advance, needless memory clears are skipped\r\n- Settings and on-screen controls do less work while you use them\r\n\r\n## Fixes\r\n\r\n- Startup crash in the custom driver loader on some newer devices\r\n- Crashes in games with long VU branch chains or code in mirrored memory\r\n- Crash when changing a shader preset during a game or leaving a game\r\n- Freeze of up to 10 seconds when a game was closing\r\n- The Vulkan shader cache was no longer saved once it grew over 128 MB\r\n- Vulkan startup on devices that lack optional features\r\n- Depth buffer copies in some games' effects (GS)\r\n- Patches are undone completely, and a failed CHD to ISO conversion is reported",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "emucorex"
-      ],
-      "contentHash": "6c7edf09bb15f59509b84d290a65cb8026b3c76af61f504a0e3c9cd1e31f2cfe",
       "translationPending": false
     },
     {
@@ -5158,30 +5357,6 @@
         "supermodel_pc"
       ],
       "contentHash": "04920d7f4a08c0e1d9f22562d43c80303629dad322d9e2c0633f1757915f4ea0",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-winlator-11-3-0",
-      "title": "【Android更新】Winlator 11.3.0",
-      "originalTitle": "Winlator 11.3.0 Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-10T20:05:40Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/brunodev85/winlator/releases/tag/v11.3.0",
-      "imageUrl": "asset://assets/emulators/winlator.png",
-      "officialUrl": "https://github.com/brunodev85/winlator",
-      "summary": "Winlator 发布 Android 新版本 11.3.0，发布日期为2026年12月10日。点击查看官方版本信息与更新说明。",
-      "content": "Winlator 已发布 Android 最新版本 11.3.0。\n\n发布日期：2026年12月10日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n• 固定存储信息\n• 改进快捷键\n• 添加打开快捷键文件位置的选项\n• 从文件中添加安装 Box64 的选项\n• 固定粘贴文件输入驱动根(文件管理器)@jjr90\n• 固定蓝牙(ALSA驱动程序)的大型音频延迟@nicho-n\n• 添加了隐藏鼠标光标的选项@ jorgebaptista\n• 增加适应性图标单色支持@TreeNinjaPRO\n• 添加本地屏幕大小选项@ LukaszOrnatek\n• 外部鼠标指针捕获的固定焦点处理@ June2358\n\nVortek 变换日志\n\n• 改进交换链并采用现有模式:即时、邮箱和fifo\n• 改进了Async管道制造(减压)\n• 重修物体同步\n• 添加选择最大帧率的选项\n• 为VKD3D工作增加工作变通办法\n• 修复从zip文件中安装驱动程序时发生的崩溃\n\nGladio 变换日志\n\n• 改进配色交换(BGRA),并配有计算阴影器\n• 固定黑幕 M.U.G.E.N\n• 增加了处理活动顶点属性的更好方式\n• 改进了ARB顶点/断裂方案(第4点目前正在正确渲染)\n• 修复窗口黑屏和翻转全屏(WineD3D) @hostei33",
-      "originalContent": "- Fixed the Storage Info\r\n- Improved Shortcuts UI\r\n- Added an option to open the shortcut file location\r\n- Added option to install Box64 from file\r\n- Fixed pasting files into drive roots (File Manager) @jjr90\r\n- Fixed large audio delay on Bluetooth (ALSA driver) @nicho-n\r\n- Added an option to hide mouse cursor @jorgebaptista\r\n- Added adaptive icon monochrome support @TreeNinjaPRO\r\n- Added Native screen size option @LukaszOrnatek\r\n- Fixed focus handling for external mouse pointer capture @June2358\r\n\r\nVortek Changelogs\r\n\r\n- Improved Swapchain and implemented present modes: immediate, mailbox and fifo\r\n- Improved the Async Pipeline Creation (Reduces stuttering)\r\n- Reworked object synchronization\r\n- Added option to choose the maximum framerate\r\n- Added workarounds for getting VKD3D to work\r\n- Fixed a crash that occurred when installing a driver from a zip file\r\n\r\nGladio Changelogs\r\n\r\n- Improved the color swap (BGRA) with compute shader\r\n- Fixed the black screen on M.U.G.E.N\r\n- Added a better way to handle active vertex attributes\r\n- Improved ARB vertex/fragment programs (Quake 4 is now rendering correctly)\r\n- Fix windowed black screen and flipped fullscreen (WineD3D) @hostei33",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "winlator"
-      ],
-      "contentHash": "6f3bfb4e29a1af74d77b2200ab8d560d2e4330fc35ab035bf3ac4ca43075ccd7",
       "translationPending": false
     },
     {
