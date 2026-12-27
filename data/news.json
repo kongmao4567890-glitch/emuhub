@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T06:29:56.275822Z",
+  "generatedAt": "2026-12-27T18:15:13.632620Z",
   "retentionDays": 90,
   "source": {
     "name": "Emu-France",
@@ -8,6 +8,236 @@
     "feedUrl": "https://www.emu-france.com/flux/rss/"
   },
   "articles": [
+    {
+      "id": "android-release-fbneo_core-latest",
+      "title": "【Android更新】FinalBurn Neo (RetroArch 核心) latest",
+      "originalTitle": "FinalBurn Neo (RetroArch 核心) latest Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-27T16:31:03Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/finalburnneo/FBNeo/releases/tag/latest",
+      "imageUrl": "asset://assets/emulators/fbneo_core.png",
+      "officialUrl": "https://github.com/finalburnneo/FBNeo",
+      "summary": "FinalBurn Neo (RetroArch 核心) 发布 Android 新版本 latest，发布日期为2026年12月27日。点击查看官方版本信息与更新说明。",
+      "content": "FinalBurn Neo (RetroArch 核心) 已发布 Android 最新版本 latest。\n\n发布日期：2026年12月27日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n说明\n• Macos 和 linux 独立端口没有积极维护,可能缺少重要特征,使用我们的 libretro 端口或运行窗口通过葡萄酒/越野来建造 r被认为是这些平台的安全选择\n• 马可斯建筑可能首先需要运行 `xattr -dr com.apple.quarantine FinalBurn Neo.app` 为避免出现 \"FinalBurn Neo 已损坏\"错误\n\n上个晚上以来的承诺\n• 增加WIP/原始驱动器:atari g42,atari gx2(dinkc64)",
+      "originalContent": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• add WIP/Prelim drivers: atari g42, atari gx2 (dinkc64)",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "fbneo_core",
+        "fbneo_neogeo"
+      ],
+      "contentHash": "b38c4b35387ad59944b7c0a2a626b6458e827769d77ec091b9b3447ba2dcf553",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-virtual_jaguar_core-release-candidate",
+      "title": "【Android更新】Virtual Jaguar (RetroArch 核心) release-candidate",
+      "originalTitle": "Virtual Jaguar (RetroArch 核心) release-candidate Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-27T14:43:08Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/libretro/virtualjaguar-libretro/releases/tag/release-candidate",
+      "imageUrl": "asset://assets/emulators/virtual_jaguar_core.png",
+      "officialUrl": "https://github.com/libretro/virtualjaguar-libretro",
+      "summary": "Virtual Jaguar (RetroArch 核心) 发布 Android 新版本 release-candidate，发布日期为2026年12月27日。点击查看官方版本信息与更新说明。",
+      "content": "Virtual Jaguar (RetroArch 核心) 已发布 Android 最新版本 release-candidate。\n\n发布日期：2026年12月27日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n候选发布版本 `ee152cf` — `v3.17.0` (`release/3.17.0`)\n\n提交：`ee152cf`（https://github.com/libretro/virtualjaguar-libretro/commit/ee152cf069e831ecb9ddbeab83c0f25056ef3900）\n构建时间：2026-12-27 14:42 UTC\nCI 任务：构建日志（https://github.com/libretro/virtualjaguar-libretro/actions/runs/51990347797）\n分支：`release/3.17.0`\n提示：`release/3.17.0` tip 的自动构建，每次推送时都会替换。它已在所有 24 个目标上编译；它尚未经过测试套件或任何人工质量保证。如需稳定版本，请使用最新发布的 （https://github.com/libretro/virtualjaguar-libretro/releases/latest）\n。这是来自发布分支的发布候选版本，而非正式发布版本：其存在是为了让 24 个平台的矩阵在即将发布的代码上运行，而不是在标签处首次与之相遇。\n\n快速下载\n\n平台：独立应用程序：Libretro核心\nmacOS：通用应用程序（.zip）（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-macos-universal.zip）：Apple Silicon（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-macos-arm64.dylib） · Intel（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-macos-x86_64.dylib）\nWindows x64/x86：x64 安装程序 (.exe)（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-windows-x64-setup.exe） · x64 便携版 (.zip)（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-windows-x64.zip）：64 位（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-windows-x86_64.dll） · 32 位（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-windows-i686.dll）\nWindows ARM64：安装程序 (.exe)（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-windows-arm64-setup.exe） · 便携版 (.zip)（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-windows-arm64.zip）：ARM64（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-windows-arm64.dll）\nLinux x86-64 / x86：AppImage（64 位）（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-linux-x86_64.AppImage） · .deb（64 位）（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_prerelease_amd64.deb） · Flatpak（64 位）（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-linux-x86_64.flatpak）：64 位（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-linux-x86_64.so） · 32 位（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-linux-i686.so）\nLinux ARM64：AppImage（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-linux-aarch64.AppImage） · .deb（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_prerelease_arm64.deb） · Flatpak（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-linux-aarch64.flatpak）：ARM64（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-linux-aarch64.so）\n| Android | — | ARM64（https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-android-arm64-v8a.so） · [ARMv7](https://github.com/libretro/virtualjaguar-libr…",
+      "originalContent": "### Release candidate `ee152cf` — `v3.17.0` (`release/3.17.0`)\n\n| | |\n|---|---|\n| **Commit** | [`ee152cf`](https://github.com/libretro/virtualjaguar-libretro/commit/ee152cf069e831ecb9ddbeab83c0f25056ef3900) |\n| **Built** | 2026-12-27 14:42 UTC |\n| **CI run** | [build log](https://github.com/libretro/virtualjaguar-libretro/actions/runs/51990347797) |\n| **Branch** | `release/3.17.0` |\n\n> Automatic build of the `release/3.17.0` tip, replaced on every push. It compiled on all 24 targets; it has **not** been through the test suite or any manual QA. For a stable build use the [latest release](https://github.com/libretro/virtualjaguar-libretro/releases/latest). This is a RELEASE CANDIDATE from a release branch, not a release: it exists so the 24-platform matrix runs on the code about to ship, instead of first meeting it at the tag.\n\n### Quick downloads\n\n| Platform | Standalone app | Libretro core |\n|---|---|---|\n| macOS | [Universal app (.zip)](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-macos-universal.zip) | [Apple Silicon](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-macos-arm64.dylib) · [Intel](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-macos-x86_64.dylib) |\n| Windows x64 / x86 | [x64 installer (.exe)](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-windows-x64-setup.exe) · [x64 portable (.zip)](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-windows-x64.zip) | [64-bit](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-windows-x86_64.dll) · [32-bit](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-windows-i686.dll) |\n| Windows ARM64 | [Installer (.exe)](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-windows-arm64-setup.exe) · [Portable (.zip)](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-windows-arm64.zip) | [ARM64](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-windows-arm64.dll) |\n| Linux x86-64 / x86 | [AppImage (64-bit)](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-linux-x86_64.AppImage) · [.deb (64-bit)](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_prerelease_amd64.deb) · [Flatpak (64-bit)](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-linux-x86_64.flatpak) | [64-bit](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-linux-x86_64.so) · [32-bit](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-linux-i686.so) |\n| Linux ARM64 | [AppImage](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-linux-aarch64.AppImage) · [.deb](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_prerelease_arm64.deb) · [Flatpak](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/VirtualJaguar-prerelease-linux-aarch64.flatpak) | [ARM64](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-linux-aarch64.so) |\n| Android | — | [ARM64](https://github.com/libretro/virtualjaguar-libretro/releases/download/release-candidate/virtualjaguar_libretro-android-arm64-v8a.so) · [ARMv7](https://github.com/libretro/virtualjaguar-libr…",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "virtual_jaguar_core"
+      ],
+      "contentHash": "7d514852b7026e38ed84b8f2e1e068ff839469b13cb825bb843612c5f97e8c17",
+      "translationPending": false
+    },
+    {
+      "id": "147950",
+      "title": "【掌机】OceanBlast v0.4.4",
+      "originalTitle": "[Systemes-divers] OceanBlast v0.4.4",
+      "category": "handheld",
+      "categoryLabel": "掌机",
+      "kind": "emulator",
+      "publishedAt": "2026-12-27T14:04:01Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/147950-systemes-divers-oceanblast-v0-4-4/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/11/oceanblast.png",
+      "officialUrl": "https://github.com/Vashiel/OceanBlast",
+      "summary": "OceanBlast 是 2005 年上市的掌机 Nikko digiBLAST 的模拟器。它模拟了该掌机的 ARM920T 处理器以及图形和声音组件，并支持游戏卡带和该掌机的多媒体功能。 该模拟器专为 Windows 和 Linux 系统开发，尤其能够运行商用游戏机游戏，据称在测试的 11 款游戏中实现了 11 款的兼容性。",
+      "content": "OceanBlast 是 2005 年上市的掌机 Nikko digiBLAST 的模拟器。它模拟了该掌机的 ARM920T 处理器以及图形和声音组件，并支持游戏卡带和该掌机的多媒体功能。\n该模拟器专为 Windows 和 Linux 系统开发，尤其能够运行商用游戏机游戏，据称在测试的 11 款游戏中实现了 11 款的兼容性。",
+      "originalContent": "OceanBlast est un émulateur de la console portable Nikko digiBLAST, commercialisée en 2005. Il émule son processeur ARM920T ainsi que ses composants graphiques et sonores, et prend en charge les cartouches de jeux et les fonctions multimédias de la machine.\n\nDéveloppé pour Windows et Linux, il permet notamment de faire fonctionner les jeux commerciaux de la console, avec une compatibilité annoncée de 11 titres sur 11 testés.",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [],
+      "contentHash": "368110cff52a4d80116fb55bceca4cac93fec0cdbcab0653d272f77b8edfe565",
+      "translationPending": false
+    },
+    {
+      "id": "147946",
+      "title": "【工具】Xenia360 v0.1.6",
+      "originalTitle": "[Utilitaires Multi-systemes] Xenia360 v0.1.6",
+      "category": "tools",
+      "categoryLabel": "工具",
+      "kind": "tool",
+      "publishedAt": "2026-12-27T09:41:22Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/147946-utilitaires-multi-systemes-xenia360-v0-1-6/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/12/Xenia360-scaled.png",
+      "officialUrl": "https://xenia-360.github.io",
+      "summary": "Xenia360 是专为 Xbox 360 模拟器 Xenia Canary 和 Xenia Edge 设计的全屏界面，其外观和用户体验与游戏机的 NXE 仪表板一致。它提供使用手柄进行导航的功能，包括游戏封面轮播、动画、滑动菜单和系统声音。 它支持 ISO/XISO、XEX、Games on Demand、XBLA (STFS/SVOD) 和 .zar 格式。",
+      "content": "Xenia360 是专为 Xbox 360 模拟器 Xenia Canary 和 Xenia Edge 设计的全屏界面，其外观和用户体验与游戏机的 NXE 仪表板一致。它提供使用手柄进行导航的功能，包括游戏封面轮播、动画、滑动菜单和系统声音。\n它支持 ISO/XISO、XEX、Games on Demand、XBLA (STFS/SVOD) 和 .zar 格式。它通过游戏标题 ID 识别游戏，并获取其封面、背景、描述和兼容性信息，并进行缓存以供离线使用。\n它集成了 Xenia Canary 和 Xenia Edge 模拟器的管理和更新，以及每个游戏的全局和个体参数。它还允许启用补丁、管理游戏更新（Title Updates）、成就、带头像的离线个人资料以及存档。\n界面会在游戏运行时自动隐藏，并在游戏关闭时再次显示。它提供对游戏手柄的全面支持，配备虚拟键盘，并特别支持为 Steam Deck 和 Bazzite 创建带有插图的 Steam 快捷方式。",
+      "originalContent": "Xenia360 est une interface plein écran destinée aux émulateurs Xbox 360 Xenia Canary et Xenia Edge, qui reprend l'apparence et l'ergonomie du dashboard NXE de la console. Elle propose une navigation à la manette avec carrousel de jaquettes, animations, menus coulissants et sons système.\n\nElle prend en charge les formats ISO / XISO, XEX, Games on Demand, XBLA (STFS / SVOD) et .zar. Elle identifie les jeux par leur Title ID et récupère leurs jaquettes, arrière-plans, descriptions et informations de compatibilité, avec mise en cache pour une utilisation hors ligne.\n\nElle intègre la gestion et la mise à jour des émulateurs Xenia Canary et Xenia Edge, ainsi que des paramètres globaux et individuels par jeu. Elle permet également d'activer des patches, de gérer les mises à jour des jeux (Title Updates), les succès, les profils hors ligne avec avatars et les sauvegardes.\n\nL'interface se masque automatiquement pendant l'exécution d'un jeu et réapparaît à sa fermeture. Elle dispose d'une prise en charge complète des manettes, d'un clavier virtuel et permet notamment de créer des raccourcis Steam avec illustrations pour Steam Deck et Bazzite.",
+      "platforms": [],
+      "relatedEmulatorIds": [
+        "xenia_pc"
+      ],
+      "contentHash": "e93120714eca33995cc9454dd58af7d576720fed6b37a8ef6753669d7f0df48f",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-emucorev-0-3-5",
+      "title": "【Android更新】EmuCoreV 0.3.5",
+      "originalTitle": "EmuCoreV 0.3.5 Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-27T08:24:38Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/sashkinbro/EmuCoreV/releases/tag/v0.3.5",
+      "imageUrl": "asset://assets/emulators/emucorev.png",
+      "officialUrl": "https://github.com/sashkinbro/EmuCoreV",
+      "summary": "EmuCoreV 发布 Android 新版本 0.3.5，发布日期为2026年12月27日。点击查看官方版本信息与更新说明。",
+      "content": "EmuCoreV 已发布 Android 最新版本 0.3.5。\n\n发布日期：2026年12月27日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n完整更改日志 : https://github.com/sashkinbro/EmuCoreV/compare/v0.3.4...v0.3.5\n\n怎么样? 0.3.5\n\n• 游戏开始前准备了阴影:游戏已经使用的所有东西在下次开始前都建在您的设备上,还有进度栏,在更新AP后也建 p 或驱动程序\n• 电视界面:为远程和游戏板所制作,有自己的文件浏览器,因此,可以不设系统文件管理器而选择游戏和文件夹\n• 文件可从手机或计算机上的浏览器通过Wi-Fi发送给电视\n• 指南:在已暂停的游戏上打开一个行走道(TXT、MD、HTML或PDF),其中包含搜索、文本大小和被记住的地方\n• “界面尺度”幻灯片,从50%到150%\n• “PS Vita模式”可以从侧菜单打开\n• 固件和字体包可以再次安装在设置-QS系统中\n• 可以在设置中选择墙纸、字体、控制外观和从枢纽安装的声音\n• 统计数字显示GPU时钟,GPU还装入不报告该时钟的电话,如与马里的电话\n\n业绩\n\n• CPU:关于 1.4 每个游戏指令的处理器指令,而不是 6,块直接连接,内存用一个指令实现\n• CPU:在处理者同意的情况下,将游戏中的近地物体N指示翻译成一到一\n• CPU:所有游戏线程共享一个代码缓存,代码在单独的线程前翻译\n• 系统呼叫:等待、锁定和信号在翻译代码内处理,等待线程睡觉而不是装入处理器\n• GPU:阴影器使用半精度并跳过已经知道结果的工作\n• GPU:在游戏读取时,照片才会被复制到游戏的记忆中,翻译的通行证和拷贝较少\n• GPU:在安全的地方由混合单元绘制阴影所计算的透明度;在Mortal Kombat的战斗在Adreno 7xx上获得最多\n• GPU:内容相同的纹理只上传一次\n• 音响:ATRAC9解码器的转换速度快于控制台\n• 文件:读取不同文件的线索不再相等\n• 核心图书馆由LTO建造\n\n改进\n\n• 在真正的PS Vita上测量了许多系统功能,现在答案相同:线程、文件、触摸、运动传感器、相机、网络、对话框和声音\n• PS Vita 模式更接近控制台:设置页面、快速菜单、锁屏、Liverea、通知和动画\n• 快速保存保存更多游戏状态,在触摸正在运行的游戏前将全部检查保存\n• 应用程序更新不再删除您游戏的已编译阴影\n• 未启动两次的自定义驱动器被留作一次发射,系统驱动器被使用\n• 屏幕在游戏期间以60赫兹的倍数运行,以进行运动\n• 中断后继续下载固件\n• 新版游戏只有在完全安装时才能取代旧版游戏\n• Google Drive 备份包括保存和奖杯:更新后进行新的备份\n\n游戏板和触摸\n\n• 游戏菜单中的D-pad和粘接工作\n• 可在蓝牙上指定Xbox控制器上的触发器\n• 游戏不再错过前后触摸板上的快水龙头\n• 屏幕上的按钮不再使用阿拉伯文和波斯文\n• 游戏盘按钮只能在游戏盘连接时在游戏菜单中重新映射\n\n修复内容\n\n• 工厂对 僵尸会在装入屏幕上被冻结或崩溃\n• 山脊赛车在头衔后保持黑色\n• 斗殴开始时不公坠地\n• 发射时停止了一些早期团结游戏\n• 在从两个顶点缓冲器轮流抽取的游戏中闪烁\n• 标线、分数、微波分等分和纹理位置与控制台相同\n• 储存满后会被告知游戏内容,所以保存不会默默被切断\n• 每场比赛只要求一次相机许可\n• 相机开始时不再报告出错\n- 一个wro...",
+      "originalContent": "**Full Changelog**: https://github.com/sashkinbro/EmuCoreV/compare/v0.3.4...v0.3.5\r\n\r\n## What's New 0.3.5\r\n\r\n- **Shaders are prepared before the game starts:** everything a game has already used is built on your device before the next start, with a progress bar, also after an update of the app or the driver\r\n- **TV interface:** made for a remote and a gamepad, with its own file browser, so games and folders can be chosen without a system file manager\r\n- Files can be sent to the TV over Wi-Fi from a browser on a phone or a computer\r\n- **Guides:** a walkthrough (TXT, MD, HTML, or PDF) opens over the paused game, with search, text size, and a remembered place\r\n- \"Interface scale\" slider from 50% to 150%\r\n- \"PS Vita mode\" can be opened from the side menu\r\n- The firmware and the font package can be installed again in Settings › System\r\n- Wallpapers, fonts, control skins, and sounds installed from the Hub can be chosen in the settings\r\n- The statistics show the GPU clock, and the GPU load also on phones that do not report it, such as those with Mali\r\n\r\n## Performance\r\n\r\n- **CPU:** about 1.4 processor instructions per game instruction instead of 6, blocks are linked directly, memory is reached with one instruction\r\n- **CPU:** NEON instructions of games are translated one to one where the processors agree\r\n- **CPU:** all game threads share one code cache, and code is translated ahead on a separate thread\r\n- **System calls:** waits, locks, and signals are handled inside the translated code, and waiting threads sleep instead of loading the processor\r\n- **GPU:** shaders use half precision and skip work whose result is already known\r\n- **GPU:** fewer render passes and copies, pictures are copied into the game's memory only when the game reads them\r\n- **GPU:** transparency calculated in shaders is drawn by the blend unit where that is safe; fights in Mortal Kombat gain the most on Adreno 7xx\r\n- **GPU:** textures with the same content are uploaded only once\r\n- **Sound:** a faster ATRAC9 decoder and rate conversion as on the console\r\n- **Files:** threads that read different files no longer wait for each other\r\n- The core libraries are built with LTO\r\n\r\n## Improvements\r\n\r\n- Many system functions were measured on a real PS Vita and now answer the same way: threads, files, touch, motion sensors, camera, network, dialogs, and sound\r\n- PS Vita mode is closer to the console: settings pages, quick menu, lock screen, LiveArea, notifications, and animations\r\n- Quick saves keep more of the game's state, and a save is checked in full before the running game is touched\r\n- An app update no longer deletes the compiled shaders of your games\r\n- A custom driver that fails to start twice is left out for one launch, and the system driver is used\r\n- The screen runs at a multiple of 60 Hz during a game, for even motion\r\n- Firmware downloads continue after an interruption\r\n- A new version of a game replaces the old one only when it is installed completely\r\n- Google Drive backups include saves and trophies: **make a new backup after updating**\r\n\r\n## Gamepad and touch\r\n\r\n- The D-pad and stick work in the in-game menu\r\n- Triggers can be assigned on Xbox controllers over Bluetooth\r\n- Games no longer miss quick taps on the front and rear touch panels\r\n- On-screen buttons are no longer mirrored in Arabic and Persian\r\n- Gamepad buttons can be remapped in the in-game menu only while a gamepad is connected\r\n\r\n## Fixes\r\n\r\n- Plants vs. Zombies could freeze or crash on the loading screen\r\n- Ridge Racer stayed black after the title\r\n- Injustice crashed at the start of a fight\r\n- Some early Unity games stopped at launch\r\n- Flashing in games that draw from two vertex buffers in turns\r\n- Lines, points, smaller mip levels, and texture positions are drawn as on the console\r\n- Games are told when the storage is full, so a save is not cut off silently\r\n- The camera permission is asked for only once per game session\r\n- The camera no longer reports an error while it starts\r\n- One wro…",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "emucorev"
+      ],
+      "contentHash": "ac8ccf6d878fb2c2b39dda43f52f7c59358bd63e37f74cbb02e67b26dd3aa113",
+      "translationPending": false
+    },
+    {
+      "id": "android-release-armsx3-1-10-1",
+      "title": "【Android更新】ARMSX3 1.10.1",
+      "originalTitle": "ARMSX3 1.10.1 Android release",
+      "category": "android_update",
+      "categoryLabel": "Android更新",
+      "kind": "emulator",
+      "publishedAt": "2026-12-27T08:18:41Z",
+      "sourceName": "EmuHub 版本追踪",
+      "sourceUrl": "https://github.com/ARMSX2/ARMSX3/releases/tag/1.10.1",
+      "imageUrl": "asset://assets/emulators/armsx3.png",
+      "officialUrl": "https://github.com/ARMSX2/ARMSX3",
+      "summary": "ARMSX3 发布 Android 新版本 1.10.1，发布日期为2026年12月27日。点击查看官方版本信息与更新说明。",
+      "content": "ARMSX3 已发布 Android 最新版本 1.10.1。\n\n发布日期：2026年12月27日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nARMSX3 1.10.1\n\n\n\nNew in 1.10.1\n\n\n\n声入未出跑快得多,其声入地清。\n\n\n\n• 更快,主要是在中心城镇。 在AYN Odin 3上,一个跑到25到27分的FPS预补丁的中枢现在能保持30分而不出汗。 两位 RPCS3'补丁现在默认在: 禁用动态阴影并禁用实时反射。 你可以在游戏的补丁中关掉它们。 需要游戏更新 1.02.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n• 带有FPS限制的清洁声音。 声入人心 不再有裂缝 其他使用FPS限制运行的游戏也应有更平滑的音频,大多是在加载新区域时。\n\n\n\n\n\nNamco System 357/369 支持软件 3.0硬币和STEST在通常的按钮。 Namco街机游戏使用较少的CPU,而赛勒僵尸以自己的30个FPS运行。 完成于 @Psy3d\n\n\n\nNew in 1.10\n\nSkyrim Legendary Edition(美国版,BLUS31202)有3个修正,都是默认的:\n\n\n\n· 繁忙的室内装货不冻,如\"蜜蜂\"和\"芭芭\"和\"赫尔吉尔德\".\n\n\n\n· 人群聚居地不停地活动,如\"北望\"(Northwatch Keep)和\"断了\"(Oar Grotto)等。\n\n\n\n\n\n\n\n·现在的主菜单有其真实的颜色:灰烟和淤泥。 .",
+      "originalContent": "# ARMSX3 1.10.1\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/41fe94b8-bb62-4a62-ad80-111e725c9fb6\" />\r\n\r\n## New in 1.10.1\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/73817803-c4dc-4e1b-92a9-c15fe38863df\" />\r\n\r\n**Sonic Unleashed runs much faster, and its sound is clean.**\r\n\r\n<img width=\"3230\" height=\"1000\" alt=\"image\" src=\"https://github.com/user-attachments/assets/c50be730-311f-4400-813a-8553c673727e\" />\r\n\r\n- **Faster**, most of all in the hub towns. On an AYN Odin 3, a hub that ran at 25 to 27 FPS pre patches now holds 30 without breaking a sweat. Two of RPCS3's patches are now on by default: **Disable Dynamic Shadows** and **Disable Real-time Reflections**. You can turn them off in the game's patches. Needs game update 1.02.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/12509513-10c8-4bd5-9049-04b352fce73f\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a9006a4d-857d-4baf-b21e-7820b95e0f30\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/fd541d65-2769-483a-9b42-13bcf2a3f932\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/274ad78f-d50d-4330-8042-f2a0ea8af982\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/67099232-2884-45c1-8156-267ec4c72957\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/059c3e9a-4892-40f0-9adb-772279c931ac\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/48a629bf-ed6b-4b12-b886-552813b66865\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/3e4d056e-bac9-48f9-a407-b7629b17db4b\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/9ca13d5b-7508-4edf-8ba8-787f89410e8e\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/d655b817-d934-43a0-ba41-18963b030448\" />\r\n\r\n- **Clean sound with an FPS limit.** Sonic Unleashed no longer crackles. Other games that run with an FPS limit should have smoother audio too, mostly while they load new areas.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0a2385a8-cefc-4721-a466-2174ca0a13fb\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/320e0e4e-0fc9-4716-acdd-bd70268d36af\" />\r\n\r\n**Namco System 357/369** support romset 3.0, with coin and TEST on the usual buttons. The Namco arcade games use less CPU, and Sailor Zombie runs at its own 30 FPS. done by @Psy3d\r\n\r\n<img width=\"3220\" height=\"1820\" alt=\"image\" src=\"https://github.com/user-attachments/assets/44fdd2c1-b5f5-4275-88c7-dfef623b8884\" />\r\n\r\n## New in 1.10\r\n\r\n**Skyrim Legendary Edition** (US version, BLUS31202) got three fixes, all on by default:\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ff0bb68f-590f-414e-8efe-e4e0577ca0c8\" />\r\n\r\n- **Busy interiors load without freezing**, like The Bee and Barb and Helgird's.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/5919f341-cc2b-478e-89fe-43670d5f39ab\" />\r\n\r\n- **Crowded places keep running**, like Northwatch Keep and Broken Oar Grotto.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/72d3f39b-9106-4c5e-826d-eadbcda1df90\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/148ae675-6171-4d13-a2fa-279c13092e01\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/abcf4c8f-1790-483c-837c-69f2191c74f4\" />\r\n\r\n- **The main menu now has its real colours**: grey smoke and the silve…",
+      "platforms": [
+        "android"
+      ],
+      "relatedEmulatorIds": [
+        "armsx3"
+      ],
+      "contentHash": "9952046fbd0743f66f82db04dc3ba41a400dc1127ce6e2fd80a4dcecca7db02b",
+      "translationPending": false
+    },
+    {
+      "id": "147944",
+      "title": "【街机】Super Model UI (2026/12/26)",
+      "originalTitle": "[Arcade] Super Model UI (2026/12/26)",
+      "category": "arcade",
+      "categoryLabel": "街机",
+      "kind": "tool",
+      "publishedAt": "2026-12-27T08:02:20Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/147944-arcade-super-model-ui-2026-12-26/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2024/06/sm3ui.png",
+      "officialUrl": "https://github.com/BackPonBeauty/Sega-Model-3-UI-for-20240128-/releases",
+      "summary": "Super Model UI 是 Supermodel 的图形前端。 它使用户能够通过友好的可视化界面替代命令行操作，从而简化游戏选择、视频和音频配置以及控制器管理。 该版本最初由 Nuexzz 创建，沿用了上一版界面的概念，但现在已由 BackPonBeauty（massaya39）全面开发，因此它是一个 Super Model Emulator 的前端，允许进行多项自定义（类似于 Sega Model 2 UI）。",
+      "content": "Super Model UI 是 Supermodel 的图形前端。\n它使用户能够通过友好的可视化界面替代命令行操作，从而简化游戏选择、视频和音频配置以及控制器管理。\n该版本最初由 Nuexzz 创建，沿用了上一版界面的概念，但现在已由 BackPonBeauty（massaya39）全面开发，因此它是一个 Super Model Emulator 的前端，允许进行多项自定义（类似于 Sega Model 2 UI）。\n此外，它还专为与 Supermodel3‑PonMi（Supermodel 的增强版分支）的最佳配合而设计。\n\n功能：\n• 支持的游戏完整列表，并提供可视化预览（快照）\n• 选择 ROM 目录并轻松启动游戏（加载 ROM）\n• 可访问所有视频和声音选项\n• 管理兼容的控制器和外设，实时显示控制器状态（XInput/RawInput）\n• 高级选项和功能（例如：FakeScanLine 切换、不透明度）\n• 与 Supermodel‑PonMi 配合使用时，可修改游戏名称\n• 某些与系统的连接选项仅适用于 Spindizzi 创建的原始版本\n\n变更内容如下：\n\n• 读取 Supermodel 的新 Games.xml。之前，游戏列表一直为空。\n• 游戏列表中新增“平台”列。点击其标题即可按平台排序。\n• 新窗口标题。\n• 此代码仓库中的源代码现已与此版本保持一致。\n• 仍包含 20260725 版本中的所有内容（视频预览、音频）。\n注：Super Model UI 目前有两个版本：经典版和集成 StreamingReceiver 的版本。这两个版本并行发展，各自享有专属更新。请注意，我们的软件包包含这两个版本，以便每个人都能选择最适合自己需求的解决方案。\n原始主题。\n新主题。",
+      "originalContent": "Super Model UI est un frontend graphique pour Supermodel.\nIl permet de remplacer l’utilisation en ligne de commande par une interface visuelle conviviale, simplifiant la sélection des jeux, la configuration vidéo et audio, ainsi que la gestion des contrôles.\n\nInitialement créée par Nuexzz, cette version reprend le concept de l’interface précédente, mais elle est désormais entièrement développée par BackPonBeauty (massaya39), il s'agit donc d'un frontend pour Super Model Emulator permettant plusieurs customisations (à l'instar de Sega Model 2 UI). En outre il est conçu pour fonctionner de manière optimale avec Supermodel3‑PonMi, le fork amélioré de Supermodel.\n\nCaractéristiques:\n- Liste complète des jeux pris en charge avec aperçu visuel (snaps)\n- Sélection des répertoires de ROMs et lancement facile des jeux (Load Rom)\n- Accès à toutes les options vidéo et sonores\n- Gestion des contrôles et périphériques compatibles, avec affichage en temps réel de l’état des contrôleurs (XInput / RawInput)\n- Options et fonctions avancées (ex : FakeScanLine toggle, opacité)\n- Possibilité de modifier le titre des jeux lorsqu’utilisé avec Supermodel‑PonMi\n- Certaines options de lien avec le système ne fonctionnent qu’avec la version originale créée par Spindizzi\n\nLes changements sont:\n\n- Reads the new Games.xml of Supermodel. Before, the game list stayed empty with it.\n- New Platform column in the game list. Click its header to sort by platform.\n- New window title.\n- The source code in this repository is now the same version as this release.\n- Everything from Release 20260725 (video preview, audio) is still included.\n\nNB: Super Model UI est actuellement décliné en deux versions: une édition classique et une édition intégrant StreamingReceiver. Ces deux branches évoluent en parallèle et bénéficient chacune de leurs propres mises à jour. À noter que notre pack inclut les deux versions afin de laisser à chacun le choix de la solution la plus adaptée à ses besoins.\n\nTopic original.\nNouveau topic.",
+      "platforms": [],
+      "relatedEmulatorIds": [
+        "supermodel_pc"
+      ],
+      "contentHash": "8f59b98ccd23cf0cc2302a3a5771d915860b65dc39c3236ff2e49c48c00fa5e1",
+      "translationPending": false
+    },
+    {
+      "id": "147940",
+      "title": "【工具】ShadPS4 (GUI) v443",
+      "originalTitle": "[Utilitaires Multi-systemes] ShadPS4 (GUI) v443",
+      "category": "tools",
+      "categoryLabel": "工具",
+      "kind": "tool",
+      "publishedAt": "2026-12-27T07:45:28Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/147940-utilitaires-multi-systemes-shadps4-gui-v443/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2025/10/shadps4-gui1.png",
+      "officialUrl": "https://shadps4.net/",
+      "summary": "shadPS4 是一款开源的 PlayStation 4 模拟器。自 0.12.1 版本起，该模拟器不再使用内置图形界面，仅以命令行方式运行。 为了便于使用，提供了一个外部界面。通过简单直观的视觉界面，该界面可用于启动游戏、配置选项和跟踪性能。 该界面是独立开发的，并与未来版本的 shadPS4 保持兼容。",
+      "content": "shadPS4 是一款开源的 PlayStation 4 模拟器。自 0.12.1 版本起，该模拟器不再使用内置图形界面，仅以命令行方式运行。\n为了便于使用，提供了一个外部界面。通过简单直观的视觉界面，该界面可用于启动游戏、配置选项和跟踪性能。\n\n该界面是独立开发的，并与未来版本的 shadPS4 保持兼容。\n\n变更内容：\n• 修复（settings_dialog）：通过启用呈现扩展，使 Vulkan 设备枚举与核心保持一致（#483）\n• 修复了在禁用安装目录的情况下使用 CLI 查找游戏的问题（#531）\n• 其他修复",
+      "originalContent": "shadPS4 est un émulateur PlayStation 4 open-source. Depuis la version 0.12.1, il abandonne son interface graphique intégrée pour fonctionner uniquement en ligne de commande.\n\nPour faciliter son usage, une interface externe est disponible. Elle permet de lancer des jeux, configurer les options, et suivre les performances via une interface visuelle simple et intuitive.\n\nCette interface est développée séparément et reste compatible avec les futures versions de shadPS4.\n\nLes changements:\n- fix(settings_dialog): align Vulkan device enumeration with core by enabling presentation extensions (#483)\n- Fix CLI game lookup with disabled install directories (#531)\n- Misc fixes",
+      "platforms": [],
+      "relatedEmulatorIds": [
+        "shadps4_android"
+      ],
+      "contentHash": "a083e4edb3273446fbb07c97ee7daf7c9f0fcaeff03d23ef531a15757c0de1a9",
+      "translationPending": false
+    },
+    {
+      "id": "147938",
+      "title": "【电脑】ARAnyM v2.3.0",
+      "originalTitle": "[Ordi.] ARAnyM v2.3.0",
+      "category": "computer",
+      "categoryLabel": "电脑",
+      "kind": "emulator",
+      "publishedAt": "2026-12-27T07:41:18Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/147938-ordi-aranym-v2-3-0/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2019/04/aranym.png",
+      "officialUrl": "https://aranym.github.io",
+      "summary": "它并不完全是一款模拟器，而是一款虚拟机，用于开发和运行 Atari ST、TT 和 Falcon 应用程序，可在 Windows/Mac 上运行，并以开源形式提供。 联网： • 使用 libslirp 的用户模式联网：在 [ETHx] 中输入 Type = slirp，或在 网络对话框。",
+      "content": "它并不完全是一款模拟器，而是一款虚拟机，用于开发和运行 Atari ST、TT 和 Falcon 应用程序，可在 Windows/Mac 上运行，并以开源形式提供。\n\n联网：\n• 使用 libslirp 的用户模式联网：在 [ETHx] 中输入 Type = slirp，或在\n网络对话框。Atari 通过主机的自有套接字获取 DHCP、DNS 和出站 TCP/UDP，\n通过主机自己的套接字，无需 TAP 设备、root 权限或主机\n网络设置（#125，Rob Mahlert）。configure 使用 libslirp 4.6 或\n（在 Windows 上为 4.9）\n• [ETHx] 中的 Forward 使用 SLIRP 将主机端口转发到 Atari，因此\n主机可以连接，e.g. 转发 = tcp::2323-:23，用于 telnet\n• 当 ARAnyM 使用 libslirp 编译时，SLIRP 是默认的网络类型，\nLinux、macOS 和 Windows 版本均如此，因此网络无需任何设置即可\n任何设置。在 [ETH0] 中具有类型的配置将保留该类型。Windows 版本\n随附的 libslirp 包含一个补丁，用于从 Windows 获取 DNS 服务器\n• aratapif 已弃用：该程序为 setuid root 程序，用于配置 TAP\nType = ptp 的 TAP 设备。改为以 root 身份设置一次 TAP 设备\n（如果 TAP 设备缺失或没有地址，ARAnyM 会打印出相关命令）。\n• 在 macOS 上，aratapif.sh 和管理员密码请求\n也已不再存在\n-nan Atari 未确认的以太网中断在一秒钟后再次出现，\n一秒钟后再次触发，而不是停止接收\n\n其他变更：\n• 当程序一次写入超过 8 MB 的数据时，ARAnyM 不再崩溃\n到磁盘（IDE 或 [PARTITION]）时，ARAnyM 不再崩溃；复制大文件时，e.g. 不再崩溃（#136）\n• USB 主机：在 USB 对话框中刷新设备列表并退出，\n正确释放和关闭每个 USB 设备，不再泄露\n主机的设备列表（David Gálvez）",
+      "originalContent": "Il ne s'agit pas vraiment d'un émulateur mais plutôt d'une machine virtuelle pour développer et faire tourner des applications Atari ST, mais aussi TT & Falcon tournant sous Windows/Mac et disponible en Open Source.\n\nNetworking:\n- user-mode networking with libslirp: Type = slirp in [ETHx], or SLIRP in\nthe Network dialog. The Atari gets DHCP, DNS and outgoing TCP/UDP\nthrough the host's own sockets, with no TAP device, root rights or host\nnetwork setup (#125, by Rob Mahlert). configure uses libslirp 4.6 or\nnewer (4.9 on Windows) when it finds it\n- Forward in [ETHx] forwards host ports to the Atari with SLIRP, so the\nhost can connect in, e.g. Forward = tcp::2323-:23 for telnet\n- SLIRP is the default network type when ARAnyM is built with libslirp,\nas the Linux, macOS and Windows builds are, so networking works without\nany setup. Configs with a Type in [ETH0] keep it. The Windows build\nships libslirp with a fix that gets the DNS server from Windows\n- aratapif is gone: the setuid root program that configured the TAP\ndevice for Type = ptp. Set up the TAP device once as root instead\n(ARAnyM prints the commands when it is missing or has no address).\n- On macOS, aratapif.sh and the request for an administrator password\nare gone too\n-nan Ethernet interrupt the Atari did not acknowledge is raised again\nafter a second, instead of stopping the reception\n\nOther changes:\n- ARAnyM no longer crashes when a program writes more than 8 MB at once\nto a disk (IDE or [PARTITION]), e.g. when copying a big file (#136)\n- USB host: refreshing the device list in the USB dialog, and quitting,\nrelease and close each USB device correctly and no longer leak the\nhost's device list (by David Gálvez)",
+      "platforms": [
+        "pc"
+      ],
+      "relatedEmulatorIds": [],
+      "contentHash": "8a3f5de27e48b95bbb96b496388f3e91816512bd1d06da3288466c64f5bf60db",
+      "translationPending": false
+    },
+    {
+      "id": "147935",
+      "title": "【工具】Romora v0.1.3",
+      "originalTitle": "[Utilitaires Multi-systemes] Romora v0.1.3",
+      "category": "tools",
+      "categoryLabel": "工具",
+      "kind": "tool",
+      "publishedAt": "2026-12-27T07:32:05Z",
+      "sourceName": "Emu-France",
+      "sourceUrl": "https://www.emu-france.com/news/147935-utilitaires-multi-systemes-romora-v0-1-3/",
+      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/12/aroma-scaled.png",
+      "officialUrl": "https://github.com/ensapra/romora/",
+      "summary": "Romora 是一个前端，可用于集中管理游戏并从单个库中启动游戏。它支持 ROM、模拟器和 PC 移植版，特别是通过重新编译和反编译生成的版本。 。它简化了兼容模拟器和移植版本的安装和配置，以及 BIOS 和存档的管理。它还提供与 RomM 的集成，以便同步其库和存档。 • 兼容 Windows、Linux、Android、MacOS。 • 支持手柄和 RetroAchievements。 • 与 RomM 和本地文件夹兼容的源文件。",
+      "content": "Romora 是一个前端，可用于集中管理游戏并从单个库中启动游戏。它支持 ROM、模拟器和 PC 移植版，特别是通过重新编译和反编译生成的版本。\n。它简化了兼容模拟器和移植版本的安装和配置，以及 BIOS 和存档的管理。它还提供与 RomM 的集成，以便同步其库和存档。\n\n• 兼容 Windows、Linux、Android、MacOS。\n• 支持手柄和 RetroAchievements。\n• 与 RomM 和本地文件夹兼容的源文件。\n• 用于集成模拟器和移植的扩展系统（Addons）。",
+      "originalContent": "Romora est un frontend permettant de centraliser et de lancer des jeux depuis une bibliothèque unique. Il prend en charge les ROM, les émulateurs et les portages PC, notamment ceux issus de recompilations et de décompilations. Il facilite l'installation et la configuration des émulateurs et des portages compatibles, ainsi que la gestion des BIOS et des sauvegardes. Il propose également une intégration avec RomM pour synchroniser sa bibliothèque et ses sauvegardes.\n\n- Compatible Windows, Linux, Android, MacOS.\n- Prise en charge des manettes et de RetroAchievements.\n- Sources compatibles avec RomM et dossiers locaux.\n- Système d'extensions (Addons) pour intégrer les émulateurs et portages.",
+      "platforms": [
+        "android",
+        "pc"
+      ],
+      "relatedEmulatorIds": [],
+      "contentHash": "86e7ef34d1d6877c724f6aa764d43174204f38a4ba4a9cab3ae66fa46e9e7ab9",
+      "translationPending": false
+    },
     {
       "id": "android-release-armsx2-3-1",
       "title": "【Android更新】ARMSX2 3.1",
@@ -21,39 +251,15 @@
       "imageUrl": "asset://assets/emulators/armsx2.png",
       "officialUrl": "https://github.com/ARMSX2/ARMSX2",
       "summary": "ARMSX2 发布 Android 新版本 3.1，发布日期为2026年12月27日。点击查看官方版本信息与更新说明。",
-      "content": "ARMSX2 已发布 Android 最新版本 3.1。\n\n发布日期：2026年12月27日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nARMSX2 3.1\n\n\n\n你的游戏,两个屏幕\n\n\n\n如果你的设备有第二个显示,87个PS2游戏现在使用它的方式是DS游戏。 地图、健康、弹药、速度、派对:都移动到第二屏幕,主屏幕留给游戏。\n\n\n\n以游戏自有艺术作画。 每个面板都是为其游戏而设计的,使用自有盘中的照片,数字和图标。 蝙蝠侠 Begins 显示你的健康状况为发光的蝙蝠徽章。 武士香肠给你混合的桌子 你的张力是一盘旋转的唱片 半生有西装的显示, Crash Twinsanity 它的水果,晶体和宝石。\n\n\n\n主屏为通相。 面板显示的东西离开游戏屏幕:角上没有雷达,动作上没有健康栏。 切换面板或去取取其按钮,游戏本身的计数器正回。\n\n\n\n地图可以打开 开车通过圣安德烈亚斯, 需要速度:碳或教父 与城市在你旁边。 探索Colossus的影子 和下面的土地, 或者看到所有士兵 在德克兰加德的战地。 在许多游戏中,你可以从地图上放大。\n\n\n\n菜单里的时间更少了 居民邪恶四号的随员案在你们玩的时候打开 冈美列出各种刷子技术 神手和魔鬼会哭3 显示你的动作 与按钮每个。 最终幻想X有 接下来的十二个回合, Persona 4 你的社会联系。\n\n\n\n也是赛车用的 Gran Turismo 4获得一个装有回路,齿轮,燃料,踏板,跑道时间和跑道图的完整仪表板。 Burnout 3, OutRun 2006, WipEout Fusion, Sonic Riders和\"速度需要\"5个游戏都有自己的面板。\n\n\n\n你的按钮是一拍走。 角落中的按钮在游戏面板之间切换并保存状态,快速前进,暂停和截图。 没有自己面板的游戏保留了那些有封面和FPS的按钮。\n\n\n\n易开。 设置在它找到第二个显示时提供它,它出现在地物下的暂停菜单中。 在RetroAchievements硬核模式下,游戏保持自己的显示。\n\n\n\n控制和装载\n\n• D-pad, 粘接或同时粘接触控器, 每场游戏或仅一个。 由 @jpolo1224完成。\n\n\n\n• 强烈振动:200%现在使用你手机的所有电动机。\n\n\n\n• 每款游戏可以自动装入靴子。",
-      "originalContent": "# ARMSX2 3.1\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/9e4f094c-d5b6-4891-a9f5-9c30a4d998ad\" />\r\n\r\n## Your games, on two screens\r\n\r\n<img width=\"2000\" height=\"1556\" alt=\"image\" src=\"https://github.com/user-attachments/assets/99918a60-3ce3-4e63-849f-9e64cc9ad164\" />\r\n\r\nIf your device has a second display, 87 PS2 games now use it the way a DS game would. The map, your health, your ammo, your speed, your party: it all moves down to the second screen, and the main screen is left to the game. done by @bmdhacks and @jpolo1224\r\n\r\n<img width=\"3340\" height=\"2598\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b65af63d-f176-45df-a196-bcd2b011c0be\" />\r\n\r\n**Drawn with the game's own art.** Every panel is designed for its game, using the pictures, digits and icons from your own disc. Batman Begins shows your health as the glowing bat emblem. Samurai Champloo gives you its mixing desk, with your tension as a spinning record. Half-Life has the suit's display, and Crash Twinsanity its fruit, crystals and gems.\r\n\r\n<img width=\"3340\" height=\"2598\" alt=\"image\" src=\"https://github.com/user-attachments/assets/d29eb919-5c22-4849-95f4-5da83bc505ae\" />\r\n\r\n**The main screen is all picture.** What the panel shows leaves the game's screen: no radar in the corner, no health bars over the action. Switch the panel off or go to its buttons, and the game's own gauges are right back.\r\n\r\n<img width=\"3340\" height=\"2598\" alt=\"image\" src=\"https://github.com/user-attachments/assets/fd293ff7-62f0-4a79-abed-d8e7b548e775\" />\r\n\r\n**Maps you can keep open.** Drive through San Andreas, Need for Speed: Carbon or The Godfather with the city beside you. Explore Shadow of the Colossus with the land laid out below, or see every soldier on the field in Drakengard. In many games you can tap the map to zoom.\r\n\r\n<img width=\"3340\" height=\"2598\" alt=\"image\" src=\"https://github.com/user-attachments/assets/cc93eb47-2266-429c-940a-b3344ae244c9\" />\r\n\r\n**Less time in menus.** Resident Evil 4 has the attaché case open while you play. Okami lists every brush technique with its stroke. God Hand and Devil May Cry 3 show your moves with the buttons for each. Final Fantasy X has the next twelve turns, and Persona 4 your social links.\r\n\r\n<img width=\"2540\" height=\"1624\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a3f35dc7-be24-4ab2-9807-3b9d8f8b8f97\" />\r\n\r\n**Made for racing, too.** Gran Turismo 4 gets a full dashboard with revs, gear, fuel, pedals, lap times and the track map. Burnout 3, OutRun 2006, WipEout Fusion, Sonic Riders and five Need for Speed games have panels of their own.\r\n\r\n<img width=\"2540\" height=\"1624\" alt=\"image\" src=\"https://github.com/user-attachments/assets/492fa436-0dd6-49db-b989-deda5defaac3\" />\r\n\r\n**Your buttons are one tap away.** The button in the corner switches between the game's panel and save states, fast-forward, pause and screenshots. Games without a panel of their own keep those buttons with the cover and FPS.\r\n\r\n<img width=\"2000\" height=\"1556\" alt=\"image\" src=\"https://github.com/user-attachments/assets/eebca003-f57a-4542-ae70-8856b73724b2\" />\r\n\r\n**Easy to turn on.** Setup offers it when it finds a second display, and it's in the pause menu under Features. In RetroAchievements hardcore mode, games keep their own display.\r\n\r\n<img width=\"2000\" height=\"1556\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a8ae85cf-ef59-490c-aa68-2672062f758c\" />\r\n\r\n## Controls and loading\r\n\r\n- **D-pad, stick or both** on the touch controls, for every game or just one. done by @jpolo1224\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/f1f018c7-7ecf-4b2c-b806-9e888b4c308f\" />\r\n\r\n- **Stronger vibration:** 200% now uses all your phone's motor has. done by @jpolo1224\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/7c1f24eb-9b0e-4dd4-a88e-e241787d2e85\" />\r\n\r\n- **Auto-load on boot** can be set for each gam…",
+      "content": "ARMSX2 已发布 Android 最新版本 3.1。\n\n发布日期：2026年12月27日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nARMSX2 3.1\n\n\n\n你的游戏,两个屏幕\n\n\n\n如果你的设备有第二个显示,87个PS2游戏现在使用它的方式是DS游戏。 地图、健康、弹药、速度、派对:都移动到第二屏幕,主屏幕留给游戏。\n\n\n\n以游戏自有艺术作画。 每个面板都是为其游戏而设计的,使用自有盘中的照片,数字和图标。 蝙蝠侠 Begins 显示你的健康状况为发光的蝙蝠徽章。 武士香肠给你混合的桌子 你的张力是一盘旋转的唱片 半生有西装的显示, Crash Twinsanity 它的水果,晶体和宝石。\n\n\n\n主屏为通相。 面板显示的东西离开游戏屏幕:角上没有雷达,动作上没有健康栏。 切换面板或去取取其按钮,游戏本身的计数器正回。\n\n\n\n地图可以打开 开车通过圣安德烈亚斯, 需要速度:碳或教父 与城市在你旁边。 探索Colossus的影子 和下面的土地, 或者看到所有士兵 在德克兰加德的战地。 在许多游戏中,你可以从地图上放大。\n\n\n\n菜单里的时间更少了 居民邪恶四号的随员案在你们玩的时候打开 冈美列出各种刷子技术 神手和魔鬼会哭3 显示你的动作 与按钮每个。 最终幻想X有 接下来的十二个回合, Persona 4 你的社会联系。\n\n\n\n也是赛车用的 Gran Turismo 4获得一个装有回路,齿轮,燃料,踏板,跑道时间和跑道图的完整仪表板。 Burnout 3, OutRun 2006, WipEout Fusion, Sonic Riders和\"速度需要\"5个游戏都有自己的面板。\n\n\n\n你的按钮是一拍走。 角落中的按钮在游戏面板之间切换并保存状态,快速前进,暂停和截图。 没有自己面板的游戏保留了那些有封面和FPS的按钮。\n\n\n\n易开。 设置在它找到第二个显示时提供它,它出现在地物下的暂停菜单中。 在RetroAchievements硬核模式下,游戏保持常规显示。\n\n\n\n控制和装载\n\n• D-pad, 粘接或同时粘接触控器, 每场游戏或仅一个。 由 @jpolo1224完成。\n\n\n\n• 强烈振动:200%现在使用你手机的所有电动机。\n\n\n\n· 靴子上的自动装载可被设定为每个。",
+      "originalContent": "# ARMSX2 3.1\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/9e4f094c-d5b6-4891-a9f5-9c30a4d998ad\" />\r\n\r\n## Your games, on two screens\r\n\r\n<img width=\"2000\" height=\"1556\" alt=\"image\" src=\"https://github.com/user-attachments/assets/99918a60-3ce3-4e63-849f-9e64cc9ad164\" />\r\n\r\nIf your device has a second display, 87 PS2 games now use it the way a DS game would. The map, your health, your ammo, your speed, your party: it all moves down to the second screen, and the main screen is left to the game. done by @bmdhacks and @jpolo1224\r\n\r\n<img width=\"3340\" height=\"2598\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b65af63d-f176-45df-a196-bcd2b011c0be\" />\r\n\r\n**Drawn with the game's own art.** Every panel is designed for its game, using the pictures, digits and icons from your own disc. Batman Begins shows your health as the glowing bat emblem. Samurai Champloo gives you its mixing desk, with your tension as a spinning record. Half-Life has the suit's display, and Crash Twinsanity its fruit, crystals and gems.\r\n\r\n<img width=\"3340\" height=\"2598\" alt=\"image\" src=\"https://github.com/user-attachments/assets/d29eb919-5c22-4849-95f4-5da83bc505ae\" />\r\n\r\n**The main screen is all picture.** What the panel shows leaves the game's screen: no radar in the corner, no health bars over the action. Switch the panel off or go to its buttons, and the game's own gauges are right back.\r\n\r\n<img width=\"3340\" height=\"2598\" alt=\"image\" src=\"https://github.com/user-attachments/assets/fd293ff7-62f0-4a79-abed-d8e7b548e775\" />\r\n\r\n**Maps you can keep open.** Drive through San Andreas, Need for Speed: Carbon or The Godfather with the city beside you. Explore Shadow of the Colossus with the land laid out below, or see every soldier on the field in Drakengard. In many games you can tap the map to zoom.\r\n\r\n<img width=\"3340\" height=\"2598\" alt=\"image\" src=\"https://github.com/user-attachments/assets/cc93eb47-2266-429c-940a-b3344ae244c9\" />\r\n\r\n**Less time in menus.** Resident Evil 4 has the attaché case open while you play. Okami lists every brush technique with its stroke. God Hand and Devil May Cry 3 show your moves with the buttons for each. Final Fantasy X has the next twelve turns, and Persona 4 your social links.\r\n\r\n<img width=\"2540\" height=\"1624\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a3f35dc7-be24-4ab2-9807-3b9d8f8b8f97\" />\r\n\r\n**Made for racing, too.** Gran Turismo 4 gets a full dashboard with revs, gear, fuel, pedals, lap times and the track map. Burnout 3, OutRun 2006, WipEout Fusion, Sonic Riders and five Need for Speed games have panels of their own.\r\n\r\n<img width=\"2540\" height=\"1624\" alt=\"image\" src=\"https://github.com/user-attachments/assets/492fa436-0dd6-49db-b989-deda5defaac3\" />\r\n\r\n**Your buttons are one tap away.** The button in the corner switches between the game's panel and save states, fast-forward, pause and screenshots. Games without a panel of their own keep those buttons with the cover and FPS.\r\n\r\n<img width=\"2000\" height=\"1556\" alt=\"image\" src=\"https://github.com/user-attachments/assets/eebca003-f57a-4542-ae70-8856b73724b2\" />\r\n\r\n**Easy to turn on.** Setup offers it when it finds a second display, and it's in the pause menu under Features. In RetroAchievements hardcore mode, games keep their regular display.\r\n\r\n<img width=\"2000\" height=\"1556\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a8ae85cf-ef59-490c-aa68-2672062f758c\" />\r\n\r\n## Controls and loading\r\n\r\n- **D-pad, stick or both** on the touch controls, for every game or just one. done by @jpolo1224\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/f1f018c7-7ecf-4b2c-b806-9e888b4c308f\" />\r\n\r\n- **Stronger vibration:** 200% now uses all your phone's motor has. done by @jpolo1224\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/7c1f24eb-9b0e-4dd4-a88e-e241787d2e85\" />\r\n\r\n- **Auto-load on boot** can be set for each…",
       "platforms": [
         "android"
       ],
       "relatedEmulatorIds": [
         "armsx2"
       ],
-      "contentHash": "f13536e664ea6fc588f3578ebf98c9548b824dacddb9d1573f46bb2e6aaba00a",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-armsx3-1-10",
-      "title": "【Android更新】ARMSX3 1.10",
-      "originalTitle": "ARMSX3 1.10 Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-27T04:29:06Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/ARMSX2/ARMSX3/releases/tag/1.10",
-      "imageUrl": "asset://assets/emulators/armsx3.png",
-      "officialUrl": "https://github.com/ARMSX2/ARMSX3",
-      "summary": "ARMSX3 发布 Android 新版本 1.10，发布日期为2026年12月27日。点击查看官方版本信息与更新说明。",
-      "content": "ARMSX3 已发布 Android 最新版本 1.10。\n\n发布日期：2026年12月27日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\nARMSX3 1.10\n\n\n\n游戏\n\nSkyrim Legendary Edition(美国版,BLUS31202)有3个修正,都是默认的:\n\n\n\n· 繁忙的室内装货不冻,如\"蜜蜂\"和\"芭芭\"和\"赫尔吉尔德\".\n\n\n\n· 人群聚居地不停地活动,如\"北望\"(Northwatch Keep)和\"断了\"(Oar Grotto)等。\n\n\n\n\n\n\n\n• 现在的主菜单有其真实的颜色:灰烟和银龙,每开始。\n\n\n\nSkyrim在游戏的每个版本中都可靠地加载。 启动它或装入保存 每次都会把你带进游戏。\n\n未定型:德克的\"财富\"将德克的发型完全画出来,而不是留下灰色的补丁。\n\n\n\nDiscord 上的 PS3 母舰端口\n\nDiscord 显示您在 PS3 家用设备端口播放的内容 :\n\n^ 超级马里奥64 Cooper Deluxe展示了你的Mods和多少玩家在大厅。 需求版本 1.2 或更新的。\n• 索尼克和\"黑骑士\"和\"超级马里奥银河2\"展现出自己的相片。\n\n\n\n给PS3做个土豪游戏还是端口? 来个 `presence.txt` 在你的旁边 EBOOT.BIN 和 ARMSX3 显示其状态行、细节和玩家数量。\n\n到处是平滑的\n\n• 有游戏助推器的固定多触碰。 如果手机的游戏助推器改变游戏的分辨率,每次只能用一触。 现在,他们都这样做, 你可以离开助推器。 多亏了@bmdhacks (这个修补器也在 ARMSX2).\n• 在您重新启动设备后保存游戏的时钟。\n\n假日快乐!",
-      "originalContent": "# ARMSX3 1.10\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a0d37ba3-cf74-4e23-9f55-ec9c5604edc5\" />\r\n\r\n## Games\r\n\r\n**Skyrim Legendary Edition** (US version, BLUS31202) got three fixes, all on by default:\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ff0bb68f-590f-414e-8efe-e4e0577ca0c8\" />\r\n\r\n- **Busy interiors load without freezing**, like The Bee and Barb and Helgird's.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/5919f341-cc2b-478e-89fe-43670d5f39ab\" />\r\n\r\n- **Crowded places keep running**, like Northwatch Keep and Broken Oar Grotto.\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/72d3f39b-9106-4c5e-826d-eadbcda1df90\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/148ae675-6171-4d13-a2fa-279c13092e01\" />\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/abcf4c8f-1790-483c-837c-69f2191c74f4\" />\r\n\r\n- **The main menu now has its real colours**: grey smoke and the silver dragon, on every start.\r\n\r\n<img width=\"1310\" height=\"450\" alt=\"image\" src=\"https://github.com/user-attachments/assets/d3b24c12-53fd-4c71-935a-1327d5dcea0c\" />\r\n\r\n**Skyrim loads reliably, in every version of the game.** Starting it up or loading a save takes you into the game every time.\r\n\r\n**Uncharted: Drake's Fortune** draws Drake's hair completely instead of leaving a grey patch.\r\n\r\n<img width=\"1450\" height=\"720\" alt=\"image\" src=\"https://github.com/user-attachments/assets/3663b0c0-d43b-4629-ae79-e48c8de1b20a\" />\r\n\r\n## PS3 homebrew ports on Discord\r\n\r\nDiscord shows what you're playing in PS3 homebrew ports:\r\n\r\n- **Super Mario 64 Coop Deluxe** shows your mods and how many players are in the lobby. Needs version 1.2 of the port or newer.\r\n- **Sonic and the Black Knight** and **Super Mario Galaxy 2** show their own picture.\r\n\r\n<img width=\"3170\" height=\"1090\" alt=\"image\" src=\"https://github.com/user-attachments/assets/051081c4-8d65-43f9-a11b-d6c0c9d12604\" />\r\n\r\nMaking a homebrew game or port for PS3? Put a `presence.txt` next to your EBOOT.BIN and ARMSX3 shows its status line, details and number of players.\r\n\r\n## Smoother all around\r\n\r\n- **Fixed multitouch with game boosters.** If your phone's game booster changes the game's resolution, only one touch worked at a time. Now they all do, and you can leave the booster on. Thanks to @bmdhacks (This fix is also in ARMSX2).\r\n- **Save states** keep the game's clock right after you restart your device.\r\n\r\nHappy Holidays! \r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e989ccc7-d4f0-49da-8453-5cf0b406339b\" />",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "armsx3"
-      ],
-      "contentHash": "11d8f632cd7b9b86c86e115078c5438e27855554502801ebeffb8cef84d76e57",
+      "contentHash": "c9e0de7dbe41d70c3e2f04330b1f477013e3051b992c7c8fa9cf3d86715d10fe",
       "translationPending": false
     },
     {
@@ -78,31 +284,6 @@
         "duckstation"
       ],
       "contentHash": "d18793a31bb64c0ce53fd17f034a9c14e60bb0d1e03944b0d17a14ee0c11e1de",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-fbneo_core-latest",
-      "title": "【Android更新】FinalBurn Neo (RetroArch 核心) latest",
-      "originalTitle": "FinalBurn Neo (RetroArch 核心) latest Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-27T01:45:31Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/finalburnneo/FBNeo/releases/tag/latest",
-      "imageUrl": "asset://assets/emulators/fbneo_core.png",
-      "officialUrl": "https://github.com/finalburnneo/FBNeo",
-      "summary": "FinalBurn Neo (RetroArch 核心) 发布 Android 新版本 latest，发布日期为2026年12月27日。点击查看官方版本信息与更新说明。",
-      "content": "FinalBurn Neo (RetroArch 核心) 已发布 Android 最新版本 latest。\n\n发布日期：2026年12月27日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n说明\n• Macos 和 linux 独立端口没有积极维护,可能缺少重要特征,使用我们的 libretro 端口或运行窗口通过葡萄酒/越野来建造 r被认为是这些平台的安全选择\n• 马可斯建筑可能首先需要运行 `xattr -dr com.apple.quarantine FinalBurn Neo.app` 为避免出现 \"FinalBurn Neo 已损坏\"错误\n\n上个晚上以来的承诺\n• Qt6/Wayland前端:自2985 (# 2999) (grant2258) 后更新",
-      "originalContent": "### Notes\n• The macos and linux standalone ports are not actively maintained, and might be missing important features, using our libretro port or running windows builds through wine/crossover is considered a safer choice for those platforms\n• The macos builds might first require running `xattr -dr com.apple.quarantine FinalBurn Neo.app` from a terminal to avoid a \"FinalBurn Neo is damaged\" error\n\n### Commits since previous nightly\n• Qt6/Wayland frontend: updates since #2985 (#2999) (grant2258)",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "fbneo_core",
-        "fbneo_neogeo"
-      ],
-      "contentHash": "9a9318903c2d7e9b9cec90f91102f7e8e1ff02b97ad2a1b35ac9da540fcec42a",
       "translationPending": false
     },
     {
@@ -178,24 +359,24 @@
     },
     {
       "id": "147918",
-      "title": "【街机】SuperModel v0.4 Build 261227",
-      "originalTitle": "[Arcade] SuperModel v0.4 Build 261227",
+      "title": "【街机】SuperModel v0.4 Build 261228",
+      "originalTitle": "[Arcade] SuperModel v0.4 Build 261228",
       "category": "arcade",
       "categoryLabel": "街机",
       "kind": "emulator",
       "publishedAt": "2026-12-26T18:36:23Z",
       "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/147918-arcade-supermodel-v0-4-build-261227/",
+      "sourceUrl": "https://www.emu-france.com/news/147918-arcade-supermodel-v0-4-build-261228/",
       "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/11/SUPERMODEL-Arcade-Emulateur.png",
       "officialUrl": "https://github.com/trzy/Supermodel",
-      "summary": "Supermodel 已成为一款备受认可的模拟器，最初由巴特·特日纳德洛夫斯基（Bart Trzynadlowski）、维尔·林德（Ville Linde）和斯特凡诺·泰索（Stefano Teso）开发，旨在高度还原著名世嘉 Model 3 架构的游戏（如《Scud Race》、《Daytona USA 2》、《Le Mans 24》等）。",
-      "content": "Supermodel 已成为一款备受认可的模拟器，最初由巴特·特日纳德洛夫斯基（Bart Trzynadlowski）、维尔·林德（Ville Linde）和斯特凡诺·泰索（Stefano Teso）开发，旨在高度还原著名世嘉 Model 3 架构的游戏（如《Scud Race》、《Daytona USA 2》、《Le Mans 24》等）。\n随着项目的不断发展，贡献者们大大扩展了其功能，使其能够全面支持前几代街机，现在包括世嘉 Model 1 和世嘉 Model 2 系统（以及所有 2A、2B 和 2C 版本）。\n。它还模拟了世嘉 System 32 及其变体 Multi 32，以及 System 22 和 Super System 22。\n得益于多项技术优化，包括利用 GPU 加速的现代化图形渲染、对原始处理器和声音芯片的忠实还原，以及对街机专用控制外设（方向盘、变速箱、操纵杆和光枪）的广泛支持，\nSupermodel 提供特别逼真流畅的模拟体验，让您在最佳条件下重温世嘉街机的经典游戏。\n\n• 旧版参考资料[此处/此处]。\n• 配置文件已在此处准备就绪。\n\n变更内容：\n更新系统从 SVN 改为 GIT，因此版本名称也随之发生变化。为了简化起见，我将使用基于发布日期的系统，因为它比 GIT 的默认系统更易于理解。\n\n• @pizzzza19 在 #433 中为 hotdo 和 vcop2 添加了可选的白色闪光补丁\n• 其他修复\n\n请注意，此处提供了一个添加 Sinden 支持的分支。",
-      "originalContent": "Supermodel s'impose comme l'émulateur de référence, initialement développé par Bart Trzynadlowski, Ville Linde et Stefano Teso pour restituer avec une grande fidélité les jeux de la célèbre architecture Sega Model 3 (Scud Race, Daytona USA 2, Le Mans 24, etc.).\n\nAu fil des évolutions du projet, ses contributeurs ont considérablement étendu ses capacités pour intégrer la prise en charge complète des générations d'arcades précédentes, englobant désormais les systèmes Sega Model 1 et Sega Model 2 (avec toutes leurs variantes 2A, 2B et 2C). Il émule également le Sega System 32 et sa variante le Multi 32 ainsi que le System 22 et Super System 22.\n\nGrâce à ses nombreuses optimisations techniques, notamment un rendu graphique moderne exploitant l'accélération GPU, une reproduction fidèle des processeurs et des puces sonores d'origine, ainsi qu'une prise en charge étendue des périphériques de contrôle spécifiques aux bornes d'arcade (volants, boîtes de vitesses, manches de vol et pistolets optiques), Supermodel offre une expérience d'émulation particulièrement fidèle et fluide, permettant de retrouver les grands classiques de l'arcade Sega dans des conditions optimales.\n\n- Anciennes références [ici/là].\n- Fichiers de configurations préparés ici.\n\nLes changements:\n\nLe système de mise à jour passe de SVN à GIT, du coup le nom des versions changent, par simplicité j'utiliserai un système par date de release plus compréhensible que le par défaut de GIT.\n\n- Add optional white flash patches for hotdo and vcop2 by @pizzzza19 in #433\n- Misc fixes\n\nA noter qu'un fork ajoutant le support du Sinden est dispo ici.",
+      "summary": "Supermodel 已成为一款备受推崇的模拟器，最初由巴特·特日纳德洛夫斯基（Bart Trzynadlowski）、维尔·林德（Ville Linde）和斯特凡诺·泰索（Stefano Teso）开发，旨在高度还原著名世嘉 Model 3 架构的游戏（《Scud Race》《Daytona USA 2》《Le Mans 24》等）。 随着项目的不断发展，其功能得到了显著扩展，以整合对前几代世嘉街机系统的支持。",
+      "content": "Supermodel 已成为一款备受推崇的模拟器，最初由巴特·特日纳德洛夫斯基（Bart Trzynadlowski）、维尔·林德（Ville Linde）和斯特凡诺·泰索（Stefano Teso）开发，旨在高度还原著名世嘉 Model 3 架构的游戏（《Scud Race》《Daytona USA 2》《Le Mans 24》等）。\n随着项目的不断发展，其功能得到了显著扩展，以整合对前几代世嘉街机系统的支持。它现在可以模拟 Model 1 和 Model 2（包括其所有变体 2A、2B 和 2C），以及 System 32 及其变体 Multi 32。\n。兼容性还涵盖 System 21、System 22 和 22.5、Super System 22 和 System 23。\n得益于多项技术优化，包括利用 GPU 加速的现代化图形渲染、对原始处理器和声卡的忠实还原，以及对街机专用控制外设（方向盘、变速箱、操纵杆和光枪）的广泛支持，\nSupermodel 提供特别逼真、流畅的模拟体验，让您在最佳条件下重温世嘉街机的经典游戏。\n\n• 旧版参考资料[此处/此处]。\n• 配置文件已在此处准备就绪。\n\n变更内容：\n更新系统从 SVN 改为 GIT，因此版本名称也随之发生变化。为了简单起见，我将使用基于发布日期的系统，因为它比 GIT 的默认系统更容易理解。\n\n• Namco System 21（C67）：《星际之刃》（Starblade）\n• Namco System 21：《Winning Run》、《Winning Run Suzuka GP》和《Winning Run '91》\n• Namco System 21 (C67)：《空战》（Air Combat）、《索尔瓦鲁》（Solvalou）和《赛博雪橇》（Cyber Sled）\n• Namco System 21：《驾驶员的眼睛》（Driver's Eyes），三个屏幕联动\n• Namco System 21：《星际之刃》（日本）、《空战》（日本）和《赛博雪橇》（日本）\n• Namco System 23：《超时空危机2》（Time Crisis II）\n• Namco System 23：《惊慌游乐园》（Panic Park）\n• Namco System 23：排序中的即时多边形深度\n• Namco System 23：类型为 0001 的即时多边形\n• Namco System 23：视口图层\n• Namco System 23：状态包 0009 的深度偏移\n• Namco System 23：即时多边形深度偏差的符号\n• Namco System 23：500 GP，位于 FCA-1 I/O 板上\n• Namco System 23：《危机地带》（Super System 23 Evolution 2）\n• Namco System 23：保存 C412、C417 和 C421 内存\n• Namco System 23：剪辑窗口的平面和宽屏\n• Namco System 23：半混合为棋盘格\n• Namco System 23：C404 的伽马值\n• Namco System 23：多边形排序的深度\n• Namco System 23：《超时空危机 2》（Time Crisis II）（TSS3 Ver. B 版、TSS4 A 版）和《Downhill Bikers》\n• Namco System 23：模型命令的第 13 位不是镜像位\n• Namco System 23：《下坡自行车手》（Downhill Bikers）的错误位\n• Namco System 23：多边形按优先级在图层之前排序\n• Namco System 23：对于类型位 6 为 0 的滚动多边形，使用一个纹理像素\n• Namco System 23：整理多边形排序\n• Namco System 23：C361 光束位置为直线\n• Namco System 23：模型比例已签名\n• Namco System 23：直接多边形具有自己的图层\n• Namco System 23：C361 从场消隐开始计数行数\n• Namco System 23：三角形的背面测试使用其自身的角点\n• Namco System 23：矩阵-直接命令应用直接值\n• Namco System 23：《下坡自行车手》（Downhill Bikers）的控制，位于其 ASCA-3 I/O 板上\n• Namco System 23：C422 接口，与 System 22 的 C139 相同\n• Namco System 23：《枪手大战》（Gunmen Wars）\n• Namco System 23：每种排序模式都会取裁剪窗口内的深度\n• Namco System 23：在视图空间中对多边形进行一次裁剪\n• Namco System 23：在视图空间中，一个裁剪面与五个平面相交\n• Namco System 23：多边形通过扫描线填充，而不是以三角形的形式填充\n• Namco System 23：整理 SortDepth\n• Namco System 23：钓鱼王（Angler King）\n• Namco System 23：雾效\n• Namco System 23：更简单的存档状态\n• Namco System 23：C435 在其列表中等待 CPU 中断\n• Namco System 22.5：Final Furlong\n• Namco System 23：C435 的调色板命令和图层排序\n• Namco System 23：《Race On!》\n• Namco System 23：《枪手大战》（Gunmen Wars）的操作\n• Namco System 23：每个多边形都有一个排序键\n• Namco System 23：《Final Furlong 2》\n• Namco System 23：《越野摩托车！》（Motocross Go!）\n• Namco System 23：视口的镜像和排序模式\n• Namco System 23：激流勇进（Rapid River）\n• Namco System 22 和 23：半深度排序模式使用两个位\n• Namco System 22：像 System 23 一样，按多边形的可见部分排序\n• Namco System 22：像 System 23 一样，按扫描线绘制多边形\n• Namco System 22 和 23：半深度模式也会使雾的深度减半\n• Games.xml：System 23 游戏的其他版本\n• Namco Systems 21 和 23：它们自己的链接类型以及共享软件\n• Namco Systems 21 和 23：一次性查找着色器的统一变量\n• Namco System 21 和 23：移除测试钩子\n• Namco Systems 21、22 和 23：使用 GCC 进行编译，不显示警告\n• Namco System 22 和 23：将纹理以整张图的形式转储\n• Namco Systems 21 和 23：在启动时打印游戏信息\n• 添加富士通 MB90611A，一款 F2MC-16 微控制器\n• Model 2：EPR-18261 的电机功率在位 7-2，其强度开关\n• DirectInput：效果启动一次，并在每次采集后再次启动\n• Model 2：Daytona 和 Sega Rally 的驱动板在端口 D 上响应\n• SDL：效果启动一次；方向盘的震动持续到停止为止\n• 型号 3：《勒芒 24 小时耐力赛》的 EPR-18261 在《印第 500》的电机板上运行\n• 力反馈：具有阻尼效果；由 EPR-18261 的电机刹车驱动\n• Model 2：Daytona 和 Sega Rally 的驱动板跳过弹簧测量\n• Model 2：Sega Rally 的驱动板也会跳过其测量\n• @pizzzza19 在 #433 中为 hotdo 和 vcop2 添加了可选的白色闪光补丁\n• 其他修复\n\n请注意，此处提供了一个添加 Sinden 支持的分支。",
+      "originalContent": "Supermodel s'impose comme l'émulateur de référence, initialement développé par Bart Trzynadlowski, Ville Linde et Stefano Teso pour restituer avec une grande fidélité les jeux de la célèbre architecture Sega Model 3 (Scud Race, Daytona USA 2, Le Mans 24, etc.).\n\nAu fil de son développement, le projet a considérablement étendu ses capacités afin d'intégrer la prise en charge des générations précédentes de systèmes d'arcade Sega. Il émule désormais les Model 1 et Model 2 (incluant toutes leurs variantes 2A, 2B et 2C), ainsi que le System 32 et sa déclinaison Multi 32. La compatibilité couvre également les System 21, System 22 et 22.5, Super System 22 et System 23.\n\nGrâce à ses nombreuses optimisations techniques, notamment un rendu graphique moderne exploitant l'accélération GPU, une reproduction fidèle des processeurs et des puces sonores d'origine, ainsi qu'une prise en charge étendue des périphériques de contrôle spécifiques aux bornes d'arcade (volants, boîtes de vitesses, manches de vol et pistolets optiques), Supermodel offre une expérience d'émulation particulièrement fidèle et fluide, permettant de retrouver les grands classiques de l'arcade Sega dans des conditions optimales.\n\n- Anciennes références [ici/là].\n- Fichiers de configurations préparés ici.\n\nLes changements:\n\nLe système de mise à jour passe de SVN à GIT, du coup le nom des versions changent, par simplicité j'utiliserai un système par date de release plus compréhensible que le par défaut de GIT.\n\n- Namco System 21 (C67): Starblade\n- Namco System 21: Winning Run, Winning Run Suzuka GP and Winning Run '91\n- Namco System 21 (C67): Air Combat, Solvalou and Cyber Sled\n- Namco System 21: Driver's Eyes, its three screens linked\n- Namco System 21: Starblade (Japan), Air Combat (Japan) and Cyber Sled (Japan)\n- Namco System 23: Time Crisis II\n- Namco System 23: Panic Park\n- Namco System 23: immediate polygons' depth in the sort\n- Namco System 23: the immediate polygon with type 0001\n- Namco System 23: the viewport's layer\n- Namco System 23: the depth offset of state packet 0009\n- Namco System 23: the sign of immediate polygons' depth bias\n- Namco System 23: 500 GP, on the FCA-1 I/O board\n- Namco System 23: Crisis Zone (Super System 23 Evolution 2)\n- Namco System 23: save the C412, C417 and C421 memories\n- Namco System 23: the clip window's planes, and wide screen\n- Namco System 23: the half blend is a checkerboard\n- Namco System 23: the C404's gamma\n- Namco System 23: the depth that polygons sort by\n- Namco System 23: Time Crisis II (TSS3 Ver. B, TSS4 Ver. A) and Downhill Bikers\n- Namco System 23: bit 13 of the model command is not a mirror\n- Namco System 23: Downhill Bikers' bad bit\n- Namco System 23: polygons sort by priority before layer\n- Namco System 23: one texel for scrolled polygons with type bit 6 clear\n- Namco System 23: tidy the polygon sort\n- Namco System 23: the C361 beam position is the plain line\n- Namco System 23: the model scale is signed\n- Namco System 23: direct polygons carry their own layer\n- Namco System 23: the C361 counts lines from the start of vblank\n- Namco System 23: a triangle's back-face test uses its own corners\n- Namco System 23: the matrix-by-immediate command applies the immediate\n- Namco System 23: Downhill Bikers' controls, on its ASCA-3 I/O board\n- Namco System 23: the C422 link, as System 22's C139\n- Namco System 23: Gunmen Wars\n- Namco System 23: every sort mode takes the depth inside the clip window\n- Namco System 23: clip a polygon once, in view space\n- Namco System 23: one clip against five planes, in view space\n- Namco System 23: polygons are filled by scan line, not as triangles\n- Namco System 23: tidy SortDepth\n- Namco System 23: Angler King\n- Namco System 23: fog\n- Namco System 23: simpler save states\n- Namco System 23: the C435 waits for the CPU at an interrupt in its list\n- Namco System 22.5: Final Furlong\n- Namco System 23: the C435's palette command, and layers in the sort\n- Namco System 23: Race On!\n- Namco System 23: Gunmen Wars' controls\n- Namco System 23: one sort key for every polygon\n- Namco System 23: Final Furlong 2\n- Namco System 23: Motocross Go!\n- Namco System 23: the viewport's mirroring and sort modes\n- Namco System 23: Rapid River\n- Namco System 22 and 23: the half depth sort mode takes both bits\n- Namco System 22: sort by the visible part of a polygon, as System 23\n- Namco System 22: draw the polygons by scan line, as System 23\n- Namco System 22 and 23: half depth mode halves the fog's depth too\n- Games.xml: the other versions of the System 23 games\n- Namco Systems 21 and 23: their own link types, and the shared Software\n- Namco Systems 21 and 23: look the shaders' uniforms up once\n- Namco Systems 21 and 23: remove the test hooks\n- Namco Systems 21, 22 and 23: build with GCC without warnings\n- Namco Systems 22 and 23: dump the textures as whole sheets\n- Namco Systems 21 and 23: print the game information at boot\n- Add the Fujitsu MB90611A, an F2MC-16 microcontroller\n- Model 2: EPR-18261's motor powers in bits 7-2, its strength switches\n- DirectInput: effects started once, and again after each acquisition\n- Model 2: Daytona's and Sega Rally's drive boards answer on port D\n- SDL: effects started once; a pad's rumble lasts until stopped\n- Model 3: Le Mans 24's EPR-18261 runs on Indy 500's motor board\n- Force feedback: a damper effect; EPR-18261's motor brake drives it\n- Model 2: Daytona's and Sega Rally's drive board skips its spring measurement\n- Model 2: Sega Rally's drive board skips its measurement too\n- Add optional white flash patches for hotdo and vcop2 by @pizzzza19 in #433\n- Misc fixes\n\nA noter qu'un fork ajoutant le support du Sinden est dispo ici.",
       "platforms": [],
       "relatedEmulatorIds": [
         "supermodel_pc"
       ],
-      "contentHash": "c3fa52380728e254652fa546941837336aa65164c72a787a2c2c8ae4dbebe52a",
+      "contentHash": "e2e11b0e3dadd462326d489f2f6e3078d5da0fdc51cbf5c966edd094b83d9005",
       "translationPending": false
     },
     {
@@ -306,30 +487,6 @@
       ],
       "relatedEmulatorIds": [],
       "contentHash": "267c7f1fec348e20cb63521591a51eb7dd0385259cc615367e1cd8e9797c5d46",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-virtual_jaguar_core-nightly-build",
-      "title": "【Android更新】Virtual Jaguar (RetroArch 核心) nightly-build",
-      "originalTitle": "Virtual Jaguar (RetroArch 核心) nightly-build Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-26T16:25:26Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/libretro/virtualjaguar-libretro/releases/tag/nightly-build",
-      "imageUrl": "asset://assets/emulators/virtual_jaguar_core.png",
-      "officialUrl": "https://github.com/libretro/virtualjaguar-libretro",
-      "summary": "Virtual Jaguar (RetroArch 核心) 发布 Android 新版本 nightly-build，发布日期为2026年12月26日。点击查看官方版本信息与更新说明。",
-      "content": "Virtual Jaguar (RetroArch 核心) 已发布 Android 最新版本 nightly-build。\n\n发布日期：2026年12月26日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n夜间构建 `5390179` — `v3.16.0` (`develop`)\n\n提交：`5390179`（https://github.com/libretro/virtualjaguar-libretro/commit/5390179f4103c0869f8cca81a65a41ff5c5c617d）\n构建时间：2026-12-26 16:24 UTC\nCI Q: 建立日志（https://github.com/libretro/virtualjaguar-libretro/actions/runs/51890330286）\n分支：`develop`\n\n提示:自动建造 `develop` 提示,每推一次就换掉 它汇编了全部24个目标;它没有通过测试套件或任何人工质量保证。 为了稳定的建筑,使用最新发布的（https://github.com/libretro/virtualjaguar-libretro/releases/latest）.\n\n快速下载\n\n平台: Standone app: Libretro核心软件\nmacOS:通用应用程序 (.zip)（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-macos-universal.zip）: 苹果硅（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-macos-arm64.dylib） 英特尔（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-macos-x86_64.dylib）\nWindows x64 / x86: x64 安装器 (. exe)（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-x64-setup.exe） * x64便携式(.zip)（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-x64.zip）: 64 位数（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-windows-x86_64.dll） 32位数（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-windows-i686.dll）\nWindows ARM64: Installer (.exe) (英语).（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-arm64-setup.exe） 便携式(.zip)（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-arm64.zip）：ARM64（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-windows-arm64.dll）\nLinux x86-64 / x86: AppImage (64- bit) (英语).（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-x86_64.AppImage） * .deb(64位)（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_nightly_amd64.deb） 平板( 64位)（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-x86_64.flatpak）: 64 位数（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-linux-x86_64.so） 32位数（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-linux-i686.so）\nLinux ARM64: 附录（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-aarch64.AppImage） • 辩论（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_nightly_arm64.deb） 平板电脑（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-aarch64.flatpak）：ARM64（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-linux-aarch64.so）\n(原始内容存档于2018-09-21). Android QQ — ARM64.（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-android-arm64-v8a.so） · ARMv7（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-android-armeabi-v7a.so） · x86-64（https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-android-x86_64.so） · [x86](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtual…",
-      "originalContent": "### Nightly `5390179` — `v3.16.0` (`develop`)\n\n| | |\n|---|---|\n| **Commit** | [`5390179`](https://github.com/libretro/virtualjaguar-libretro/commit/5390179f4103c0869f8cca81a65a41ff5c5c617d) |\n| **Built** | 2026-12-26 16:24 UTC |\n| **CI run** | [build log](https://github.com/libretro/virtualjaguar-libretro/actions/runs/51890330286) |\n| **Branch** | `develop` |\n\n> Automatic build of the `develop` tip, replaced on every push. It compiled on all 24 targets; it has **not** been through the test suite or any manual QA. For a stable build use the [latest release](https://github.com/libretro/virtualjaguar-libretro/releases/latest).\n\n### Quick downloads\n\n| Platform | Standalone app | Libretro core |\n|---|---|---|\n| macOS | [Universal app (.zip)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-macos-universal.zip) | [Apple Silicon](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-macos-arm64.dylib) · [Intel](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-macos-x86_64.dylib) |\n| Windows x64 / x86 | [x64 installer (.exe)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-x64-setup.exe) · [x64 portable (.zip)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-x64.zip) | [64-bit](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-windows-x86_64.dll) · [32-bit](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-windows-i686.dll) |\n| Windows ARM64 | [Installer (.exe)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-arm64-setup.exe) · [Portable (.zip)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-windows-arm64.zip) | [ARM64](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-windows-arm64.dll) |\n| Linux x86-64 / x86 | [AppImage (64-bit)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-x86_64.AppImage) · [.deb (64-bit)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_nightly_amd64.deb) · [Flatpak (64-bit)](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-x86_64.flatpak) | [64-bit](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-linux-x86_64.so) · [32-bit](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-linux-i686.so) |\n| Linux ARM64 | [AppImage](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-aarch64.AppImage) · [.deb](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_nightly_arm64.deb) · [Flatpak](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/VirtualJaguar-nightly-linux-aarch64.flatpak) | [ARM64](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-linux-aarch64.so) |\n| Android | — | [ARM64](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-android-arm64-v8a.so) · [ARMv7](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-android-armeabi-v7a.so) · [x86-64](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtualjaguar_libretro-android-x86_64.so) · [x86](https://github.com/libretro/virtualjaguar-libretro/releases/download/nightly-build/virtual…",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "virtual_jaguar_core"
-      ],
-      "contentHash": "b7b2d6587b737bfb7676d9456f466eae03b0c846316282081723d339e3ba7f90",
       "translationPending": false
     },
     {
@@ -3454,30 +3611,6 @@
         "lemon_android"
       ],
       "contentHash": "5102de59d320dc7691539b816bf5984d857fa747f4eef0939c960e7637284636",
-      "translationPending": false
-    },
-    {
-      "id": "android-release-emucorev-0-3-4",
-      "title": "【Android更新】EmuCoreV 0.3.4",
-      "originalTitle": "EmuCoreV 0.3.4 Android release",
-      "category": "android_update",
-      "categoryLabel": "Android更新",
-      "kind": "emulator",
-      "publishedAt": "2026-12-18T19:20:27Z",
-      "sourceName": "EmuHub 版本追踪",
-      "sourceUrl": "https://github.com/sashkinbro/EmuCoreV/releases/tag/v0.3.4",
-      "imageUrl": "asset://assets/emulators/emucorev.png",
-      "officialUrl": "https://github.com/sashkinbro/EmuCoreV",
-      "summary": "EmuCoreV 发布 Android 新版本 0.3.4，发布日期为2026年12月18日。点击查看官方版本信息与更新说明。",
-      "content": "EmuCoreV 已发布 Android 最新版本 0.3.4。\n\n发布日期：2026年12月18日\n适用平台：Android\n\n可通过下方“查看原文”打开官方发布页面，版本号、兼容性和安装要求请以项目官方说明为准。\n\n官方更新说明（中文）：\n\n更新内容\n• 在Android上增加RADV Xclipse自定义驱动程序支持,由@Josu64 in https://github.com/sashkinbro/EmuCoreV/pull/136\n\n新贡献者\n• @Josu64在 https://github.com/sashkinbro/EmuCoreV/pull/136\n\n完整更改日志 : https://github.com/sashkinbro/EmuCoreV/compare/v0.3.3...v0.3.4\n\n\n怎么样?\n• 备份中的按钮重映、热键和布局配置\n• 边锋的游戏菜单手柄:快速码头、截图、开放动画和处理Hub的皮肤\n• “播放时间”屏幕,带有会话日志和简介摘要\n• 工具提示,每个设定都有活动画预览\n• 所有登机页的动画场景\n• 有活动画背景和新卡片和按钮样式的主题\n• 二幕伴奏模式\n• 储存:\n• 应用前先预览主题\n• 直接从清单中更新已安装的项目\n• \"类似\"和\"For your Games\"两行\n• Hub:\n• 具有缩放支持的全屏画廊(平板、双塔、游戏板)\n• Catalog游戏页面:登录用于评论和玩家评级摘要\n• Hub文件和欺诈的倒影镜\n\n改进\n• 所有屏幕的侧面菜单、对话框、卡片和顶条的统一样式,包括“支持格式”、“Feedback”和目录游戏页面\n• 新的加载动画\n• 改进供登机用的平板和景观布局、游戏菜单和存储器\n\n业绩\n• 家用屏幕背景在背景中解码,返回时不闪烁\n• 不再重新绘制游戏视图\n• 加快图书馆的搜索和排序\n\n修复内容\n• 取消半透明面板和重点要素的灰色条\n• 对话框现在适当说明在卡片外监听时相机断开和断开的情况\n• 游戏在从二次显示器返回后再次适当填充主屏幕\n• 小修横跨机上、存储、控制编辑和翻译",
-      "originalContent": "## What's Changed\r\n* Add RADV Xclipse custom driver support on Android by @Josu64 in https://github.com/sashkinbro/EmuCoreV/pull/136\r\n\r\n## New Contributors\r\n* @Josu64 made their first contribution in https://github.com/sashkinbro/EmuCoreV/pull/136\r\n\r\n**Full Changelog**: https://github.com/sashkinbro/EmuCoreV/compare/v0.3.3...v0.3.4\r\n\r\n\r\n## What's New\r\n- Button remapping, hotkeys, and layout profiles in backups\r\n- Side-edge in-game menu handle: quick dock, screenshots, open animations, and handle skins from the Hub\r\n- \"Playtime\" screen with session logs and profile summaries\r\n- Tooltips with live animated previews for every setting\r\n- Animated scenes across all onboarding pages\r\n- Themes with live animated backgrounds and new card & button styles\r\n- Second-screen companion modes\r\n- **Store:**\r\n  - Preview themes before applying\r\n  - Update installed items directly from the list\r\n  - \"Similar\" and \"For Your Games\" rows\r\n- **Hub:**\r\n  - Fullscreen gallery with zoom support (pinch, double-tap, gamepad)\r\n- **Catalog game page:** sign-in for comments and player rating summaries\r\n- Fallback mirrors for Hub files and cheats\r\n\r\n## Improvements\r\n- Unified styling for the side menu, dialogs, cards, and top bars across all screens, including \"Supported Formats\", \"Feedback\", and catalog game pages\r\n- New loading animation\r\n- Improved tablet and landscape layouts for onboarding, the in-game menu, and the Store\r\n\r\n## Performance\r\n- Home screen background now decodes in the background without flickering when returning\r\n- Tapping on-screen buttons no longer redraws the game view\r\n- Faster library search and sorting\r\n\r\n## Fixes\r\n- Removed the gray bar on translucent panels and focused elements\r\n- Dialogs now properly account for camera cutouts and dismiss when tapping outside the card\r\n- Game properly fills the main screen again after returning from a secondary display\r\n- Minor fixes across onboarding, the Store, controls editor, and translations",
-      "platforms": [
-        "android"
-      ],
-      "relatedEmulatorIds": [
-        "emucorev"
-      ],
-      "contentHash": "3d86a42362c82246f995274a3e4455aae9b11eb819ec2e9a37101dd889ea209a",
       "translationPending": false
     },
     {
@@ -22276,208 +22409,6 @@
       ],
       "relatedEmulatorIds": [],
       "contentHash": "5adb14309b8454e7611828f13cbc17731edb90ca25a7a1d985576216da79331a",
-      "translationPending": false
-    },
-    {
-      "id": "137379",
-      "title": "【家用机】Pureikyubu v1.9.1 (2026/09/28)",
-      "originalTitle": "[Consoles de salon] Pureikyubu v1.9.1 (2026/09/28)",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "emulator",
-      "publishedAt": "2026-09-28T13:17:53Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137379-consoles-de-salon-pureikyubu-v1-9-1-2026-09-28/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/09/Pureikyubu-emu.png",
-      "officialUrl": "https://github.com/emu-russia/pureikyubu/",
-      "summary": "Pureikyubu是任天堂GameCube的开源模拟器，也包含对Game Boy和Game Boy Advance的模拟，该模拟器目前正在开发中，基于Dolwin。 模拟器的目的是研究GameCube的硬件功能，并对用于为此平台开发游戏的技术进行反向工程。",
-      "content": "Pureikyubu是任天堂GameCube的开源模拟器，也包含对Game Boy和Game Boy Advance的模拟，该模拟器目前正在开发中，基于Dolwin。\n模拟器的目的是研究GameCube的硬件功能，并对用于为此平台开发游戏的技术进行反向工程。\n\n改进包括：\n\n•来自ogamespec/ui-theme-support的合并拉取请求# 456\n•界面：从网站调色板中抽取八个主题，以及选择器的日语标题\n•来自ogamespec/master的合并拉取请求# 455\n• GBA设置：将BIOS行的按钮分配给他们的房间，并让文件成为用户文件\n• GBA ：独立机器的设置有自己的窗口\n•设置：设备的页面来自其型号，而不是来自其挂起的总线\n•外设：设备池、网络适配器、Game Boy Player和链路电缆",
-      "originalContent": "Pureikyubu est un émulateur open source de Nintendo GameCube, intégrant également l'émulation de la Game Boy et de la Game Boy Advance, actuellement en cours de développement et basé sur Dolwin.\n\nLe but de l'émulateur est de rechercher les caractéristiques matérielles de la GameCube et de faire de la rétro-ingénierie sur les technologies utilisées pour développer des jeux pour cette plateforme.\n\nLes améliorations sont les suivantes:\n\n- Merge pull request #456 from ogamespec/ui-theme-support\n- Interface: eight themes drawn from the site's palette, and the Japanese titles of the selector\n- Merge pull request #455 from ogamespec/master\n- GBA settings: give the BIOS row's buttons their room, and let the file be a user file\n- GBA: the stand-alone machine's settings get a window of their own\n- Settings: a device's page comes from its model, not from the bus it hangs from\n- Peripherals: the device pool, the network adapters, the Game Boy Player and the link cable",
-      "platforms": [],
-      "relatedEmulatorIds": [],
-      "contentHash": "50ac65333097f4c7b25c20427a40456ba08c13b9698a3dc18e7cc0b542d43ec5",
-      "translationPending": false
-    },
-    {
-      "id": "137377",
-      "title": "【家用机】Citron Neo (2026/09/28)",
-      "originalTitle": "[Consoles de salon] Citron Neo (2026/09/28)",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "emulator",
-      "publishedAt": "2026-09-28T11:12:07Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137377-consoles-de-salon-citron-neo-2026-09-28/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/04/citron-neo-scaled.jpg",
-      "officialUrl": "https://github.com/citron-neo/CI",
-      "summary": "这是Lemon Switch仿真器的一个分叉，准确地从其开发停止的地方拾取。 变更内容： •来自HopeSuffers/fix/dont-enable-fastmem-when-no-arena的合并拉取请求# 350 • FIX （动态） ：没有竞技场时不要启用fastmem •来自unuruu5760/fix/windows-non-ascii-paths的合并拉取请求# 338 •在固件ZIP提取中拒绝路径遍历。",
-      "content": "这是Lemon Switch仿真器的一个分叉，准确地从其开发停止的地方拾取。\n\n变更内容：\n•来自HopeSuffers/fix/dont-enable-fastmem-when-no-arena的合并拉取请求# 350\n• FIX （动态） ：没有竞技场时不要启用fastmem\n•来自unuruu5760/fix/windows-non-ascii-paths的合并拉取请求# 338\n•在固件ZIP提取中拒绝路径遍历。\n• ﻿在clang-cl上链接静态libarchive而不使用dllimport。\n•将非ASCII Windows路径视为ASCII路径。\n•来自cheezwiz7899/clangcl-fix的合并拉取请求# 347\n• `cmake: include configure script and pkg-config hashes in FFmpeg rebuild sentinel`\n•来自cheezwiz7899/clangcl-fix的合并拉取请求# 346\n•构建：修复完整LTO构建上的clang-cl relwithdebinfo挂起。 同时防止mingw标头通过ffmpeg构建缓存泄漏\n•来自Splaser/codex/upstream-pso-cache的合并拉取请求# 331\n• vulkan ：保持正常的围栏定时和关闭时的排水汇编\n•固定杂项",
-      "originalContent": "Il s'agit d'un fork de l’émulateur Switch Citron, repris exactement à l’endroit où son développement s’était arrêté.\n\nLes changements:\n- Merge pull request #350 from HopeSuffers/fix/dont-enable-fastmem-when-no-arena\n- fix(dynarmic): dont enable fastmem when there is no arena\n- Merge pull request #338 from unuruu5760/fix/windows-non-ascii-paths\n- Reject path traversal in firmware ZIP extraction.\n- ﻿Link static libarchive without dllimport on clang-cl.\n- Treat non-ASCII Windows paths the same as ASCII paths.\n- Merge pull request #347 from cheezwiz7899/clangcl-fix\n- `cmake: include configure script and pkg-config hashes in FFmpeg rebuild sentinel`\n- Merge pull request #346 from cheezwiz7899/clangcl-fix\n- build: fix clang-cl relwithdebinfo hangs on full LTO builds. Also prevent mingw headers from leaking in through the ffmpeg build cache\n- Merge pull request #331 from Splaser/codex/upstream-pso-cache\n- vulkan: preserve normal fence timing and drain compilation on shutdown\n- Misc fixes",
-      "platforms": [
-        "pc"
-      ],
-      "relatedEmulatorIds": [
-        "citron_neo"
-      ],
-      "contentHash": "f69f0a4414ec3bd5c8b75b357ab8d6afb364979b5ecfe2bc94150196b77569ad",
-      "translationPending": false
-    },
-    {
-      "id": "137375",
-      "title": "【家用机】Snes9x TestBuild v1.63 R1657",
-      "originalTitle": "[Consoles de salon] Snes9x TestBuild v1.63 R1657",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "emulator",
-      "publishedAt": "2026-09-28T09:44:32Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137375-consoles-de-salon-snes9x-testbuild-v1-63-r1657/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2017/10/snes9x.png",
-      "officialUrl": "http://www.s9x-w32.de/dl/testbuilds/",
-      "summary": "这是Snes9x的最新官方“不稳定”版本，添加了GIT来源的最新消息、改进和/或更正。 存档中的32位和64位版本。 Starfox 2 （ SNES迷你版）的一小部分？ ...ou也许是法力法语iOS版的秘密？ 算了，我改做《时空之轮》的非正式续集: p 自上次生成以来的更改： • memmap ：绑定多车ROM副本 •快照：恢复后重建SuperFX指针 • libretro ：在BS-X探测之前验证ROM大小 •添加了相位和适当的伽…",
-      "content": "这是Snes9x的最新官方“不稳定”版本，添加了GIT来源的最新消息、改进和/或更正。 存档中的32位和64位版本。\n\nStarfox 2 （ SNES迷你版）的一小部分？\n\n...ou也许是法力法语iOS版的秘密？\n算了，我改做《时空之轮》的非正式续集: p\n\n自上次生成以来的更改：\n\n• memmap ：绑定多车ROM副本\n•快照：恢复后重建SuperFX指针\n• libretro ：在BS-X探测之前验证ROM大小\n•添加了相位和适当的伽马校正\n•固定杂项",
-      "originalContent": "Il s'agit de la dernière version officielle dite \"instable\" de Snes9x ajoutant les dernières nouveautés, améliorations et/ou corrections en provenance des sources GIT. Versions 32 et 64 bits dans l'archive.\n\nUne petite partie de Starfox 2 (SNES Mini Edition) ?\n\n...ou peut-être un Secret of Mana Français iOS Edition ?\n\nLaissez tomber, je vais me faire la suite non officielle de Chrono Trigger plutôt :p\n\nLes changements depuis le dernier build:\n\n- memmap: bound multi-cart ROM copies\n- snapshot: rebuild SuperFX pointers after restore\n- libretro: validate ROM size before BS-X probing\n- Added phases and proper gamma correction\n- Misc fixes",
-      "platforms": [],
-      "relatedEmulatorIds": [
-        "snes9x_core"
-      ],
-      "contentHash": "d7fd91fb23ac0625d77993e1671ebc34a3cee0b312cc0e72be0ad82d66c530d0",
-      "translationPending": false
-    },
-    {
-      "id": "137373",
-      "title": "【多系统】SidPlayWX v0.20.0",
-      "originalTitle": "[Musiques et sons] SidPlayWX v0.20.0",
-      "category": "multi_system",
-      "categoryLabel": "多系统",
-      "kind": "emulator",
-      "publishedAt": "2026-09-28T09:41:12Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137373-musiques-et-sons-sidplaywx-v0-20-0/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2025/11/sidplaywx-player.png",
-      "officialUrl": "https://github.com/bytespiller/sidplaywx/",
-      "summary": "Sidplaywx是一款PC图形播放器，专为播放Commodore 64的SID音乐而设计，具有现代化和直观的界面。 它依靠libsidplayfp进行高质量的声音模拟，依靠wxWidgets进行原生跨平台界面，而音频输出由PortAudio管理，以确保广泛的兼容性。 该项目完全可用，具有拖放、搜索、Unicode兼容性和高分辨率屏幕管理等便利功能。它可以在Windows和Linux上运行，并提供预编译的二进制文件。",
-      "content": "Sidplaywx是一款PC图形播放器，专为播放Commodore 64的SID音乐而设计，具有现代化和直观的界面。\n它依靠libsidplayfp进行高质量的声音模拟，依靠wxWidgets进行原生跨平台界面，而音频输出由PortAudio管理，以确保广泛的兼容性。\n该项目完全可用，具有拖放、搜索、Unicode兼容性和高分辨率屏幕管理等便利功能。它可以在Windows和Linux上运行，并提供预编译的二进制文件。",
-      "originalContent": "Sidplaywx est un lecteur graphique pour PC conçu pour lire les musiques SID du Commodore 64, avec une interface moderne et intuitive.\n\nIl repose sur libsidplayfp pour une émulation sonore de haute qualité et sur wxWidgets pour une interface native multi‑plateforme, tandis que la sortie audio est gérée par PortAudio afin d’assurer une compatibilité étendue.\n\nLe projet est pleinement utilisable, avec des fonctions pratiques comme le glisser‑déposer, la recherche, la compatibilité Unicode et la gestion des écrans haute résolution. Il fonctionne sur Windows et Linux avec des binaires pré‑compilés disponibles.",
-      "platforms": [
-        "pc"
-      ],
-      "relatedEmulatorIds": [
-        "sidplaywx"
-      ],
-      "contentHash": "272d05a64bfaa4e3790458557e48a63268935188de1abef05f4f17df9d527b9d",
-      "translationPending": false
-    },
-    {
-      "id": "137371",
-      "title": "【家用机】Ruzu v0.1.1 RC2",
-      "originalTitle": "[Consoles de salon] Ruzu v0.1.1 RC2",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "emulator",
-      "publishedAt": "2026-09-28T09:39:30Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137371-consoles-de-salon-ruzu-v0-1-1-rc2/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/09/ruzu-scaled.png",
-      "officialUrl": "https://github.com/vricosti/ruzu-emu",
-      "summary": "Ruzu是用Rust编写的任天堂Switch仿真器，旨在通过语言模型（ LLM ）确定AI是否可以实现从C + +到Rust的非常大型软件项目的完整端口。 该项目基于YUZU/Eden代码，代表了大约500,000行代码，这些代码仅在LLM的帮助下在大约六个月的时间内进行。目的不仅仅是获得一个功能程序，而是尽可能地维护原始项目的结构，并在文件之间建立对应关系 以及C + +和Rust代码的不同部分。",
-      "content": "Ruzu是用Rust编写的任天堂Switch仿真器，旨在通过语言模型（ LLM ）确定AI是否可以实现从C + +到Rust的非常大型软件项目的完整端口。\n该项目基于YUZU/Eden代码，代表了大约500,000行代码，这些代码仅在LLM的帮助下在大约六个月的时间内进行。目的不仅仅是获得一个功能程序，而是尽可能地维护原始项目的结构，并在文件之间建立对应关系\n以及C + +和Rust代码的不同部分。\nRuzu包括一个带有调度器、光纤、IPC和服务的HLE内核、一个GPU命令处理器、一个着色器重新编译器和一个JIT。ARM代码的动态重新编译由Dynarmic的Rust端口rdynarmic提供，具有本机x86-64和ARM64后端\n。该项目还包括rxbyak ，这是Xbyak的Rust端口，用于生成x86-64机器码。\n\n模拟器已经能够启动和运行商业游戏，其既定目标是实现原始C + +实现的性能。 然而，该项目仍在开发中。\nRuzu还具有图形前端和命令行前端，可以在Windows、Linux、macOS和多个BSD系统上编译。\n\n这些变化是：\n• Windows性能：优化内存保护更新，仅搜索受影响的内存映射，而不是从映射表的开头进行扫描。在本地最终幻想共振演示电影测试中，平均性能从大约16.5提高到29.9 FPS\n。这些不是帧相同的基准窗口；结果取决于游戏和硬件，偶尔会保留长帧。\n•图形兼容性：固定的内联索引绘制，解决某些游戏中缺少的文本。保留深度写入着色器中的插值算法，以解决最终幻想共振中观察到的条纹或缺失像素。\n• Vulkan稳定性：更正了查询报告清理，以防止过时的报告写入重复使用的访客内存。修复了可能导致死锁的资源破坏排序和设置锁定交互。\n• GPU命令处理：改进了空缓冲区绑定和恒定缓冲区写入的处理，避免了几次GPU线程崩溃。添加了跨提交拆分的命令参数的回归覆盖率。\n•来自Eden的更新：在应用程序和小程序管理、内容处理、网络和SSL、控制器处理和图形缓冲区管理方面纳入了进一步的修复。\n•窗口处理：修复了恢复最大化窗口后的大小调整，而无需先前的重新最大化/恢复解决方法。\n•界面：软件键盘现在遵循深色主题。停止和退出确认初始焦点取消以减少未保存进度的意外丢失。\n•测试和打包：扩展输入录制和重放到Windows ，包括清洁的自动录制完成。通用Linux AppImages现在具有与Steam Deck包不同的名称。",
-      "originalContent": "Ruzu est un émulateur Nintendo Switch écrit en Rust, développé comme une expérience visant à déterminer si l'IA, via des modèles de langage (LLM), pouvait réaliser le portage complet d'un projet logiciel de très grande taille de C++ vers Rust.\n\nLe projet est basé sur le code de yuzu/Eden et représente environ 500 000 lignes de code portées exclusivement avec l'aide de LLM, sur une période d'environ six mois. L'objectif n'était pas simplement d'obtenir un programme fonctionnel, mais de conserver au maximum la structure du projet original, avec une correspondance entre les fichiers et les différentes parties du code C++ et Rust.\n\nRuzu intègre notamment un kernel HLE avec ordonnanceur, fibres, IPC et services, un processeur de commandes GPU, un recompilateur de shaders et un JIT. La recompilation dynamique du code ARM est assurée par rdynarmic, un portage Rust de Dynarmic, avec des backends natifs x86-64 et ARM64. Le projet comprend également rxbyak, un portage Rust de Xbyak pour la génération de code machine x86-64.\n\nL'émulateur est déjà capable de démarrer et d'exécuter des jeux commerciaux, avec l'objectif affiché d'atteindre les performances de l'implémentation C++ originale. Le projet reste toutefois en développement.\n\nRuzu dispose également d'un frontend graphique ainsi que d'un frontend en ligne de commande, et peut être compilé sous Windows, Linux, macOS et plusieurs systèmes BSD.\n\nLes changements sont:\n- Windows performance: optimized memory-protection updates to search only the affected memory mappings instead of scanning from the beginning of the mapping table. In local Final Fantasy Resonance demo cinematic tests, average performance improved from approximately 16.5 to 29.9 FPS. These were not frame-identical benchmark windows; results depend on the game and hardware, and occasional long frames remain.\n- Graphics compatibility: fixed inline indexed draws, addressing missing text in some game. Preserved interpolation arithmetic in depth-writing shaders to address striped or missing pixels observed in Final Fantasy Resonance.\n- Vulkan stability: corrected query-report cleanup to prevent stale reports from writing into reused guest memory. Fixed resource-destruction ordering and a settings-lock interaction that could cause a deadlock.\n- GPU command handling: improved handling of null buffer bindings and constant-buffer writes, avoiding several GPU-thread panics. Added regression coverage for command arguments split across submissions.\n- Updates from Eden: incorporated further fixes across application and applet management, content handling, networking and SSL, controller handling, and graphics-buffer management.\n- Windows window handling: fixed resizing after restoring a maximized window, without the earlier re-maximize/restore workaround.\n- Interface: the software keyboard now follows the dark theme. Stop and exit confirmations initially focus Cancel to reduce accidental loss of unsaved progress.\n- Testing and packaging: extended input recording and replay to Windows, including clean automated recording completion. Generic Linux AppImages now have a distinct name from Steam Deck packages.",
-      "platforms": [
-        "pc"
-      ],
-      "relatedEmulatorIds": [],
-      "contentHash": "f778c23e205c21306542c3ffafa82d232c3b2af602f7e6bbf94637a3b5c72d93",
-      "translationPending": false
-    },
-    {
-      "id": "137367",
-      "title": "【家用机】Suyu v0.0.12",
-      "originalTitle": "[Consoles de salon] Suyu v0.0.12",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "tool",
-      "publishedAt": "2026-09-28T09:36:08Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137367-consoles-de-salon-suyu-v0-0-12/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2024/03/suyu.png",
-      "officialUrl": "https://github.com/dougchansan/suyu-v0.0.4",
-      "summary": "Suyu是任天堂Switch的开源模拟器。 它几乎完全覆盖了这款游戏机的游戏库。 Suyu是Yuzu的直接续集，后者最终停止，但它不是由同一作者开发的。 Suyu仿真器的开发人员开始提供重要的演变，从实施Nintendo Switch主菜单开始。这个着名的主菜单Qlauncher是Yuzu团队留下但从未实现的代码，因此您现在可以运行游戏，关闭它们或访问设置并 您可以在控制台上完成其余的工作。",
-      "content": "Suyu是任天堂Switch的开源模拟器。 它几乎完全覆盖了这款游戏机的游戏库。 Suyu是Yuzu的直接续集，后者最终停止，但它不是由同一作者开发的。\nSuyu仿真器的开发人员开始提供重要的演变，从实施Nintendo Switch主菜单开始。这个着名的主菜单Qlauncher是Yuzu团队留下但从未实现的代码，因此您现在可以运行游戏，关闭它们或访问设置并\n您可以在控制台上完成其余的工作。 当然，要运行套装，您必须使用任天堂的17.0.0 （或更高版本）固件。\n\n该项目在0.0.4版本之后被放弃，然后由开发人员DougChanSan从同一版本接管。\n\n变更内容：\n混合导出现在可以完成最终的Windows链接，并在生成的代码更改时安全返回JIT。 Windows下载包括匹配的构建套件，独立游戏包括其匹配的控件元数据。\n\n可移植导出配置其主机版本以发布和规范化Windows\n路径。Windows发行版版本使用VS 2022工具集基线。工具包记录\n其生产者编译器版本，并通过升级拒绝较旧的工具链\n编译前的消息。",
-      "originalContent": "Suyu est un émulateur open source de Nintendo Switch. Il offre une couverture presque complète de la bibliothèque de jeux de cette console. Suyu est la suite directe de Yuzu, suite à l’arrêt définitif de ce dernier, mais il n’est pas développé par les mêmes auteurs.\n\nLes développeurs de l'émulateur Suyu commence à proposer des évolutions importantes, à commencer par implémenter le menu d'accueil de la Nintendo Switch. Ce célèbre menu d'accueil, Qlauncher, est le code que la team Yuzu a laissé mais n'avait jamais implémenté, vous pouvez donc désormais exécuter des jeux, les fermer ou accéder aux paramètres et tout le reste comme vous pouvez le faire sur la console. Bien entendu pour faire tourner l'ensemble il faut utiliser le firmware 17.0.0 (ou supérieur) de Nintendo.\n\nCe projet a été abandonné après la version 0.0.4, avant d’être repris par le développeur DougChanSan à partir de cette même version.\n\nLes changements:\n\nHybrid exports can now complete the final Windows link and return safely to JIT when generated code changes. The Windows download includes a matched build kit, and standalone games include their matching Control metadata.\n\nPortable exports configure their host build for Release and normalize Windows\npaths. Windows release builds use the VS 2022 toolset baseline. The kit records\nits producer compiler version and rejects an older toolchain with an upgrade\nmessage before compilation.",
-      "platforms": [
-        "pc"
-      ],
-      "relatedEmulatorIds": [],
-      "contentHash": "ac8925470538c1ade654120cc0ef95ba04c78ccae33477f9c66658f60c38a06d",
-      "translationPending": false
-    },
-    {
-      "id": "137365",
-      "title": "【家用机】CraziiEmu v0.34 alpha",
-      "originalTitle": "[Consoles de salon] CraziiEmu v0.34 alpha",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "emulator",
-      "publishedAt": "2026-09-28T09:34:11Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137365-consoles-de-salon-craziiemu-v0-34-alpha/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/07/craziiemu-scaled.png",
-      "officialUrl": "https://github.com/craze1pirate/craziiEmu/",
-      "summary": "CraziiEmu是一个在Windows上运行PlayStation 5软件的实验项目，结合了仿真和兼容层。它是用.NET 10的C #开发的，适用于64位Windows系统 。基于开源SharpEmu项目，它集成了双模CPU执行引擎（全速原生x86-64执行或精确解析调试） ， Vulkan图形渲染，支持控制台的ELF和自格式，以及高达64GB的虚拟内存管理 。",
-      "content": "CraziiEmu是一个在Windows上运行PlayStation 5软件的实验项目，结合了仿真和兼容层。它是用.NET 10的C #开发的，适用于64位Windows系统\n。基于开源SharpEmu项目，它集成了双模CPU执行引擎（全速原生x86-64执行或精确解析调试） ， Vulkan图形渲染，支持控制台的ELF和自格式，以及高达64GB的虚拟内存管理\n。一切都包裹在流畅的控制台风格界面中，该界面采用Avalonia UI设计，具有游戏旋转木马、动态夹克管理以及完整的控制器和键盘映射。\n\n新功能包括：\n•集成了上游SharpEmu v0.0.4的基础更新和核心架构，包括现代化的Vulkan演示文稿原语、更新的ELF加载器结构和低级子系统接口。\n•设计了一个专用的高精度显示时钟，在HLE FLIP调用和内部GPU命令流FLIP中执行稳定的60 FPS目标节奏。\n•标准化的默认Vulkan演示文稿与邮箱回退的FIFO VSync同步，以消除屏幕撕裂并将帧速率锁定到主机显示刷新。\n•跨独立的专用子系统模块化了Vulkan图形引擎，用于命令流、描述符池、管道、交换链管理和访客抽签调用。\n•引入了专用的异步GPU工作线程，以消除每次绘图堆分配和演示文稿停滞。\n•实现了跨进程配置同步（ CRAZIIEMU_CONFIG ） ，确保设置更改（音量、音频切换、热键、输入地图）在250毫秒内实时应用，而无需重新启动模拟器。\n•通过实施翻转完成信号量和120Hz显示刷新报告，解决了Unity引擎渲染在商业标题（在我们中间）中的冻结问题。\n•将sceVideoOut事件队列ID与KytyPS5规范（ 0x00000000000001 ）和增强的sceKernelWaitEventQueue门唤醒对齐，以防止翻转死锁。\n•使用高级资源物化引擎、SSA标量值图和自动Vulkan绑定布局规划升级了Gen5着色器编译器。\n•为复杂的计算和像素着色器实现了结构化控制流程图分析和数据共享交换转换。\n•在着色器翻译器中扩展了标量均匀操作，并使严格的着色器中止选择加入，以实现更广泛的商业游戏着色器兼容性。\n•将自动化测试套件扩展到19个通过的测试套件，涵盖GPU时间线、内存视图、管道、信号量、着色器、音频增益和输入映射。\n•更新了经过验证的商业游戏兼容性文档，并展示了涵盖Sonic Superstars、Dead Cells、Among Us和Stray的媒体。",
-      "originalContent": "CraziiEmu est un projet expérimental visant à exécuter des logiciels PlayStation 5 sous Windows, en combinant émulation et couche de compatibilité. Il est développé en C# avec .NET 10 et est destiné aux systèmes Windows 64 bits. Basé sur le projet open-source SharpEmu, il intègre un moteur d'exécution CPU à double mode (exécution native x86-64 à pleine vitesse ou interprétation précise pour le débogage), le rendu graphique sous Vulkan, la prise en charge des formats ELF et SELF de la console, ainsi qu'une gestion de la mémoire virtuelle allant jusqu'à 64 Go. Le tout est enveloppé dans une interface fluide au style console conçue avec Avalonia UI, qui propose un carrousel de jeux, une gestion dynamique des jaquettes et un mappage complet des manettes et du clavier.\n\nLes nouveautés sont:\n\n- Integrated foundational updates and core architecture from upstream SharpEmu v0.0.4, including modernized Vulkan presentation primitives, updated ELF loader structures, and low-level subsystem interfaces.\n- Engineered a dedicated high-precision display clock enforcing a stable 60 FPS target cadence across both HLE flip calls and internal GPU command stream flips.\n- Standardized default Vulkan presentation to FIFO VSync synchronization with Mailbox fallback to eliminate screen tearing and lock framerate to the host display refresh.\n- Modularized the Vulkan graphics engine across independent, specialized subsystems for command streams, descriptor pools, pipelines, swapchain management, and guest draw calls.\n- Introduced a dedicated asynchronous GPU worker pipeline to eliminate per-draw heap allocations and presentation stalls.\n- Implemented cross-process configuration synchronization (CRAZIIEMU_CONFIG) ensuring settings changes (volume, audio toggle, hotkeys, input maps) apply live within 250ms without restarting the emulator.\n- Resolved Unity engine rendering freezes in commercial titles (Among Us) by implementing flip completion semaphore signaling and 120Hz display refresh reporting.\n- Aligned sceVideoOut event queue IDs with KytyPS5 specifications (0x0000000000000001) and enhanced sceKernelWaitEventQueue gate waking to prevent flip deadlocks.\n- Upgraded the Gen5 shader compiler with an advanced resource materialization engine, SSA scalar value graphs, and automatic Vulkan binding layout planning.\n- Implemented structured control flow graph analysis and data share swizzle translation for complex compute and pixel shaders.\n- Expanded scalar uniform operations in the shader translator and made strict shader aborts opt-in for broader commercial game shader compatibility.\n- Expanded the automated test suite to 19 passing test suites covering GPU timelines, memory views, pipelines, semaphores, shaders, audio gain, and input mappings.\n- Updated verified commercial game compatibility documentation and showcase media covering Sonic Superstars, Dead Cells, Among Us, and Stray.",
-      "platforms": [
-        "pc"
-      ],
-      "relatedEmulatorIds": [],
-      "contentHash": "05aa3bb1c018cb94bc80a358567ab9cf8616852326c1b96e57ddbdeaa5ee67b1",
-      "translationPending": false
-    },
-    {
-      "id": "137362",
-      "title": "【家用机】GearSystem v3.9.19",
-      "originalTitle": "[Consoles de salon] GearSystem v3.9.19",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "emulator",
-      "publishedAt": "2026-09-28T07:08:57Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137362-consoles-de-salon-gearsystem-v3-9-19/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2025/07/Gearsystem.png",
-      "officialUrl": "https://github.com/drhelius/Gearsystem",
-      "summary": "这是一个由Ignacio Sanchez用C + +编写的8位SEGA模拟器。 它模拟以下机器： •世嘉Mark III •世嘉Master System •世嘉游戏装备 •世嘉Game 1000 （ SG-1000 ） • Othello Multivision 因此，以下是变化： 🔊 修复了垂直同步音频不足 🎮 更新了游戏控制器数据库 🐛 许多错误修复和改进 32位二进制文件由Lo v2编译。",
-      "content": "这是一个由Ignacio Sanchez用C + +编写的8位SEGA模拟器。\n\n它模拟以下机器：\n•世嘉Mark III\n•世嘉Master System\n•世嘉游戏装备\n•世嘉Game 1000 （ SG-1000 ）\n• Othello Multivision\n\n因此，以下是变化：\n\n🔊 修复了垂直同步音频不足\n🎮 更新了游戏控制器数据库\n🐛 许多错误修复和改进\n32位二进制文件由Lo v2编译。",
-      "originalContent": "Il s'agit d'un émulateur de Sega 8 bits écrit en C++ par Ignacio Sanchez.\n\nIl émule les machines suivantes:\n- Sega Mark III\n- Sega Master System\n- Sega Game Gear\n- Sega Game 1000 (SG-1000)\n- Othello Multivision\n\nVoici donc les changements:\n\n🔊 Fixed VSync audio underruns\n🎮 Updated Game Controller DB\n🐛 Many bug fixes and improvements\n\nLe binaire 32 bits est compilé par Lo v2.",
-      "platforms": [],
-      "relatedEmulatorIds": [
-        "gearsystem"
-      ],
-      "contentHash": "e9160cc5caf43f76df397e32db9dc3864641f172c558c39184d6a04359a83754",
-      "translationPending": false
-    },
-    {
-      "id": "137360",
-      "title": "【家用机】XaviXEmu v0.4.1",
-      "originalTitle": "[Consoles de salon] XaviXEmu v0.4.1",
-      "category": "home_console",
-      "categoryLabel": "家用机",
-      "kind": "emulator",
-      "publishedAt": "2026-09-28T07:06:50Z",
-      "sourceName": "Emu-France",
-      "sourceUrl": "https://www.emu-france.com/news/137360-consoles-de-salon-xavixemu-v0-4-1/",
-      "imageUrl": "https://www.emu-france.com/wp-content/uploads/2026/08/xavix.jpg",
-      "officialUrl": "https://github.com/BillyJr0127/XaviXEmu",
-      "summary": "XaviXEmu是一款用于Windows的实验性和开源模拟器，专门用于一些XaviX、XaviX 2000和XaviX 2电视游戏。该项目侧重于记录硬件行为，模拟运动输入，可重复测试，并保存对包括原始光学配件在内的系统的研究 很难与现代显示器配合使用。 变更内容： •超级短跑球、高尔夫和Hamtaro ：固定超级短跑球的摇杆方向，添加高尔夫可配置的挥杆/空间动作，改进的Hamtaro控制，校正的TV-PC鼠标坐标和更新的可玩性评级。",
-      "content": "XaviXEmu是一款用于Windows的实验性和开源模拟器，专门用于一些XaviX、XaviX 2000和XaviX 2电视游戏。该项目侧重于记录硬件行为，模拟运动输入，可重复测试，并保存对包括原始光学配件在内的系统的研究\n很难与现代显示器配合使用。\n\n变更内容：\n\n•超级短跑球、高尔夫和Hamtaro ：固定超级短跑球的摇杆方向，添加高尔夫可配置的挥杆/空间动作，改进的Hamtaro控制，校正的TV-PC鼠标坐标和更新的可玩性评级。\n•发行和分发：增加了繁体中文设置、控件、40个ZIP映射和0.4.1发行说明，同时分发二进制文件，无需发布源代码。\n•显示和启动选项：在菜单包装期间保留游戏视口大小，使用直接ROM路径添加-f、-w1--w4和-s 4: 3启动选项，并防止临时显示覆盖。\n• UI和版本控制：简化“关于”部分以列出XaviX/2000/2的XaviXEmu ，将应用版本更新为0.4.1 ，并在README中记录了所有40个ZIP标题和状态。\n•画布和缩放：在稳定的320x240画布上固定XaviX2窗口缩放，并在640x480启动屏幕期间将Take-copter的4x窗口锁定为1280x960。\n•可玩性：将Choro-Q Byun Byun Racer、Disney Princess、Doraemon Taikan Take-copter、Ham-chans和IDATEN JUMP标记为完全可玩。\n• Dragon Ball Z2持久性：将Dragon Ball Z2的1024字节EEPROM与快照分开，以便在重启和F7加载期间保持故事保存。\n•渲染和性能：修复了Dragon Ball Z2中的下面板颜色闪烁，并将空多边形列表优化为单调色板框架保护。\n• XaviX 2深度和排序：对龙珠中的剔除多边形和广告牌锚点进行固定深度排序，消除以前的排序变通方法。\n•诊断：在不修改运行时状态布局的情况下，将可选的提交/活动线诊断和定期帧缓冲区捕获添加到启动探针。\n•窗口缩放：修复了库启动缩放，因此选定的1x–4x窗口缩放在重新启动游戏后保持不变。\n•半透明和着色器：实现了交错的RGB444 + Nalpha调色板解码，修复了Take-copter的云/雾渲染，并清理了混合的3D/2D精灵边缘。\n• Alpha Composition & IRQ ：校正预乘Alpha混合数学和将Take-copter的F7序列同步到稳定的60 Hz帧速率。\n•滤镜和效果：实现了RPU四点双线性滤镜，用于平滑精灵缩放，并为天空渐变添加了$ e620 2x2 Gouraud抖动图案。\n• GPU提交：合并了Take-copter的双GPU提交，以修复字符和云层上的全屏幕颜色淡入淡出。\n•拍摄控制：添加了一个完整的4x4头部倾斜输入驱动程序，用于拍摄支持鼠标、键盘、游戏手柄和Wii指针的自定义手势操作。\n• UI暂停菜单：添加了Escape确认菜单，以安全地暂停、保存EEPROM、返回库或恢复模拟。\n•游戏库：添加了可搜索、可排序的游戏库，包括驱动器扫描、缩略图支持、详细的标题元数据和自定义的每场比赛控件。\n• ROM识别和配置文件：为七个新的ROM （ rad_mtrk、rad_snow等）、干净的输入配置文件和单独的状态标识添加了精确检测。\n•车辆控制：增加了鼠标、键盘和游戏手柄模拟控制，具有细粒度倾斜和占空比转向功能，适用于早期赛车系统。",
-      "originalContent": "XaviXEmu est un émulateur expérimental et open source pour Windows, dédié à certains jeux télévisés XaviX, XaviX 2000 et XaviX 2. Le projet se concentre sur la documentation du comportement matériel, l’émulation des entrées de mouvement, les tests reproductibles et la préservation des recherches sur des systèmes dont les accessoires optiques d’origine sont difficiles à utiliser avec les écrans modernes.\n\nLes changements:\n\n- Super Dash Ball, Golf & Hamtaro: Fixed stick directions for Super Dash Ball, added Golf's configurable swing/space action, improved Hamtaro controls, corrected TV-PC mouse coordinates, and updated playability ratings.\n- Release & Distribution: Added Traditional Chinese setup, controls, 40 ZIP mappings, and 0.4.1 release notes while distributing binaries without publishing source code.\n- Display & Launch Options: Preserved game viewport size during menu wrapping, added -f, -w1–-w4, and -s 4:3 launch options with direct ROM paths, and prevented saving temporary display overrides.\n- UI & Versioning: Simplified About section to list XaviXEmu for XaviX/2000/2, updated app version to 0.4.1, and documented all 40 ZIP titles and statuses in the README.\n- Canvas & Zoom: Fixed XaviX2 window zoom on a stable 320x240 canvas and locked Take-copter's 4x window to 1280x960 during its 640x480 startup screen.\n- Playability: Marked Choro-Q Byun Byun Racer, Disney Princess, Doraemon Taikan Take-copter, Ham-chans, and IDATEN Jump as fully playable.\n- Dragon Ball Z2 Persistence: Separated Dragon Ball Z2's 1024-byte EEPROM from snapshots to keep story saves persistent across restarts and F7 loads.\n- Rendering & Performance: Fixed lower-panel color flashes in Dragon Ball Z2 and optimized empty polygon lists to single-palette frame protection.\n- XaviX 2 Depth & Ordering: Fixed depth sorting for culled polygons and billboard anchors in Dragon Ball, removing previous ordering workarounds.\n- Diagnostics: Added optional submission/active-line diagnostics and periodic framebuffer captures to the boot probe without modifying runtime state layout.\n- Window Scaling: Fixed library launch scaling so selected 1x–4x window scales persist after restarting a game.\n- Translucency & Shaders: Implemented interleaved RGB444+Nalpha palette decoding, fixed Take-copter's cloud/haze rendering, and cleaned up blended 3D/2D sprite edges.\n- Alpha Composition & IRQ: Corrected premultiplied alpha blending math and synced Take-copter's F7 sequence to a stable 60 Hz frame rate.\n- Filters & Effects: Implemented the RPU four-tap bilinear filter for smooth sprite scaling and added a $e620 2x2 Gouraud dither pattern for sky gradients.\n- GPU Submissions: Merged Take-copter's dual GPU submissions to fix full-screen color fade layering over characters and clouds.\n- Take-copter Controls: Added a full 4x4 head-tilt input driver for Take-copter supporting mouse, keyboard, gamepad, and Wii pointers with custom gestural actions.\n- UI Pause Menu: Added an Escape confirmation menu to safely pause, save EEPROM, return to the library, or resume emulation.\n- Game Library: Added a searchable, sortable game library with drive scanning, thumbnail support, detailed title metadata, and custom per-game controls.\n- ROM Recognition & Profiles: Added exact detection for seven new ROMs (rad_mtrk, rad_snow, etc.), clean input profiles, and separate state identities.\n- Vehicle Controls: Added mouse, keyboard, and gamepad analogue controls with fine-grained tilt and duty-cycle steering for early racing systems.",
-      "platforms": [
-        "pc"
-      ],
-      "relatedEmulatorIds": [
-        "xemu"
-      ],
-      "contentHash": "5933ec19d8b3be12d4c7e13b4fdefc2c358139f59468e973a4afb78c9f31109c",
       "translationPending": false
     }
   ]
