@@ -114,7 +114,7 @@ jobs:
             "buildNumber": ${{ github.run_number }},
             "tagName": "v1.0.${{ github.run_number }}",
             "name": "EmuHub v1.0.${{ github.run_number }}",
-            "notes": "请查看 GitHub Release 页面了解本次更新内容。",
+            "notes": "",
             "apkUrl": "https://github.com/${{ github.repository }}/releases/download/v1.0.${{ github.run_number }}/app-release.apk",
             "checksumUrl": "https://github.com/${{ github.repository }}/releases/download/v1.0.${{ github.run_number }}/app-release.apk.sha256",
             "apkSize": $apk_size,
@@ -122,6 +122,25 @@ jobs:
           }
           EOF
           python3 -m json.tool app-update.json >/dev/null
+
+      - name: Generate changelog
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CURRENT_TAG: v1.0.${{ github.run_number }}
+        run: |
+          set -euo pipefail
+          # 与上一个已发布版本对比；排除当前标签，重跑同一次构建时日志不会变空。
+          previous=$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=10" \
+            --jq '[.[] | select(.draft | not) | .tag_name | select(. != env.CURRENT_TAG)][0] // ""')
+          echo "Previous release: ${previous:-none}"
+          if [ -n "$previous" ]; then
+            git fetch --no-tags --depth=1 origin "refs/tags/$previous:refs/tags/$previous"
+          fi
+          python3 scripts/build_release_notes.py \
+            --previous-tag "$previous" \
+            --markdown build/release-notes.md \
+            --manifest build/app/outputs/flutter-apk/app-update.json
+          cat build/release-notes.md >> "$GITHUB_STEP_SUMMARY"
 
       - name: Verify fixed release signing certificate
         if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master'
@@ -178,6 +197,7 @@ jobs:
             build/app/outputs/flutter-apk/app-release.apk
             build/app/outputs/flutter-apk/app-release.apk.sha256
             build/app/outputs/flutter-apk/app-update.json
+          body_path: build/release-notes.md
           generate_release_notes: true
           draft: false
           prerelease: false

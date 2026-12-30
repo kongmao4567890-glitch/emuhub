@@ -9,6 +9,7 @@ import '../../features/favorites/favorites_page.dart';
 import '../../features/home/home_page.dart';
 import '../../features/news/news_detail_page.dart';
 import '../../features/news/news_page.dart';
+import '../../features/settings/changelog_page.dart';
 import '../../features/settings/settings_page.dart';
 import '../../features/updates/update_center_page.dart';
 
@@ -96,6 +97,10 @@ final GoRouter appRouter = GoRouter(
       ),
     ),
     GoRoute(
+      path: AppRoutes.changelog,
+      builder: (context, state) => const ChangelogPage(),
+    ),
+    GoRoute(
       path: AppRoutes.news,
       builder: (context, state) => const NewsPage(),
     ),
@@ -129,6 +134,7 @@ class AppRoutes {
   static const String updates = '/updates';
   static const String favorites = '/favorites';
   static const String settings = '/settings';
+  static const String changelog = '/changelog';
   static const String news = '/news';
   static const String newsDetail = '/news/:id';
 

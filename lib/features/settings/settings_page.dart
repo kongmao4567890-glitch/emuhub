@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 
 import '../../core/constants/app_constants.dart';
+import '../../core/router/app_router.dart';
 import '../../data/repositories/settings_repository.dart';
 import '../../providers.dart';
 import '../app_update/app_update_prompt.dart';
@@ -208,6 +210,14 @@ class SettingsPage extends ConsumerWidget {
                     color: theme.colorScheme.onSurfaceVariant,
                   ),
                 ),
+              ),
+              const Divider(height: 1, indent: 16),
+              ListTile(
+                leading: const Icon(Icons.history),
+                title: const Text('更新日志'),
+                subtitle: const Text('查看历次新增与改动'),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: () => context.push(AppRoutes.changelog),
               ),
               const Divider(height: 1, indent: 16),
               ListTile(

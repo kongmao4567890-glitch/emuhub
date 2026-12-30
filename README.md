@@ -31,6 +31,10 @@ App 直接从官方数据源检测版本更新（无后端）：
 | 仅源码 | Eden-NS2 等尚无发布版本的项目 | 不检查更新，详情页直接打开源码仓库（需自行编译） |
 | 已下架 | Citron Neo、WinNative 等官方仓库已消失的项目 | 不检查更新、不提供下载，仅保留说明与替代建议 |
 
+## 更新日志
+
+历次改动见 [CHANGELOG.md](CHANGELOG.md)，App 内可在“设置 → 更新日志”查看。每次构建由 `scripts/build_release_notes.py` 与上一个 Release 对比，自动把新增条目、模拟器版本变化和新增资讯写入 Release 页面与 App 更新弹窗；功能改动需在 `CHANGELOG.md` 顶部新增一节。
+
 ## 技术栈
 
 - **框架**：Flutter (Dart)
