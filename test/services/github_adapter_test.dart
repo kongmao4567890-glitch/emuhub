@@ -326,6 +326,76 @@ void main() {
     expect(result?.releaseNotes, 'Automated CI build');
   });
 
+  test('shows the title version when the tag is a fixed channel name', () async {
+    final dio = Dio();
+    dio.interceptors.add(
+      InterceptorsWrapper(
+        onRequest: (options, handler) {
+          final path = options.uri.path;
+          if (path.endsWith('/releases')) {
+            handler.resolve(
+              Response<String>(
+                requestOptions: options,
+                statusCode: 200,
+                data: _releaseCard(
+                  '/nexium-emu/nexium-nightly/releases/tag/latest',
+                  'NeXium v1.0.0',
+                  '2026-07-16T07:17:29Z',
+                  'Automated CI build',
+                ),
+              ),
+            );
+            return;
+          }
+          if (path.endsWith('/releases.atom')) {
+            handler.resolve(
+              Response<String>(
+                requestOptions: options,
+                statusCode: 200,
+                data: '''<?xml version="1.0" encoding="UTF-8"?>
+<feed>
+  <entry>
+    <updated>2026-07-16T07:17:29Z</updated>
+    <link rel="alternate" href="https://github.com/nexium-emu/nexium-nightly/releases/tag/latest"/>
+    <title>NeXium v1.0.0</title>
+    <content type="html">&lt;p&gt;Automated CI build&lt;/p&gt;</content>
+  </entry>
+</feed>''',
+              ),
+            );
+            return;
+          }
+          if (path.contains('/expanded_assets/latest')) {
+            handler.resolve(
+              Response<String>(
+                requestOptions: options,
+                statusCode: 200,
+                data: '<a href="/nexium-emu/nexium-nightly/releases/'
+                    'download/latest/nexium-windows-x86_64.zip">ZIP</a>',
+              ),
+            );
+            return;
+          }
+          handler.reject(
+            DioException(
+              requestOptions: options,
+              type: DioExceptionType.badResponse,
+            ),
+          );
+        },
+      ),
+    );
+
+    final result = await GitHubReleasesAdapter(dio: dio).fetchLatestVersion(
+      _nexium(),
+      includeDetails: true,
+    );
+
+    expect(result?.version, '1.0.0');
+    expect(result?.releaseDate, DateTime.parse('2026-07-16T07:17:29Z'));
+    expect(result?.releaseNotes, 'Automated CI build');
+  });
+
   test('compares release times across a separate GitHub CI repository',
       () async {
     final dio = Dio();

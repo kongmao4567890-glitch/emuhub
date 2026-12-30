@@ -213,6 +213,8 @@ class AppTheme {
         return '官网';
       case 'source':
         return '仅源码';
+      case 'removed':
+        return '已下架';
       default:
         return '未知来源';
     }

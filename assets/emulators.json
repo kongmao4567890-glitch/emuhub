@@ -1,6 +1,6 @@
 {
-  "version": "3.11.0",
-  "lastUpdated": "2026-12-18",
+  "version": "3.12.0",
+  "lastUpdated": "2026-12-30",
   "consoles": [
     {
       "id": "multi_system",
@@ -495,16 +495,16 @@
       "emulators": [
         {
           "id": "virtual_jaguar_core",
-          "name": "Virtual Jaguar (RetroArch 核心)",
+          "name": "Virtual Jaguar",
           "openSource": true,
           "sourceType": "github",
           "sourceUrl": "https://github.com/libretro/virtualjaguar-libretro",
           "playStoreId": "",
-          "website": "",
+          "website": "https://virtualjaguar.org/",
           "core": "Virtual Jaguar",
           "compatibility": "medium",
           "minAndroid": "6.0",
-          "description": "Atari Jaguar目前仅能通过RetroArch的Virtual Jaguar核心模拟，安卓端无独立App，需通过RetroArch核心下载器获取，兼容性中等",
+          "description": "Atari Jaguar 模拟器。3.x 起在原 Libretro 核心之外新增独立桌面应用，支持 Windows、Linux、macOS 以及 Jaguar CD；安卓端仍需通过 RetroArch 的核心下载器使用。",
           "downloadUrl": "https://github.com/libretro/virtualjaguar-libretro/releases",
           "iconPath": "assets/emulators/virtual_jaguar_core.png",
           "platforms": [
@@ -1348,6 +1348,31 @@
             "macos"
           ],
           "desktopRequirements": "64 位 Windows / Linux / macOS，支持 OpenGL 或 Vulkan 的显卡"
+        },
+        {
+          "id": "hollycast",
+          "name": "Hollycast",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/nexus382/Hollycast",
+          "playStoreId": "",
+          "website": "https://nexus382.github.io/Hollycast/",
+          "core": "Flycast",
+          "compatibility": "high",
+          "minAndroid": "5.0",
+          "description": "基于 Flycast 的 Dreamcast / NAOMI / NAOMI 2 / Atomiswave 分支，加入封面游戏库、DCnet 联机找人，并可把手机当作 VMU 使用。Android 安装包装在 “Hollycast-release.apk.zip” 内，需先解压。",
+          "downloadUrl": "https://github.com/nexus382/Hollycast/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/hollycast.png",
+          "platforms": [
+            "android",
+            "windows",
+            "linux",
+            "macos"
+          ],
+          "desktopRequirements": "64 位 Windows / Linux / macOS",
+          "releaseTagPattern": "^v\\d"
         }
       ]
     },
@@ -1502,6 +1527,28 @@
             "macos"
           ],
           "desktopRequirements": "64 位 Windows / Linux / macOS"
+        },
+        {
+          "id": "retrogbm",
+          "name": "RetroGBm",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/Callum5042/RetroGBm",
+          "playStoreId": "",
+          "website": "https://retrogbm.com/",
+          "core": "",
+          "compatibility": "high",
+          "minAndroid": "10.0",
+          "description": "无广告的 Game Boy / Game Boy Color 模拟器，支持手机与电脑之间联机对战和交换。",
+          "downloadUrl": "https://github.com/Callum5042/RetroGBm/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/retrogbm.png",
+          "platforms": [
+            "android",
+            "windows"
+          ],
+          "desktopRequirements": "64 位 Windows"
         }
       ]
     },
@@ -1901,6 +1948,26 @@
             "linux"
           ],
           "desktopRequirements": "64 位 Windows（安装包或便携版）或 Linux（AppImage）"
+        },
+        {
+          "id": "joey64",
+          "name": "Joey64",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/JoeysRetroHandhelds/Joey64",
+          "playStoreId": "com.joeysretro.joey64",
+          "website": "https://github.com/JoeysRetroHandhelds/Joey64",
+          "core": "Mupen64Plus-Next",
+          "compatibility": "high",
+          "minAndroid": "10.0",
+          "description": "面向安卓掌机的 N64 模拟器，核心为 Mupen64Plus-Next 的定制分支，提供手柄优先的封面游戏库、单游戏设置与游戏内菜单，触屏也可使用；GitHub 与 Google Play 均可安装。",
+          "downloadUrl": "https://github.com/JoeysRetroHandhelds/Joey64/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/joey64.png",
+          "platforms": [
+            "android"
+          ]
         }
       ]
     },
@@ -2103,6 +2170,26 @@
             "macos"
           ],
           "desktopRequirements": "需 RetroArch 等 Libretro 前端；Windows x64、Linux（x86_64 / arm64）、macOS（x86_64 / arm64）"
+        },
+        {
+          "id": "seedlessds",
+          "name": "SeedlessDS",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/SapphireRhodonite/SeedlessDS",
+          "playStoreId": "",
+          "website": "https://github.com/SapphireRhodonite/SeedlessDS",
+          "core": "",
+          "compatibility": "high",
+          "minAndroid": "5.0",
+          "description": "手柄优先的 NDS 模拟器，使用偏重性能的轻量核心，单屏与双屏布局灵活，适合 ARM64 安卓掌机。",
+          "downloadUrl": "https://github.com/SapphireRhodonite/SeedlessDS/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/seedlessds.png",
+          "platforms": [
+            "android"
+          ]
         }
       ]
     },
@@ -2232,15 +2319,15 @@
           "id": "mandarine",
           "name": "Mandarine",
           "openSource": true,
-          "sourceType": "github",
+          "sourceType": "removed",
           "sourceUrl": "https://github.com/mandarine3ds/mandarine",
           "playStoreId": "",
-          "website": "https://github.com/mandarine3ds/mandarine",
+          "website": "",
           "core": "Citra",
           "compatibility": "high",
           "minAndroid": "10.0",
-          "description": "Citra 停更后出现的 3DS 模拟器分支，加入多项以性能为导向的改动；最新 1.3.0 以 Mandarine-Neo 名义发布，提供 Android APK 与 Windows、Linux、macOS 构建。项目自述多数用户仍推荐使用 Azahar。",
-          "downloadUrl": "https://github.com/mandarine3ds/mandarine/releases",
+          "description": "Citra 停更后出现的 3DS 模拟器分支，最后版本为 1.3.0。原仓库与后续的 Mandarine-Neo 仓库均已消失；项目此前自己也推荐多数用户使用 Azahar。",
+          "downloadUrl": "",
           "devUrl": "",
           "nightlyUrl": "",
           "iconPath": "assets/emulators/mandarine.png",
@@ -2372,6 +2459,28 @@
             "macos"
           ],
           "desktopRequirements": "64 位 Windows / Linux（AppImage）/ macOS，支持 OpenGL 或 Vulkan 的显卡"
+        },
+        {
+          "id": "dolphinxr_pc",
+          "name": "DolphinXR",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/iChris4/DolphinXR",
+          "playStoreId": "",
+          "website": "https://github.com/iChris4/DolphinXR",
+          "core": "Dolphin",
+          "compatibility": "medium",
+          "minAndroid": "",
+          "description": "Dolphin 的 VR 分支（DolphinVR 的延续），通过 OpenXR 以立体视角游玩 GameCube / Wii 游戏，另提供 Meta Quest 独立运行版 APK（不适用于普通手机）。",
+          "downloadUrl": "https://github.com/iChris4/DolphinXR/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/dolphinxr_pc.png",
+          "platforms": [
+            "windows",
+            "linux"
+          ],
+          "desktopRequirements": "64 位 Windows / Linux，需 OpenXR 兼容的 VR 头显"
         }
       ]
     },
@@ -2425,6 +2534,27 @@
             "macos"
           ],
           "desktopRequirements": "64 位 Windows / Linux / macOS"
+        },
+        {
+          "id": "watermelonu",
+          "name": "WatermelonU",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/SapphireRhodonite/Cemu",
+          "playStoreId": "",
+          "website": "https://github.com/SapphireRhodonite/Cemu",
+          "core": "Cemu",
+          "compatibility": "medium",
+          "minAndroid": "11.0",
+          "description": "Cemu 的 Android 分支（原名 Cemu DS），重点适配双屏安卓掌机，可把电视画面与 GamePad 画面分到两块屏幕，支持 amiibo。项目公布的兼容列表中，在 RG DDS 上实测的 119 款游戏有 104 款可进入游戏；需自备密钥与游戏。",
+          "downloadUrl": "https://github.com/SapphireRhodonite/Cemu/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/watermelonu.png",
+          "platforms": [
+            "android"
+          ],
+          "releaseTagPattern": "^\\d+\\.\\d+\\.\\d+[a-z]*-\\d"
         }
       ]
     },
@@ -2465,17 +2595,17 @@
           "id": "citron_neo",
           "name": "Citron Neo",
           "openSource": true,
-          "sourceType": "github",
+          "sourceType": "removed",
           "sourceUrl": "https://github.com/citron-neo/emulator",
           "playStoreId": "",
-          "website": "https://github.com/citron-neo/emulator",
+          "website": "",
           "core": "",
           "compatibility": "medium",
           "minAndroid": "12.0",
-          "description": "Nintendo Switch 模拟器的活跃分支，官方 Release 同时提供 Android APK、Windows、Linux AppImage 与 macOS 构建，采用 Vulkan 渲染路线。",
-          "downloadUrl": "https://github.com/citron-neo/emulator/releases",
+          "description": "Eden 系 Switch 模拟器分支。GitHub 仓库因任天堂 2026 年 11 月的 DMCA 通知被下架，最后的官方构建停留在 11 月 6 日，官网仍指向已失效的仓库。网上出现的“Citron 下载站”无法确认真伪，建议改用 Eden 或 Lemon。",
+          "downloadUrl": "",
           "devUrl": "",
-          "nightlyUrl": "https://github.com/citron-neo/CI/releases",
+          "nightlyUrl": "",
           "iconPath": "assets/emulators/citron_neo.png",
           "platforms": [
             "android",
@@ -2616,6 +2746,27 @@
             "android"
           ],
           "desktopRequirements": "Windows x64、Linux x64 或 macOS（Apple Silicon，MoltenVK）；需 Vulkan 显卡并自备固件与密钥"
+        },
+        {
+          "id": "peanuts_native",
+          "name": "Peanuts Native",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/igawa6/peanuts-native",
+          "playStoreId": "",
+          "website": "https://github.com/igawa6/peanuts-native",
+          "core": "",
+          "compatibility": "low",
+          "minAndroid": "13.0",
+          "description": "把自己转储的 Switch 游戏转换成可在安卓设备上原生运行的应用，并非传统模拟器，第二块屏幕可显示实时地图等辅助信息，主要面向双屏掌机；仅支持项目列出的游戏。",
+          "downloadUrl": "https://github.com/igawa6/peanuts-native/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/peanuts_native.png",
+          "platforms": [
+            "android"
+          ],
+          "releaseTagPattern": "^v\\d"
         }
       ]
     },
@@ -3068,18 +3219,38 @@
           "id": "ps3native",
           "name": "PS3Native",
           "openSource": true,
-          "sourceType": "github",
+          "sourceType": "removed",
           "sourceUrl": "https://github.com/maxjivi05/PS3Native",
           "playStoreId": "",
-          "website": "https://github.com/maxjivi05/PS3Native",
+          "website": "",
           "core": "RPCS3",
           "compatibility": "low",
           "minAndroid": "12.0",
-          "description": "直接构建在最新上游 RPCS3 代码上的 Android PS3 模拟器，将已归档的 RPCS3-Android 移植并入并持续同步上游，提供 Vulkan 渲染、PPU/SPU 重编译器、单游戏配置，以及可选的 LSFG 插帧。",
-          "downloadUrl": "https://github.com/maxjivi05/PS3Native/releases",
+          "description": "基于 RPCS3 的 Android PS3 模拟器。原仓库已从 GitHub 消失，不再有官方下载；其代码由 DukePS3 延续，也可改用本机种下的其他模拟器。",
+          "downloadUrl": "",
           "devUrl": "",
           "nightlyUrl": "",
           "iconPath": "assets/emulators/ps3native.png",
+          "platforms": [
+            "android"
+          ]
+        },
+        {
+          "id": "dukeps3",
+          "name": "DukePS3",
+          "openSource": true,
+          "sourceType": "source",
+          "sourceUrl": "https://github.com/thecrixux/DukePS3",
+          "playStoreId": "",
+          "website": "https://github.com/thecrixux/DukePS3",
+          "core": "RPCS3",
+          "compatibility": "low",
+          "minAndroid": "12.0",
+          "description": "由 PS3Native（原仓库已下架）延续而来的 RPCS3 Android 分支，适配骁龙与 Mali 显卡，提供 LSFG 等插帧选项。目前 GitHub 只有源码标签、没有正式 Release，需自行编译。",
+          "downloadUrl": "https://github.com/thecrixux/DukePS3",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/dukeps3.png",
           "platforms": [
             "android"
           ]
@@ -3123,20 +3294,21 @@
           "id": "ppsspp_xtreme",
           "name": "PPSSPP-Xtreme",
           "openSource": true,
-          "sourceType": "github",
+          "sourceType": "removed",
           "sourceUrl": "https://github.com/KMFDManic/PPSSPP-Xtreme",
           "playStoreId": "",
           "website": "",
           "core": "",
           "compatibility": "high",
           "minAndroid": "5.0",
-          "description": "PPSSPP的低端设备优化分叉，主打Lower Spec Xtreme性能模式，含音频修复等额外功能，2026年1月更新",
-          "downloadUrl": "https://github.com/KMFDManic/PPSSPP-Xtreme/releases",
+          "description": "PPSSPP 的低端设备优化分支。原仓库已从 GitHub 消失，不再有官方下载；建议使用官方 PPSSPP。",
+          "downloadUrl": "",
           "devUrl": "",
           "iconPath": "assets/emulators/ppsspp.png",
           "platforms": [
             "android"
-          ]
+          ],
+          "nightlyUrl": ""
         }
       ]
     },
@@ -3176,19 +3348,20 @@
           "name": "Vita3K",
           "openSource": true,
           "sourceType": "github",
-          "sourceUrl": "https://github.com/Vita3K/Vita3K-Android",
+          "sourceUrl": "https://github.com/Vita3K/Vita3K-builds",
           "playStoreId": "",
           "website": "https://vita3k.org/",
           "core": "",
           "compatibility": "medium",
-          "minAndroid": "10.0",
-          "description": "目前唯一活跃的PS Vita模拟器Android移植版，支持FSR升频、分数升频、FPS破解(30fps游戏可60fps运行)、纹理替换、自定义驱动，需骁龙8系列及以上高端设备，2026年持续更新",
-          "downloadUrl": "https://github.com/Vita3K/Vita3K-Android/releases",
-          "devUrl": "https://github.com/Vita3K/Vita3K-Android/releases",
+          "minAndroid": "9.0",
+          "description": "开源 PS Vita 模拟器的官方 Android 版，现已并入主仓库自动构建，几乎每天更新。支持 FSR 升频、分辨率倍增、60 帧补丁、纹理替换与自定义驱动，建议使用骁龙 8 系列及以上设备。",
+          "downloadUrl": "https://github.com/Vita3K/Vita3K-builds/releases",
+          "devUrl": "",
           "iconPath": "assets/emulators/vita3k.png",
           "platforms": [
             "android"
-          ]
+          ],
+          "nightlyUrl": ""
         },
         {
           "id": "vita3k_ikhoeyzx",
@@ -3233,14 +3406,14 @@
           "name": "Vita3K (PC)",
           "openSource": true,
           "sourceType": "github",
-          "sourceUrl": "https://github.com/Vita3K/Vita3K",
+          "sourceUrl": "https://github.com/Vita3K/Vita3K-builds",
           "playStoreId": "",
           "website": "https://vita3k.org/",
           "core": "",
           "compatibility": "medium",
           "minAndroid": "9.0",
           "description": "首个开源 PlayStation Vita 模拟器，PC 版支持 Windows、Linux 和 macOS。",
-          "downloadUrl": "https://github.com/Vita3K/Vita3K/releases",
+          "downloadUrl": "https://github.com/Vita3K/Vita3K-builds/releases",
           "devUrl": "",
           "nightlyUrl": "",
           "iconPath": "assets/emulators/vita3k_pc.png",
@@ -3421,16 +3594,16 @@
           "id": "whittyarcade_pc",
           "name": "WhittyArcade",
           "openSource": true,
-          "sourceType": "github",
+          "sourceType": "removed",
           "sourceUrl": "https://github.com/CrownParkComputing/MANX",
           "playStoreId": "",
-          "website": "https://github.com/CrownParkComputing/MANX",
+          "website": "",
           "core": "",
           "compatibility": "medium",
           "minAndroid": "",
-          "description": "仍在早期开发的独立多系统街机模拟器，覆盖 Namco System 22/246、Sega Model 1/2、System 16B、Galaga/Galaxian 等硬件，使用自有调度器与前端。",
-          "downloadUrl": "https://github.com/CrownParkComputing/MANX/releases",
-          "devUrl": "https://github.com/CrownParkComputing/MANX/releases",
+          "description": "早期开发中的多系统街机模拟器（Namco System 22 / 246、Sega Model 1 / 2 等）。原仓库已从 GitHub 消失；世嘉 Model 系列可改用 Keisho。",
+          "downloadUrl": "",
+          "devUrl": "",
           "nightlyUrl": "",
           "iconPath": "assets/emulators/whittyarcade_pc.png",
           "platforms": [
@@ -3553,23 +3726,25 @@
         {
           "id": "teknoparrot_pc",
           "name": "TeknoParrot",
-          "openSource": true,
-          "sourceType": "github",
-          "sourceUrl": "https://github.com/teknogods/TeknoParrotUI",
+          "openSource": false,
+          "sourceType": "website",
+          "sourceUrl": "https://teknoparrot.com/en/Home/Download",
           "playStoreId": "",
           "website": "https://teknoparrot.com/",
           "core": "",
           "compatibility": "medium",
-          "minAndroid": "",
-          "description": "面向 PC 架构街机（Taito Type X、Sega Lindbergh / RingEdge / Nu、Namco System ES 等）的兼容层与启动器，可运行大量 2000 年后的现代街机游戏，并提供 JVS 与光枪映射。",
-          "downloadUrl": "https://github.com/teknogods/TeknoParrotUI/releases",
+          "minAndroid": "10.0",
+          "description": "面向 PC 架构街机（Taito Type X、Sega Lindbergh / RingEdge / Nu、Namco System ES 等）的兼容层与启动器，可运行大量 2000 年后的现代街机游戏，并提供 JVS 与光枪映射。界面已升级到 2.0，官网现同时提供 Windows、Linux 与 Android（ARM64）版；原 GitHub 界面仓库已不可访问，请以官网下载为准。Android 最低版本官网未注明。",
+          "downloadUrl": "https://teknoparrot.com/en/Home/Download",
           "devUrl": "",
           "nightlyUrl": "",
           "iconPath": "assets/emulators/teknoparrot_pc.png",
           "platforms": [
-            "windows"
+            "android",
+            "windows",
+            "linux"
           ],
-          "desktopRequirements": "64 位 Windows 10/11，需安装 .NET 与 Visual C++ 运行库"
+          "desktopRequirements": "64 位 Windows 10/11 或 Linux"
         },
         {
           "id": "hypseus_pc",
@@ -3614,6 +3789,148 @@
             "linux"
           ],
           "desktopRequirements": "仅 Linux（推荐 Ubuntu 22.04，AppImage / Flatpak 适用于多数发行版），Intel / NVIDIA / AMD 显卡"
+        },
+        {
+          "id": "keisho",
+          "name": "Keisho",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/Keisho-Emu/Keisho",
+          "playStoreId": "",
+          "website": "https://github.com/Keisho-Emu/Keisho",
+          "core": "",
+          "compatibility": "high",
+          "minAndroid": "7.0",
+          "description": "原名 sm2-emu，覆盖世嘉 Model 1 / 2 / 3 三代基板，收录 163 套游戏，大多能以完整 3D 与声音运行；Model 3 已测的 54 套中 52 套可进入游戏。除桌面版外还提供 Android APK，支持 Vulkan 与 OpenGL ES。",
+          "downloadUrl": "https://github.com/Keisho-Emu/Keisho/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/keisho.png",
+          "platforms": [
+            "android",
+            "windows",
+            "linux",
+            "macos"
+          ],
+          "desktopRequirements": "64 位 Windows / Linux / macOS，Linux 为主要平台（AppImage），支持 Vulkan 或 OpenGL",
+          "releaseTagPattern": "^v\\d"
+        },
+        {
+          "id": "odin",
+          "name": "Odin",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/tovarichtch/odin",
+          "playStoreId": "",
+          "website": "https://github.com/tovarichtch/odin",
+          "core": "",
+          "compatibility": "medium",
+          "minAndroid": "11.0",
+          "description": "少见的世嘉 Hikaru 基板模拟器，可运行《电脑战机 Virtual-On Force》《Planet Harriers》《Star Wars Racer Arcade》等全部六款游戏，另支持 Gaelco 的 PowerVR、3D 与 C82 基板；支持方向盘力反馈、光枪与多机联网。",
+          "downloadUrl": "https://github.com/tovarichtch/odin/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/odin.png",
+          "platforms": [
+            "android",
+            "windows",
+            "linux",
+            "macos"
+          ],
+          "desktopRequirements": "64 位 Windows / Linux / macOS"
+        },
+        {
+          "id": "model3_vulkan_pc",
+          "name": "Model 3-Vulkan",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/Igloo-Garage/Model-3-Vulkan",
+          "playStoreId": "",
+          "website": "https://github.com/Igloo-Garage/Model-3-Vulkan",
+          "core": "Supermodel",
+          "compatibility": "high",
+          "minAndroid": "",
+          "description": "基于 Supermodel 的世嘉 Model 3 模拟器，改用 Vulkan 渲染，提供 Windows、Linux 与 macOS（Intel / Apple 芯片）构建。",
+          "downloadUrl": "https://github.com/Igloo-Garage/Model-3-Vulkan/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/model3_vulkan_pc.png",
+          "platforms": [
+            "windows",
+            "linux",
+            "macos"
+          ],
+          "desktopRequirements": "64 位 Windows / Linux / macOS，需支持 Vulkan 1.3 的显卡"
+        },
+        {
+          "id": "xemu_chihiro_pc",
+          "name": "xemu Chihiro 分支",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/tovarichtch/xemu",
+          "playStoreId": "",
+          "website": "https://github.com/tovarichtch/xemu",
+          "core": "xemu",
+          "compatibility": "medium",
+          "minAndroid": "",
+          "description": "在 xemu 上加入世嘉 Chihiro 街机基板支持，可运行《OutRun 2》《死亡之屋 III》《VR 战警 3》《湾岸 Midnight Maximum Tune 1 / 2》等，支持方向盘力反馈、光枪、读卡器与多机联网；仍为测试版。",
+          "downloadUrl": "https://github.com/tovarichtch/xemu/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/xemu.png",
+          "platforms": [
+            "windows",
+            "linux",
+            "macos"
+          ],
+          "desktopRequirements": "64 位 Windows / Linux / macOS，需自备 BIOS 与游戏"
+        },
+        {
+          "id": "arcadeduck_pc",
+          "name": "ArcadeDuck",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/stilljc/ArcadeDuck",
+          "playStoreId": "",
+          "website": "https://stilljc.github.io/ArcadeDuck-Site/",
+          "core": "DuckStation (GPL)",
+          "compatibility": "medium",
+          "minAndroid": "",
+          "description": "基于 DuckStation GPL 版本的街机模拟器，专门支持源自 PlayStation 硬件的街机基板。",
+          "downloadUrl": "https://github.com/stilljc/ArcadeDuck/releases",
+          "devUrl": "https://github.com/stilljc/ArcadeDuck/releases/tag/dev",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/arcadeduck_pc.png",
+          "platforms": [
+            "windows",
+            "linux"
+          ],
+          "desktopRequirements": "64 位 Windows / Linux",
+          "releaseTagPattern": "^latest$"
+        },
+        {
+          "id": "visual_pinball_x",
+          "name": "Visual Pinball X",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/vpinball/vpinball",
+          "playStoreId": "",
+          "website": "https://github.com/vpinball/vpinball",
+          "core": "",
+          "compatibility": "high",
+          "minAndroid": "13.0",
+          "description": "最主流的开源弹珠台模拟器与编辑器，已有一千多款真实弹珠台被复刻，配合 PinMAME 可运行原机 ROM。10.9 起提供 Android 手机与 Quest 构建，桌面端覆盖 Windows、Linux 与 macOS；目前 10.9 为候选版，稳定版为 10.8。",
+          "downloadUrl": "https://github.com/vpinball/vpinball/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/visual_pinball_x.png",
+          "platforms": [
+            "android",
+            "windows",
+            "linux",
+            "macos"
+          ],
+          "desktopRequirements": "64 位 Windows / Linux / macOS，支持 Vulkan / Metal / DirectX 11 的显卡"
         }
       ]
     },
@@ -4218,6 +4535,29 @@
             "macos"
           ],
           "desktopRequirements": "64 位 Windows / Linux / macOS"
+        },
+        {
+          "id": "fivedo_pc",
+          "name": "5DO",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/purelogiccode/5DO",
+          "playStoreId": "",
+          "website": "https://github.com/purelogiccode/5DO",
+          "core": "FreeDO",
+          "compatibility": "high",
+          "minAndroid": "",
+          "description": "FreeDO 核心的 C# 移植，带现代化桌面界面、封面库与 xBR / FSR 滤镜；项目公布的测试中 378 款游戏有 375 款可玩。沿用 FreeDO 的修改版 LGPL，限制商业用途。",
+          "downloadUrl": "https://github.com/purelogiccode/5DO/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/fivedo_pc.png",
+          "platforms": [
+            "windows",
+            "linux",
+            "macos"
+          ],
+          "desktopRequirements": "64 位 Windows / Linux / macOS（Apple 芯片），需自备 3DO BIOS"
         }
       ]
     },
@@ -4338,6 +4678,29 @@
             "macos"
           ],
           "desktopRequirements": "64 位 Windows / Linux / macOS"
+        },
+        {
+          "id": "vboycolor",
+          "name": "VBoy Color",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/yuk27/VBoyColor",
+          "playStoreId": "",
+          "website": "https://github.com/yuk27/VBoyColor",
+          "core": "",
+          "compatibility": "high",
+          "minAndroid": "10.0",
+          "description": "为 Virtual Boy 游戏上色的模拟器，可用预设配色替换原本的红黑画面，支持普通 Android 手机与 Meta Quest，桌面端提供 Windows 与 Linux 版及 Libretro 核心；仍为 Beta。",
+          "downloadUrl": "https://github.com/yuk27/VBoyColor/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/vboycolor.png",
+          "platforms": [
+            "android",
+            "windows",
+            "linux"
+          ],
+          "desktopRequirements": "64 位 Windows / Linux"
         }
       ]
     },
@@ -4432,15 +4795,15 @@
           "id": "winnative",
           "name": "WinNative",
           "openSource": true,
-          "sourceType": "github",
+          "sourceType": "removed",
           "sourceUrl": "https://github.com/WinNative-Emu/WinNative",
           "playStoreId": "",
           "website": "",
           "core": "Wine / Box64 / FEX",
           "compatibility": "medium",
           "minAndroid": "8.0",
-          "description": "面向 ARM64 Android 的开源 Windows x86_64 游戏运行环境，融合 Winlator Bionic 与 Pluvia，支持 Wine、Box64、FEX/UnixLibs、Proton，以及 Steam、Epic、GOG 游戏库、云存档、触屏 HUD、手柄、外接显示器和组件下载。另可按需下载 Libretro、Dolphin 与 ARMSX2 等复古主机核心。",
-          "downloadUrl": "https://github.com/WinNative-Emu/WinNative/releases",
+          "description": "在 Android 上运行 Windows 游戏的 Winlator Bionic 分支。GitHub 组织已于 2026 年 11 月消失，不再有官方下载；可改用 GameNative、Bannerlator 或 DroidDeck。",
+          "downloadUrl": "",
           "devUrl": "",
           "nightlyUrl": "",
           "iconPath": "assets/emulators/winnative.png",
@@ -4642,6 +5005,70 @@
             "macos"
           ],
           "desktopRequirements": "需 RetroArch 等 Libretro 前端；提供 Windows、Linux（x64 / ARM）与 macOS 核心"
+        },
+        {
+          "id": "geardox_pc",
+          "name": "Geardox",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/drhelius/Geardox",
+          "playStoreId": "",
+          "website": "https://github.com/drhelius/Geardox",
+          "core": "",
+          "compatibility": "medium",
+          "minAndroid": "",
+          "description": "Gear 系列作者 drhelius 的全新 PC 模拟器，模拟 386 / 486 / 奔腾整机，可安装 MS-DOS 5–6.22 与 Windows 3.1 / 95 / 98，并提供调试工具和 Libretro 核心。",
+          "downloadUrl": "https://github.com/drhelius/Geardox/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/geardox_pc.png",
+          "platforms": [
+            "windows",
+            "linux",
+            "macos"
+          ],
+          "desktopRequirements": "64 位 Windows（含 ARM64）/ Ubuntu 24.04 及以上 / macOS（Apple 芯片）"
+        },
+        {
+          "id": "bannerlator",
+          "name": "Bannerlator",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/The412Banner/Bannerlator",
+          "playStoreId": "",
+          "website": "https://github.com/The412Banner/Bannerlator",
+          "core": "Wine / Box64",
+          "compatibility": "medium",
+          "minAndroid": "8.0",
+          "description": "在 Android 上运行 Windows 游戏的 Winlator 系分支，结合 Wine 与 Box64，提供在线配置库、Mali 适配报告以及 Steam / Epic / GOG 接入，更新频繁。每版提供 standard、ludashi 等多个包名，普通用户选 standard；安装包约 580 MB。",
+          "downloadUrl": "https://github.com/The412Banner/Bannerlator/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/bannerlator.png",
+          "platforms": [
+            "android"
+          ],
+          "releaseTagPattern": "^v?\\d+\\.\\d"
+        },
+        {
+          "id": "droiddeck",
+          "name": "DroidDeck",
+          "openSource": true,
+          "sourceType": "gitlab",
+          "sourceUrl": "https://gitlab.com/droiddeck/DroidDeck",
+          "playStoreId": "",
+          "website": "https://droid-deck.dev/",
+          "core": "Proton / FEX",
+          "compatibility": "medium",
+          "minAndroid": "8.0",
+          "description": "把 SteamOS 体验搬到 Android：可进入 Steam 游戏模式或完整 Linux 桌面，并接入 GOG、Epic 等商店，全部开源、无广告。推荐 Adreno 650 / 725 及以上显卡，Mali 与 Xclipse 属实验性支持；首次运行需约 3 GB 空间。请只从官网或 GitLab 下载。",
+          "downloadUrl": "https://droid-deck.dev/download/",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/droiddeck.png",
+          "platforms": [
+            "android"
+          ]
         }
       ]
     },
@@ -4858,23 +5285,23 @@
           "name": "xemu",
           "openSource": true,
           "sourceType": "github",
-          "sourceUrl": "https://github.com/mborgerson/xemu",
+          "sourceUrl": "https://github.com/xemu-project/xemu",
           "playStoreId": "",
           "website": "https://xemu.app/",
           "core": "",
-          "compatibility": "low",
-          "minAndroid": "10.0",
-          "description": "基于QEMU的低级xbox模拟器，目前主要面向桌面平台，Android端无官方构建，兼容性较低，需从源码自行编译，2026年持续活跃开发",
-          "downloadUrl": "https://github.com/mborgerson/xemu/releases",
-          "devUrl": "https://github.com/mborgerson/xemu/releases",
+          "compatibility": "good",
+          "minAndroid": "",
+          "description": "初代 Xbox 的主流开源模拟器，基于 QEMU 以底层方式模拟整机，大部分游戏已可游玩，支持高分辨率渲染、手柄与联机，持续活跃更新。没有官方 Android 版，需自备 BIOS 与硬盘镜像。",
+          "downloadUrl": "https://github.com/xemu-project/xemu/releases",
+          "devUrl": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
           "iconPath": "assets/emulators/xemu.png",
           "platforms": [
-            "android",
             "windows",
             "linux",
             "macos"
           ],
-          "desktopRequirements": "64 位 Windows / Linux / macOS"
+          "desktopRequirements": "64 位 Windows / Linux / macOS",
+          "releaseTagPattern": "^v\\d"
         },
         {
           "id": "cxbx_r",
@@ -5083,6 +5510,26 @@
           "platforms": [
             "android"
           ]
+        },
+        {
+          "id": "driver_driver",
+          "name": "Driver Driver",
+          "openSource": false,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/chosen-man/driver-driver",
+          "playStoreId": "",
+          "website": "https://github.com/chosen-man/driver-driver",
+          "core": "",
+          "compatibility": "high",
+          "minAndroid": "8.0",
+          "description": "集中查找 Turnip / Adreno 自定义显卡驱动的工具，可按本机 GPU 筛选、关注发布者，并记录每款游戏用哪个版本正常；支持中文界面，免费但许可证限制再分发。",
+          "downloadUrl": "https://github.com/chosen-man/driver-driver/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/driver_driver.png",
+          "platforms": [
+            "android"
+          ]
         }
       ]
     },
@@ -5222,6 +5669,27 @@
             "windows"
           ],
           "desktopRequirements": "64 位 Windows 10/11，支持 Vulkan 的显卡"
+        },
+        {
+          "id": "chonkystation4_pc",
+          "name": "ChonkyStation4",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/liuk7071/ChonkyStation4",
+          "playStoreId": "",
+          "website": "https://github.com/liuk7071/ChonkyStation4",
+          "core": "",
+          "compatibility": "low",
+          "minAndroid": "",
+          "description": "ChonkyStation 作者的 PS4 模拟器实验项目，目前可启动少量简单游戏，需自备已解密的固件模块；适合关注研究进展。",
+          "downloadUrl": "https://github.com/liuk7071/ChonkyStation4/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/chonkystation4_pc.png",
+          "platforms": [
+            "windows"
+          ],
+          "desktopRequirements": "64 位 Windows，支持 Vulkan 的显卡"
         }
       ]
     },
@@ -5701,6 +6169,30 @@
             "macos"
           ],
           "desktopRequirements": "64 位 Windows / Linux / macOS"
+        },
+        {
+          "id": "neost",
+          "name": "NeoST",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/habib256/neost",
+          "playStoreId": "",
+          "website": "https://github.com/habib256/neost",
+          "core": "",
+          "compatibility": "medium",
+          "minAndroid": "5.0",
+          "description": "Atari ST / STE / TT / Falcon 模拟器，内置 EmuTOS，无需自备 TOS 即可启动，支持桌面、树莓派、Android 与浏览器。",
+          "downloadUrl": "https://github.com/habib256/neost/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/neost.png",
+          "platforms": [
+            "android",
+            "windows",
+            "linux",
+            "macos"
+          ],
+          "desktopRequirements": "64 位 Windows / Linux / macOS / 树莓派"
         }
       ]
     },
@@ -5805,6 +6297,29 @@
           "iconPath": "assets/emulators/prosystem_core.png",
           "platforms": [
             "android",
+            "windows",
+            "linux",
+            "macos"
+          ],
+          "desktopRequirements": "64 位 Windows / Linux / macOS"
+        },
+        {
+          "id": "test7800_pc",
+          "name": "Test7800",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/JetSetIlly/Test7800",
+          "playStoreId": "",
+          "website": "https://github.com/JetSetIlly/Test7800",
+          "core": "",
+          "compatibility": "medium",
+          "minAndroid": "",
+          "description": "Gopher2600 作者开发的 Atari 7800 模拟器，偏向开发与硬件研究，仍属实验阶段。",
+          "downloadUrl": "https://github.com/JetSetIlly/Test7800/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/test7800_pc.png",
+          "platforms": [
             "windows",
             "linux",
             "macos"
@@ -6622,6 +7137,30 @@
             "macos"
           ],
           "desktopRequirements": "macOS"
+        },
+        {
+          "id": "pom2_pc",
+          "name": "POM2",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/habib256/pom2",
+          "playStoreId": "",
+          "website": "https://github.com/habib256/pom2",
+          "core": "",
+          "compatibility": "medium",
+          "minAndroid": "",
+          "description": "Apple II 系列模拟器，支持 Windows、macOS、Linux、树莓派与浏览器，另有 Libretro 核心。",
+          "downloadUrl": "https://github.com/habib256/pom2/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/pom2_pc.png",
+          "platforms": [
+            "windows",
+            "linux",
+            "macos"
+          ],
+          "desktopRequirements": "64 位 Windows / Linux / macOS / 树莓派",
+          "releaseTagPattern": "^v\\d"
         }
       ]
     },
@@ -7438,6 +7977,27 @@
             "macos"
           ],
           "desktopRequirements": "64 位 Windows / Linux / macOS"
+        },
+        {
+          "id": "opencdi_pc",
+          "name": "OpenCDi",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/sigsantilio/OpenCDi",
+          "playStoreId": "",
+          "website": "https://github.com/sigsantilio/OpenCDi",
+          "core": "",
+          "compatibility": "medium",
+          "minAndroid": "",
+          "description": "以 Rust 编写的飞利浦 CD-i 模拟器，支持数字视频卡（DVC）与 VCD；独立版面向 Windows，另提供 Android、Linux、macOS 可用的 Libretro 核心。",
+          "downloadUrl": "https://github.com/sigsantilio/OpenCDi/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/opencdi_pc.png",
+          "platforms": [
+            "windows"
+          ],
+          "desktopRequirements": "64 位 Windows，需自备 CD-i BIOS"
         }
       ]
     },
@@ -7470,6 +8030,30 @@
             "macos"
           ],
           "desktopRequirements": "64 位 Windows / Linux / macOS"
+        },
+        {
+          "id": "vdream",
+          "name": "V.Dream",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/fodsoft/vdream",
+          "playStoreId": "",
+          "website": "https://github.com/fodsoft/vdream",
+          "core": "",
+          "compatibility": "high",
+          "minAndroid": "9.0",
+          "description": "VTech V.Smile、V.Smile Baby 与 V.Flash 的开源模拟器兼调试器，2.0 起提供 Android 版（官方标注为实验性）。",
+          "downloadUrl": "https://github.com/fodsoft/vdream/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/vdream.png",
+          "platforms": [
+            "android",
+            "windows",
+            "linux"
+          ],
+          "desktopRequirements": "Windows（x64 / ARM64）或 64 位 Linux（AppImage / Flatpak）",
+          "releaseTagPattern": "^v\\d"
         }
       ]
     },
@@ -7594,6 +8178,27 @@
           "platforms": [
             "android"
           ]
+        },
+        {
+          "id": "kirikiroid2",
+          "name": "Kirikiroid2 (无广告版)",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/enaix/Kirikiroid2-debloated",
+          "playStoreId": "",
+          "website": "https://github.com/enaix/Kirikiroid2-debloated",
+          "core": "",
+          "compatibility": "high",
+          "minAndroid": "10.0",
+          "description": "吉里吉里（KiriKiri）视觉小说引擎的 Android 播放器，可直接运行大量日系文字冒险游戏；本仓库去除了广告组件并继续维护。项目声明与 kirikiroid2.com 无关，请勿从该站下载。",
+          "downloadUrl": "https://github.com/enaix/Kirikiroid2-debloated/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/kirikiroid2.png",
+          "platforms": [
+            "android"
+          ],
+          "releaseTagPattern": "^v\\d"
         }
       ]
     },
@@ -7941,6 +8546,28 @@
             "macos"
           ],
           "desktopRequirements": "64 位 Windows / Linux / macOS"
+        },
+        {
+          "id": "vbear_pc",
+          "name": "V-Bear",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/psgm-romhacking/V-Bear",
+          "playStoreId": "",
+          "website": "https://github.com/psgm-romhacking/V-Bear",
+          "core": "",
+          "compatibility": "high",
+          "minAndroid": "",
+          "description": "专门的敦煌科技 Super A’Can 模拟器，可运行已发行的全部 12 款游戏，并提供 Libretro 核心。",
+          "downloadUrl": "https://github.com/psgm-romhacking/V-Bear/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/vbear_pc.png",
+          "platforms": [
+            "windows",
+            "linux"
+          ],
+          "desktopRequirements": "64 位 Windows / Linux"
         }
       ]
     },
@@ -8326,6 +8953,28 @@
             "macos"
           ],
           "desktopRequirements": "64 位 Windows / Linux / macOS"
+        },
+        {
+          "id": "mil_capivaras_pc",
+          "name": "Mil Capivaras",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/psgm-romhacking/mil_capivaras",
+          "playStoreId": "",
+          "website": "https://github.com/psgm-romhacking/mil_capivaras",
+          "core": "",
+          "compatibility": "high",
+          "minAndroid": "",
+          "description": "以 Rust 编写的卡西欧 PV-1000 模拟器，对照 MiSTer FPGA 核心逐帧校验，可运行全部 13 款卡带与 26 款自制游戏，支持即时存档、倒带与录像，并提供 Libretro 核心。",
+          "downloadUrl": "https://github.com/psgm-romhacking/mil_capivaras/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/mil_capivaras_pc.png",
+          "platforms": [
+            "windows",
+            "linux"
+          ],
+          "desktopRequirements": "64 位 Windows / Linux"
         }
       ]
     },
@@ -8792,6 +9441,29 @@
             "macos"
           ],
           "desktopRequirements": "64 位 Windows / Linux / macOS"
+        },
+        {
+          "id": "cub_spiele",
+          "name": "Cub Spiele.Com",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/ONLYUSEmeFEET/Cub-Spiele.Com",
+          "playStoreId": "",
+          "website": "https://github.com/ONLYUSEmeFEET/Cub-Spiele.Com",
+          "core": "",
+          "compatibility": "high",
+          "minAndroid": "5.0",
+          "description": "Tiger Game.com 模拟器，可运行 1997 年起的全部零售游戏与原型，支持触屏、屏幕配色预设与排行榜，提供 Android、Windows、macOS 版，也可在浏览器中直接使用。",
+          "downloadUrl": "https://github.com/ONLYUSEmeFEET/Cub-Spiele.Com/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/cub_spiele.png",
+          "platforms": [
+            "android",
+            "windows",
+            "macos"
+          ],
+          "desktopRequirements": "64 位 Windows 10/11 或 macOS 11 及以上"
         }
       ]
     },
@@ -9190,6 +9862,28 @@
             "macos"
           ],
           "desktopRequirements": "64 位 Windows / Linux / macOS"
+        },
+        {
+          "id": "pc6001vx_pc",
+          "name": "PC6001VX",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/eighttails/PC6001VX",
+          "playStoreId": "",
+          "website": "https://github.com/eighttails/PC6001VX",
+          "core": "",
+          "compatibility": "high",
+          "minAndroid": "",
+          "description": "历史悠久的 NEC PC-6001 / 6601 系列模拟器，附带兼容 BASIC，仍在持续更新。",
+          "downloadUrl": "https://github.com/eighttails/PC6001VX/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/pc6001vx_pc.png",
+          "platforms": [
+            "windows",
+            "linux"
+          ],
+          "desktopRequirements": "64 位 Windows / Linux（AppImage）"
         }
       ]
     },
@@ -9345,6 +10039,27 @@
             "linux"
           ],
           "desktopRequirements": "64 位 Windows 或 Linux，AMD Zen 架构 CPU 最佳（Intel 需启用指令降级），支持 Vulkan 的显卡"
+        },
+        {
+          "id": "nova5_pc",
+          "name": "Nova5",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/nova5emu/nova5",
+          "playStoreId": "",
+          "website": "https://github.com/nova5emu/nova5",
+          "core": "Kyty",
+          "compatibility": "low",
+          "minAndroid": "",
+          "description": "基于 KytyPS5 的 PS5 模拟器分支，加入主机风格的启动界面；仍处早期，能运行的游戏有限。",
+          "downloadUrl": "https://github.com/nova5emu/nova5/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/nova5_pc.png",
+          "platforms": [
+            "windows"
+          ],
+          "desktopRequirements": "64 位 Windows，支持 Vulkan 的现代显卡"
         }
       ]
     },
@@ -9398,16 +10113,17 @@
           "sourceType": "github",
           "sourceUrl": "https://github.com/Djihads80/Eglantine",
           "playStoreId": "",
-          "website": "https://github.com/Djihads80/Eglantine",
+          "website": "https://github.com/Eglantine-Community/Eglantine",
           "core": "Eden",
           "compatibility": "low",
-          "minAndroid": "",
-          "description": "最早公开发布构建、可运行商业游戏的 Nintendo Switch 2 模拟器之一，源自 Eden / Yuzu / Sudachi，由 Camille LaVey 发起。官方说明称《马力欧赛车 世界》在高性能 PC 上可达到接近全速，《斯普拉遁 Raiders》表现不稳定；几乎每天发布 Windows、Linux（含 ARM64 AppImage）与 macOS 预览构建，并提供 PGO 优化版本。",
+          "minAndroid": "13.0",
+          "description": "最受关注的开源 Switch 2 模拟器之一，源自 Eden / Yuzu / Sudachi。官方说明称《马力欧赛车 世界》在多数配置上可全速运行，《斯普拉遁 Raiders》等也运行良好；正式版提供 Windows、Linux（含 ARM64）、macOS 与 Android（arm64）构建，并有 PGO 优化版本。需自备合法转储的密钥与固件。",
           "downloadUrl": "https://github.com/Djihads80/Eglantine/releases",
           "devUrl": "https://github.com/Djihads80/Eglantine/releases",
           "nightlyUrl": "",
           "iconPath": "assets/emulators/eglantine_pc.png",
           "platforms": [
+            "android",
             "windows",
             "linux",
             "macos"
@@ -9482,15 +10198,15 @@
           "id": "banana_native",
           "name": "Banana Native",
           "openSource": true,
-          "sourceType": "github",
+          "sourceType": "removed",
           "sourceUrl": "https://github.com/moceure/BananaNative",
           "playStoreId": "",
-          "website": "https://github.com/moceure/BananaNative",
+          "website": "",
           "core": "nxnative",
           "compatibility": "low",
           "minAndroid": "13.0",
-          "description": "Eden SX2A 作者的后续项目：nxnative 的 Android 移植，不进行系统模拟，而是让游戏代码直接在手机 CPU 上运行、通过小型宿主处理系统调用，并把 NVN 图形转译为 Vulkan。目前仅支持极少数特定版本的游戏，需在电脑上预处理游戏目录后拷入手机，属于非官方实验项目。",
-          "downloadUrl": "https://github.com/moceure/BananaNative/releases",
+          "description": "曾尝试在手机上原生运行少量 Switch 2 游戏的实验项目。原仓库已从 GitHub 消失，不再有官方下载；同类可关注 NovaS (Android)。",
+          "downloadUrl": "",
           "devUrl": "",
           "nightlyUrl": "",
           "iconPath": "assets/emulators/banana_native.png",
@@ -9500,26 +10216,27 @@
         },
         {
           "id": "eglantine_zortos_pc",
-          "name": "Eglantine (Zortos 分支)",
+          "name": "Lichii",
           "openSource": true,
           "sourceType": "github",
-          "sourceUrl": "https://github.com/zortos293/Eglantine",
+          "sourceUrl": "https://github.com/zortos293/Lichii",
           "playStoreId": "",
-          "website": "https://github.com/zortos293/Eglantine",
+          "website": "https://github.com/zortos293/Lichii",
           "core": "Eglantine / Eden",
           "compatibility": "low",
           "minAndroid": "",
-          "description": "Zortos 维护的 Eglantine 非官方分支，在上游基础上加入内存泄漏修复、更多游戏可启动以及图形与贴图修正，提供 Windows（含 PGO 版）、Linux AppImage 与 macOS Apple Silicon 预览构建。",
-          "downloadUrl": "https://github.com/zortos293/Eglantine/releases",
-          "devUrl": "https://github.com/zortos293/Eglantine/releases",
+          "description": "由 Eglantine 的 Zortos 分支改名而来，同时支持 Switch 与 Switch 2 游戏，更新非常频繁，提供 Windows、Linux 与 macOS（Apple 芯片）构建。官方警告 lichii.org 为传播恶意软件的假网站，请只从 GitHub Releases 下载。",
+          "downloadUrl": "https://github.com/zortos293/Lichii/releases",
+          "devUrl": "https://github.com/zortos293/Lichii/releases/tag/nightly",
           "nightlyUrl": "",
-          "iconPath": "assets/emulators/eglantine_pc.png",
+          "iconPath": "assets/emulators/lichii_pc.png",
           "platforms": [
             "windows",
             "linux",
             "macos"
           ],
-          "desktopRequirements": "64 位 Windows / Linux / macOS（Apple Silicon）；需高性能 CPU 与支持 Vulkan 的显卡，并自备合法转储的密钥与固件"
+          "desktopRequirements": "64 位 Windows / Linux / macOS（Apple Silicon）；需高性能 CPU 与支持 Vulkan 的显卡，并自备合法转储的密钥与固件",
+          "releaseTagPattern": "^build-"
         },
         {
           "id": "eden_ns2_pc",
@@ -9542,6 +10259,49 @@
             "linux"
           ],
           "desktopRequirements": "需自行编译：Windows 使用 MSYS2 MINGW64 + CMake + Ninja，Linux 编译尚未测试；建议 Vulkan 显卡、12GB 内存布局，并自备合法转储的游戏、密钥与固件"
+        },
+        {
+          "id": "novas_android",
+          "name": "NovaS (Android)",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/nova5emu/novas",
+          "playStoreId": "",
+          "website": "https://github.com/nova5emu/novas",
+          "core": "Eden",
+          "compatibility": "low",
+          "minAndroid": "13.0",
+          "description": "少数提供 Android 安装包的 Switch 2 模拟器，仍为 Beta。官方要求 Android 13、Adreno（骁龙）显卡与 12 GB 以上内存；说明中点名《宝可梦 Pokopia》在 Galaxy S26 Ultra 上约 30 帧，《塞尔达传说 时之笛》在 12 GB 机型上内存仍吃紧，其他游戏尚待测试。",
+          "downloadUrl": "https://github.com/nova5emu/novas/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/novas.png",
+          "platforms": [
+            "android"
+          ],
+          "releaseTagPattern": "^android-"
+        },
+        {
+          "id": "novas_pc",
+          "name": "NovaS",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/nova5emu/novas",
+          "playStoreId": "",
+          "website": "https://github.com/nova5emu/novas",
+          "core": "Eden",
+          "compatibility": "low",
+          "minAndroid": "",
+          "description": "同一团队的 Windows 版 Switch 2 模拟器，提供安装版与便携版，支持 FSR3 帧生成。",
+          "downloadUrl": "https://github.com/nova5emu/novas/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/novas.png",
+          "platforms": [
+            "windows"
+          ],
+          "desktopRequirements": "64 位 Windows 10/11，支持 Vulkan 的显卡；需自备合法转储的密钥与固件",
+          "releaseTagPattern": "^v\\d"
         }
       ]
     },
@@ -9576,6 +10336,53 @@
             "macos"
           ],
           "desktopRequirements": "x64 Windows 或 macOS（Apple Silicon 通过 Rosetta 运行 x64 版本）；Android 版需 ARM64"
+        },
+        {
+          "id": "hyperhle_reborn",
+          "name": "HyperHLE Reborn",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/KlugKlugTG/HyperHLE-Reborn",
+          "playStoreId": "",
+          "website": "https://github.com/KlugKlugTG/HyperHLE-Reborn",
+          "core": "touchHLE",
+          "compatibility": "medium",
+          "minAndroid": "5.0",
+          "description": "touchHLE 系的早期 iPhone 游戏高层模拟器分支，提供 Android（arm64）、Windows 与 Linux 构建，更新频繁。",
+          "downloadUrl": "https://github.com/KlugKlugTG/HyperHLE-Reborn/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/hyperhle_reborn.png",
+          "platforms": [
+            "android",
+            "windows",
+            "linux"
+          ],
+          "desktopRequirements": "64 位 Windows / Linux",
+          "releaseTagPattern": "^v\\d"
+        },
+        {
+          "id": "appemulon_pc",
+          "name": "AppEmulon",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/SwitchCompagnie/AppEmulon",
+          "playStoreId": "",
+          "website": "https://github.com/SwitchCompagnie/AppEmulon",
+          "core": "",
+          "compatibility": "medium",
+          "minAndroid": "",
+          "description": "面向桌面端的早期 iPhone OS 应用模拟器，支持 Windows、Linux 与 macOS。",
+          "downloadUrl": "https://github.com/SwitchCompagnie/AppEmulon/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/appemulon_pc.png",
+          "platforms": [
+            "windows",
+            "linux",
+            "macos"
+          ],
+          "desktopRequirements": "64 位 Windows / Linux / macOS（Apple 芯片）"
         }
       ]
     },
@@ -9654,6 +10461,26 @@
             "macos"
           ],
           "desktopRequirements": "Windows（x86_64 / ARM64）、Linux（x86_64 / arm64 deb，含树莓派）或 macOS（Apple Silicon）"
+        },
+        {
+          "id": "pico8_android",
+          "name": "PICO-8 for Android",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/Macs75/pico8-android",
+          "playStoreId": "",
+          "website": "https://github.com/Macs75/pico8-android",
+          "core": "",
+          "compatibility": "high",
+          "minAndroid": "9.0",
+          "description": "在安卓上运行官方 PICO-8 的外壳，支持手柄、触屏与内置的 Splore 卡带浏览；应用不含 PICO-8 本体，需自备正版树莓派版程序。",
+          "downloadUrl": "https://github.com/Macs75/pico8-android/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/pico8_android.png",
+          "platforms": [
+            "android"
+          ]
         }
       ]
     },
@@ -9736,15 +10563,15 @@
           "id": "windurango_pc",
           "name": "WinDurango",
           "openSource": true,
-          "sourceType": "source",
+          "sourceType": "github",
           "sourceUrl": "https://github.com/WinDurango/WinDurango",
           "playStoreId": "",
           "website": "https://windurango.github.io/",
           "core": "WinDurango",
           "compatibility": "low",
           "minAndroid": "",
-          "description": "开源的 Xbox One 转译层，通过 UWP 在 Windows 上运行基于 ERA 的 Xbox One 游戏，已实现大部分 Xbox WinRT 接口、KernelX 与 D3D11.X。README 列出《Sonic Mania》《Minecraft: Xbox One Edition》《LIMBO》可游玩，《极限竞速：地平线 2》《极限竞速 5》《Peggle 2》可启动；暂无正式 Release，构建通过 GitHub Actions 提供。",
-          "downloadUrl": "https://github.com/WinDurango/WinDurango",
+          "description": "开源的 Xbox One 转译层，通过 UWP 在 Windows 上运行基于 ERA 的 Xbox One 游戏，已实现大部分 Xbox WinRT 接口、KernelX 与 D3D11.X。README 列出《Sonic Mania》《Minecraft: Xbox One Edition》《LIMBO》可游玩，《极限竞速：地平线 2》《极限竞速 5》《Peggle 2》可启动；2026 年 12 月起在 GitHub 提供首个正式构建。",
+          "downloadUrl": "https://github.com/WinDurango/WinDurango/releases",
           "devUrl": "",
           "nightlyUrl": "",
           "iconPath": "assets/emulators/windurango_pc.png",
@@ -9752,6 +10579,29 @@
             "windows"
           ],
           "desktopRequirements": "Windows 10/11，需开启开发者模式并用 PowerShell 注册游戏包；需自备游戏文件"
+        },
+        {
+          "id": "mezcal_pc",
+          "name": "Mezcal",
+          "openSource": true,
+          "sourceType": "forgejo",
+          "sourceUrl": "https://git.mezcal-emu.org/Mezcal/mezcal",
+          "playStoreId": "",
+          "website": "https://mezcal-emu.org/",
+          "core": "",
+          "compatibility": "low",
+          "minAndroid": "",
+          "description": "同时面向 Xbox One 与 Xbox Series X|S 的实验性模拟器，提供 Windows 安装版 / 便携版、Linux AppImage / Flatpak 与 macOS 实验构建；仍处早期阶段。",
+          "downloadUrl": "https://git.mezcal-emu.org/Mezcal/mezcal/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/mezcal_pc.png",
+          "platforms": [
+            "windows",
+            "linux",
+            "macos"
+          ],
+          "desktopRequirements": "64 位 Windows / Linux / macOS（Apple 芯片，实验性），支持 Vulkan 的现代显卡"
         }
       ]
     },
@@ -9854,6 +10704,28 @@
             "linux"
           ],
           "desktopRequirements": "Windows x86_64（zip）或 Linux x86_64（tar.gz）"
+        },
+        {
+          "id": "pockethle_reborn",
+          "name": "PocketHLE Reborn",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/guizmox/PocketHLE",
+          "playStoreId": "",
+          "website": "https://github.com/guizmox/PocketHLE",
+          "core": "PocketHLE",
+          "compatibility": "low",
+          "minAndroid": "7.0",
+          "description": "PocketHLE 的活跃分支，继续改进 Pocket PC / Windows Mobile 游戏的兼容性，提供 Android 与 Windows 版。",
+          "downloadUrl": "https://github.com/guizmox/PocketHLE/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/pockethle_reborn.png",
+          "platforms": [
+            "android",
+            "windows"
+          ],
+          "desktopRequirements": "64 位 Windows"
         }
       ]
     },
@@ -9913,6 +10785,242 @@
             "macos"
           ],
           "desktopRequirements": "通过 RetroArch 使用；需较新 MAME 套装中的 BIOS"
+        }
+      ]
+    },
+    {
+      "id": "playdia",
+      "name": "万代 Playdia",
+      "vendor": "bandai",
+      "year": 1994,
+      "icon": "📀",
+      "imagePath": "assets/consoles/playdia.jpg",
+      "description": "万代 1994 年在日本推出的光盘主机，以《龙珠 Z》《美少女战士》等互动动画为主，配备红外无线手柄。",
+      "emulators": [
+        {
+          "id": "playdiaemu_pc",
+          "name": "PlaydiaEmu",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/aloyshf/playdiaemu",
+          "playStoreId": "",
+          "website": "https://github.com/aloyshf/playdiaemu",
+          "core": "",
+          "compatibility": "medium",
+          "minAndroid": "",
+          "description": "首批专注万代 Playdia 的模拟器之一，支持 Windows、Linux 与 macOS，并提供 Libretro 核心。",
+          "downloadUrl": "https://github.com/aloyshf/playdiaemu/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/playdiaemu_pc.png",
+          "platforms": [
+            "windows",
+            "linux",
+            "macos"
+          ],
+          "desktopRequirements": "64 位 Windows / Linux / macOS",
+          "releaseTagPattern": "^v\\d"
+        }
+      ]
+    },
+    {
+      "id": "digiblast",
+      "name": "Nikko digiBLAST",
+      "vendor": "nikko",
+      "year": 2005,
+      "icon": "🕹️",
+      "imagePath": "assets/consoles/digiblast.jpg",
+      "description": "日光（Nikko）2005 年在欧洲推出的儿童掌机，除游戏外还能播放动画卡带，销量很低，软件存世稀少。",
+      "emulators": [
+        {
+          "id": "oceanblast_pc",
+          "name": "OceanBlast",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/vashiel/OceanBlast",
+          "playStoreId": "",
+          "website": "https://github.com/vashiel/OceanBlast",
+          "core": "",
+          "compatibility": "medium",
+          "minAndroid": "",
+          "description": "专门的 digiBLAST 掌机模拟器，支持 Windows 7 至 11 与 Linux，持续更新中。",
+          "downloadUrl": "https://github.com/vashiel/OceanBlast/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/oceanblast_pc.png",
+          "platforms": [
+            "windows",
+            "linux"
+          ],
+          "desktopRequirements": "Windows 7 及以上或 64 位 Linux"
+        }
+      ]
+    },
+    {
+      "id": "dingoo",
+      "name": "丁果 A320 / 歌美掌机",
+      "vendor": "dingoo",
+      "year": 2009,
+      "icon": "🎮",
+      "imagePath": "assets/consoles/dingoo.jpg",
+      "description": "丁果科技 2009 年推出的国产开源掌机，与歌美 X760+ 等同类机型共用平台，是当年最流行的国产模拟与自制游戏掌机。",
+      "emulators": [
+        {
+          "id": "dingoopie_pc",
+          "name": "丁果派 DingooPie",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/bl2ck/dingoopie",
+          "playStoreId": "",
+          "website": "https://github.com/bl2ck/dingoopie",
+          "core": "",
+          "compatibility": "medium",
+          "minAndroid": "",
+          "description": "国产丁果 A320 / A330 与歌美 X760+ 的模拟器，可运行当年的专用游戏。",
+          "downloadUrl": "https://github.com/bl2ck/dingoopie/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/dingoopie_pc.png",
+          "platforms": [
+            "windows"
+          ],
+          "desktopRequirements": "64 位 Windows"
+        }
+      ]
+    },
+    {
+      "id": "wqx",
+      "name": "文曲星 NC 系列",
+      "vendor": "ggv",
+      "year": 2000,
+      "icon": "📖",
+      "imagePath": "assets/consoles/wqx.jpg",
+      "description": "金远见文曲星 NC1020 / NC2000 / NC2600 等电子辞典，可运行《英雄坛说》等经典学习机游戏与自编程序；年份为约数。",
+      "emulators": [
+        {
+          "id": "nc2000_pc",
+          "name": "NC2000/1020 Emu",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/wangyu-/nc2000",
+          "playStoreId": "",
+          "website": "https://github.com/wangyu-/nc2000",
+          "core": "",
+          "compatibility": "high",
+          "minAndroid": "",
+          "description": "文曲星 NC1020、NC2000、NC2600 模拟器，直接运行从真机导出的固件，支持超频加速；需自备固件文件。",
+          "downloadUrl": "https://github.com/wangyu-/nc2000/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/nc2000_pc.png",
+          "platforms": [
+            "windows",
+            "linux",
+            "macos"
+          ],
+          "desktopRequirements": "64 位 Windows / Linux / macOS（官方下载包以 Windows 为主，其他系统可自行编译）"
+        }
+      ]
+    },
+    {
+      "id": "learning_computer",
+      "name": "中国学习机（小霸王 / 步步高）",
+      "vendor": "various",
+      "year": 1993,
+      "icon": "⌨️",
+      "imagePath": "assets/consoles/learning_computer.jpg",
+      "description": "九十年代风靡的 6502 学习机，包括小霸王、步步高、裕兴、金字塔与中华学习机等，兼容红白机卡带，并自带 DOS、BASIC 与中文输入法。",
+      "emulators": [
+        {
+          "id": "ember_pc",
+          "name": "Ember 学习机模拟器",
+          "openSource": true,
+          "sourceType": "website",
+          "sourceUrl": "https://fcdev.cn/download/index.html",
+          "playStoreId": "",
+          "website": "https://fcdev.cn/",
+          "core": "",
+          "compatibility": "high",
+          "minAndroid": "",
+          "description": "按整机仿真小霸王 97 / 2000、步步高、裕兴、金字塔、中华学习机与 Apple II，支持原版 BIOS / DOS、中文输入法、软驱、磁带与打印机，同时是完整的红白机模拟器；免安装，学习机 ROM 可在程序内获取。源码在 GitHub（sungbindev/ember）。",
+          "downloadUrl": "https://fcdev.cn/download/index.html",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/ember_pc.png",
+          "platforms": [
+            "windows"
+          ],
+          "desktopRequirements": "64 位 Windows 7 SP1 至 Windows 11"
+        }
+      ]
+    },
+    {
+      "id": "old_android",
+      "name": "早期 Android 游戏",
+      "vendor": "google",
+      "year": 2010,
+      "icon": "🤖",
+      "imagePath": "assets/consoles/old_android.jpg",
+      "description": "2010 至 2016 年前后的早期安卓游戏，大多只有 32 位版本，已无法在新手机上安装运行，需要兼容层重现。",
+      "emulators": [
+        {
+          "id": "ogplay",
+          "name": "OGPlay",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/poping520/OGPlay",
+          "playStoreId": "",
+          "website": "https://poping520.github.io/ogplay-site/",
+          "core": "",
+          "compatibility": "medium",
+          "minAndroid": "10.0",
+          "description": "国人开发的安卓老游戏兼容层，原理类似 Wine，以 Android 4.4 框架运行 32 位老游戏，无需安装完整安卓系统，也不依赖手机的 32 位支持。已测试兼容 120 多款游戏，可直接导入 APK 与数据包；仍为 Alpha，另有 iOS 版。",
+          "downloadUrl": "https://github.com/poping520/OGPlay/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/ogplay.png",
+          "platforms": [
+            "android",
+            "windows",
+            "linux",
+            "macos"
+          ],
+          "desktopRequirements": "64 位 Windows / Ubuntu 24.04 / macOS 13.3 及以上"
+        }
+      ]
+    },
+    {
+      "id": "spmp8000",
+      "name": "SPMP8000 掌机 / MP4",
+      "vendor": "sunplus",
+      "year": 2009,
+      "icon": "📱",
+      "imagePath": "assets/consoles/spmp8000.jpg",
+      "description": "凌阳 SPMP8000 系列芯片的国产掌机与 MP4（金星 JXD 等），约 2005 至 2011 年间流行，内置 NGame 格式的 3D 小游戏。",
+      "emulators": [
+        {
+          "id": "spmp8000emu_pc",
+          "name": "SPMP8000Emu",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/aloyshf/spmp8000emu",
+          "playStoreId": "",
+          "website": "https://github.com/aloyshf/spmp8000emu",
+          "core": "",
+          "compatibility": "medium",
+          "minAndroid": "",
+          "description": "凌阳 SPMP8000 平台模拟器，用于运行当年国产掌机与 MP4 内置的 NGame 1.0 游戏。",
+          "downloadUrl": "https://github.com/aloyshf/spmp8000emu/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/spmp8000emu_pc.png",
+          "platforms": [
+            "windows",
+            "linux",
+            "macos"
+          ],
+          "desktopRequirements": "64 位 Windows / Linux / macOS",
+          "releaseTagPattern": "^v\\d"
         }
       ]
     },
@@ -10327,6 +11435,50 @@
           "devUrl": "",
           "nightlyUrl": "",
           "iconPath": "assets/emulators/obtainium.png",
+          "platforms": [
+            "android"
+          ]
+        },
+        {
+          "id": "neostation",
+          "name": "NeoStation",
+          "openSource": true,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/misobadev/neostation-frontend",
+          "playStoreId": "",
+          "website": "https://github.com/misobadev/neostation-frontend",
+          "core": "",
+          "compatibility": "high",
+          "minAndroid": "7.0",
+          "description": "跨平台的现代模拟器前端，可统一管理 RetroArch 与独立模拟器，支持主题、多光盘整理与收藏，提供 Android、Windows、Linux、macOS 版；当前为 1.0 候选版。",
+          "downloadUrl": "https://github.com/misobadev/neostation-frontend/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/neostation.png",
+          "platforms": [
+            "android",
+            "windows",
+            "linux",
+            "macos"
+          ],
+          "desktopRequirements": "64 位 Windows / Linux / macOS"
+        },
+        {
+          "id": "cocoon_fe",
+          "name": "Cocoon",
+          "openSource": false,
+          "sourceType": "github",
+          "sourceUrl": "https://github.com/KansoMirai/CocoonFE",
+          "playStoreId": "",
+          "website": "https://cocoon-shell.com/",
+          "core": "",
+          "compatibility": "high",
+          "minAndroid": "7.0",
+          "description": "外观可高度自定义的安卓掌机前端，支持主题与双屏设备，用来整理游戏库并调用各模拟器启动；仍为测试版，源码未公开。",
+          "downloadUrl": "https://github.com/KansoMirai/CocoonFE/releases",
+          "devUrl": "",
+          "nightlyUrl": "",
+          "iconPath": "assets/emulators/cocoon_fe.png",
           "platforms": [
             "android"
           ]

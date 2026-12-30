@@ -103,6 +103,14 @@ String vendorDisplayName(String vendor) {
       return 'Zeebo';
     case 'panic':
       return 'Panic';
+    case 'nikko':
+      return 'Nikko';
+    case 'dingoo':
+      return '丁果';
+    case 'ggv':
+      return '金远见';
+    case 'sunplus':
+      return '凌阳';
     case 'various':
       return '其他';
     default:

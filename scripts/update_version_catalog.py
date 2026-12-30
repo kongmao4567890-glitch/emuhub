@@ -39,6 +39,8 @@ ROLLING_TAGS = {
     "dev",
     "development",
     "preview",
+    "alpha",
+    "beta",
 }
 
 
@@ -119,7 +121,11 @@ def display_version(release: dict) -> str:
 
     title = str(release.get("name") or "")
     match = re.search(r"\b(20\d{2}(?:[._-]\d{2}[._-]\d{2}|[._-]\d{4}|\d{4}))\b", title)
-    return f"{normalized}-{match.group(1)}" if match else tag
+    if match:
+        return f"{normalized}-{match.group(1)}"
+    # The tag is a fixed "latest"/"alpha" and only the title carries the version.
+    semantic = re.search(r"\bv(\d+(?:\.\d+)+)", title)
+    return semantic.group(1) if semantic else tag
 
 
 def apk_priority(name: str) -> int:
