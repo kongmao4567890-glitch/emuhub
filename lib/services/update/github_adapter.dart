@@ -1400,6 +1400,8 @@ class GitHubReleasesAdapter implements VersionAdapter {
       'dev',
       'development',
       'preview',
+      'alpha',
+      'beta',
     };
     if (!rollingTags.contains(normalized)) return version;
 
@@ -1407,7 +1409,11 @@ class GitHubReleasesAdapter implements VersionAdapter {
       r'\b(20\d{2}(?:[._-]\d{2}[._-]\d{2}|[._-]\d{4}|\d{4}))\b',
     ).firstMatch(title);
     final build = match?.group(1);
-    return build == null || build.isEmpty ? version : '$normalized-$build';
+    if (build != null && build.isNotEmpty) return '$normalized-$build';
+
+    // 标签固定为 latest/dev、版本号只写在标题里（如 “ArcadeDuck v1.0.0”）。
+    final semantic = RegExp(r'\bv(\d+(?:\.\d+)+)').firstMatch(title);
+    return semantic?.group(1) ?? version;
   }
 
   /// 解析 ISO 8601 时间字符串，失败返回 `null`。

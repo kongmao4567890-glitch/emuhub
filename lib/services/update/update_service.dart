@@ -164,10 +164,10 @@ class UpdateService {
       }
     }
 
-    // 仅源码（source）条目没有可下载的发布版本，跳过网络检查，既不计入
-    // 已检查也不计入失败，避免每轮检查都把它们显示为失败。
+    // 仅源码（source）与已下架（removed）条目没有可下载的发布版本，跳过网络
+    // 检查，既不计入已检查也不计入失败，避免每轮检查都把它们显示为失败。
     final orderedEmulators = emulators
-        .where((emulator) => !emulator.isSourceOnly)
+        .where((emulator) => emulator.tracksUpdates)
         .toList()
       ..sort((a, b) {
         int priority(Emulator emulator) {
@@ -245,7 +245,7 @@ class UpdateService {
   ///
   /// 返回 `null` 表示抓取失败或无可用版本。
   Future<VersionInfo?> checkOne(Emulator emulator) async {
-    if (emulator.isSourceOnly) return null;
+    if (!emulator.tracksUpdates) return null;
     final outcome = await _checkOneInternal(
       emulator,
       includeDetails: true,

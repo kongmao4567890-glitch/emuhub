@@ -26,6 +26,7 @@ void main() {
       'playstore',
       'website',
       'source',
+      'removed',
     };
     const supportedPlatforms = {
       'android',
@@ -168,7 +169,6 @@ void main() {
     // 防止后续目录整理时误删对应渠道，导致列表只剩稳定版。
     const auditedDevelopmentIds = {
       'cemu_pc',
-      'whittyarcade_pc',
       'dosbox_staging_pc',
       'padforge',
       'mupen64plus_ae',
@@ -239,8 +239,8 @@ void main() {
       expect(emulator.platforms.toSet(), entry.value, reason: entry.key);
     }
 
-    expect(consoleIds.length, 130);
-    expect(emulatorIds.length, 422);
+    expect(consoleIds.length, 137);
+    expect(emulatorIds.length, 470);
 
     final bachataS4 = config.consoles
         .singleWhere((console) => console.id == 'ps4')
@@ -412,15 +412,9 @@ void main() {
         .emulators
         .singleWhere((emulator) => emulator.id == 'winnative');
     expect(winNative.openSource, isTrue);
-    expect(winNative.sourceType, 'github');
-    expect(
-      winNative.sourceUrl,
-      'https://github.com/WinNative-Emu/WinNative',
-    );
-    expect(
-      winNative.downloadUrl,
-      'https://github.com/WinNative-Emu/WinNative/releases',
-    );
+    // 官方 GitHub 组织已消失，条目保留说明但不再提供下载。
+    expect(winNative.isRemoved, isTrue);
+    expect(winNative.downloadUrl, isEmpty);
     expect(winNative.core, 'Wine / Box64 / FEX');
     expect(winNative.compatibility, 'medium');
     expect(winNative.minAndroid, '8.0');
@@ -639,6 +633,54 @@ void main() {
         'xbased_pc',
         'iron_lemon',
         'azahar_rf',
+        'hollycast',
+        'retrogbm',
+        'joey64',
+        'seedlessds',
+        'dolphinxr_pc',
+        'watermelonu',
+        'peanuts_native',
+        'dukeps3',
+        'keisho',
+        'odin',
+        'model3_vulkan_pc',
+        'xemu_chihiro_pc',
+        'arcadeduck_pc',
+        'visual_pinball_x',
+        'fivedo_pc',
+        'vboycolor',
+        'geardox_pc',
+        'bannerlator',
+        'droiddeck',
+        'driver_driver',
+        'chonkystation4_pc',
+        'neost',
+        'test7800_pc',
+        'pom2_pc',
+        'opencdi_pc',
+        'vdream',
+        'kirikiroid2',
+        'vbear_pc',
+        'mil_capivaras_pc',
+        'cub_spiele',
+        'pc6001vx_pc',
+        'nova5_pc',
+        'novas_android',
+        'novas_pc',
+        'hyperhle_reborn',
+        'appemulon_pc',
+        'pico8_android',
+        'mezcal_pc',
+        'pockethle_reborn',
+        'playdiaemu_pc',
+        'oceanblast_pc',
+        'dingoopie_pc',
+        'nc2000_pc',
+        'ember_pc',
+        'ogplay',
+        'spmp8000emu_pc',
+        'neostation',
+        'cocoon_fe',
       }),
     );
 
@@ -702,6 +744,45 @@ void main() {
       expect(emulator.devUrl, isEmpty, reason: emulator.id);
       expect(emulator.nightlyUrl, isEmpty, reason: emulator.id);
     }
+
+    // 已下架条目不能留下任何会打开失效页面的下载入口。
+    final removedIds = <String>{};
+    for (final emulator in config.consoles.expand((c) => c.emulators)) {
+      if (!emulator.isRemoved) continue;
+      removedIds.add(emulator.id);
+      expect(emulator.tracksUpdates, isFalse, reason: emulator.id);
+      expect(emulator.downloadUrl, isEmpty, reason: emulator.id);
+      expect(emulator.devUrl, isEmpty, reason: emulator.id);
+      expect(emulator.nightlyUrl, isEmpty, reason: emulator.id);
+      expect(emulator.playStoreId, isEmpty, reason: emulator.id);
+      expect(emulator.description, isNotEmpty, reason: emulator.id);
+    }
+    expect(
+      removedIds,
+      containsAll({'citron_neo', 'winnative', 'ps3native', 'mandarine'}),
+    );
+
+    // NovaS 的 Windows 版与 Android 版共用仓库，靠标签前缀区分。
+    final novasPc = allEmulators.singleWhere((e) => e.id == 'novas_pc');
+    final novasAndroid =
+        allEmulators.singleWhere((e) => e.id == 'novas_android');
+    expect(novasPc.releaseTagFilter!.hasMatch('v0.2.3'), isTrue);
+    expect(novasPc.releaseTagFilter!.hasMatch('android-0.1.2'), isFalse);
+    expect(novasAndroid.releaseTagFilter!.hasMatch('android-0.1.2'), isTrue);
+    expect(novasAndroid.releaseTagFilter!.hasMatch('v0.2.3'), isFalse);
+
+    // WatermelonU 的仓库里还留有旧的 “CEMU Android” 0.x 发布。
+    final watermelonU = allEmulators.singleWhere((e) => e.id == 'watermelonu');
+    expect(
+      watermelonU.releaseTagFilter!.hasMatch('2.6.097020d-0.0.1'),
+      isTrue,
+    );
+    expect(watermelonU.releaseTagFilter!.hasMatch('0.5'), isFalse);
+
+    // Bannerlator 的仓库还发布 Mali 驱动等组件，只认数字版本标签。
+    final bannerlator = allEmulators.singleWhere((e) => e.id == 'bannerlator');
+    expect(bannerlator.releaseTagFilter!.hasMatch('3.5.0-pre2'), isTrue);
+    expect(bannerlator.releaseTagFilter!.hasMatch('mali-v6'), isFalse);
 
     // Lemon 与 Iron Lemon 共用同一仓库，必须靠标签过滤区分各自的版本。
     final lemon = allEmulators.singleWhere((e) => e.id == 'lemon_android');

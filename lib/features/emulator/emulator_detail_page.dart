@@ -324,6 +324,31 @@ class _EmulatorDetailPageState extends ConsumerState<EmulatorDetailPage> {
           fontWeight: FontWeight.bold,
         )),
         const SizedBox(height: 12),
+        if (emulator.isRemoved) ...[
+          Card(
+            color: cs.errorContainer,
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Icon(Icons.link_off, color: cs.onErrorContainer),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Text(
+                      '官方仓库已下架或失效，不再提供下载与更新。'
+                      '请勿使用来路不明的镜像安装包',
+                      style: theme.textTheme.bodyMedium?.copyWith(
+                        color: cs.onErrorContainer,
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+          const SizedBox(height: 8),
+        ],
         Card(
           child: Padding(
             padding: const EdgeInsets.all(16),
@@ -334,9 +359,11 @@ class _EmulatorDetailPageState extends ConsumerState<EmulatorDetailPage> {
                       const SizedBox(width: 12),
                       Expanded(
                         child: Text(
-                            emulator.isSourceOnly
-                                ? '该项目仅公开源码，暂无官方发布版本，需自行编译'
-                                : '暂无版本信息，请检查更新',
+                            emulator.isRemoved
+                                ? '暂无版本信息'
+                                : emulator.isSourceOnly
+                                    ? '该项目仅公开源码，暂无官方发布版本，需自行编译'
+                                    : '暂无版本信息，请检查更新',
                             style: theme.textTheme.bodyMedium?.copyWith(
                                 color: cs.onSurfaceVariant)),
                       ),
@@ -556,16 +583,21 @@ class _EmulatorDetailPageState extends ConsumerState<EmulatorDetailPage> {
     final cachedDownloadUrl = cached?.resolvedDownloadUrl;
     final cachedDevDownloadUrl = cached?.resolvedDevDownloadUrl;
 
-    final stableUrl = DownloadResolver.resolveStableUrl(
-      emulator,
-      cachedDownloadUrl: cachedDownloadUrl,
-      latestVersion: latestVersion,
-    );
-    final devUrl = DownloadResolver.resolveDevUrl(
-      emulator,
-      cachedDevDownloadUrl: cachedDevDownloadUrl,
-      latestVersion: latestVersion,
-    );
+    // 已下架条目的本地缓存里可能仍有旧的下载直链，点开只会 404，不再展示。
+    final stableUrl = emulator.isRemoved
+        ? ''
+        : DownloadResolver.resolveStableUrl(
+            emulator,
+            cachedDownloadUrl: cachedDownloadUrl,
+            latestVersion: latestVersion,
+          );
+    final devUrl = emulator.isRemoved
+        ? ''
+        : DownloadResolver.resolveDevUrl(
+            emulator,
+            cachedDevDownloadUrl: cachedDevDownloadUrl,
+            latestVersion: latestVersion,
+          );
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,

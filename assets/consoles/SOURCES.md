@@ -91,3 +91,10 @@ The following images are simplified vector illustrations drawn for EmuHub (no th
 | Zeebo | `zeebo.jpg` |
 | Windows Mobile / Pocket PC | `windows_mobile.jpg` |
 | Neo Geo CD | `neogeo_cd.jpg` |
+| 万代 Playdia | `playdia.jpg` |
+| Nikko digiBLAST | `digiblast.jpg` |
+| 丁果 A320 / 歌美掌机 | `dingoo.jpg` |
+| 文曲星 NC 系列 | `wqx.jpg` |
+| 中国学习机（小霸王 / 步步高） | `learning_computer.jpg` |
+| 早期 Android 游戏 | `old_android.jpg` |
+| SPMP8000 掌机 / MP4 | `spmp8000.jpg` |

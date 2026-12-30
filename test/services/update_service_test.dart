@@ -308,6 +308,18 @@ void main() {
     );
   });
 
+  test('skips removed entries without counting them as failures', () async {
+    final released = _emulator('emu-a');
+    final removed = _emulator('emu-gone').copyWith(sourceType: 'removed');
+    adapter.version = '1.0.0';
+
+    final result = await service.checkAll([released, removed]);
+
+    expect(result.checked, 1);
+    expect(result.failed, isEmpty);
+    expect(await service.checkOne(removed), isNull);
+  });
+
   test('deduplicates identical network sources during a batch check', () async {
     final first = _emulator('emu-a');
     final second = _emulator('emu-b');
